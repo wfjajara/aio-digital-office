@@ -453,3 +453,27 @@ O arquivo incompleto foi confirmado por readback da branch SEC-REV-001. Existe u
 - Sem merge, deploy, conexão Neon ou ativação de produção.
 
 **Status `AIO-M06-04`: IN_PROGRESS** — causa raiz identificada e sufixo restaurado; aguarda CI integral e readback final. Revisão independente Security & Risk permanece pendente.
+
+
+### 14.3 Regressão PostgreSQL 18 aprovada e pacote enviado para revisão — 2026-11-04
+
+**Correção complementar:** `tests/p0/postgres18.integration.test.mjs` agora aplica a migração `005_sec_rev_001_authorization_generation.sql` após as migrações 001–004 e inclui `destination_effect_admissions` na asserção de schema (10 tabelas). Isso alinha o banco de teste ao novo contrato consultado pelo adaptador.
+
+- Commit: `212336b79f04e0c81e45f74e2e230ce435dce02e`.
+- Workflow PostgreSQL 18: [run 41895608996](https://github.com/wfjajara/aio-hub/actions/runs/41895608996).
+- Resultado do job: SUCCESS.
+- Resultado Node test: **163 passed, 0 failed, 0 skipped**.
+- Subteste SEC-REV-001 generation/revocation linearization: PASS.
+- Logs foram lidos após conclusão; commit exato testado: `212336b79f04e0c81e45f74e2e230ce435dce02e`.
+
+**Revisão independente:** aberto PR draft #5, sem merge, direcionado à branch de implementação M01 para avaliação independente:
+https://github.com/wfjajara/aio-hub/pull/5
+
+O PR contém critérios de revisão para SQL/locking, monotonicidade da geração, binding do adaptador, limites de enforcement em destino externo, regressão e migrações. Nenhum reviewer individual ou equipe foi solicitado porque não há identidade/slug de revisor Security & Risk elegível confirmada nesta execução. A revisão permanece PENDENTE; o PR está OPEN/DRAFT/UNMERGED.
+
+**Disposição atual:**
+- SEC-REV-001 — fixture corrigida; adaptador restaurado; migração alinhada; suíte P0 PostgreSQL 18 aprovada no commit indicado.
+- `AIO-M06-04` — IN_PROGRESS: evidência de CI do escopo SEC-REV-001 aprovada; QA e implementação do módulo M06 completo ainda não encerrados.
+- `AIO-M06-05` — BLOCKED: aguarda reviewer independente Security & Risk e avaliação atribuível.
+- AUD9-01/AUD9-02 e gate final de CEO permanecem abertos.
+- Nenhum merge, deploy, ativação, conexão Neon ou mutação em destino real foi executado.
