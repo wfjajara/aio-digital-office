@@ -420,3 +420,21 @@ Cada fixture agora gera um `destination_id` UUID distinto e propaga o mesmo valo
 - Revisão independente Security & Risk permanece pendente.
 
 **Status da tarefa `AIO-M06-04`: IN_PROGRESS** — causa identificada e correção submetida; aguarda conclusão do workflow e inspeção dos logs do commit exato. Não marcar como TESTED ou VERIFIED até CI verde e leitura dos resultados.
+
+
+### 14.1 Resultado do workflow PostgreSQL 18 — 2026-11-04
+
+**Workflow:** [run 41894704830](https://github.com/wfjajara/aio-hub/actions/runs/41894704830)  
+**Commit testado:** `d12e1547dd99718467d112465e26e07af50c6b60`  
+**Resultado global:** FAILURE — 139 passed, 3 failed, 0 skipped.
+
+**Critério SEC-REV-001:** o subteste `SEC-REV-001 PostgreSQL generation/revocation linearization` passou no PostgreSQL 18 no commit de correção. A colisão da constraint `destination_contracts_destination_id_operation_version_key` não voltou a ocorrer; a segunda fixture usou destino isolado.
+
+**Bloqueio residual da suíte:** três testes não carregaram porque `src/p0/postgres-coordination-adapter.mjs` termina no meio do método `beginDispatchReconciliation`, na instrução SQL `VALUES(...)`, resultando em `SyntaxError: Unexpected end of input` (linha 520). Os testes afetados foram:
+- `tests/p0/postgres-adapter.contract.test.mjs`
+- `tests/p0/postgres18.integration.test.mjs`
+- `tests/p0/recovery-operations-monitor.test.mjs`
+
+O arquivo incompleto foi confirmado por readback da branch SEC-REV-001. Existe uma versão mais extensa do adaptador na branch de M01, mas não foi copiada: a reconciliação de diferenças e histórico entre branches precisa ser feita antes de substituir código.
+
+**Disposição:** a causa original da fixture foi corrigida e o subteste SEC-REV-001 passou; a suíte global continua BLOQUEADA por truncamento/sintaxe do adaptador. `AIO-M06-04` permanece BLOCKED até reconciliação segura do adaptador, CI integral verde e revisão dos logs. Revisão independente Security & Risk ainda não recebida.
