@@ -334,3 +334,67 @@ O AIO Digital Office somente poderá ser considerado tecnicamente implementado e
 5. Atualizar cada tarefa com evidência, data, responsável efetivo, resultado de teste e link de readback.
 
 **Aviso de integridade:** este tracker é um instrumento de planejamento e controle. A criação deste arquivo não implementa módulos, não atribui pessoas, não autoriza gastos, não conecta serviços e não ativa sistemas.
+
+## 13. Atualização de evidências — descoberta técnica M01 e M06 — 2026-11-04
+
+Esta seção é um registro aditivo de readback posterior à criação do tracker. Ela qualifica a situação inicial das tarefas de descoberta dos módulos 01 e 06; não altera o histórico anterior nem autoriza merge, deploy, produção ou conexão externa.
+
+### 13.1 M01 — AIO Hub
+
+**Fonte de implementação localizada:** `wfjajara/aio-hub`  
+**Branch de implementação examinada:** `feat/aio-hub-durable-vertical-slice-001`  
+**Commit examinado:** `f79bdb464ed765fa9eab417850c0268052e5d4c7`  
+**Pull request:** [PR #4 — Durable Vertical Slice 001](https://github.com/wfjajara/aio-hub/pull/4) — OPEN / DRAFT / UNMERGED no readback consultado.
+
+**Evidência de código localizada:** `src/orchestrator/index.mjs`, `src/p0/postgres-coordination-adapter.mjs`, módulos P0 de reservation/outbox/recovery, migrações SQL, `api/`, `compose.yaml`, workflows GitHub Actions e testes em `tests/p0`, `tests/runtime` e `tests/orchestrator`. A árvore da branch contém código e infraestrutura de teste; portanto, a classificação anterior de AIO Hub como exclusivamente documental não descreve esta branch de trabalho. A branch `main` continua sendo um scaffold documental no readback consultado.
+
+**Checks CI do commit exato acima:**
+- P0 contract tests: 144 passed, 0 failed, 1 skipped.
+- Runtime tests: 8 passed, 0 failed, 0 skipped.
+- PostgreSQL 18 integration: 160 passed, 0 failed, 0 skipped.
+- Vercel preview check: success; isso não equivale a homologação funcional ou autorização de produção.
+
+**Limitações/gates ainda abertos:** PR #4 permanece draft e não mergeado; a execução de Orchestrator Acceptance no commit exato não foi comprovada; network-isolation e security validation dedicadas nesse commit não foram comprovadas; revisão independente de Security/Risk e OPS não foi recebida; AUD9-01 e AUD9-02 permanecem OPEN/P0; nenhuma implantação de produção foi autorizada.
+
+**Atualização das tarefas M01:**
+- `AIO-M01-01`: READY_FOR_REVIEW — repositório, branch, commit e árvore de fontes identificados; confirmação final de ownership/ambiente e revisão ainda necessárias.
+- `AIO-M01-02`: IN_PROGRESS — existem contratos e especificações documentados; reconciliação semântica completa e ratificação técnica ainda pendentes.
+- `AIO-M01-03`: IN_PROGRESS — fatias executáveis existem na branch, mas o módulo completo e sua integração no portal não estão homologados.
+- `AIO-M01-04`: IN_PROGRESS — suites P0/runtime/PostgreSQL passaram no commit indicado, mas os gates de orquestrador, isolamento de rede, segurança e revisão independente não estão completos.
+- `AIO-M01-05`: BLOCKED — falta revisão independente atribuível e fechamento separado dos blockers P0; nenhum gate de ativação.
+
+### 13.2 M06 — Security & Risk
+
+**Localização:** não foi identificado um repositório independente de implementação para o módulo completo Security & Risk. Foram identificados controles e código de segurança dentro do repositório AIO Hub, o que não deve ser confundido com implementação integral do M06.
+
+**Branch específica examinada:** `fix/sec-rev-001-immediate-revocation`  
+**Commit examinado:** `fb5ec323c6d38a169416af70d3655d4336a5ce30`.
+
+**Evidência de implementação parcial:** migração `db/migrations/005_sec_rev_001_authorization_generation.sql`, módulo `src/p0/revocable-destination-authorization.mjs`, teste de integração PostgreSQL `tests/p0/sec-rev-001-generation.integration.test.mjs` e desenho `docs/security/SEC-REV-001-IMMEDIATE-REVOCATION-DESIGN-2026-11-04.md`. Esses artefatos implementam/prototipam uma capacidade específica de revogação imediata de autorização de destino; não constituem o módulo Security & Risk completo.
+
+**Resultado CI observado no commit:** o workflow PostgreSQL falhou. O log aponta colisão de chave única `destination_contracts_destination_id_operation_version_key` na criação de fixtures do teste SEC-REV-001. O check Vercel preview aparece como success, sem valor de certificação de segurança. O próprio documento de desenho declara implementação não verificada, testes não concluídos para a alteração e revisão independente ainda não recebida.
+
+**Revisão independente:** o pacote `DIGITAL-SECURITY-01-INDEPENDENT-REVIEW-PACKET-v1.1.md` está READY FOR INDEPENDENT REVIEW REQUEST — NOT REVIEWED / NOT ATTESTED. Não há atestação independente.
+
+**Atualização das tarefas M06:**
+- `AIO-M06-01`: IN_PROGRESS — foram localizados artefatos SEC-REV-001 no AIO Hub; não foi identificado owner/repositório de implementação para o módulo M06 completo.
+- `AIO-M06-02`: IN_PROGRESS — política e desenho SEC-REV-001 registrados; modelo integral de domínio, controles e limites do M06 ainda requer reconciliação.
+- `AIO-M06-03`: IN_PROGRESS — código/migração parciais existem em branch isolada, sem integração e sem implementação integral do módulo.
+- `AIO-M06-04`: BLOCKED — teste PostgreSQL SEC-REV-001 falhou por colisão de fixture; corrigir e repetir em commit exato, incluindo testes negativos e concorrência.
+- `AIO-M06-05`: BLOCKED — revisão Security/Risk independente não realizada; nenhuma certificação ou ativação.
+
+### 13.3 Consequência para o diagnóstico global
+
+A conclusão anterior de que não havia código executável comprovado para os 14 módulos deve ser refinada: existe código executável em branches do AIO Hub, especialmente para orquestração e coordenação P0. Isso não demonstra implementação dos outros 13 módulos, nem implementação integral do M01. Para M06, há controles de segurança específicos em desenvolvimento, mas não evidência de um módulo Security & Risk completo e homologado.
+
+A evidência deve sempre ser vinculada a branch e commit exatos. Resultados de CI de um commit não validam automaticamente commits posteriores. Nenhum merge, deploy, provisionamento, gasto, conexão Neon ou operação de produção foi realizado por esta atualização.
+
+### 13.4 Referências de readback
+
+- [AIO Hub — durable vertical slice branch](https://github.com/wfjajara/aio-hub/tree/feat/aio-hub-durable-vertical-slice-001)
+- [AIO Hub — SEC-REV-001 branch](https://github.com/wfjajara/aio-hub/tree/fix/sec-rev-001-immediate-revocation)
+- [PR #4](https://github.com/wfjajara/aio-hub/pull/4)
+- [M01 commit CI — P0](https://github.com/wfjajara/aio-hub/actions/runs/41767503721)
+- [M01 commit CI — Runtime](https://github.com/wfjajara/aio-hub/actions/runs/41767503662)
+- [M01 commit CI — PostgreSQL 18](https://github.com/wfjajara/aio-hub/actions/runs/41767503804)
+- [SEC-REV-001 PostgreSQL failure](https://github.com/wfjajara/aio-hub/actions/runs/41761079907)
