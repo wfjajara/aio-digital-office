@@ -477,3 +477,33 @@ O PR contém critérios de revisão para SQL/locking, monotonicidade da geraçã
 - `AIO-M06-05` — BLOCKED: aguarda reviewer independente Security & Risk e avaliação atribuível.
 - AUD9-01/AUD9-02 e gate final de CEO permanecem abertos.
 - Nenhum merge, deploy, ativação, conexão Neon ou mutação em destino real foi executado.
+
+
+## 15. M01 / M06 technical validation checkpoint — 2026-11-04
+
+A read-only source and exact-commit CI validation was recorded in the AIO Hub audit repository:
+[ M01-M06 Technical Validation Checkpoint ](https://github.com/wfjajara/aio-hub/blob/docs/sec-rev-001-external-review-package/docs/audit/M01-M06-TECHNICAL-VALIDATION-CHECKPOINT-2026-11-04.md).
+
+### M01 — AIO Hub
+- PR #4 remains OPEN / DRAFT / UNMERGED.
+- Reviewed branch head: f79bdb464ed765fa9eab417850c0268052e5d4c7.
+- P0 Contract Tests: SUCCESS, run 41767503721.
+- Runtime Tests: SUCCESS, run 41767503662.
+- PostgreSQL 18 Integration: SUCCESS, run 41767503804.
+- Technical acceptance remains INCOMPLETE: AUD9-01/AUD9-02, destination-native enforcement, authenticated provider readback, crash/recovery and restore evidence remain open; independent OPS/Security review is not evidenced.
+- M01 is partially implemented in the feature branch, not complete or active.
+
+### M06 — Security & Risk / SEC-REV-001
+- PR #5 remains OPEN / DRAFT / UNMERGED.
+- Reviewed head: 212336b79f04e0c81e45f74e2e230ce435dce02e.
+- PostgreSQL 18 CI run 41895608996: SUCCESS, reported 163 passed, 0 failed, 0 skipped.
+- Source inspection confirms the authorization generation is not carried end-to-end by the worker into a destination-verifiable permit; the adapter port does not require destination enforcement; nullable generation plus ordinary SQL inequality does not fail closed for NULL; attempt state and destination/operation binding are not fully validated; SQL admission is not wired into the actual worker effect path.
+- SEC-REV-001 remains BLOCKED despite the green CI. M06 is not complete; independent Security/Risk review is not received.
+
+### Next execution priorities
+1. M06 P0: implement end-to-end generation-bound permit and destination effect-boundary enforcement; correct NULL/attempt-state/target validation; add deterministic concurrent race tests.
+2. M01 P0: obtain exact-head Central Orchestrator Acceptance/network-isolation evidence and close AUD9-01/AUD9-02 proof obligations.
+3. Obtain attributable independent OPS and Security/Risk reviews.
+4. Re-run exact-head CI and update evidence before any gate transition.
+
+No merge, deployment, production activation, external destination mutation or Neon connection was performed. PR #4/#5 remain draft; AUD9-01/AUD9-02 remain open; CEO final gate remains required.
