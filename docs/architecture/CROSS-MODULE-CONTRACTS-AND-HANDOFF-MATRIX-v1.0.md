@@ -1,0 +1,49 @@
+# Cross-Module Contracts & Handoff Matrix v1.0
+
+**Status:** DOCUMENTED DESIGN BASELINE — SCHEMAS AND RUNTIME VALIDATION PENDING
+
+## Principles
+1. Modules communicate through documented, versioned APIs, events, or explicit user-mediated handoffs.
+2. Each module remains authoritative for its own domain records and business rules.
+3. A request, recommendation, event, or successful API response does not grant approval for a reserved action.
+4. The Central Orchestrator coordinates cross-module execution only after authorization and scope checks. Jarvis cannot bypass it.
+5. Every contract defines producer, consumer, purpose, payload classification, authorization, idempotency, failure behavior, audit evidence, compatibility, and owner.
+6. No direct database coupling or shared database is assumed. No Neon connection is authorized.
+7. Missing identity, invalid scope, denied permission, expired approval, or incompatible schema must fail closed.
+
+## Handoff matrix
+
+| Producer → Consumer | Purpose | Minimum handoff | Gate |
+|---|---|---|---|
+| Innovation & Research → Decision Intelligence | Opportunity/research dossier | sources, confidence, date, assumptions, risks | Provenance; no automatic decision |
+| Decision Intelligence → Business & Portfolio | Decision package | options, value, risk, dependencies, recommendation | CEO approval for reserved decisions |
+| Business & Portfolio → Financial & Resource Intelligence | Resource analysis | initiative ID, allocation proposal, horizon, assumptions | Analysis only; no commitment |
+| Financial & Resource Intelligence → Business & Portfolio | Financial assessment | estimates, scenarios, constraints, confidence | Advisory; budget requires approval |
+| Growth & Market Intelligence → Product Factory | Product/market brief | segment, problem, evidence, positioning, channel assumptions | No automatic launch or spend |
+| Product Factory → Product Lifecycle & Quality | Product candidate | product/version, scope, dependencies, provenance, limitations | Quality acceptance gate |
+| Product Lifecycle & Quality → Digital Ops | Operational release package | accepted version, tests, runbook, rollback, owner, environment | Separate deployment authorization |
+| Digital Ops → AIO Hub | Operational status/result | workflow ID, state, timestamps, evidence, escalation | Hub displays; Digital Ops owns record |
+| AIO Hub → Digital Ops | Operational request | requester, target, action, scope, approval ref, expiry, idempotency | Orchestrator and policy authorization |
+| Agent Ecosystem → Security & Risk | Agent review request | agent ID, owner, capabilities, tools, data scope | Registration grants no permission |
+| Security & Risk → Agent Ecosystem | Control assessment | findings, controls, disposition, review date | Assessment is not runtime enforcement |
+| Integration & Tool Center → Security & Risk | Connector review | provider, scopes, data flows, secret handling | Explicit authorization |
+| Security & Risk → Integration & Tool Center | Connector control decision | approved scopes, restrictions, evidence, expiry | No connection before authorization |
+| Second Brain → Decision Intelligence | Knowledge retrieval | query context, source IDs, filtered excerpts, provenance | Permissions enforced; no source mutation |
+| Customer & Partner Experience → Domain modules | Request routing | subject ID, request type, consent context, correlation ID | Minimum data; domain owns transaction |
+
+## Logical message envelope (not an implemented schema)
+Each request/event should define: contract ID/version, message ID, producer/consumer module, timestamp, correlation/causation IDs, actor identity/type, tenant/workspace scope where applicable, purpose, data classification, payload, authorization/approval reference, idempotency key for side-effecting commands, expiry/deadline, and evidence references.
+
+## Message semantics
+- **Command:** requests an action; requires authentication, authorization, scope validation, idempotency, and approval checks.
+- **Event:** announces a fact already occurred; it is not permission for another action.
+- **Query:** requests information; source permissions and minimization apply.
+- **Decision record:** records an authorized decision; recommendation is not approval.
+
+## Failure behavior
+Reject or quarantine unknown versions, invalid producer identity, missing authorization, expired approval, unauthorized data class, conflicting duplicate command keys, or invalid ownership. Retries must not duplicate side effects. Failures require traceable errors and escalation.
+
+## Activation gates
+Require accountable module owner, approved schema, compatibility policy, data classification, authorization mapping, positive/negative tests, idempotency/retry tests, audit/observability evidence, security review where relevant, and explicit activation approval.
+
+**Result:** conceptual handoffs documented; concrete schemas, APIs/events, tests, and runtime enforcement NOT IMPLEMENTED / NOT VERIFIED.
