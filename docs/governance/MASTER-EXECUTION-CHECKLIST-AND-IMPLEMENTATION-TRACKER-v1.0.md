@@ -1,0 +1,336 @@
+# AIO DIGITAL OFFICE — MASTER EXECUTION CHECKLIST & IMPLEMENTATION TRACKER v1.0
+
+**Data-base:** 2026-11-04  
+**Escopo:** 14 módulos oficiais e capacidades compartilhadas estritamente necessárias à sua habilitação.  
+**Status do documento:** baseline operacional elaborada; revisão técnica e ratificação final pendentes.  
+**Repositório:** wfjajara/aio-digital-office  
+**Branch de trabalho:** feat/global-architecture-and-module-boundaries-v1  
+**Natureza:** documento aditivo; não altera main, não autoriza implantação, produção, integrações externas, gastos ou migração.
+
+## 1. Objetivo e regras de controle
+
+Este tracker converte a matriz de maturidade em tarefas rastreáveis. A aprovação do tracker formaliza o instrumento de acompanhamento, mas não equivale à aprovação de cada implementação, conexão, despesa, release ou ativação.
+
+- Preservar documentos, branches e histórico existentes; toda evolução será aditiva e versionada.
+- Não criar 14 aplicações ou 14 repositórios por mera correspondência com a contagem de módulos.
+- Não conectar Neon. Não executar integração externa sem autorização específica.
+- O CEO permanece autoridade máxima para decisões estratégicas, financeiras, legais, de risco elevado e ativação reservada.
+- CTO, COO, CISO, CPO e demais rótulos são responsáveis digitais/funções de trabalho, não nomeações humanas.
+- Recomendação de IA não é aprovação. Aprovação não é implementação. Implementação não é teste. Teste não é verificação. Verificação não é ativação.
+- Nenhum item pode ser marcado como concluído sem evidência identificável, resultado de readback e responsável pela verificação.
+
+## 2. Legenda de status
+
+| Status | Significado |
+|---|---|
+| NOT_STARTED | Trabalho ainda não iniciado. |
+| IN_PROGRESS | Execução iniciada, sem critério de conclusão satisfeito. |
+| BLOCKED | Não pode avançar por dependência, fonte, acesso ou decisão ausente. |
+| READY_FOR_REVIEW | Entrega produzida e aguardando revisão/evidência. |
+| IMPLEMENTED | Artefato/código/configuração existe no destino definido. |
+| TESTED | Testes definidos foram executados e resultados registrados. |
+| VERIFIED | Readback/verificação independente sustenta o resultado. |
+| APPROVED | Aprovação explícita concedida pela autoridade competente. |
+| ACTIVE | Ativação operacional autorizada e comprovada. |
+| DEFERRED | Adiado por decisão registrada, sem ser considerado concluído. |
+
+Status inicial das tarefas técnicas: NOT_STARTED ou BLOCKED conforme a evidência atualmente disponível. A documentação arquitetural existente não será tratada como implementação executável.
+
+## 3. Prioridades
+
+| Prioridade | Critério |
+|---|---|
+| P0 | Fundamentos de comando, identidade, autorização e segurança; bloqueiam a execução segura do restante. |
+| P1 | Infraestrutura de agentes, operações e integrações governadas. |
+| P2 | Conhecimento institucional e inteligência decisória. |
+| P3 | Produção de produtos e qualidade/release. |
+| P4 | Administração de negócios, portfólio, finanças e recursos. |
+| P5 | Experiência, crescimento, pesquisa e inovação em escala. |
+
+## 4. Papéis digitais e responsabilidade
+
+Cada responsável indicado abaixo é uma função digital provisória. Não representa nomeação humana, delegação irrestrita nem autoridade para aprovar decisões reservadas. Atribuição nominal, revisão independente e ratificação serão registradas separadamente.
+
+## 5. Resumo executivo por módulo
+
+| Módulo | Prioridade | Responsável digital funcional | Dependências principais | Situação técnica de partida |
+|---|---|---|---|---|
+| 01 — AIO Hub — Command & Orchestration | P0 | CEO / Digital Product Owner | Security & Risk; Digital Ops; Agent Ecosystem | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 02 — Second Brain | P2 | Knowledge Architect | Security & Risk; Integration & Tool Center; módulos produtores de conhecimento | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 03 — Agent Ecosystem | P1 | Agent Platform Owner | Security & Risk; Integration & Tool Center; Digital Ops; Second Brain | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 04 — Digital Ops | P1 | Operations Architect | AIO Hub; Agent Ecosystem; Integration & Tool Center; Security & Risk | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 05 — Universal Product Factory | P3 | Product Factory Owner | Innovation & Research; Growth & Market Intelligence; Product Lifecycle & Quality | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 06 — Security & Risk | P0 | Security & Risk Owner | Todos os módulos; Identity & Policy; Integration & Tool Center | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 07 — Decision Intelligence | P2 | Decision Intelligence Owner | Second Brain; Financial & Resource Intelligence; Business & Portfolio; Growth & Market Intelligence | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 08 — Integration & Tool Center | P1 | Integration Platform Owner | Security & Risk; Agent Ecosystem; Digital Ops; AIO Hub | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 09 — Business & Portfolio Management | P4 | Portfolio Operations Owner | Decision Intelligence; Financial & Resource Intelligence; Growth & Market Intelligence; Product Factory | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 10 — Financial & Resource Intelligence | P4 | Financial Intelligence Owner | Business & Portfolio; Digital Ops; Agent Ecosystem; Product Factory | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 11 — Product Lifecycle & Quality Management | P3 | Quality & Release Owner | Universal Product Factory; Digital Ops; Security & Risk; AIO Hub | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 12 — Customer & Partner Experience | P5 | Experience Operations Owner | Growth & Market Intelligence; Business & Portfolio; Digital Ops; Second Brain | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 13 — Growth & Market Intelligence | P5 | Growth Intelligence Owner / HUMANOVA interface | Customer & Partner Experience; Business & Portfolio; Decision Intelligence; Product Factory | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+| 14 — Innovation & Research | P5 | Research & Innovation Owner | Second Brain; Decision Intelligence; Product Factory; Business & Portfolio | Documentação arquitetural localizada; código executável e testes integrados não comprovados nas fontes examinadas. |
+
+## 6. Checklist detalhado por módulo
+
+### M01 — AIO Hub — Command & Orchestration
+
+**Prioridade:** P0  
+**Responsável digital funcional:** CEO / Digital Product Owner  
+**Dependências:** Security & Risk; Digital Ops; Agent Ecosystem  
+**Objetivo do módulo:** Definir e validar a fatia vertical do comando executivo e workspace integrado.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M01-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | BLOCKED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M01-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M01-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M01-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M01-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M01-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M01-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M01-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M01-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M02 — Second Brain
+
+**Prioridade:** P2  
+**Responsável digital funcional:** Knowledge Architect  
+**Dependências:** Security & Risk; Integration & Tool Center; módulos produtores de conhecimento  
+**Objetivo do módulo:** Definir fontes autorizadas, ingestão, indexação, recuperação e proveniência.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M02-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M02-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M02-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M02-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M02-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M02-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M02-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M02-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M02-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M03 — Agent Ecosystem
+
+**Prioridade:** P1  
+**Responsável digital funcional:** Agent Platform Owner  
+**Dependências:** Security & Risk; Integration & Tool Center; Digital Ops; Second Brain  
+**Objetivo do módulo:** Definir registro, manifesto, escopo, permissões, ciclo de vida e certificação dos agentes.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M03-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M03-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M03-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M03-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M03-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M03-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M03-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M03-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M03-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M04 — Digital Ops
+
+**Prioridade:** P1  
+**Responsável digital funcional:** Operations Architect  
+**Dependências:** AIO Hub; Agent Ecosystem; Integration & Tool Center; Security & Risk  
+**Objetivo do módulo:** Definir workflows, estados, execução, filas, workers, observabilidade e recuperação.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M04-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M04-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M04-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M04-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M04-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M04-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M04-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M04-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M04-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M05 — Universal Product Factory
+
+**Prioridade:** P3  
+**Responsável digital funcional:** Product Factory Owner  
+**Dependências:** Innovation & Research; Growth & Market Intelligence; Product Lifecycle & Quality  
+**Objetivo do módulo:** Definir pipeline reproduzível de descoberta, especificação, construção e entrega.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M05-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M05-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M05-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M05-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M05-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M05-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M05-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M05-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M05-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M06 — Security & Risk
+
+**Prioridade:** P0  
+**Responsável digital funcional:** Security & Risk Owner  
+**Dependências:** Todos os módulos; Identity & Policy; Integration & Tool Center  
+**Objetivo do módulo:** Definir identidade, políticas, autorização, auditoria e testes negativos.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M06-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | BLOCKED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M06-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M06-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M06-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M06-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M06-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M06-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M06-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M06-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M07 — Decision Intelligence
+
+**Prioridade:** P2  
+**Responsável digital funcional:** Decision Intelligence Owner  
+**Dependências:** Second Brain; Financial & Resource Intelligence; Business & Portfolio; Growth & Market Intelligence  
+**Objetivo do módulo:** Definir dossiês, fontes, confiança, cenários, recomendações e fluxo de aprovação.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M07-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M07-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M07-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M07-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M07-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M07-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M07-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M07-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M07-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M08 — Integration & Tool Center
+
+**Prioridade:** P1  
+**Responsável digital funcional:** Integration Platform Owner  
+**Dependências:** Security & Risk; Agent Ecosystem; Digital Ops; AIO Hub  
+**Objetivo do módulo:** Definir catálogo, ciclo de conexão, mediação de acesso, monitoramento e revogação.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M08-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M08-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M08-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M08-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M08-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M08-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M08-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M08-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M08-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M09 — Business & Portfolio Management
+
+**Prioridade:** P4  
+**Responsável digital funcional:** Portfolio Operations Owner  
+**Dependências:** Decision Intelligence; Financial & Resource Intelligence; Growth & Market Intelligence; Product Factory  
+**Objetivo do módulo:** Definir registro mestre de negócios, produtos, ventures, estágios e indicadores.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M09-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M09-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M09-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M09-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M09-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M09-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M09-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M09-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M09-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M10 — Financial & Resource Intelligence
+
+**Prioridade:** P4  
+**Responsável digital funcional:** Financial Intelligence Owner  
+**Dependências:** Business & Portfolio; Digital Ops; Agent Ecosystem; Product Factory  
+**Objetivo do módulo:** Definir modelo de custos, consumo, orçamento, projeções e eficiência.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M10-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M10-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M10-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M10-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M10-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M10-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M10-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M10-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M10-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M11 — Product Lifecycle & Quality Management
+
+**Prioridade:** P3  
+**Responsável digital funcional:** Quality & Release Owner  
+**Dependências:** Universal Product Factory; Digital Ops; Security & Risk; AIO Hub  
+**Objetivo do módulo:** Definir gates de qualidade, testes, versões, aceitação, release e rollback.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M11-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M11-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M11-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M11-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M11-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M11-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M11-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M11-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M11-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M12 — Customer & Partner Experience
+
+**Prioridade:** P5  
+**Responsável digital funcional:** Experience Operations Owner  
+**Dependências:** Growth & Market Intelligence; Business & Portfolio; Digital Ops; Second Brain  
+**Objetivo do módulo:** Definir jornadas, atendimento, solicitações, consentimento e métricas.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M12-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M12-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M12-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M12-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M12-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M12-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M12-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M12-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M12-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M13 — Growth & Market Intelligence
+
+**Prioridade:** P5  
+**Responsável digital funcional:** Growth Intelligence Owner / HUMANOVA interface  
+**Dependências:** Customer & Partner Experience; Business & Portfolio; Decision Intelligence; Product Factory  
+**Objetivo do módulo:** Definir inteligência de mercado, aquisição, campanhas, conversão e performance.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M13-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M13-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M13-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M13-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M13-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M13-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M13-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M13-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M13-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+### M14 — Innovation & Research
+
+**Prioridade:** P5  
+**Responsável digital funcional:** Research & Innovation Owner  
+**Dependências:** Second Brain; Decision Intelligence; Product Factory; Business & Portfolio  
+**Objetivo do módulo:** Definir pesquisa, hipóteses, experimentos, evidências e promoção/encerramento.
+
+| ID da tarefa | Entrega | Dependência | Status inicial | Evidência exigida | Critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-M14-01 | Descobrir e confirmar fonte executável, proprietário, branch e ambiente do módulo. | Acesso autorizado às fontes. | NOT_STARTED | URL/repositório, commit SHA, inventário de arquivos, proprietário confirmado e readback. | Fonte responsável identificada; ou busca negativa delimitada e documentada, com bloqueio explicitado. |
+| AIO-M14-02 | Fechar especificação técnica: domínio, dados, contratos, permissões, dependências e limites. | AIO-M14-01; arquitetura global; decisões aplicáveis. | NOT_STARTED | Especificação versionada, diagramas/contratos, matriz de dados e decisão de revisão. | Responsabilidades sem sobreposição não resolvida; interfaces e gates aprovados pelos responsáveis competentes. |
+| AIO-M14-03 | Implementar uma fatia vertical mínima no ambiente autorizado. | AIO-M14-02; ambiente e acesso autorizados; gates de segurança. | BLOCKED | Commit/PR, arquivos executáveis, configuração sem segredos, build/logs e readback do ambiente. | Fluxo mínimo funciona de ponta a ponta em ambiente não produtivo e respeita permissões. |
+| AIO-M14-04 | Executar QA funcional, negativo, integração e recuperação aplicáveis. | AIO-M14-03; ambiente de teste; dados de teste autorizados. | BLOCKED | Plano e casos de teste, comandos, versão/ambiente, resultados, defeitos e evidências. | Testes obrigatórios passam; falhas conhecidas são registradas e tratadas; nenhuma aprovação é presumida. |
+| AIO-M14-05 | Fazer readback, revisão independente e preparar gate de ativação. | AIO-M14-04; revisor elegível; aprovação específica quando exigida. | BLOCKED | Relatório de verificação, identidade/independência do revisor, evidências e decisão do gate. | Implementação, testes e controles verificados; ativação somente após autorização explícita. |
+
+## 7. Tarefas transversais da plataforma
+
+| ID | Tarefa | Responsável digital funcional | Dependências | Status inicial | Evidência e critério de conclusão |
+|---|---|---|---|---|---|
+| AIO-PLT-01 | Definir identidade, autenticação, autorização e modelo de políticas compartilhadas. | Security & Risk / Platform Architecture | Decisões de segurança e fontes técnicas | BLOCKED | Modelo aprovado, configuração executável e testes positivos/negativos reproduzíveis. |
+| AIO-PLT-02 | Definir envelope canônico de API/evento, versionamento, idempotência e falhas. | Platform Architecture | Contratos dos módulos | NOT_STARTED | Esquemas machine-readable, compatibilidade, exemplos e testes de contrato. |
+| AIO-PLT-03 | Definir observabilidade, logs, correlação, auditoria e evidências. | Digital Ops / Security & Risk | Identidade e arquitetura de execução | NOT_STARTED | Telemetria consultável, IDs de correlação, trilha de auditoria e teste de rastreabilidade. |
+| AIO-PLT-04 | Definir padrão de ambiente não produtivo, segredos e dados de teste. | Digital Ops / Security & Risk | Plataforma e autorização de ambiente | BLOCKED | Ambiente identificado, controle de acesso comprovado, segredos em mecanismo seguro e dados de teste autorizados. |
+| AIO-PLT-05 | Definir design system e shell unificado do portal. | AIO Hub / Product Design | Arquitetura do portal e catálogo | NOT_STARTED | Componentes reutilizáveis, navegação responsiva, acessibilidade e validação visual. |
+| AIO-PLT-06 | Definir governança de dados, classificação, system of record e tenancy. | Platform Architecture / Security & Risk | Matriz de propriedade de dados | NOT_STARTED | Matriz aprovada, regras de acesso e testes de isolamento/consumo. |
+| AIO-PLT-07 | Estabelecer pipeline CI, build, testes, artefatos e release controlado. | Engineering / Digital Ops | Repositórios e ambiente autorizados | BLOCKED | Pipeline reproduzível, logs, artefatos versionados e gates sem deploy automático não autorizado. |
+| AIO-PLT-08 | Validar dependências e ausência de ciclos não intencionais entre módulos. | Architecture Review | Fontes executáveis e contratos | BLOCKED | Grafo derivado de fontes, ferramenta/comando, resultado e revisão documentada. |
+
+## 8. Gates de aprovação e execução
+
+1. **Gate A — Source & Ownership:** fonte, proprietário, escopo e ambiente identificados.
+2. **Gate B — Design & Contract:** especificação, dados, interfaces, segurança e dependências revisados.
+3. **Gate C — Build Authorization:** autorização específica para implementar no destino e ambiente definidos.
+4. **Gate D — QA Authorization:** autorização e ambiente de teste confirmados; execução e resultados registrados.
+5. **Gate E — Independent Verification:** readback e revisão independente quando exigida.
+6. **Gate F — Activation Approval:** autorização explícita do CEO/autoridade competente, plano de rollback e evidência de ativação.
+
+Nenhum gate posterior é presumido pela aprovação deste tracker.
+
+## 9. Critério global de conclusão
+
+O AIO Digital Office somente poderá ser considerado tecnicamente implementado em determinada abrangência quando os módulos correspondentes possuírem fontes responsáveis identificadas, contratos validados, código/configuração executável, testes reproduzíveis, controles de segurança verificados, dependências resolvidas e evidências rastreáveis. O estado ACTIVE exige ainda autorização e comprovação operacional.
+
+## 10. Bloqueios conhecidos na data-base
+
+- A auditoria das plataformas conectadas não localizou fonte executável autoritativa para os 14 módulos.
+- O repositório AIO Hub examinado contém documentação; código executável e testes concretos não foram comprovados na árvore consultada.
+- Schemas concretos, políticas IAM executáveis, grafo runtime e ambiente de testes integrado permanecem não verificados.
+- Revisão independente não foi realizada; identidade e independência de revisor não estão comprovadas.
+- Não foram executados testes de runtime, testes de permissão ou análise automatizada de ciclos.
+- Não conectar Neon; nenhuma produção ou integração externa foi autorizada por este documento.
+
+## 11. Registro de alterações
+
+| Versão | Data | Alteração | Estado |
+|---|---|---|---|
+| 1.0 | 2026-11-04 | Criação aditiva do tracker com 14 fichas, IDs de tarefas, prioridades, dependências, responsáveis digitais e critérios de evidência. | Elaborado; revisão técnica e ratificação CEO pendentes. |
+
+## 12. Próxima sequência operacional recomendada
+
+1. Confirmar a fonte de implementação e o ambiente técnico de M01 e M06.
+2. Resolver os gates de identidade, política e segurança antes de conceder permissões aos demais módulos.
+3. Recuperar fontes executáveis eventualmente mantidas fora das plataformas conectadas; atualizar o inventário sem inferir inexistência.
+4. Executar a primeira fatia vertical de M01 somente após os gates de autorização.
+5. Atualizar cada tarefa com evidência, data, responsável efetivo, resultado de teste e link de readback.
+
+**Aviso de integridade:** este tracker é um instrumento de planejamento e controle. A criação deste arquivo não implementa módulos, não atribui pessoas, não autoriza gastos, não conecta serviços e não ativa sistemas.
