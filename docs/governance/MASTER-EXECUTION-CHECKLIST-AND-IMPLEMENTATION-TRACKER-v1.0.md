@@ -438,3 +438,18 @@ Cada fixture agora gera um `destination_id` UUID distinto e propaga o mesmo valo
 O arquivo incompleto foi confirmado por readback da branch SEC-REV-001. Existe uma versão mais extensa do adaptador na branch de M01, mas não foi copiada: a reconciliação de diferenças e histórico entre branches precisa ser feita antes de substituir código.
 
 **Disposição:** a causa original da fixture foi corrigida e o subteste SEC-REV-001 passou; a suíte global continua BLOQUEADA por truncamento/sintaxe do adaptador. `AIO-M06-04` permanece BLOCKED até reconciliação segura do adaptador, CI integral verde e revisão dos logs. Revisão independente Security & Risk ainda não recebida.
+
+
+### 14.2 Recuperação do adaptador — causa raiz e restauração cirúrgica — 2026-11-04
+
+**Causa raiz identificada por histórico de commit:** `375ca23fbbfe13ad93144e05be0646958e8cb2d1` (`feat(security): bind dispatch attempts to authorization generation`) atualizou corretamente a consulta/registro de geração de autorização, mas seu diff também removeu acidentalmente 321 linhas do final de `src/p0/postgres-coordination-adapter.mjs`, deixando `beginDispatchReconciliation` truncado. O arquivo íntegro no ancestral comum `40c2d40a493b3727eaf615fa5488dcad9143fbd9` preservava a implementação completa.
+
+**Correção aplicada na branch SEC-REV-001:** restaurado somente o sufixo ausente a partir do ancestral comum; as primeiras 520 linhas da branch SEC (incluindo as alterações de geração de autorização) foram preservadas integralmente. Não foi substituído o arquivo inteiro pela versão da branch M01.
+
+- Commit de restauração: `f747d88babb8f4b768f2451ede02c1acbe5459d0`.
+- Readback: confirmado; arquivo agora tem 841 linhas e termina com o fechamento correto da classe.
+- Workflow PostgreSQL 18 para o commit exato: [run 41895418161](https://github.com/wfjajara/aio-hub/actions/runs/41895418161), estado observado no momento do registro: IN_PROGRESS.
+- Resultado dos testes desta restauração: PENDING; não marcar como TESTED/VERIFIED até o workflow terminar e os logs serem lidos.
+- Sem merge, deploy, conexão Neon ou ativação de produção.
+
+**Status `AIO-M06-04`: IN_PROGRESS** — causa raiz identificada e sufixo restaurado; aguarda CI integral e readback final. Revisão independente Security & Risk permanece pendente.
