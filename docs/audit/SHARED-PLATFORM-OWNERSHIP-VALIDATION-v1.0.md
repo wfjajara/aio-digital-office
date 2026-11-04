@@ -1,0 +1,43 @@
+# Shared Platform Ownership Validation v1.0
+
+**Status:** Architecture-level validation — operational ownership assignments pending
+
+## 1. Validation result
+
+The shared-platform capability set is consistent with the unified-portal architecture. It avoids adding modules to the official catalog and separates common infrastructure from module-specific domain logic.
+
+However, capability descriptions are not yet named operational ownership assignments. No person/team/agent is designated as the live service owner by this document.
+
+## 2. Capability ownership matrix
+
+| Capability | Accountable platform function | Module obligations | Required validation evidence |
+|---|---|---|---|
+| Identity & authorization | Platform identity/policy authority | Declare permissions, enforce policy decisions, protect domain actions | Threat model, role/permission matrix, negative authorization tests |
+| Unified portal shell & navigation | Portal platform owner | Publish module metadata, routes, workspace entry contract | Route/permission tests, module registration tests |
+| Design system & accessibility | Design-system owner | Use approved primitives, test accessible module experiences | Component tests, accessibility audit |
+| Search & discovery | Search platform owner | Publish authorized searchable records and metadata | Access-filter tests, indexing freshness tests |
+| Notifications | Notification platform owner | Publish typed notification/event requests | Delivery/retry tests, preference and authorization tests |
+| Audit & evidence | Audit/evidence platform owner | Emit attributable action records and evidence references | Completeness, immutability and trace-correlation tests |
+| Data/event contracts | Contract governance owner | Own domain schemas, compatibility and event semantics | Schema validation, compatibility tests |
+| Agent/tool mediation | Agent/tool policy owner | Declare agent scope and request authorized capabilities | Deny-by-default and scope-boundary tests |
+| Observability | Observability platform owner | Emit logs, metrics, traces and correlation identifiers | Telemetry coverage and alert tests |
+| Resilience | Platform resilience owner | Document criticality, dependencies, recovery and failure modes | Recovery exercises, dependency/failure-injection evidence |
+
+## 3. Ownership principles
+
+1. A single accountable platform function is required for each shared capability.
+2. The platform owner is responsible for service-level design, contract stability, access controls, operational telemetry, and change communication.
+3. Module owners remain accountable for correct use of shared services and for their own domain data, workflows, and security controls.
+4. Security & Risk is an oversight/control function; it does not silently become the implementation owner of every security-relevant feature.
+5. Digital Ops operates approved runbooks and workflows; it does not replace the accountable owner of the service being operated.
+6. The Central Orchestrator coordinates authorized cross-module execution; it does not become the system of record for every domain.
+7. No shared service is considered active until deployed, access-controlled, tested, monitored, and explicitly activated.
+
+## 4. Validation outcome
+
+- Shared capabilities identified: 10.
+- Duplicate global authorities explicitly prohibited: yes.
+- Named service owners: not yet assigned.
+- Contracts and technical schemas: not yet implemented/verified.
+- Runtime deployment or activation: not performed.
+- CEO ratification: pending.
