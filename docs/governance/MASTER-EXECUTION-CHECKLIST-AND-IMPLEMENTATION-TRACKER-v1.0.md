@@ -398,3 +398,25 @@ A evidência deve sempre ser vinculada a branch e commit exatos. Resultados de C
 - [M01 commit CI — Runtime](https://github.com/wfjajara/aio-hub/actions/runs/41767503662)
 - [M01 commit CI — PostgreSQL 18](https://github.com/wfjajara/aio-hub/actions/runs/41767503804)
 - [SEC-REV-001 PostgreSQL failure](https://github.com/wfjajara/aio-hub/actions/runs/41761079907)
+
+
+## 14. SEC-REV-001 — remediação de fixture submetida — 2026-11-04
+
+**Branch de código:** `wfjajara/aio-hub:fix/sec-rev-001-immediate-revocation`  
+**Commit de correção:** `d12e1547dd99718467d112465e26e07af50c6b60`  
+**Arquivo alterado:** `tests/p0/sec-rev-001-generation.integration.test.mjs`
+
+### Causa identificada
+O teste executava duas fixtures na mesma base PostgreSQL, mas ambas inseriam contrato com a mesma combinação fixa `destination_id='dest'`, `operation='op'`, `version='1'`. A restrição única `destination_contracts_destination_id_operation_version_key` rejeitava a segunda fixture. A colisão era produzida pelo próprio isolamento insuficiente dos dados do teste, não por evidência de falha na semântica de revogação.
+
+### Correção aplicada
+Cada fixture agora gera um `destination_id` UUID distinto e propaga o mesmo valor para `destination_contracts`, `outbox` e `dispatch_attempts`. Os identificadores de contrato, tentativa e demais entidades continuam individualizados. Nenhuma migração de produção foi executada e nenhuma regra de autorização foi enfraquecida.
+
+### Estado da validação
+- Alteração gravada na branch isolada; `main` não alterada.
+- Workflow PostgreSQL 18 iniciado automaticamente para o commit de correção: run `41894704830`.
+- No último readback, o job `postgres18` estava `IN_PROGRESS`, ainda na inicialização dos containers; portanto, resultado de teste ainda NÃO VERIFICADO.
+- Nenhum merge, deploy, ativação, conexão Neon ou mutação em destino externo foi realizada.
+- Revisão independente Security & Risk permanece pendente.
+
+**Status da tarefa `AIO-M06-04`: IN_PROGRESS** — causa identificada e correção submetida; aguarda conclusão do workflow e inspeção dos logs do commit exato. Não marcar como TESTED ou VERIFIED até CI verde e leitura dos resultados.
