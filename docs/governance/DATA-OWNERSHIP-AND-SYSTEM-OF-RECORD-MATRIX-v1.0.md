@@ -57,3 +57,16 @@ Dataset/entity name and stable ID; owning module and accountable role; authorita
 - Append-only/tamper-evident audit storage and independence model.
 
 **Result:** provisional ownership map DOCUMENTED; actual SoR per entity PARTIALLY UNRESOLVED; classification/retention NOT RATIFIED; schemas, storage, access enforcement and integrations NOT IMPLEMENTED / NOT VERIFIED.
+
+## Current ownership and unresolved SoR clarification — 2026-12-05
+
+Functional responsibility is not proof of a verified system of record, physical datastore, write path, custodian or service owner.
+
+- Portal preferences, navigation, tenant/workspace configuration and route registry remain UNRESOLVED unless a source, owner, write path and readback are evidenced. M01 provides functional catalog metadata; Portal presents navigation; neither is thereby tenant master or SoR.
+- Authentication subject, identity linkage, session, authorization policy and decision evidence remain logical/UNRESOLVED capabilities. No IdP, tenant master, issuer, policy engine or grant service is selected.
+- AIO Hub is institutional authority; M06 defines security requirements, risk, policy intent and assurance; Hub Platform Runtime is the logical enforcement boundary, not a verified instance.
+- M09 Organization Management governs EP. EP is not a module. Each DB retains its own transactional domain records and BizOS after accepted handover; M09 does not become the universal DB SoR.
+- Derived projections, analytics, audit, indexing and notifications do not become authoritative merely by consuming or transporting records.
+
+Do not populate UNKNOWN fields by inference. A SoR is VERIFIED only with an authoritative source, accountable owner/custodian, write path, access boundary and reproducible readback.
+
