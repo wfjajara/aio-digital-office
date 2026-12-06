@@ -50,3 +50,11 @@ OpenBot First is current; P0.2 BLOCKED; no AIO agents enabled; dispatch manual/s
 - Contracts and technical schemas: not yet implemented/verified.
 - Runtime deployment or activation: not performed.
 - CEO ratification: pending.
+
+## Current-precedence qualification — INT-ARCH-05 — 2026-12-06
+
+The initial Section 3, item 6 reference to the Central Orchestrator coordinating authorized cross-module execution is a conceptual/proposed target-state responsibility, not a verified live capability or operational ownership assignment. It must not be interpreted as evidence that a dispatcher or runtime is active.
+
+Current precedence: AIO Hub is the institutional authority for mandates, policies, contracts, approvals, controls, and traceability; M01 maintains the Functional Catalog and Module Coordination; AG-ORCH provides logical coordination only; M04 Digital Ops / authorized operators execute approved operational work and own its records. No native dispatcher, scheduler, worker, or workflow runtime is verified. Dispatch remains manual/supervised. Paperclip's strategic selection is APPROVED, while technical homologation and activation remain HOLD / NOT COMPLETED.
+
+This qualification does not assign a named service owner, activate a shared service, or verify runtime ownership, deployment, access controls, tests, or monitoring. Historical wording remains preserved; this is an append-only clarification.
