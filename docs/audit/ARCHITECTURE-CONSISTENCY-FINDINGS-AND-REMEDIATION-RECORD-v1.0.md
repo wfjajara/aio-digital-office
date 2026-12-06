@@ -160,6 +160,15 @@ Explicitly excluded:
 - Bulk migration, overwrite, deletion, merge into `main`, deployment, production activation, or external integration.
 - Any Neon connection or configuration.
 
+## Current-precedence and evidence-scope delta — 2026-12-05
+
+The original findings remain historical records. Current interpretation: AIO Hub is institutional authority; M01 is Functional Catalog and Module Coordination; AG-ORCH is logical coordination only; M04 / authorized operators own operational execution; OpenBot First is current strategy with P0.2 BLOCKED and manual/supervised dispatch; Paperclip is strategically selected and approved as the operational control plane / dispatcher authority when formally designated, but remains not homologated/not activated; current dispatch is manual/supervised pending the applicable technical gates and separate authorization; Hub Platform Runtime is a logical technical boundary; M06 provides security/risk requirements and assurance, not default runtime enforcement.
+
+The broad program authorization and prior laboratory authorization do not by themselves prove CEO ratification of this exact branch head, each file, a specific PR/merge, main, deployment or production activation.
+
+“Implemented” applies only to documentary artifacts actually present at the cited revision. It does not establish architecture approval, runtime implementation, test completion, independent verification, homologation or activation. F-01/F-02 are not closed by wording alone. Independent review and CEO ratification remain pending.
+
+
 ## 9. Final disposition
 
 **Documentary remediation record:** created as an additive working-branch artifact, subject to post-write readback.  
