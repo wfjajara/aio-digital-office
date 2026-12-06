@@ -110,3 +110,17 @@ The reviewer must create a separate signed/attributable report containing:
 | CEO ratification | PENDING |
 
 This package is ready for an independent reviewer. It is not itself an independent review, certification, security audit, runtime test, or approval.
+
+## Applicability and separation of review paths — 2026-12-06
+
+This package defines the path for **independent external assurance or certification when applicable**. It is not a universal prerequisite or blocker for routine internal technical review, documentary reconciliation, or ordinary technical decisions within an expressly delegated mandate.
+
+Three distinct activities must remain separate:
+
+1. **Internal technical review:** may be performed by the assistant within the scope delegated by the CEO, including adversarial assessment and documentary consistency review. Such work must be identified as internal review, with its scope and limitations stated. The assistant must not characterize its own work as independent or self-certify it as an independent review.
+2. **Independent external review / certification:** requires a distinct, qualified reviewer and evidence of identity, competence, independence, conflicts assessment, mandate acceptance, reviewed corpus and attributable findings. Escalate this path when required by law, contract, regulator, or material risk, or when the CEO separately requests independent assurance. The package's reviewer-designation and sign-off requirements apply to this path.
+3. **CEO ratification:** remains a separate reserved decision. Neither internal review nor an external review automatically ratifies the architecture or authorizes implementation, deployment, integration or activation.
+
+Accordingly, “Reviewer: NOT DESIGNATED”, “Review outcome: NOT PERFORMED” and the pending independent-review gate in this package refer specifically to the **independent external review path**. They do not invalidate or prohibit a separately recorded internal technical review under the CEO's delegated mandate. The package remains PREPARED for external assurance; independent external review remains NOT PERFORMED unless and until its own evidence is recorded.
+
+This clarification is append-only and preserves the original review requirements as the requirements for the independent external path. It does not designate or contact a reviewer, share materials, create a contract, authorize spending, perform tests, or ratify the architecture.
