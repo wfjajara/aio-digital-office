@@ -77,6 +77,18 @@ For each module, obtain:
 6. test/acceptance criteria;
 7. deployment/release boundary, if any.
 
+## Current module-boundary corrections — 2026-12-05
+
+- **AIO Hub / M01 / Portal / AG-ORCH / M04:** AIO Hub is institutional authority; M01 is Functional Catalog and Module Coordination; Portal is presentation/entry/navigation; AG-ORCH is logical coordination; M04 / authorized operators own operational execution and records. No active Central Orchestrator/dispatcher is asserted.
+- **M03 / M06 / M08:** M03 defines agent roles, capabilities and lifecycle; M06 defines security requirements, risk, policy intent and assurance; M08 governs integration/tool metadata and contracts. Registration, risk assessment, permission grant and runtime enforcement are separate gates.
+- **M09 / M10 / M07:** M09 Organization Management governs EP; M10 provides financial/resource analysis; M07 provides decision intelligence. Analysis does not create budget commitment or reserved approval.
+- **M05 / M11:** Universal Product Factory and Product Lifecycle & Quality retain separate responsibilities. DPF Master System & Governance v1.0 remains the governing authority; AI Digital Product Master Checklist v1.1 is the current CEO-approved documentary content baseline. Product-specific applicability, derivative checklists, implementation, testing and independent QA remain separate gates.
+- **M12 / Portal:** customer experience/preferences remain within M12's defined mandate; Portal remains the presentation layer. Neither implies a Tenant Master, IdP, customer-profile SoR or workspace SoR.
+- **Operational strategy:** OpenBot First is current; P0.2 BLOCKED; no AIO agent enablement; dispatch manual/supervised. Paperclip strategic selection is APPROVED; technical homologation and activation remain HOLD / NOT COMPLETED.
+
+This remains a documentary boundary assessment. It does not certify implementation conformance, runtime cycles, or deployment readiness.
+
+
 ## 7. Result
 
 Initial boundary model: DOCUMENTED.  
