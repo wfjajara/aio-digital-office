@@ -11,6 +11,13 @@
 
 This package assembles the evidence and review questions required for a distinct, qualified reviewer. It does not claim to perform an independent review. The author of the documentation and remediation work cannot certify their own work as independent.
 
+## Current review corpus and precedence — 2026-12-05
+
+The reviewer must assess the current source precedence, not only internal consistency of this branch: AIO Hub institutional authority vs M01 Functional Catalog and Module Coordination; M09 Organization Management and Enterprise Portfolio (EP); Portal presentation/navigation; AG-ORCH logical coordination; M04 operational execution; OpenBot First/P0.2 BLOCKED and manual/supervised dispatch; Paperclip strategic selection APPROVED with technical homologation/activation still HOLD; Hub Platform Runtime logical boundary; M06 policy intent/risk/assurance vs technical enforcement; unknown IdP/SoRs/owners; MPRF concept and two-path intake architecture APPROVED while detailed v0.1 operating rules remain DRAFT; DPF Master System & Governance v1.0 as governing authority and AI Digital Product Master Checklist v1.1 as current CEO-approved documentary content baseline; BOC-05 Alternative 3 selected within its conceptual scope while BOC-05 remains CONFLICT — PARTIAL / OPEN FOR EVIDENCE; and individual AIO-IF dispositions versus the global draft status.
+
+Reviewer: NOT DESIGNATED. Review outcome: NOT PERFORMED. The author of this documentation package cannot certify their own work as independent. Do not label the package independently verified until reviewer identity/qualification, independence declaration, exact corpus/commit, findings and sign-off are recorded.
+
+
 ## 2. Required reviewer independence
 
 The reviewer must be distinct from the author/implementer of the documents under review and must disclose:
