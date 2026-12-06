@@ -526,3 +526,36 @@ This is a dated addendum; it does not rewrite the 2026-11-04 baseline, historica
 
 No PR/merge, deployment, production activation, external integration, spending or runtime gate is authorized by this addendum.
 
+
+
+## INT-ARCH-10 — Historical M01 Priority Clarification — 2026-12-06
+
+### Purpose
+
+Clarify the historical reference to "Central Orchestrator Acceptance" in Section 15, without changing the current architectural mandate or closing technical proof obligations.
+
+### Historical reference
+
+The priority item recorded in Section 15 on 2026-11-04:
+
+"M01 P0: obtain exact-head Central Orchestrator Acceptance/network-isolation evidence and close AUD9-01/AUD9-02 proof obligations."
+
+shall be interpreted as a historical reference to the technical acceptance evidence and proof obligations associated with the AIO Hub technical vertical slice.
+
+### Current architectural interpretation
+
+1. This historical wording does not establish an active Central Orchestrator runtime.
+2. It does not grant M01 operational dispatch authority.
+3. It does not modify the current M01 mandate documented in Section 16.
+4. M01's current functional scope and AG-ORCH's logical coordination role remain distinct from technical execution and runtime enforcement.
+5. AUD9-01 and AUD9-02 remain OPEN until their implementation evidence, destination-specific validation, acceptance tests and applicable technical/security approvals are demonstrated.
+
+### Status and limitations
+
+- APPROVED: CEO authorization received on 2026-12-06.
+- IMPLEMENTED: append-only clarification applied in this commit.
+- TESTED: not executed; this is a documentary change.
+- VERIFIED: pending post-write readback.
+- SYNCED: not performed; no merge or integration to main.
+
+This clarification is documentary only. It does not authorize dispatch, runtime activation, merge, deployment, integration or production changes.
