@@ -1,0 +1,50 @@
+# Official Module Catalog
+
+**Status:** Provisional
+
+The ecosystem has 14 official modules. Only Module 01 is currently identified in the repository. An implementation repository or separate application is not assumed from this catalog.
+
+| ID | Module | Status | Responsibility | Canonical repository |
+|---|---|---|---|---|
+| M01 | AIO Hub | Identified | To be reconciled from approved source evidence | To be confirmed |
+| M02 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M03 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M04 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M05 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M06 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M07 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M08 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M09 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M10 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M11 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M12 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M13 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+| M14 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
+
+## Mapping workflow
+
+The catalog is updated only after source reconciliation:
+
+1. Record the approved source for a module name and purpose.
+2. Define responsibility, exclusions, data ownership, and contracts.
+3. Identify implementation dependencies and shared-platform dependencies.
+4. Confirm repository or repository disposition.
+5. Link the evidence and approval record.
+6. Change the status only after the applicable review is complete.
+
+Use [the module mapping template](module-mapping-template.md) for the evidence and approval fields of each module.
+
+Use [the source reconciliation register](../governance/source-reconciliation.md) to track evidence and [the module record checklist](module-record-checklist.md) to verify completion.
+
+## Required module record
+
+Every official module must define:
+
+- Purpose and in-scope responsibilities
+- Explicitly excluded responsibilities
+- Data ownership
+- Public contracts
+- Dependencies on modules and shared-platform capabilities
+- Security and audit requirements
+- Deployment and repository disposition
+- Lifecycle, approval, implementation, test, and verification status

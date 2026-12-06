@@ -25,3 +25,32 @@ This is the repository bootstrap. Detailed architecture, module ownership, share
 ## Governance
 
 The CEO is the final approval authority for strategic and high-risk decisions. Digital role assignments describe responsibilities, not human appointments. Status claims must distinguish approved, implemented, tested, and independently verified work.
+
+## Architecture documentation
+
+- [Ecosystem architecture overview](docs/architecture/README.md)
+- [Official module catalog](docs/architecture/module-catalog.md)
+- [Module mapping template](docs/architecture/module-mapping-template.md)
+- [Source reconciliation register](docs/governance/source-reconciliation.md)
+- [Shared platform boundaries](docs/architecture/shared-platform.md)
+- [Shared platform ownership matrix](docs/governance/shared-platform-ownership.md)
+- [Engineering standards](docs/governance/engineering-standards.md)
+- [Architecture review and approval gates](docs/governance/approval-gates.md)
+- [Documentation and status index](docs/governance/documentation-status.md)
+- [Evidence intake template](docs/governance/evidence-intake-template.md)
+- [Repository inventory](docs/governance/repository-inventory.md)
+- [Contract catalog](docs/contracts/README.md)
+- [Contract record template](docs/contracts/contract-record-template.md)
+- [Traceability matrix](docs/governance/traceability-matrix.md)
+- [Data ownership register](docs/governance/data-ownership.md)
+- [Security and privacy review template](docs/governance/security-privacy-review.md)
+- [Documentation validation report](docs/governance/documentation-validation.md)
+- [Architecture approval record](docs/governance/architecture-approval.md)
+- [Implementation backlog](docs/governance/implementation-backlog.md)
+- [Review preparation](docs/governance/review-preparation.md)
+- [Review checklist](docs/governance/review-checklist.md)
+- [Change summary](docs/governance/change-summary.md)
+- [Formal review report](docs/governance/formal-review-report.md)
+- [Approval evidence template](docs/governance/approval-evidence-template.md)
+- [Human review handoff](docs/governance/human-review-handoff.md)
+- [Architecture Decision Records](docs/adr/README.md)
