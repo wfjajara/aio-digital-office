@@ -507,3 +507,22 @@ A read-only source and exact-commit CI validation was recorded in the AIO Hub au
 4. Re-run exact-head CI and update evidence before any gate transition.
 
 No merge, deployment, production activation, external destination mutation or Neon connection was performed. PR #4/#5 remain draft; AUD9-01/AUD9-02 remain open; CEO final gate remains required.
+
+## 16. Current precedence and evidence delta — 2026-12-05
+
+This is a dated addendum; it does not rewrite the 2026-11-04 baseline, historical commits, workflow runs, PR states or module evidence.
+
+- **M01:** current functional mandate is Functional Catalog and Module Coordination; “AIO Hub — Command & Orchestration” remains a historical label. AIO Hub institutional authority is distinct from M01's module boundary. Any M01 partial feature-branch evidence remains partial until exact-head acceptance is verified.
+- **M09:** current name is Organization Management; EP is the portfolio object, not a module. M09 governs EP and does not replace each DB's transactional SoR or BizOS.
+- **M06:** security/risk requirements, policy intent and assurance are distinct from technical identity/policy enforcement. No global IAM authority or runtime allow/deny engine is inferred.
+- **AG-ORCH:** logical coordination only; no native dispatcher/runtime claim.
+- **OpenBot First:** current platform strategy; P0.2 remains BLOCKED; AIO agent creation/configuration/enablement remains HOLD/BLOCKED in the examined environment; dispatch manual/supervised.
+- **Paperclip:** strategic selection APPROVED by the CEO as operational control plane / dispatcher authority when designated; technical homologation and activation remain HOLD / NOT COMPLETED. Current dispatch remains manual/supervised; selection does not prove installation, integration, testing or operation.
+- **Jarvis:** approved corporate assistance within JARVIS-SPEC-001 v0.2; not a second orchestrator or approval authority.
+- **MPRF:** shared reception concept and two-path intake architecture APPROVED; detailed operating rules in v0.1 remain DRAFT / IN PROGRESS. No technical/database implementation is authorized by that approval.
+- **DPF:** DPF Master System & Governance v1.0 remains the governing authority; AI Digital Product Master Checklist v1.1 is the current CEO-approved documentary content baseline. Product-specific applicability, derivative checklists, implementation and QA remain separate. **BOC-05:** Alternative 3 is CEO-APPROVED within its conceptual scope; BOC-05 remains CONFLICT — PARTIAL / OPEN FOR EVIDENCE. The selected alternative does not ratify technical tenancy, identity, isolation or SoRs.
+- **AIO-IF:** global AIO-IF-SPEC-001 remains DRAFT / NOT RATIFIED; individual IF dispositions retain their exact scope and must not be generalized.
+- **Evidence discipline:** historical CI pass, readback or partial code does not establish module completion, independent review, homologation, activation or production readiness. Re-fetch PRs/commits/runs before present-tense claims.
+
+No PR/merge, deployment, production activation, external integration, spending or runtime gate is authorized by this addendum.
+
