@@ -21,6 +21,22 @@ Status: governance specification; not a live IAM configuration.
 | Agent / automation | Scoped task requests | Evidence and recommendations | No independent approval of its own authority | Only within identity, scope, limits and expiry |
 | Human specialist | Assigned review or expertise | Professional opinion within competence | Only when formally delegated | Assigned work under contract and access policy |
 
+## Current authority and enforcement separation — 2026-12-05
+
+| Actor / boundary | Permitted role | Approval boundary | Execution / enforcement boundary |
+|---|---|---|---|
+| AIO Hub — institutional authority | Receives proposals/status; governs mandates, policies, contracts, approvals, controls and traceability | CEO or formally delegated authority only; no implied approval | No unrestricted dispatch or runtime execution |
+| M01 — Functional Catalog and Module Coordination | Catalogs module metadata, dependencies and traceable coordination handoffs | No reserved approval authority | No policy enforcement, workflow SoR or autonomous dispatch |
+| AG-ORCH — logical coordination | Prepares scoped work requests and handoff plans | No independent approval | No verified native dispatch/worker execution; current dispatch manual/supervised |
+| M06 — Security & Risk | Defines security requirements, policy intent, risk findings and assurance recommendations | May approve a specific control only when explicitly delegated | No default runtime allow/deny enforcement |
+| Hub Platform Runtime — logical technical boundary | Receives authorized technical policy/execution inputs | Does not grant business/CEO approval | Enforcement only after concrete runtime, approved policy source, owner, grants, tests and activation are verified |
+| M04 / authorized operator | Executes approved operational runbooks/workflows | Does not create reserved approval by execution | Owns operational execution and its records within approved scope |
+
+Paperclip's strategic selection as operational control plane / dispatcher is APPROVED by the CEO, but technical homologation and activation remain HOLD / NOT COMPLETED. It receives no institutional approval authority and may dispatch only when formally designated for a Run after the required technical and authorization gates. Until then, dispatch remains manual/supervised.
+
+OpenBot First/P0.2 remains BLOCKED; no AIO agent enablement is asserted. Identity/IdP, tenant master, policy engine, grant service and runtime instances remain unselected/unverified unless separately evidenced. A recommendation, event, API response or agent output does not grant permission.
+
+
 ## Sensitive permission boundaries
 - Financial: analysis and recommendation are separate from budget approval, commitment and payment.
 - Production: design/readiness review is separate from activation and deployment.
