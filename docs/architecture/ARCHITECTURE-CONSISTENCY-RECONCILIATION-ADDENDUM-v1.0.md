@@ -134,3 +134,28 @@ No finding is closed by wording alone. Independent review, technical validation 
 All source v1.0 documents remain unchanged. This addendum creates no new module or application. It does not modify the 14-module catalog, grant permissions, assign named human officers, configure IAM, create APIs/events, connect external systems, migrate data, or deploy software.
 
 Out of scope: all projects outside AIO Digital Office; any excluded project repositories; Neon; merge to `main`; deployment; production activation; external integrations; destructive or bulk changes.
+
+## Current-precedence qualification — INT-ARCH-04 — 2026-12-06
+
+This append-only qualification preserves the original F-01/F-02 analysis and its historical rationale. It narrows the applicability of the conceptual responsibility model in Sections 1–2; it does not silently rewrite the original tables or assert technical closure.
+
+### Status of the original dispatcher model
+
+The Central Orchestrator responsibility column and the required dispatch sequence in Section 2 are a conceptual/proposed architecture baseline recorded in the historical context of this addendum. They are not evidence that a Central Orchestrator, scheduler, dispatcher, worker, workflow system of record, or native runtime has been implemented, deployed, verified, or activated. References in the original Section 2 to orchestrator checks, sequencing, routing, dispatch, and correlation must be read as proposed target-state responsibilities only, subordinate to the current precedence below.
+
+### Current operative precedence
+
+- AIO Hub is the institutional authority for mandates, policies, contracts, approvals, controls, and traceability; it is not an active dispatcher.
+- M01 maintains the Functional Catalog and Module Coordination.
+- AG-ORCH provides logical coordination and preparation of scoped requests/handoffs only; no native dispatcher/runtime is verified.
+- M04 Digital Ops and authorized operators execute approved operational work and own its execution records.
+- Dispatch remains manual/supervised. Paperclip's strategic selection is approved, but technical homologation and activation remain HOLD / NOT COMPLETED.
+- No deployed orchestrator, scheduler, worker, workflow SoR, or runtime is established by this addendum.
+
+### Review-path separation
+
+The “Independent architecture review” gate in Section 7 means an external independent assurance review or certification when that level of assurance is applicable or specifically required. It is not a universal prerequisite that blocks every internal technical review or documentary correction. Internal review delegated by the CEO may be performed within that mandate, with its scope and evidence stated transparently; its author must not represent it as independent external certification. CEO ratification remains a separate decision gate and is not implied by either internal or external review.
+
+### State and limits
+
+This qualification is documentary only. It does not close F-01/F-02, certify source/runtime behavior, satisfy external assurance, or ratify the architecture on behalf of the CEO. Historical content remains preserved. No runtime, permission, integration, deployment, migration, merge, or production activation is authorized or performed by this append.
