@@ -75,3 +75,11 @@ Earlier documents correctly reserve global architecture, governance, catalog, st
 - Existing source mutation: NONE.
 - Migration or merge: NOT PERFORMED.
 - Canonical ratification: PENDING.
+
+## Historical-baseline qualification — INT-ARCH-05 — 2026-12-06
+
+The initial Section 2 description of AIO Hub as the central portal/command/orchestration experience is retained as historical/conceptual source language. It describes the earlier presentation and architecture framing, not the current institutional/operational allocation. Readers must apply the later “Current source-precedence clarification” together with this qualification.
+
+Current precedence: AIO Digital Office is the global architecture/governance context. AIO Hub is the institutional authority for mandates, policies, contracts, approvals, controls, and traceability; it is not an active dispatcher. M01 maintains the Functional Catalog and Module Coordination. Portal is the presentation/entry/navigation surface. AG-ORCH provides logical coordination only. M04 Digital Ops / authorized operators execute approved operational work and own execution records. No native dispatcher, scheduler, worker, or runtime is verified; dispatch remains manual/supervised. Paperclip's strategic selection is APPROVED, but technical homologation and activation remain HOLD / NOT COMPLETED.
+
+This append-only qualification does not alter the historical source register, approve a new repository/application boundary, or certify runtime readiness.
