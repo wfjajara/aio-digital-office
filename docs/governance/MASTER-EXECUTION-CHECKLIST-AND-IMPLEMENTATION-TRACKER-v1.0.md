@@ -572,3 +572,32 @@ The blob SHA `b7cc6eebfcc6859e8e84693daf47f23b6ac263ca` recorded in the original
 - SYNCED: not performed; branch remains separate from main.
 
 This note clarifies provenance only. It does not change AUD9-01/AUD9-02 status or authorize runtime, merge, deployment, integration, or production activity.
+
+
+## INT-REV-03 — Current scoped AUD9 status and review authority — 2026-12-06
+
+This addendum qualifies unscoped status phrases in the historical 2026-11-04 sections above. Those entries are preserved as historical snapshots and must not be used alone to infer the current containment status.
+
+### AUD9-01 / AUD9-02 by scope
+
+| Scope | AUD9-01 | AUD9-02 |
+|---|---|---|
+| Current MANUAL_ONLY / ZERO DESTINATIONS; no dispatch or real effects | CLOSED WITH CONDITION | CLOSED WITH CONDITION, solely as a containment gate |
+| Any future real destination, effectful operation, integration or automation | OPEN / P0 | OPEN / P0 |
+
+The current containment disposition is not technical homologation or proof of real destination enforcement. Future readiness still requires destination-specific owner/SoR/identity, DestinationContract, fencing/enforcement and authenticated readback. CEO Option A keeps the selected-destination inventory empty. Sandbox/SQLite reference tests do not prove enforcement in a real destination.
+
+### Review authority and gates
+
+The CEO decision dated 2026-11-26 assigns the assistant internal technical architecture review and internal adversarial Security assessment within the authorized scope. These internal reviews are authorized and do not require a fictitious second reviewer for routine technical decisions. The assistant must disclose its participation and must not claim independence from work it produced or directed. Independent human/third-party certification is not performed; consider it only when materially required by law, contract, regulation or risk. This does not invent a reviewer identity or create a certification.
+
+Historical statements about pending independent OPS/Security review remain historical evidence of the 2026-11-04 state; they are not a current blanket blocker for every documentary or routine technical decision. Any specific legal/contractual independence requirement remains a distinct gate.
+
+### Status
+
+- APPROVED: CEO decisions and broad documentary/reconciliation authorization already recorded.
+- IMPLEMENTED: append-only current-precedence clarification.
+- TESTED: no new runtime test.
+- VERIFIED: post-write fetch/readback recorded in the session.
+- SYNCED: no merge to main.
+- No destination, contract, owner, SoR, identity, grant, runtime, integration or production action was created or activated.
