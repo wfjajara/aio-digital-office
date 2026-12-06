@@ -124,3 +124,51 @@ The working branch was not merged. Main was not modified by the documented actio
 **CEO ratification:** PENDING.
 
 This report does not declare the global architecture technically validated, independently certified, canonical, or production-ready.
+
+
+## INT-REV-01 — Internal technical review and current-source readback — 2026-12-06
+
+**Review authority:** CEO decision recorded 2026-11-26 assigns the assistant internal technical review and adversarial internal Security assessment within the authorized scope. This is an internal review by an assistant that has participated in the work; it is not independent assurance, third-party certification, or a substitute for any legally/contractually required independent review.
+
+### Scope actually inspected
+
+The following ten files were fetched from branch `feat/global-architecture-and-module-boundaries-v1` and their current blob SHAs recorded:
+
+| File | Current blob SHA |
+|---|---|
+| `docs/architecture/AIO-DIGITAL-OFFICE-GLOBAL-ARCHITECTURE-v1.0.md` | `ba83bbfb919f140beb5c1a1cb4f86c728461e39e` |
+| `docs/architecture/SHARED-SERVICE-DEPENDENCY-MAP-v1.0.md` | `56380a828ec306631e50781f48cd074294c76dc4` |
+| `docs/audit/INDEPENDENT-ARCHITECTURE-REVIEW-PACKAGE-v1.0.md` | `2c7f2f2da47ffd7c0e8945cdee623be1cda20cc5` |
+| `docs/governance/MASTER-EXECUTION-CHECKLIST-AND-IMPLEMENTATION-TRACKER-v1.0.md` | `7f5e8d093147a909f7480ee5fae5d97146a9957a` |
+| `docs/audit/SOURCE-RECONCILIATION-AND-DECISION-REGISTER-v1.0.md` | `9f28a46501c3f251aebb8ee68369d22fa723d052` |
+| `docs/architecture/API-EVENT-INTERFACE-SPECIFICATION-v1.0.md` | `f476f9e54f14671e6f1348e8cb78a6b1c1d7d0a4` |
+| `docs/architecture/SHARED-PLATFORM-OWNERSHIP-AND-CONTRACTS-v1.0.md` | `c38fcb7d69b484454546bf61277d3ad1d2e444fa` |
+| `docs/audit/ARCHITECTURE-REMEDIATION-EXECUTION-EVIDENCE-REPORT-v1.0.md` | `b8319e3a35f17bd4d814ba764d1544c11bdd1b26` |
+| `docs/governance/PERMISSION-BOUNDARY-MATRIX-v1.0.md` | `695835fbc16a4098d35e96ed81c1aa5ded47cc78` |
+| `docs/governance/DATA-OWNERSHIP-AND-SYSTEM-OF-RECORD-MATRIX-v1.0.md` | `d05654f34d87d7951e85a78cef6b547bf2497fc9` |
+
+This is a targeted cross-document review of these ten files, not a complete line-by-line audit of every repository file or runtime.
+
+### Internal review findings
+
+- **IR-01 — Authority/dispatch separation: CONSISTENT.** AIO Hub is institutional authority; M01 is Functional Catalog and Module Coordination; AG-ORCH is logical coordination only; M04 / authorized operators execute; dispatch remains manual/supervised. Paperclip is selected strategically but technical homologation/activation remain HOLD / NOT COMPLETED.
+- **IR-02 — Interface maturity: CONSISTENT.** AIO-IF-SPEC-001 remains DRAFT / NOT RATIFIED globally. IF-01/02 remain UNKNOWN / NOT RATIFIED; IF-03..06 retain only their exact documentary/logical dispositions; IF-07..17 remain open in their source panels. The illustrative `tenant_id` is not a canonical approved identifier.
+- **IR-03 — Ownership and SoR: CONSISTENT WITH OPEN GAPS.** Functional ownership is not treated as proof of a physical SoR, owner, custodian, write path, identity provider or runtime instance. Unknowns remain unresolved pending evidence.
+- **IR-04 — Permission and enforcement boundary: CONSISTENT.** M06 defines security requirements, policy intent, risk and assurance; it is not presumed to be the runtime allow/deny engine. Hub Platform Runtime is a logical boundary, not a verified deployed service. The permission matrix is a governance specification, not live IAM configuration.
+- **IR-05 — Historical evidence report: SNAPSHOT-BOUNDED.** The earlier SHA table and branch counts in this report are historical snapshot evidence. The table above is the current readback snapshot and must not silently replace the historical values. Any SHA difference is treated as version drift until tied to a specific commit/tree; no claim is made that the earlier evidence was invalid.
+- **IR-06 — Independent review: NOT PERFORMED.** This internal review does not close the independent review gate or certify architecture/security. It does not ratify the architecture.
+
+### Adversarial security assessment — documentary only
+
+The reviewed documents correctly retain deny-by-default, least privilege, destination-side enforcement, identity/policy separation, audit attribution and fail-closed boundaries as requirements. No concrete IdP, policy engine, grant service, runtime, destination, service identity or owner was evidenced in the inspected files. Therefore the documents support a coherent intended boundary, but do not establish enforcement. The absence of concrete runtime evidence remains a blocker, not a finding of runtime vulnerability or proof of safety.
+
+### Disposition and gates
+
+- Internal documentary review: **IMPLEMENTED** for the ten-file scope above.
+- Source fetch/readback: **VERIFIED** for the listed current blob SHAs.
+- Runtime/source-level tests: **NOT RUN / NOT CLAIMED**.
+- Independent review/certification: **NOT PERFORMED**.
+- CEO final architecture ratification: **PENDING**.
+- Merge, deployment, integration, activation, IAM changes, spending and external sharing: **NOT PERFORMED**.
+
+No existing finding, historical hash, approval or status was deleted or overwritten. This addendum is append-only and scope-limited.
