@@ -118,6 +118,17 @@ A risk finding must never be encoded as a technical `allow` decision. A command 
 | Independent architecture review | PENDING | Independent reviewer has not supplied a review; this workflow's author is not an independent reviewer |
 | CEO ratification | PENDING | Requires explicit CEO decision |
 
+## Current-precedence corrigendum — 2026-12-05
+
+The original F-01/F-02 findings and their historical rationale remain preserved. This section records current precedence; it does not claim technical closure.
+
+**F-01 — institutional authority, functional catalog and execution:** AIO Hub retains institutional authority for mandates, policies, contracts, approvals, controls and traceability. M01 maintains the Functional Catalog and Module Coordination. AG-ORCH provides logical coordination only. OpenBot First is the current platform strategy, but P0.2 remains BLOCKED; dispatch is manual/supervised and no AIO agent enablement is asserted. Paperclip is strategically selected and approved by the CEO as the AIO operational control plane / dispatcher authority for a Run when formally designated. Technical homologation and activation remain HOLD / NOT COMPLETED. The selection does not establish installation, integration, grants, security validation, tests or operational use. Until the required technical gates are completed and separately authorized, dispatch remains manual/supervised. AIO Hub retains institutional authority; Paperclip does not approve reserved CEO decisions or replace domain SoRs. M04 Digital Ops / authorized operators own approved operational execution and records. No deployed orchestrator, scheduler, worker, workflow SoR or runtime is established.
+
+**F-02 — security, identity and enforcement:** identity/authentication/authorization are logical capabilities; no IdP, tenant master, session SoR, issuer, policy engine, grant service, endpoint, owner or physical SoR is ratified. AIO Hub is institutional authority; M06 defines security requirements, policy intent, risk and assurance; Hub Platform Runtime is the logical technical enforcement boundary. Enforcement remains NOT VERIFIED until concrete runtime, policy source, owner, grants, negative tests and activation evidence exist.
+
+No finding is closed by wording alone. Independent review, technical validation and CEO ratification remain separate gates.
+
+
 ## 8. Preservation and exclusions
 
 All source v1.0 documents remain unchanged. This addendum creates no new module or application. It does not modify the 14-module catalog, grant permissions, assign named human officers, configure IAM, create APIs/events, connect external systems, migrate data, or deploy software.
