@@ -176,3 +176,22 @@ The broad program authorization and prior laboratory authorization do not by the
 **Technical validation:** not performed.  
 **Independent review:** pending.  
 **CEO ratification:** pending.
+
+
+## INT-ARCH-06 — Historical qualification of F-01 baseline — 2026-12-06
+
+**Disposition:** Additive documentary clarification. The original F-01 finding, its heading “Normative boundary,” the five boundary statements, digital-owner assignments, acceptance criteria and required-evidence lists above are preserved as the historical proposed model captured when this remediation record was authored. They are not, by themselves, the current normative authority or evidence of an implemented dispatcher.
+
+For current interpretation, the later section **“Current-precedence and evidence-scope delta — 2026-12-05”** takes precedence over the historical F-01 proposal. The current boundary is:
+
+1. **AIO Hub:** institutional authority for mandates, policies, contracts, approvals, controls and traceability; it is not an active dispatcher or operational runtime.
+2. **M01:** Functional Catalog and Module Coordination; it maintains module metadata, dependencies and traceable coordination, not autonomous dispatch.
+3. **AG-ORCH:** logical coordination and preparation of scoped requests/handoffs only. No native dispatcher, scheduler, worker or runtime execution capability is verified.
+4. **M04 / authorized operators:** own execution of approved operational work and its records within the granted scope.
+5. **Dispatch:** remains manual/supervised pending the applicable technical gates and separate authorization. Paperclip remains strategically selected/approved but technical homologation and activation are HOLD / NOT COMPLETED.
+
+The historical F-01 labels “AIO Hub (Module 01)” and “Central Orchestrator” must not be used to override the current module catalog or authority separation. The historical owner-role labels are proposed documentation roles, not appointments of named people or proof of active capabilities.
+
+This clarification changes no permission, runtime, service, integration, deployment or operational state. It does not close F-01 by wording alone. Internal documentary review, external independent review/certification, and CEO ratification of the relevant final baseline remain separate gates; none is implied by this addendum.
+
+**Evidence scope:** this is a documentary interpretation addendum on the working branch. It is not a runtime test, independent review, external certification or production verification.
