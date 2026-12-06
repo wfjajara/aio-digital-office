@@ -1,0 +1,20 @@
+{
+  "dry_run": false,
+  "generated_at": "2026-12-06T18:08:09.208494+00:00",
+  "sources": {
+    "box": {
+      "status": "disabled"
+    },
+    "dropbox": {
+      "status": "disabled"
+    },
+    "google_drive": {
+      "status": "disabled"
+    },
+    "notion": {
+      "documents": 1,
+      "root": "411fd84a-d777-8105-9be2-d99dd7e6c1b7",
+      "status": "synced"
+    }
+  }
+}
