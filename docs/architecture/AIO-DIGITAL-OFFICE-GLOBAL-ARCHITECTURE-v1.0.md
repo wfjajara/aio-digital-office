@@ -101,3 +101,21 @@ The AIO Hub repository remains the implementation/history repository for Module 
 - validate shared-platform service ownership and escalation;
 - review security, tenancy, data ownership, and event-contract implications;
 - obtain technical review and CEO ratification before declaring this architecture canonical.
+
+## Current architecture precedence — 2026-12-05
+
+This dated clarification preserves the historical v1.0 baseline while defining the current interpretation for subsequent review.
+
+- **Institutional AIO Hub:** the cross-cutting institutional authority for mandates, policies, contracts, approvals, control boundaries, governance and traceability. It is not an unrestricted operational dispatcher.
+- **M01 functional module:** Functional Catalog and Module Coordination. The historical label “AIO Hub — Command & Orchestration” is retained for provenance, not as the current dispatcher mandate.
+- **Portal:** presentation, entry and navigation surface. It is not thereby an identity provider, tenant master, app registry, authorization authority or system of record.
+- **M09:** Organization Management. It governs organizational structure and the Enterprise Portfolio (EP); “Business & Portfolio Management” is a historical label. EP is a portfolio object, not a module. Each Digital Business (DB) retains its domain records and BizOS after accepted handover.
+- **AG-ORCH:** logical coordination and traceable work-request preparation only. No native dispatcher, scheduler, worker or runtime is verified. M04 Digital Ops / authorized operators retain execution responsibility and operational records.
+- **Platform strategy:** OpenBot First is the current strategy; P0.2 remains BLOCKED and AIO agent creation/configuration/enablement remains HOLD/BLOCKED in the examined environment. Dispatch remains manual/supervised until native dispatch and least-privilege enforcement are evidenced.
+- **Paperclip:** Paperclip is strategically selected and approved by the CEO as the AIO operational control plane / dispatcher authority for a Run when formally designated. Technical homologation and activation remain HOLD / NOT COMPLETED. The selection does not establish installation, integration, grants, security validation, tests or operational use. Until the required technical gates are completed and separately authorized, dispatch remains manual/supervised. AIO Hub retains institutional authority; Paperclip does not approve reserved CEO decisions or replace domain SoRs.
+- **Shared technical boundary:** Hub Platform Runtime is the logical boundary for technical policy enforcement, execution state and runtime traces. This is not evidence of a selected or deployed instance, provider, IdP, SoR, owner or grant service.
+- **M06 Security & Risk:** defines security requirements, policy intent, risk assessments, findings and assurance. It is not presumed to be the runtime allow/deny engine.
+- **Identity, tenant, app registry, route registry, session and SoR:** remain UNKNOWN / UNRESOLVED until an authoritative source, accountable owner, write path and reproducible readback are evidenced.
+
+This clarification does not add modules, select providers, create contracts, activate services, or ratify production architecture.
+
