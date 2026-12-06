@@ -19,6 +19,15 @@ The following are cross-cutting shared capabilities, not additional modules and 
 | Metrics and analytics pipeline | 07, 09, 10, 12, 13 | Derived analytics do not supersede authoritative records |
 | Notification and delivery service | 01, 04, 06, 11, 12 | Purpose-limited notifications; sensitive payloads remain access-controlled |
 
+### Capability status and authority qualification — 2026-12-05
+
+All rows in this map describe logical shared capabilities, not selected or deployed products/services. No provider, service instance, IdP, SoR, owner, credential, endpoint, event bus or runtime is established by the table.
+
+AIO Hub retains institutional authority for mandates, policies, contracts, approvals and traceability. M01 maintains functional catalog/coordination metadata. M06 defines security requirements, policy intent, risk and assurance. Hub Platform Runtime is the logical technical enforcement boundary. M04 Digital Ops / authorized operators execute approved workflows and retain operational records.
+
+OpenBot First is the current platform/host strategy; P0.2 remains BLOCKED and dispatch is manual/supervised. Paperclip's strategic selection as operational control plane / dispatcher is APPROVED, but technical homologation and activation remain HOLD / NOT COMPLETED. Derived analytics, indexing, audit and notifications do not acquire source-of-record ownership by consuming or transporting records.
+
+
 ## Dependency flow
 Identity/policy authorize access to every shared capability. The API and event layers expose governed contracts. Workflow/orchestration coordinates work; module owners retain execution responsibility. Audit/evidence and observability collect traceable outcomes. Storage, knowledge and analytics services preserve source ownership and provenance.
 
