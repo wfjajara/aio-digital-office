@@ -124,3 +124,26 @@ Three distinct activities must remain separate:
 Accordingly, “Reviewer: NOT DESIGNATED”, “Review outcome: NOT PERFORMED” and the pending independent-review gate in this package refer specifically to the **independent external review path**. They do not invalidate or prohibit a separately recorded internal technical review under the CEO's delegated mandate. The package remains PREPARED for external assurance; independent external review remains NOT PERFORMED unless and until its own evidence is recorded.
 
 This clarification is append-only and preserves the original review requirements as the requirements for the independent external path. It does not designate or contact a reviewer, share materials, create a contract, authorize spending, perform tests, or ratify the architecture.
+
+ 
+## INT-ARCH-09 — Historical-question and current-authority clarification — 2026-12-06
+
+**Finding:** The review questions near the beginning of this package refer to AIO Hub as a “command/user experience” and ask whether the “Central Orchestrator's coordination/dispatch authority” is distinct from module execution. Those formulations reflect an earlier conceptual model and must not be treated as current architectural premises.
+
+**Instruction to the reviewer:** Read the original questions 1–2 as historical reconciliation prompts only. Do not assume that a Central Orchestrator has operational dispatch authority, that AIO Hub is merely a command/user-experience surface, or that any orchestration runtime is deployed. Preserve the original questions as historical evidence; assess the current responsibility model below.
+
+The current responsibility separation to be assessed is:
+
+- **AIO Hub:** institutional authority for mandates, policies, contracts, approvals, governance, and traceability.
+- **M01:** functional catalog and coordination metadata for modules.
+- **Portal:** presentation, entry, and navigation.
+- **AG-ORCH:** logical coordination, request preparation, and handoff support; no native dispatcher/runtime capability is verified.
+- **M04 Digital Ops / authorized operators:** execution of expressly approved operational work.
+- **Current dispatch:** manual and supervised.
+- **Paperclip:** strategically selected future operational control/run layer; technical homologation and activation remain HOLD / NOT COMPLETED.
+
+The reviewer should explicitly evaluate whether this separation is coherent, whether any other source contradicts it, and what implementation evidence would be required before claiming operational orchestration. The review must distinguish conceptual architecture from implemented and tested runtime behavior.
+
+**Evidence boundary:** No native dispatcher, scheduler, worker, or orchestration runtime was verified by this documentary reconciliation. This addendum does not execute an independent review, certify the architecture, resolve review findings, or ratify the architecture.
+
+**Change type:** Append-only clarification. Original review questions and all existing requirements remain preserved.
