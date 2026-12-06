@@ -28,6 +28,15 @@ The technical-workstream responsibility record assigns role-based accountability
 - This is document-level architecture review, not complete module source/runtime audit.
 - No independent reviewer attestation is present.
 
+## Current governance and data-ownership qualification — 2026-12-05
+
+The governance phrase “Gestão Inteligente administra. Controladoria IA controla. CEO aprova.” describes governance functions; it does not add modules to the official M01–M14 catalog or appoint named people, agents, service owners or runtime instances.
+
+Jarvis is approved corporate assistance under JARVIS-SPEC-001 v0.2; it prepares, analyzes, recommends and routes requests but does not approve reserved decisions or autonomously dispatch/execute. AG-ORCH is logical coordination only. OpenBot First/P0.2 BLOCKED and manual/supervised dispatch remain current. Paperclip is the CEO-approved strategic selection for operational control/dispatch when designated; technical homologation and activation remain HOLD / NOT COMPLETED. OpenBot First/P0.2 BLOCKED and manual/supervised dispatch remain current.
+
+Functional domain ownership does not prove a verified SoR, physical datastore, write path, custodian or service owner. Those remain UNKNOWN/UNRESOLVED where evidence is absent. AIO-IF-SPEC-001 remains DRAFT/NOT RATIFIED globally; individual IF dispositions retain their exact limited scope. Any historical “readback pending” statement remains a dated snapshot; later readback must be cited by path, ref, SHA and date without implying technical conformance.
+
+
 ## Completion state
 - Contracts/handoff matrix: DOCUMENTED.
 - Data ownership/SoR matrix: DOCUMENTED, PROVISIONAL.
