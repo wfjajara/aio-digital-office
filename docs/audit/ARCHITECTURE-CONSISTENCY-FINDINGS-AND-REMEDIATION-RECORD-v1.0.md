@@ -195,3 +195,17 @@ The historical F-01 labels “AIO Hub (Module 01)” and “Central Orchestrator
 This clarification changes no permission, runtime, service, integration, deployment or operational state. It does not close F-01 by wording alone. Internal documentary review, external independent review/certification, and CEO ratification of the relevant final baseline remain separate gates; none is implied by this addendum.
 
 **Evidence scope:** this is a documentary interpretation addendum on the working branch. It is not a runtime test, independent review, external certification or production verification.
+
+
+## INT-REV-02 — Current readback status qualification — 2026-12-06
+
+The header status “implemented pending readback verification” is preserved as the historical status at the time the record was authored. A subsequent current-branch fetch on 2026-12-06 confirmed this file and its append-only qualifications are present. The current blob SHA at this readback was `0c236d5bc49a03542c4fed56f45354c074c4c642`; this value identifies the pre-addendum source snapshot, not the new file after this note.
+
+- Documentary remediation: IMPLEMENTED.
+- Current source readback before this addendum: VERIFIED.
+- Runtime/source tests: NOT RUN / NOT CLAIMED.
+- Independent review: NOT PERFORMED.
+- CEO ratification: PENDING.
+- No permissions, runtime, deployment, integration or operational state changed.
+
+This is a provenance/status clarification only; it does not close the underlying findings or gates.
