@@ -46,3 +46,6 @@ Functional domain ownership does not prove a verified SoR, physical datastore, w
 - Independent review: PENDING.
 - CEO ratification: PENDING.
 - Merge/migration/deployment: NOT PERFORMED.
+
+### Readback status clarification — 2026-12-05
+The preceding “Readback: PENDING until files are fetched after commit” line is preserved as the historical completion state recorded when this report was originally prepared. It is not the current readback status. A subsequent GitHub readback was completed after commit `f4291357f612d5c4cec180bf27727f2b2fb9ca55`; the file content was retrieved from branch `feat/global-architecture-and-module-boundaries-v1` and its blob SHA confirmed as `75915121fa3a35a7b88b0ebd10e103a37ab445d6`. This confirms retrieval of the documented file revision only; it does not establish technical conformance, independent review, CEO ratification, merge, migration, or deployment.
