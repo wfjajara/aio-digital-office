@@ -39,3 +39,26 @@ Identity/policy authorize access to every shared capability. The API and event l
 - Shared-service failure must have documented containment and degraded-mode behavior.
 
 This map does not prove that any service exists or is deployed. No connection, credential setup, migration, production activation or external integration is authorized by this specification.
+
+
+## INT-ARCH-08 — Current authority and orchestration-model qualification — 2026-12-06
+
+**Finding:** The original dependency table and flow use “Hub coordinates” and “Workflow/orchestration coordinates work” without directly distinguishing institutional authority from logical coordination or deployed execution.
+
+**Interpretation and precedence:** The table row “Workflow and orchestration runtime” and the “Dependency flow” section above are conceptual target-state dependency descriptions only. They do not establish an active workflow/orchestration runtime, operational dispatcher, scheduler, worker, service instance, endpoint, or direct execution authority for AIO Hub.
+
+The current responsibility separation is:
+
+- **AIO Hub:** institutional authority for mandates, policies, contracts, approvals, governance, and traceability; not the operational dispatcher.
+- **M01:** functional module catalog and coordination metadata; not a runtime dispatcher.
+- **Portal:** presentation, entry, and navigation surface; not an execution authority.
+- **AG-ORCH:** logical coordination, request preparation, and handoff support; no native dispatcher/runtime capability is verified.
+- **M04 Digital Ops / authorized operators:** execute expressly approved operational work and retain operational records.
+- **Dispatch:** manual and supervised in the current state.
+- **Paperclip:** strategically selected as the future operational control/run layer, but technical homologation and activation remain HOLD / NOT COMPLETED.
+
+This qualification governs interpretation of the earlier table and flow where wording could imply that AIO Hub coordinates operational execution or that an orchestration runtime is deployed. It does not change module ownership, authorize service activation, or establish an implementation.
+
+**Evidence boundary:** No native dispatcher, scheduler, worker, or orchestration runtime was verified by this documentary reconciliation. No runtime test, integration, permission change, deployment, or activation is represented by this addendum.
+
+**Change type:** Append-only clarification. Original table, flow, and historical wording are preserved.
