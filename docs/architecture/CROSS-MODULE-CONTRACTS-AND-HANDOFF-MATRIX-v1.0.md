@@ -11,6 +11,9 @@
 6. No direct database coupling or shared database is assumed. No Neon connection is authorized.
 7. Missing identity, invalid scope, denied permission, expired approval, or incompatible schema must fail closed.
 
+> **Current authority and handoff rule (2026-12-05):** AIO Hub retains institutional authority for mandates, policies, approvals, control boundaries and traceability. M01 maintains the functional catalog and coordination metadata. AG-ORCH may prepare scoped logical work requests and handoff plans; it is not a verified native dispatcher or runtime. Until OpenBot P0.2 is cleared and dispatch behavior is verified, dispatch remains manual/supervised. M04 / an authorized operator owns operational execution and its records. Paperclip is the CEO-approved strategic selection for the operational control plane / dispatcher role when formally designated; it is not yet technically homologated or activated. Dispatch remains manual/supervised until the applicable gates are completed and separately authorized. Jarvis is approved corporate assistance; it may prepare, analyze, recommend and route requests, but does not approve reserved decisions or autonomously dispatch/execute. No request, event or successful API response grants permission by itself.
+
+
 ## Handoff matrix
 
 | Producer → Consumer | Purpose | Minimum handoff | Gate |
