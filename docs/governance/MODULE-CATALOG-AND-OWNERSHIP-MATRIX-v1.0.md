@@ -20,6 +20,16 @@
 | 13 | Growth & Market Intelligence | Market/customer/competitor intelligence, positioning, acquisition, growth and performance insights | Does not unilaterally approve campaign spend, pricing, legal claims or external commitments |
 | 14 | Innovation & Research | Research, exploration, experiments, emerging technology and opportunity discovery | Does not convert experiments into production without lifecycle/security/approval gates |
 
+## Current functional mandate clarification — 2026-12-05
+
+The table above is retained as a historical v1.0 snapshot. For current interpretation:
+
+- **M01 — Functional Catalog and Module Coordination:** maintains module metadata, capability references, dependencies and traceable coordination handoffs. The historical label “AIO Hub — Command & Orchestration” is retained only as provenance. AIO Hub is the distinct cross-cutting institutional authority and is not M01, dispatcher, policy engine or runtime.
+- **M09 — Organization Management:** organizational structure and governance; oversight of the Enterprise Portfolio (EP). “Business & Portfolio Management” is a historical label. EP is the portfolio object, not a module. M09 does not become the transactional SoR for every Digital Business or replace each DB's BizOS.
+
+AIO Hub institutional authority, M01 functional module, Portal presentation surface, AG-ORCH logical coordination and M04 operational execution are distinct responsibilities. The official catalog remains 14 modules; no module is added, split or silently renamed by this clarification.
+
+
 ## Ownership rules
 
 1. Each module owns its domain workflows and domain-specific records, subject to platform-wide security, data, and audit policies.
