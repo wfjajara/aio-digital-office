@@ -6,7 +6,7 @@ The ecosystem has 14 official modules. Only Module 01 is currently identified in
 
 | ID | Module | Status | Responsibility | Canonical repository |
 |---|---|---|---|---|
-| M01 | AIO Hub | Identified | To be reconciled from approved source evidence | To be confirmed |
+| M01 | AIO Hub | Reconciled in repository evidence | Command center and institutional authority for the AIO Digital Office | `wfjajara/aio-hub` |
 | M02 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
 | M03 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
 | M04 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
@@ -31,6 +31,20 @@ External repository inspection identified candidate capabilities, but it did not
 - Gestão Inteligente: approved departmental governance evidenced in AIO Hub; module number pending.
 - aiomoney: repository identified; scope pending.
 - OpenBot bridge: integration candidate; module number pending.
+
+## Reconciled M01 record
+
+Based on the evidence in `wfjajara/aio-hub`:
+
+- Official repository identity: `AIO Hub`
+- Ecosystem position: Module 01
+- Purpose: command center for architecture, governance, contracts, technical decisions, and coordinated execution
+- Institutional authority: governance and human approvals remain with CEO and approved policy
+- Operational orchestration: Central Orchestrator coordinates authorized execution
+- Explicit exclusions: this evidence does not establish runtime, persistence, authentication, integrations, deployment, production operations, or named individuals
+- Implementation status: repository bootstrap/documentation, with workstreams and blockers tracked
+
+M01 is reconciled at the identity and scope level. Technical implementation remains pending evidence and approval.
 
 ## Canonical inventory blocker
 

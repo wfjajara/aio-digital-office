@@ -32,6 +32,8 @@ This catalog is the global index of public interfaces between the unified portal
 | PEND-002 | Shared identity contract | Module-platform | Pending | Approved modules | Pending | Pending | Template only |
 | PEND-003 | Shared integration contract | Module-platform | Pending | Approved modules | Pending | Pending | Template only |
 | PEND-004 | Observability contract | Module-platform | Pending | Approved modules | Pending | Pending | Template only |
+| PROP-SYNC-001 | AIO Prop sync status | Integration or module-platform | AIO Prop control plane | AIO Prop clients | Implemented route; version not established | `wfjajara/aio-prop-control-plane-dev` | Route evidenced; normative contract pending |
+| OPENBOT-SPEC-001 | OpenBot agent spec updated event | Integration event | GPT-OpenBot bridge | OpenBot webhook | Implemented workflow; version not established | `wfjajara/gpt-openbot-bridge` | Workflow evidenced; acceptance not verified |
 
 ## Confirmed contract inventory
 
@@ -41,7 +43,13 @@ No machine-readable API specification or contract implementation was found in th
 - GraphQL schema: not found
 - Protocol Buffers: not found
 - Package or application manifest: not found
-- Implemented HTTP endpoints: not found
+- Implemented HTTP endpoints in this checkout: not found
+
+Evidence update:
+
+- `aio-prop-control-plane-dev` contains `GET /api/sync-status?build=<AIO_PROP_BUILD_ID>`.
+- `gpt-openbot-bridge` contains a workflow that validates changed agent specs and sends a signed `agent.spec.updated` event.
+- These observations do not ratify the contracts, data schemas, authentication, delivery guarantees, or module ownership.
 
 The `PEND-*` entries are proposed contract categories, not discovered contracts. Their presence does not mean that an interface exists or is approved.
 

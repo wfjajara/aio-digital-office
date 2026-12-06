@@ -46,11 +46,12 @@ This index records what the repository governs and what remains blocked by missi
 
 | Work item | Blocker | Next evidence required |
 |---|---|---|
-| Define Module 01 ownership | M01 responsibility not reconciled | Approved source for AIO Hub scope |
+| Define Module 01 implementation scope | M01 identity and scope reconciled; implementation not established | Approved technical ADR and implementation scope |
 | Define Modules 02-14 | Names and responsibilities absent | Approved module inventory |
-| Assign shared capability owners | No owner evidence | Approved owner assignments |
-| Map canonical repositories | Repository assignments absent | Approved repository inventory |
-| Map module contracts | Contract sources absent | Approved contract inventory |
+| Assign shared capability owners | No canonical owner evidence | Approved owner assignments |
+| Map canonical repositories | Some repositories identified; module numbering and canonical mapping incomplete | Approved module inventory and repository disposition |
+| Map module contracts | Some route/event evidence found; normative contracts and ownership incomplete | Approved contract inventory |
+| Complete canonical 14-module inventory | Source location unknown after accessible repository searches | Approved module inventory and authority reference |
 | Assign data ownership | Module domains absent | Approved data inventory |
 | Approve security and privacy controls | Module and integration scope absent | Threat and privacy evidence |
 | Approve implementation standards | Standards remain draft | Technical review and approval |
