@@ -119,3 +119,11 @@ This dated clarification preserves the historical v1.0 baseline while defining t
 
 This clarification does not add modules, select providers, create contracts, activate services, or ratify production architecture.
 
+
+## Historical orchestration baseline qualification — 2026-12-06
+
+The statements in Sections 3 and 5 describing M01 as “Command & Orchestration” and the “Central Orchestrator” as the designated orchestration authority are preserved as historical v1.0 proposal/baseline language. They must not be interpreted as the current operational mandate or as evidence that a native dispatcher exists or is active. Read those statements subject to the later section “Current architecture precedence — 2026-12-05”, which governs the current interpretation.
+
+Current interpretation for this repository: AIO Hub is the institutional authority for mandates, policies, contracts, approvals, control boundaries, governance and traceability; M01 is Functional Catalog and Module Coordination; AG-ORCH performs logical coordination and traceable work-request preparation only; M04 Digital Ops / authorized operators retain operational execution and records. Dispatch remains manual/supervised. No native dispatcher, scheduler, worker or runtime is verified. Paperclip is strategically selected and CEO-approved for future operational control-plane/dispatcher use when formally designated, but technical homologation and activation remain HOLD / NOT COMPLETED. No active dispatcher is asserted by this document.
+
+This qualification is append-only and does not erase or silently rewrite the historical baseline. It does not ratify the architecture, authorize deployment, or change any operational system.
