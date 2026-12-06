@@ -59,3 +59,11 @@ Scope: the 14 official AIO Digital Office modules in one unified portal. The por
 This matrix describes intended logical contracts only. It does not establish runtime connectivity, API availability, data residency, service-level objectives, or implementation readiness. Each edge requires a separately versioned contract, owner, authorization policy, failure behavior, and evidence before implementation.
 
 No production deployment, integration, migration, spending, or change to external systems is authorized by this document.
+
+## Historical M01 and dispatch-language qualification — 2026-12-06
+
+The M01 label “AIO Hub — Command & Orchestration”, the table's “Commands and workflow orchestration” output, and the logical-edge statement that M01 “dispatches only authorized commands” are retained as historical proposed-baseline wording. They describe an earlier conceptual model and must not be read as the current M01 mandate, proof of an operational dispatcher, or evidence of active runtime connectivity.
+
+For current interpretation, apply the later section “Current boundary qualifications — 2026-12-05”: M01 is the Functional Catalog and Module Coordination module; AG-ORCH is limited to logical coordination and traceable work-request preparation; M04 Digital Ops / authorized operators retain operational execution and records; dispatch remains manual/supervised. No native dispatcher, scheduler, worker or runtime is verified. Paperclip's strategic selection is CEO-approved, but technical homologation and activation remain HOLD / NOT COMPLETED; no active dispatcher runtime is asserted.
+
+This qualification is additive. The historical matrix and its logical dependency edges remain preserved as proposal history, not as proof of implementation or current dispatch authority. No runtime connection, contract, deployment or operational activation is authorized by this note.
