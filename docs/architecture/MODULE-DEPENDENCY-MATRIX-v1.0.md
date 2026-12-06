@@ -45,6 +45,16 @@ Scope: the 14 official AIO Digital Office modules in one unified portal. The por
 - 13 consumes customer/market feedback from 12 and portfolio briefs from 09; supplies market intelligence to 05/07.
 - 14 supplies research and experiment findings to 05/07/09; experiment execution remains subject to risk and approval gates.
 
+## Current boundary qualifications — 2026-12-05
+
+- M01 is the Functional Catalog and Module Coordination module; the historical “Command & Orchestration” label does not establish dispatcher, policy engine, approval authority, workflow SoR or runtime.
+- AIO Hub institutional authority, Portal presentation/navigation, AG-ORCH logical coordination, Hub Platform Runtime logical enforcement and M04 operational execution are distinct responsibilities.
+- M06 provides security requirements, policy intent, risk assessment and assurance; no runtime allow/deny output or enforcement is assigned to M06 by default.
+- M09 is Organization Management and governs EP. EP is not a module. M09 does not become the transactional SoR for each DB or replace its BizOS.
+- Dependency edges remain logical design relationships, not evidence of active connections, API calls, event subscriptions or runtime cycles.
+- OpenBot First/P0.2 BLOCKED means AIO agent enablement remains on HOLD and current dispatch is manual/supervised. Paperclip's strategic selection is APPROVED, but its operational control plane is not yet homologated or activated; no active dispatcher runtime is asserted.
+
+
 ## Guardrails and unresolved validation
 This matrix describes intended logical contracts only. It does not establish runtime connectivity, API availability, data residency, service-level objectives, or implementation readiness. Each edge requires a separately versioned contract, owner, authorization policy, failure behavior, and evidence before implementation.
 
