@@ -222,7 +222,15 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
                         safe_name(part)
                         for part in f"{relative_prefix}/{entry.name}".strip("/").split("/")
                     )
-                    _, response = client.files_download(entry.path_lower)
+                    try:
+                        _, response = client.files_download(entry.path_lower)
+                    except dropbox.exceptions.ApiError as exc:
+                        if (
+                            getattr(exc.error, "is_folder", lambda: False)()
+                            or "unsupported_file" in str(exc)
+                        ):
+                            continue
+                        raise
                     write_file(output_root, f"dropbox/{relative}", response.content, dry_run)
                     count += 1
                 elif isinstance(entry, dropbox.files.FolderMetadata):
