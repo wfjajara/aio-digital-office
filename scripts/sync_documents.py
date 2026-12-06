@@ -5,6 +5,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Iterable
@@ -73,6 +74,27 @@ def notion_headers(token: str) -> dict:
     }
 
 
+def notion_request(method: str, url: str, headers: dict, **kwargs):
+    max_attempts = 6
+    for attempt in range(max_attempts):
+        response = requests.request(method, url, headers=headers, timeout=30, **kwargs)
+        if response.status_code != 429:
+            response.raise_for_status()
+            return response
+
+        if attempt == max_attempts - 1:
+            response.raise_for_status()
+
+        retry_after = response.headers.get("Retry-After")
+        try:
+            delay = float(retry_after) if retry_after else 2 ** attempt
+        except ValueError:
+            delay = 2 ** attempt
+        time.sleep(delay)
+
+    raise SyncError("Notion request retry limit reached")
+
+
 def notion_page_title(page: dict) -> str:
     for prop in page.get("properties", {}).values():
         if prop.get("type") == "title":
@@ -86,13 +108,12 @@ def notion_children(block_id: str, headers: dict) -> Iterable[dict]:
         params = {"page_size": 100}
         if cursor:
             params["start_cursor"] = cursor
-        response = requests.get(
+        response = notion_request(
+            "GET",
             f"https://api.notion.com/v1/blocks/{block_id}/children",
             headers=headers,
             params=params,
-            timeout=30,
         )
-        response.raise_for_status()
         payload = response.json()
         yield from payload.get("results", [])
         if not payload.get("has_more"):
@@ -133,12 +154,11 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
         root_id = env_value({}, provider, "root_page_id_env")
     headers = notion_headers(token)
 
-    response = requests.get(
+    response = notion_request(
+        "GET",
         f"https://api.notion.com/v1/pages/{root_id}",
         headers=headers,
-        timeout=30,
     )
-    response.raise_for_status()
     root = response.json()
     title = notion_page_title(root)
 
@@ -147,12 +167,11 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
         for block in notion_children(page_id, headers):
             block_type = block.get("type")
             if block_type == "child_page":
-                page_response = requests.get(
+                page_response = notion_request(
+                    "GET",
                     f"https://api.notion.com/v1/pages/{block['id']}",
                     headers=headers,
-                    timeout=30,
                 )
-                page_response.raise_for_status()
                 child_page = page_response.json()
                 child_title = notion_page_title(child_page)
                 child_content = f"# {child_title}\n\n" + render_page(block["id"])
