@@ -48,3 +48,20 @@ OpenBot First/P0.2 remains BLOCKED; no AIO agent enablement is asserted. Identit
 Actor and identity; role; requested action; target resource; purpose; scope; approval reference; policy result; timestamp; execution result; evidence reference; expiry/revocation status.
 
 This matrix defines intended boundaries only. It does not create accounts, grant permissions, appoint people, authorize spending, configure production, or alter external systems.
+
+
+## Historical baseline qualification — 2026-12-06
+
+The first table under **Global rules** is retained as a historical/proposed permission-boundary baseline. In particular, its row **“AIO Hub / orchestrator”** and the phrase “Dispatch approved commands; cannot self-authorize” must not be read as a current grant of dispatch capability or execution authority to AIO Hub, M01 or AG-ORCH.
+
+For current interpretation, the later section **“Current authority and enforcement separation — 2026-12-05”** is authoritative and takes precedence over that initial snapshot. The current boundary is:
+
+- **AIO Hub:** institutional authority for mandates, policies, contracts, approvals, controls and traceability; no unrestricted dispatch or runtime execution.
+- **M01:** Functional Catalog and Module Coordination; no policy enforcement, workflow system-of-record authority or autonomous dispatch.
+- **AG-ORCH:** logical coordination and preparation of scoped work requests/handoffs; no verified native dispatch/worker execution. Current dispatch is manual/supervised.
+- **M04 / authorized operator:** executes approved operational runbooks/workflows and maintains execution records within the approved scope.
+- **Paperclip:** strategic selection is APPROVED; technical homologation and activation remain HOLD / NOT COMPLETED. No active dispatcher capability is asserted.
+
+This qualification is documentary only. It does not grant, revoke or modify permissions; appoint an owner; configure IAM; implement or activate a runtime; authorize a dispatch; or change any external system. The matrix remains a governance specification, not live IAM configuration.
+
+**Evidence scope:** the clarification does not constitute a runtime test, independent review, external certification or CEO ratification of a final architecture baseline.
