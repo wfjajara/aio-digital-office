@@ -95,3 +95,11 @@ Initial boundary model: DOCUMENTED.
 Overlap controls: IDENTIFIED.  
 Technical conformance: NOT VERIFIED.  
 CEO ratification: PENDING.
+
+## Historical-baseline qualification — INT-ARCH-05 — 2026-12-06
+
+The initial Section 2 description of M01 as a command/orchestration experience and the initial Section 3 statements assigning orchestration authority to a Central Orchestrator are retained as historical/conceptual baseline language. They do not describe the current operational allocation and do not establish an active dispatcher. The later “Current module-boundary corrections” remain the controlling current description and are made explicit here for readers who consult only the initial assessment tables or principles.
+
+Current precedence: AIO Hub is the institutional authority for mandates, policies, contracts, approvals, controls, and traceability; M01 is the Functional Catalog and Module Coordination; Portal is the presentation/entry/navigation surface; AG-ORCH provides logical coordination only; M04 Digital Ops / authorized operators own approved operational execution and records. No native dispatcher, scheduler, worker, or runtime is verified. Dispatch remains manual/supervised. Paperclip's strategic selection is APPROVED; technical homologation and activation remain HOLD / NOT COMPLETED.
+
+This clarification is documentary and append-only. It does not change the official 14-module catalog, certify implementation conformance, or assert runtime readiness.
