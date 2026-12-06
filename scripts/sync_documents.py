@@ -201,7 +201,9 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
     app_key = env_value({}, provider, "app_key_env")
     app_secret = env_value({}, provider, "app_secret_env")
     refresh_token = env_value({}, provider, "refresh_token_env")
-    root_folder = env_value({}, provider, "root_folder_env")
+    root_folder = os.getenv(provider.get("root_folder_env", ""))
+    if not root_folder or root_folder == "/":
+        root_folder = ""
     client = dropbox.Dropbox(
         oauth2_refresh_token=refresh_token,
         app_key=app_key,
