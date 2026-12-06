@@ -54,3 +54,5 @@ The CEO is the final approval authority for strategic and high-risk decisions. D
 - [Approval evidence template](docs/governance/approval-evidence-template.md)
 - [Human review handoff](docs/governance/human-review-handoff.md)
 - [Architecture Decision Records](docs/adr/README.md)
+- [Document source synchronization architecture](docs/architecture/document-sync.md)
+- [Document synchronization configuration guide](docs/governance/document-source-sync.md)
