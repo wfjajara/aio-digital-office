@@ -559,3 +559,16 @@ shall be interpreted as a historical reference to the technical acceptance evide
 - SYNCED: not performed; no merge or integration to main.
 
 This clarification is documentary only. It does not authorize dispatch, runtime activation, merge, deployment, integration or production changes.
+
+
+## INT-ARCH-10 — Readback metadata clarification — 2026-12-06
+
+The blob SHA `b7cc6eebfcc6859e8e84693daf47f23b6ac263ca` recorded in the original INT-ARCH-10 status block identifies the initial append-only write, not the final file state after the subsequent status correction. The later correction was committed as `8163209985c33f6aaec1aadec9509b53334aba30`; the current file was fetched and its readback confirms the corrected status text. The current blob SHA is reported by the GitHub fetch/readback and is intentionally not embedded here, avoiding a self-referential hash claim.
+
+- APPROVED: within the CEO's 2026-12-06 authorization and prior INT-ARCH-10 scope.
+- IMPLEMENTED: append-only clarification.
+- TESTED: not applicable; documentary metadata clarification only.
+- VERIFIED: post-write fetch/readback required and recorded in the session evidence.
+- SYNCED: not performed; branch remains separate from main.
+
+This note clarifies provenance only. It does not change AUD9-01/AUD9-02 status or authorize runtime, merge, deployment, integration, or production activity.
