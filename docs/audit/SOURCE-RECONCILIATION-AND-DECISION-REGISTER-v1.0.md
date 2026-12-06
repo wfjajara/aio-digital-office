@@ -31,6 +31,15 @@ The source documents consistently establish these principles:
 
 These principles are retained in the new global baseline.
 
+### Current source-precedence clarification — 2026-12-05
+
+Paperclip is the CEO-approved strategic selection for operational control/dispatch when designated for a Run; technical homologation and activation remain HOLD / NOT COMPLETED. Until those gates are completed and separately authorized, dispatch remains manual/supervised. This does not grant Paperclip institutional approval authority or domain SoR ownership.
+
+AIO Digital Office is the global architecture/governance context. AIO Hub is the institutional authority for mandates, policies, contracts, approvals, controls and traceability. M01 maintains the functional catalog and coordination metadata. Portal is the presentation/entry/navigation surface. AG-ORCH coordinates logically; OpenBot First is the current platform strategy but P0.2 remains BLOCKED, so dispatch is manual/supervised. Hub Platform Runtime is the logical technical enforcement boundary. These roles do not imply an active dispatcher, IdP, provider, SoR or deployed runtime.
+
+M09's current name is Organization Management; EP is the portfolio object. Historical labels and proposed repository slugs remain preserved as provenance, not silently promoted to current names or approved repositories. Module count does not mandate one repository/application per module; independent repositories require a justified technical, ownership, security or release boundary.
+
+
 ## 3. Material ambiguity: repository granularity
 
 The earlier topology decision uses the phrase “one repository per independently governed module or product.” The earlier inventory also lists a set of proposed module repository slugs. The new unified-portal architecture defines 14 functional modules but does not require 14 independent applications.
