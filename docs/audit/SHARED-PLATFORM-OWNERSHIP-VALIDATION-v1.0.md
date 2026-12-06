@@ -33,6 +33,15 @@ However, capability descriptions are not yet named operational ownership assignm
 6. The Central Orchestrator coordinates authorized cross-module execution; it does not become the system of record for every domain.
 7. No shared service is considered active until deployed, access-controlled, tested, monitored, and explicitly activated.
 
+## Current ownership and activation qualification — 2026-12-05
+
+Shared-capability labels are not live ownership assignments. Identity/authentication/authorization remain logical capabilities; no IdP, tenant master, issuer, provider, grant service, owner or SoR is selected. Hub Platform Runtime is a logical enforcement boundary, not a verified service instance.
+
+AIO Hub is institutional authority. M01 is Functional Catalog and Module Coordination. AG-ORCH is logical coordination only. M06 provides security/risk/assurance and policy intent, not runtime enforcement by default. Digital Ops operates approved runbooks/workflows but does not become owner of every service it operates.
+
+OpenBot First is current; P0.2 BLOCKED; no AIO agents enabled; dispatch manual/supervised. Paperclip's strategic selection is APPROVED, but technical homologation and activation remain HOLD / NOT COMPLETED. No named service owner or operational activation is established by this report.
+
+
 ## 4. Validation outcome
 
 - Shared capabilities identified: 10.
