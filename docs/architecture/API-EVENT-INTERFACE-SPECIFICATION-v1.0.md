@@ -2,6 +2,9 @@
 
 Status: logical interface standard; no deployed API or event bus is implied.
 
+**Global interface-package status — 2026-12-05:** AIO-IF-SPEC-001 v0.1 remains DRAFT / NOT RATIFIED as a complete technical package. Individual documentary dispositions do not ratify global schemas, endpoints, transports or runtime contracts. IF-03..IF-06 have documentary/logical approval only within their exact recorded scope; IF-01/IF-02 remain UNKNOWN / NOT RATIFIED; IF-07..IF-17 remain OPEN in their source-of-record panels. The illustrative `tenant_id` field is not an approved canonical identifier and does not select a tenant master, identity provider or tenant SoR. No endpoint, event bus, credential, grant, provider, integration or production behavior is asserted to exist or authorized to activate. See AIO-IF-RECON-001 and AIO-IF-SPEC-001 in Notion for the authoritative per-interface crosswalk.
+
+
 ## API contract requirements
 Every API must specify: unique name; owning module; consumer(s); version; purpose; authentication and authorization scopes; request/response schema; validation; rate limits; timeout; retry policy; idempotency behavior; error model; data classification; audit requirements; deprecation policy; and service-level objectives.
 
