@@ -50,3 +50,13 @@ Reject or quarantine unknown versions, invalid producer identity, missing author
 Require accountable module owner, approved schema, compatibility policy, data classification, authorization mapping, positive/negative tests, idempotency/retry tests, audit/observability evidence, security review where relevant, and explicit activation approval.
 
 **Result:** conceptual handoffs documented; concrete schemas, APIs/events, tests, and runtime enforcement NOT IMPLEMENTED / NOT VERIFIED.
+
+## Current-precedence qualification — INT-ARCH-05 — 2026-12-06
+
+The initial Principle 4 and handoff-matrix gate wording that assigns cross-module execution coordination or dispatch to a “Central Orchestrator” records a conceptual/proposed target-state model. It is not evidence of an implemented or active dispatcher and must not be read as a current operational capability.
+
+Current precedence is: AIO Hub is the institutional authority for mandates, policies, contracts, approvals, controls, and traceability; M01 maintains the Functional Catalog and Module Coordination; AG-ORCH provides logical coordination and prepares scoped handoffs only; M04 Digital Ops / authorized operators execute approved operational work and own execution records. No native dispatcher, scheduler, worker, or runtime is verified. Dispatch remains manual/supervised. Paperclip is strategically selected and approved, but technical homologation and activation remain HOLD / NOT COMPLETED.
+
+Accordingly, the “Orchestrator and policy authorization” entry in the handoff matrix describes a proposed target-state gate, not an active dispatch service. Until a future implementation is separately homologated, tested, verified, and explicitly authorized, any operational handoff requires the applicable approval evidence and manual/supervised dispatch by an authorized operator.
+
+This qualification is append-only. It preserves the original design baseline and does not implement schemas, APIs, events, runtime behavior, permissions, integrations, or deployment.
