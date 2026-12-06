@@ -46,3 +46,18 @@ No module or agent may create a competing global identity, approval, orchestrati
 ## 6. Implementation boundary
 
 This document defines architecture guidance only. It does not provision services, create integrations, change data stores, grant credentials, or activate runtime capabilities.
+
+## Current institutional and technical boundary — 2026-12-05
+
+AIO Hub is the institutional authority for mandates, policy approval, contracts, approval gates, control boundaries and traceability. It is not an unrestricted dispatcher or runtime.
+
+M01 maintains the Functional Catalog and Module Coordination metadata. It is not the identity provider, tenant master, policy engine, workflow SoR or technical trace SoR.
+
+Hub Platform Runtime is a logical technical boundary for policy enforcement, execution state and runtime traces; no concrete service instance, provider, owner, SoR, credential or activation is established.
+
+M06 Security & Risk defines security requirements, policy intent, risk assessment, findings and assurance. It does not become the runtime allow/deny engine by reviewing or recommending a policy.
+
+Identity, authentication, authorization, tenant context and entitlement remain logical capabilities. No IdP, tenant master, issuer, provider, grant service or SoR is selected without an accountable source, owner, write path and reproducible readback.
+
+OpenBot First is the current platform/host strategy; P0.2 remains BLOCKED and AIO agent enablement remains HOLD/BLOCKED. Paperclip is the CEO-approved strategic selection for operational control/dispatch when designated, but technical homologation and activation remain HOLD / NOT COMPLETED. Dispatch is manual/supervised until the applicable gates are completed and separately authorized. No shared service is treated as active until deployed, access-controlled, tested, monitored and explicitly activated.
+
