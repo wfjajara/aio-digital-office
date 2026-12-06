@@ -1,0 +1,29 @@
+sync:
+  schedule_timezone: "UTC"
+  output_root: "docs/sources"
+  prune_stale_files: false
+  commit_changes: true
+
+sources:
+  notion:
+    enabled: true
+    root_page_id: "411fd84a-d777-8105-9be2-d99dd7e6c1b7"
+    root_page_title: "03 - AIO DIGITAL OFFICE"
+    token_env: "NOTION_TOKEN"
+
+  dropbox:
+    enabled: true
+    root_folder_env: "DROPBOX_ROOT_FOLDER"
+    app_key_env: "DROPBOX_APP_KEY"
+    app_secret_env: "DROPBOX_APP_SECRET"
+    refresh_token_env: "DROPBOX_REFRESH_TOKEN"
+
+  box:
+    enabled: false
+    root_folder_id_env: "BOX_ROOT_FOLDER_ID"
+    jwt_config_env: "BOX_JWT_CONFIG"
+
+  google_drive:
+    enabled: false
+    root_folder_id_env: "GOOGLE_DRIVE_ROOT_FOLDER_ID"
+    service_account_json_env: "GOOGLE_SERVICE_ACCOUNT_JSON"
