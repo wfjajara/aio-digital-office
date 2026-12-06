@@ -13,6 +13,19 @@ The requested documentary consistency remediation was carried out on the working
 
 The independent review was **not performed**: no distinct reviewer submitted a review or independence declaration. Source-level interface tests, live permission tests, and automated source/runtime cycle detection were **blocked** because the repository contains architecture/governance documents, not the executable source, concrete deployed schemas, live IAM configuration, service registry, or runtime dependency graph. No such tests are represented as passed.
 
+## Evidence scope clarification — 2026-12-05
+
+All commit SHAs, blob SHAs, workflow runs and readbacks in this report are historical evidence tied to the exact revisions and dates cited. They do not validate the current branch HEAD, this proposed G1–G6 diff set, or any subsequent commit.
+
+- IMPLEMENTED: only the specified documentary artifacts existed at the cited branch revision.
+- VERIFIED: readback confirms the cited file content at that revision; it does not prove current-source alignment or independent review.
+- TESTED: no full 14-module acceptance, end-to-end, destination-provider, production or complete runtime permission test is claimed by this documentary report.
+- INDEPENDENT REVIEW: NOT PERFORMED unless a distinct reviewer, scope, findings and sign-off are recorded.
+- CEO RATIFICATION: remains a separate gate for the architecture package and any merge/activation.
+
+OpenBot First/P0.2 BLOCKED, no AIO agent enablement and manual/supervised dispatch are the current operating constraints. Paperclip's strategic selection as operational control plane / dispatcher is APPROVED; technical homologation and activation remain HOLD / NOT COMPLETED. No operational use or active dispatcher runtime is claimed; dispatch remains manual/supervised.
+
+
 ## 2. Commits and readback evidence
 
 ### Additive artifacts created
