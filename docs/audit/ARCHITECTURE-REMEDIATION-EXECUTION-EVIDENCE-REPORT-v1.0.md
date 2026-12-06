@@ -172,3 +172,23 @@ The reviewed documents correctly retain deny-by-default, least privilege, destin
 - Merge, deployment, integration, activation, IAM changes, spending and external sharing: **NOT PERFORMED**.
 
 No existing finding, historical hash, approval or status was deleted or overwritten. This addendum is append-only and scope-limited.
+
+
+## INT-REV-03 — AUD9-01/AUD9-02 status is scope-dependent — 2026-12-06
+
+This addendum corrects any unqualified reading of “AUD9-01/02 OPEN/P0.” The controlling documentary records distinguish the current containment envelope from future real-effect capability:
+
+| Scope | AUD9-01 | AUD9-02 | Meaning |
+|---|---|---|---|
+| Current MANUAL_ONLY / ZERO DESTINATIONS; no dispatch and no real effects | CLOSED WITH CONDITION | CLOSED WITH CONDITION, solely as a containment gate | Deliberate containment is acceptable while no real destination, effectful operation or automation is enabled. This is not technical homologation or proof of destination enforcement. |
+| Any future real destination, effectful operation, integration or automation | OPEN / P0 | OPEN / P0 | Requires real destination-specific evidence, owner/SoR/identity, DestinationContract, enforcement/fencing and authenticated readback. |
+
+The scoped distinction is recorded in AIO-AUTH-REVIEW-001, AIO-TECH-REMEDIATION-009 §12.2, and AIO-DESTINATION-CONTRACT-READINESS-GAP-001 (2026-12-02 scope addendum). The empty selected-destination inventory is intentional under the CEO's Option A decision; it does not prove that no systems exist outside the reviewed inventory and does not satisfy future destination readiness.
+
+Accordingly:
+- The current manual-only containment condition is **CLOSED WITH CONDITION** for both findings.
+- Readiness/homologation for future real destinations and effectful automation remains **OPEN / P0** for both findings.
+- Sandbox/SQLite fencing evidence remains reference-mechanism evidence only; it does not prove enforcement in a real destination.
+- No destination was selected, no DestinationContract created, no owner/SoR/identity appointed, no grant issued, and no runtime/integration/test/deployment was performed.
+
+This addendum is a scope clarification, not a change to the CEO's empty-inventory decision and not a technical closure of future gates.
