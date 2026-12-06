@@ -50,6 +50,28 @@ For every source:
 
 No repository name or description is sufficient to assign an official module number.
 
+## Canonical module inventory search
+
+**Status:** Blocked - source location unknown
+
+Repository searches performed:
+
+- `owner:wfjajara "14 módulos"`
+- `owner:wfjajara "M14"`
+- `owner:wfjajara "14 specialized modules"`
+- `owner:wfjajara "official modules"`
+
+Result: no approved canonical inventory was found in the accessible private repositories or in this checkout.
+
+The canonical inventory must identify:
+
+- Official name of every module
+- Official module number for every module
+- Canonical responsibility
+- Canonical owner
+- Canonical repository disposition
+- Approval evidence
+
 ## Reconciliation rules
 
 1. A source is advisory until it is approved by the applicable authority.

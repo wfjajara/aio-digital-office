@@ -42,6 +42,7 @@ No implementation may begin until:
 - Which capabilities are shared platform services?
 - Which contracts already exist versus which are only proposed?
 - What is required before implementation Gate G3?
+- Where is the approved canonical inventory of the 14 modules?
 
 ## Explicitly excluded
 

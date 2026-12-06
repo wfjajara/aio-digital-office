@@ -32,6 +32,12 @@ External repository inspection identified candidate capabilities, but it did not
 - aiomoney: repository identified; scope pending.
 - OpenBot bridge: integration candidate; module number pending.
 
+## Canonical inventory blocker
+
+No source location or approved canonical inventory is currently available. Repository searches found evidence for AIO Hub, Visual Atlas, AIO Prop, Gestão Inteligente, aiomoney and OpenBot bridge, but did not find an approved list assigning official module numbers M02-M14.
+
+This catalog must remain provisional until the source is provided and reconciled.
+
 ## Mapping workflow
 
 The catalog is updated only after source reconciliation:
