@@ -21,6 +21,17 @@ The ecosystem has 14 official modules. Only Module 01 is currently identified in
 | M13 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
 | M14 | To be identified | Pending source reconciliation | Not defined | To be confirmed |
 
+## Reconciliation evidence update
+
+External repository inspection identified candidate capabilities, but it did not identify an approved 14-module inventory:
+
+- AIO Hub: confirmed repository identity for the M01 candidate.
+- Visual Atlas: capability evidenced; module number pending.
+- AIO Prop: implementation repository evidenced; module number pending.
+- Gestão Inteligente: approved departmental governance evidenced in AIO Hub; module number pending.
+- aiomoney: repository identified; scope pending.
+- OpenBot bridge: integration candidate; module number pending.
+
 ## Mapping workflow
 
 The catalog is updated only after source reconciliation:

@@ -38,6 +38,18 @@ For every source:
 | M13 | Pending | Pending | Pending | Pending | Source needed |
 | M14 | Pending | Pending | Pending | Pending | Source needed |
 
+## External repository evidence discovered
+
+| Repository | Evidence | Reconciled fact | Module relationship |
+|---|---|---|---|
+| `wfjajara/aio-hub` | README and governance documents | AIO Hub is the command center and institutional authority | M01 candidate; confirmed name, exact module number remains governed by this repository |
+| `wfjajara/aio-visual-atlas` | README and technical proposal v0.1 | Visual Atlas is a visual navigation and intelligence capability | Candidate capability or module; not assigned to M02-M14 |
+| `wfjajara/aio-prop-control-plane-dev` | README and implemented API routes | AIO Prop control plane has operational synchronization work | Candidate implementation or module; module number not established |
+| `wfjajara/aiomoney` | README | Repository exists but no scope evidence is present | Not assigned |
+| `wfjajara/gpt-openbot-bridge` | README and agent workflow | OpenBot is an integration bridge for agent specifications | Shared/platform integration candidate; not assigned |
+
+No repository name or description is sufficient to assign an official module number.
+
 ## Reconciliation rules
 
 1. A source is advisory until it is approved by the applicable authority.
