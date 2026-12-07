@@ -77,6 +77,17 @@ class SyncDocumentsTests(unittest.TestCase):
             self.assertFalse((root / "box/report.md").exists())
             self.assertFalse((root / ".candidates").exists())
 
+    def test_sync_status_reports_candidates_and_skips(self):
+        cases = [
+            ((0, 0), "synced"),
+            ((2, 0), "synced_with_candidates"),
+            ((0, 3), "synced_with_skips"),
+            ((2, 3), "synced_with_candidates_and_skips"),
+        ]
+        for args, expected in cases:
+            with self.subTest(args=args):
+                self.assertEqual(module.sync_status(*args), expected)
+
     def test_dropbox_error_classifier_distinguishes_unsupported(self):
         entry = object()
         self.assertEqual(
