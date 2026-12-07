@@ -27,6 +27,9 @@ This index records what the repository governs and what remains blocked by missi
 - Architecture review and approval gates
 - [Evidence intake template](evidence-intake-template.md)
 - [Repository inventory](repository-inventory.md)
+- [Architecture repository review (2026-12-07)](architecture-repository-review-2026-12-07.md)
+- [Architecture checklist execution (2026-12-07)](architecture-checklist-execution-2026-12-07.md)
+- [Remediation plan (2026-12-07)](remediation-plan-2026-12-07.md)
 - [Contract catalog](../contracts/README.md)
 - [Traceability matrix](traceability-matrix.md)
 - [Data ownership register](data-ownership.md)
