@@ -1,0 +1,3526 @@
+{
+  "record_id": "AIO-NOTION-DESCENDANT-SEARCH-INVENTORY-2026-12-06",
+  "observed_on": "2026-12-06",
+  "source": "Notion MCP search",
+  "root_page_id": "411fd84a-d777-8105-9be2-d99dd7e6c1b7",
+  "root_page_title": "03 — AIO DIGITAL OFFICE",
+  "queries": [
+    {
+      "query": "M01",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M02",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M03",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M04",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M05",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M06",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M07",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M08",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M09",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M10",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M11",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M12",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M13",
+      "hits": 50,
+      "page_size": 50
+    },
+    {
+      "query": "M14",
+      "hits": 50,
+      "page_size": 50
+    }
+  ],
+  "unique_pages_discovered": 391,
+  "coverage_status": "PARTIAL_SEARCH_INDEX_INVENTORY",
+  "limitations": [
+    "Notion search returns at most 50 results per query; no continuation cursor was exposed.",
+    "Search results are keyword-based and do not prove every child page, database row, archive, or hidden page was enumerated.",
+    "This file inventories page metadata only; it does not export all page contents.",
+    "A page returned by multiple queries is deduplicated by page ID while preserving query hits."
+  ],
+  "pages": [
+    {
+      "id": "410fd84a-d777-8158-bd99-f7a177bdd298",
+      "title": "AIO-BOC-01-DECISION-BRIEF-001 — M01 & Hub Runtime Boundary v0.1",
+      "queries": [
+        "M01",
+        "M06",
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/410fd84ad7778158bd99f7a177bdd298"
+    },
+    {
+      "id": "41bfd84a-d777-814c-97ca-f184b24c8acd",
+      "title": "M01 — Hub — Command & Orchestration",
+      "queries": [
+        "M01",
+        "M02",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad777814c97caf184b24c8acd"
+    },
+    {
+      "id": "410fd84a-d777-81ef-8f96-c72e6aaec616",
+      "title": "AIO-BOC-02-DECISION-BRIEF-001 — Portal, M01 Catalog & Hub Enforcement v0.1",
+      "queries": [
+        "M01",
+        "M06",
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/410fd84ad77781ef8f96c72e6aaec616"
+    },
+    {
+      "id": "423fd84a-d777-813f-9879-d892345ccfa4",
+      "title": "M01 — Strategy — Hub — Command & Orchestration",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813f9879d892345ccfa4"
+    },
+    {
+      "id": "423fd84a-d777-811a-85e4-e106c902ef97",
+      "title": "M01 — Architecture — Hub — Command & Orchestration",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777811a85e4e106c902ef97"
+    },
+    {
+      "id": "423fd84a-d777-819f-8528-c24e608d36e3",
+      "title": "M01 — Implementation — Hub — Command & Orchestration",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777819f8528c24e608d36e3"
+    },
+    {
+      "id": "423fd84a-d777-81ad-96b0-f2a6317914db",
+      "title": "M01 — Hub — Command & Orchestration",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781ad96b0f2a6317914db"
+    },
+    {
+      "id": "423fd84a-d777-81ae-9ba5-cb565f18a114",
+      "title": "M01 — Requirements — Hub — Command & Orchestration",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781ae9ba5cb565f18a114"
+    },
+    {
+      "id": "423fd84a-d777-81b9-bde3-d4cb86366162",
+      "title": "AIO-ARCH-REVIEW-001 — Avaliação Arquitetural Global do AIO Digital Office — v0.1 — Proposta",
+      "queries": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b9bde3d4cb86366162"
+    },
+    {
+      "id": "410fd84a-d777-8129-a724-cc7ff904e929",
+      "title": "AIO-BOC-DECISION-RESPONSE-REGISTER-001 — Decision Response Capture v0.1",
+      "queries": [
+        "M01",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/410fd84ad7778129a724cc7ff904e929"
+    },
+    {
+      "id": "409fd84a-d777-8193-9a3c-c3bad4a4138d",
+      "title": "AIO_HUB_AGENT_ORGANIZATION_v3.0",
+      "queries": [
+        "M01",
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/409fd84ad77781939a3cc3bad4a4138d"
+    },
+    {
+      "id": "410fd84a-d777-81e9-b20f-d1dbcf7a83d4",
+      "title": "AIO-IF-SPEC-001 — Global Module Interface Contracts AIO-IF-01–17 — v0.1 Draft",
+      "queries": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/410fd84ad77781e9b20fd1dbcf7a83d4"
+    },
+    {
+      "id": "423fd84a-d777-81dd-a5d6-dbaeef0b2694",
+      "title": "M01 — Operational Readiness — Hub — Command & Orchestration",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781dda5d6dbaeef0b2694"
+    },
+    {
+      "id": "423fd84a-d777-8174-9766-fe34f424f6ec",
+      "title": "M01 — Testing QA — Hub — Command & Orchestration",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781749766fe34f424f6ec"
+    },
+    {
+      "id": "423fd84a-d777-8157-a9f9-f0e300ef1657",
+      "title": "M01 — Evidence Verification — Hub — Command & Orchestration",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778157a9f9f0e300ef1657"
+    },
+    {
+      "id": "410fd84a-d777-81b8-900f-fa3f064a98b6",
+      "title": "AIO-BOUNDARY-OWNERSHIP-CLOSURE-001 — Boundary & Ownership Closure Matrix v0.1",
+      "queries": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/410fd84ad77781b8900ffa3f064a98b6"
+    },
+    {
+      "id": "423fd84a-d777-81a2-9d13-d548aa5a0d04",
+      "title": "M01 × D03 — Hub — Command & Orchestration / Governança e decisões",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a29d13d548aa5a0d04"
+    },
+    {
+      "id": "423fd84a-d777-8109-bc27-e592651dc82b",
+      "title": "M01 × D01 — Hub — Command & Orchestration / Identidade e estratégia",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778109bc27e592651dc82b"
+    },
+    {
+      "id": "417fd84a-d777-8152-9218-c457d2e7f70a",
+      "title": "AIO-M09-SPEC-001 — Organization Management — Architecture & Operational Registry Specification v0.1",
+      "queries": [
+        "M01",
+        "M02",
+        "M05",
+        "M06",
+        "M07",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/417fd84ad77781529218c457d2e7f70a"
+    },
+    {
+      "id": "423fd84a-d777-819f-827e-c3b0bec7f23b",
+      "title": "M01 × D04 — Hub — Command & Orchestration / Documentação",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777819f827ec3b0bec7f23b"
+    },
+    {
+      "id": "409fd84a-d777-818c-9b36-ed1127be74c7",
+      "title": "AIO-REC-MATRIX-001 — Matriz de Reconciliação Técnica e Documental v1.0",
+      "queries": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M08",
+        "M09",
+        "M10",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/409fd84ad777818c9b36ed1127be74c7"
+    },
+    {
+      "id": "41bfd84a-d777-8113-9ea1-f8dc22905ec8",
+      "title": "M06 — Security & Risk",
+      "queries": [
+        "M01",
+        "M02",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781139ea1f8dc22905ec8"
+    },
+    {
+      "id": "409fd84a-d777-81ce-8c32-f897f4ee7c12",
+      "title": "AIO_HUB_INTEGRATION_CONTRACTS_v3.0",
+      "queries": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M06",
+        "M08",
+        "M10",
+        "M11",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/409fd84ad77781ce8c32f897f4ee7c12"
+    },
+    {
+      "id": "413fd84a-d777-81e2-bb52-c18f03f24021",
+      "title": "AIO Digital Office — Atlas Visual do Projeto — Escopo e Registro v1.0",
+      "queries": [
+        "M01",
+        "M02",
+        "M08",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/413fd84ad77781e2bb52c18f03f24021"
+    },
+    {
+      "id": "423fd84a-d777-8167-b82e-f3c464f8e131",
+      "title": "M01 × D02 — Hub — Command & Orchestration / Arquitetura organizacional",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778167b82ef3c464f8e131"
+    },
+    {
+      "id": "423fd84a-d777-8105-81c9-ffdb71f29f96",
+      "title": "M01 × D05 — Hub — Command & Orchestration / Processos operacionais",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810581c9ffdb71f29f96"
+    },
+    {
+      "id": "409fd84a-d777-81e0-a945-de48cefdb548",
+      "title": "AIO_HUB_MASTER_ARCHITECTURE_v3.0",
+      "queries": [
+        "M01",
+        "M03",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/409fd84ad77781e0a945de48cefdb548"
+    },
+    {
+      "id": "410fd84a-d777-8105-817e-e91ebfe915f6",
+      "title": "AIO-AUTH-MATRIX-001 — Authority Decision Matrix — v0.1 Draft",
+      "queries": [
+        "M01",
+        "M03",
+        "M04",
+        "M06",
+        "M07",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/410fd84ad7778105817ee91ebfe915f6"
+    },
+    {
+      "id": "423fd84a-d777-8122-af3d-d51486ea11c7",
+      "title": "M01 × D11 — Hub — Command & Orchestration / Segurança e riscos",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778122af3dd51486ea11c7"
+    },
+    {
+      "id": "408fd84a-d777-81cf-8a33-ed861dddfe98",
+      "title": "ARQ-001 — Arquitetura Consolidada do AIO Digital Office — v1.0",
+      "queries": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/408fd84ad77781cf8a33ed861dddfe98"
+    },
+    {
+      "id": "423fd84a-d777-817f-8089-d3c53c163712",
+      "title": "M01 × D06 — Hub — Command & Orchestration / Tecnologia e infraestrutura",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777817f8089d3c53c163712"
+    },
+    {
+      "id": "41bfd84a-d777-81fc-8a49-de099e168318",
+      "title": "M04 — Digital Ops",
+      "queries": [
+        "M01",
+        "M04",
+        "M06",
+        "M08",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781fc8a49de099e168318"
+    },
+    {
+      "id": "41bfd84a-d777-8119-b124-cab13bdcfd04",
+      "title": "M03 — Agent Ecosystem",
+      "queries": [
+        "M01",
+        "M03",
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad7778119b124cab13bdcfd04"
+    },
+    {
+      "id": "423fd84a-d777-81d0-8450-f08dcc19b202",
+      "title": "M01 × D14 — Hub — Command & Orchestration / Operação e continuidade",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d08450f08dcc19b202"
+    },
+    {
+      "id": "423fd84a-d777-818e-815e-c63c44f766ba",
+      "title": "M01 × D07 — Hub — Command & Orchestration / Agentes e automações",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777818e815ec63c44f766ba"
+    },
+    {
+      "id": "423fd84a-d777-8153-9cac-d846d6063118",
+      "title": "M01 × D10 — Hub — Command & Orchestration / Testes e qualidade",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781539cacd846d6063118"
+    },
+    {
+      "id": "423fd84a-d777-81f2-9621-d05ba1e0b5a6",
+      "title": "M01 × D15 — Hub — Command & Orchestration / Escalabilidade e otimização",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f29621d05ba1e0b5a6"
+    },
+    {
+      "id": "423fd84a-d777-8170-909b-f5416ad611a5",
+      "title": "M01 × D12 — Hub — Command & Orchestration / Financeiro e viabilidade",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778170909bf5416ad611a5"
+    },
+    {
+      "id": "423fd84a-d777-81bc-958f-d9a73ab95fb0",
+      "title": "M01 × D13 — Hub — Command & Orchestration / Indicadores e resultados",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781bc958fd9a73ab95fb0"
+    },
+    {
+      "id": "423fd84a-d777-81b6-aafc-e0bba13f3227",
+      "title": "M01 × D08 — Hub — Command & Orchestration / Integrações externas",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b6aafce0bba13f3227"
+    },
+    {
+      "id": "410fd84a-d777-817d-a401-e2059021e793",
+      "title": "AIO-IF-RECON-001 — Global Interface Contract Reconciliation — v0.1 Draft",
+      "queries": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/410fd84ad777817da401e2059021e793"
+    },
+    {
+      "id": "41bfd84a-d777-81f7-a8b5-f721a3902b88",
+      "title": "AIO-MODULE-REGISTRY-SPEC-001 — AIO Module Registry — Especificação Documental v0.2 CANDIDATE",
+      "queries": [
+        "M01",
+        "M03",
+        "M08",
+        "M09",
+        "M11",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781f7a8b5f721a3902b88"
+    },
+    {
+      "id": "41bfd84a-d777-81bb-b630-e225a3f650b0",
+      "title": "M12 — Customer & Partner Experience",
+      "queries": [
+        "M01",
+        "M02",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781bbb630e225a3f650b0"
+    },
+    {
+      "id": "423fd84a-d777-8151-82ea-d4a616539e66",
+      "title": "M01 × D09 — Hub — Command & Orchestration / Implementação funcional",
+      "queries": [
+        "M01"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815182ead4a616539e66"
+    },
+    {
+      "id": "40afd84a-d777-8165-bff1-c4e7a7bdff84",
+      "title": "AIO-DO-HUB — Change Register & Evidence Ledger 001",
+      "queries": [
+        "M01",
+        "M04",
+        "M05",
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/40afd84ad7778165bff1c4e7a7bdff84"
+    },
+    {
+      "id": "41bfd84a-d777-8159-8004-e9b60fd962b2",
+      "title": "M02 — Second Brain",
+      "queries": [
+        "M01",
+        "M02",
+        "M06",
+        "M07",
+        "M08",
+        "M11",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781598004e9b60fd962b2"
+    },
+    {
+      "id": "41bfd84a-d777-81ad-9d1c-fdc906f8ac45",
+      "title": "M08 — Integration & Tool Center",
+      "queries": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781ad9d1cfdc906f8ac45"
+    },
+    {
+      "id": "41bfd84a-d777-81d3-a51e-da7c61528bf2",
+      "title": "M14 — Innovation & Research",
+      "queries": [
+        "M01",
+        "M02",
+        "M06",
+        "M07",
+        "M08",
+        "M10",
+        "M11",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781d3a51eda7c61528bf2"
+    },
+    {
+      "id": "41bfd84a-d777-817d-a57d-feb68e216a10",
+      "title": "M11 — Product Lifecycle & Quality Management",
+      "queries": [
+        "M01",
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad777817da57dfeb68e216a10"
+    },
+    {
+      "id": "41bfd84a-d777-811b-b5b9-f2096df60bfe",
+      "title": "M09 — Organization Management",
+      "queries": [
+        "M01",
+        "M09",
+        "M10",
+        "M12",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad777811bb5b9f2096df60bfe"
+    },
+    {
+      "id": "423fd84a-d777-81cf-83d3-d004f87a88b4",
+      "title": "M02 — Requirements — Second Brain",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781cf83d3d004f87a88b4"
+    },
+    {
+      "id": "423fd84a-d777-815d-bbb1-eabee5f70c51",
+      "title": "M02 — Architecture — Second Brain",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815dbbb1eabee5f70c51"
+    },
+    {
+      "id": "423fd84a-d777-8139-bd54-f7e162a7442a",
+      "title": "M02 — Strategy — Second Brain",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778139bd54f7e162a7442a"
+    },
+    {
+      "id": "423fd84a-d777-81f5-ae91-def6d41a39a9",
+      "title": "M02 — Second Brain",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f5ae91def6d41a39a9"
+    },
+    {
+      "id": "423fd84a-d777-810c-adf3-df6a2a5673e7",
+      "title": "M02 — Implementation — Second Brain",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810cadf3df6a2a5673e7"
+    },
+    {
+      "id": "423fd84a-d777-8186-aa6d-cdc0461dc00a",
+      "title": "M02 — Testing QA — Second Brain",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778186aa6dcdc0461dc00a"
+    },
+    {
+      "id": "423fd84a-d777-815d-91fa-fa5b90cad1e9",
+      "title": "M02 — Operational Readiness — Second Brain",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815d91fafa5b90cad1e9"
+    },
+    {
+      "id": "423fd84a-d777-81b9-8472-d5200889f416",
+      "title": "M02 × D02 — Second Brain / Arquitetura organizacional",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b98472d5200889f416"
+    },
+    {
+      "id": "423fd84a-d777-81ae-ade7-ce7ac050bcec",
+      "title": "M02 — Evidence Verification — Second Brain",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781aeade7ce7ac050bcec"
+    },
+    {
+      "id": "423fd84a-d777-810b-9b57-f69274707b20",
+      "title": "M02 × D05 — Second Brain / Processos operacionais",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810b9b57f69274707b20"
+    },
+    {
+      "id": "423fd84a-d777-8112-a4db-ea58c302a7a9",
+      "title": "M02 × D09 — Second Brain / Implementação funcional",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778112a4dbea58c302a7a9"
+    },
+    {
+      "id": "423fd84a-d777-8166-98af-e1802cfc15e7",
+      "title": "M02 × D08 — Second Brain / Integrações externas",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816698afe1802cfc15e7"
+    },
+    {
+      "id": "423fd84a-d777-8110-8e96-d0c200cf3baf",
+      "title": "M02 × D01 — Second Brain / Identidade e estratégia",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781108e96d0c200cf3baf"
+    },
+    {
+      "id": "423fd84a-d777-8114-be5a-dae74496b289",
+      "title": "M02 × D03 — Second Brain / Governança e decisões",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778114be5adae74496b289"
+    },
+    {
+      "id": "423fd84a-d777-81b2-a299-d47a9afb475e",
+      "title": "M02 × D07 — Second Brain / Agentes e automações",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b2a299d47a9afb475e"
+    },
+    {
+      "id": "423fd84a-d777-81bc-b226-d6d745048810",
+      "title": "M02 × D04 — Second Brain / Documentação",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781bcb226d6d745048810"
+    },
+    {
+      "id": "423fd84a-d777-8199-b65e-d8fa3411679d",
+      "title": "M02 × D12 — Second Brain / Financeiro e viabilidade",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778199b65ed8fa3411679d"
+    },
+    {
+      "id": "423fd84a-d777-8112-bc7f-eb48a9f682e9",
+      "title": "M02 × D13 — Second Brain / Indicadores e resultados",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778112bc7feb48a9f682e9"
+    },
+    {
+      "id": "423fd84a-d777-8101-a346-ce72a237b0cc",
+      "title": "M02 × D14 — Second Brain / Operação e continuidade",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778101a346ce72a237b0cc"
+    },
+    {
+      "id": "423fd84a-d777-81df-be98-f369ef995b1a",
+      "title": "M02 × D06 — Second Brain / Tecnologia e infraestrutura",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781dfbe98f369ef995b1a"
+    },
+    {
+      "id": "423fd84a-d777-81c3-8164-f93757203132",
+      "title": "M02 × D15 — Second Brain / Escalabilidade e otimização",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c38164f93757203132"
+    },
+    {
+      "id": "423fd84a-d777-810f-8717-eeaec4baf1b8",
+      "title": "M02 × D11 — Second Brain / Segurança e riscos",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810f8717eeaec4baf1b8"
+    },
+    {
+      "id": "423fd84a-d777-81b0-833d-e033ef16cfcd",
+      "title": "M02 × D10 — Second Brain / Testes e qualidade",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b0833de033ef16cfcd"
+    },
+    {
+      "id": "411fd84a-d777-8144-9d3f-ec6c4680fcf8",
+      "title": "MATURIDADE & AUDITORIAS DO OFFICE",
+      "queries": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/411fd84ad77781449d3fec6c4680fcf8"
+    },
+    {
+      "id": "41afd84a-d777-811d-a3c7-e003070f5685",
+      "title": "M09-SK-04 — Portfolio Readiness & Dependency Reconciliation v0.1.0-DRAFT",
+      "queries": [
+        "M02",
+        "M05",
+        "M09",
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/41afd84ad777811da3c7e003070f5685"
+    },
+    {
+      "id": "41cfd84a-d777-8111-9086-fbf6a68e1249",
+      "title": "ARQ-002 — AIO Universal Accelerator — UAA v2.3.3 RATIFIED ADDENDUM — Reliability & Controlled Execution",
+      "queries": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M09",
+        "M11",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/41cfd84ad77781119086fbf6a68e1249"
+    },
+    {
+      "id": "41afd84a-d777-8156-99dd-ee40bbcab562",
+      "title": "M09-SK-01 — Portfolio Identity & Classification Review v0.1.0-DRAFT",
+      "queries": [
+        "M02",
+        "M05",
+        "M07",
+        "M09",
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/41afd84ad777815699ddee40bbcab562"
+    },
+    {
+      "id": "41afd84a-d777-8157-93ad-ea0a632dd13b",
+      "title": "M09-SK-02 — Opportunity Portfolio Stewardship & Disposition Review v0.1.0-DRAFT",
+      "queries": [
+        "M02",
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/41afd84ad777815793adea0a632dd13b"
+    },
+    {
+      "id": "40efd84a-d777-814d-ae12-d00e218f7393",
+      "title": "AIO DIGITAL OFFICE — Full Ecosystem Maturity Assessment 003 — 14 Modules — 2026-11-04",
+      "queries": [
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M07",
+        "M08",
+        "M10",
+        "M11",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/40efd84ad777814dae12d00e218f7393"
+    },
+    {
+      "id": "40afd84a-d777-81ac-90b0-dbd6a2a35776",
+      "title": "AIO Digital Office & Hub — Dependency Graph, Critical Path & Release Gates v0.1",
+      "queries": [
+        "M02",
+        "M06",
+        "M08",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/40afd84ad77781ac90b0dbd6a2a35776"
+    },
+    {
+      "id": "416fd84a-d777-81bf-a0a0-fb9941ca258f",
+      "title": "AIO-DOC-RECOVERY-001 — Registro Consolidado de Recuperação Documental — v0.1",
+      "queries": [
+        "M02",
+        "M04",
+        "M07",
+        "M10",
+        "M12",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/416fd84ad77781bfa0a0fb9941ca258f"
+    },
+    {
+      "id": "423fd84a-d777-8194-a089-d8be8e6ab3f3",
+      "title": "M06 — Evidence Verification — Security & Risk",
+      "queries": [
+        "M02",
+        "M04",
+        "M06",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778194a089d8be8e6ab3f3"
+    },
+    {
+      "id": "40cfd84a-d777-817f-8e5f-cdc53b3eb39c",
+      "title": "SMA — Runtime Validation v1.5 — 50/50 PASS — 2026-11-02",
+      "queries": [
+        "M02"
+      ],
+      "url": "https://app.notion.com/p/40cfd84ad777817f8e5fcdc53b3eb39c"
+    },
+    {
+      "id": "423fd84a-d777-81b6-ae4d-e15565ce8fa6",
+      "title": "M12 × D02 — Customer & Partner Experience / Arquitetura organizacional",
+      "queries": [
+        "M02",
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b6ae4de15565ce8fa6"
+    },
+    {
+      "id": "423fd84a-d777-81fa-9fec-cb146f034753",
+      "title": "M09 × D02 — Organization Management / Arquitetura organizacional",
+      "queries": [
+        "M02",
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fa9feccb146f034753"
+    },
+    {
+      "id": "423fd84a-d777-818d-b3d9-d1f6469d0997",
+      "title": "M03 — Agent Ecosystem",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777818db3d9d1f6469d0997"
+    },
+    {
+      "id": "423fd84a-d777-81fa-ba42-d2328c37391c",
+      "title": "M03 — Strategy — Agent Ecosystem",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781faba42d2328c37391c"
+    },
+    {
+      "id": "423fd84a-d777-8132-bd52-f5bab6577deb",
+      "title": "M03 — Architecture — Agent Ecosystem",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778132bd52f5bab6577deb"
+    },
+    {
+      "id": "423fd84a-d777-81bf-995c-e7a763a804a9",
+      "title": "M03 — Requirements — Agent Ecosystem",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781bf995ce7a763a804a9"
+    },
+    {
+      "id": "423fd84a-d777-8101-8d0e-febc738e4a6a",
+      "title": "M03 × D03 — Agent Ecosystem / Governança e decisões",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781018d0efebc738e4a6a"
+    },
+    {
+      "id": "423fd84a-d777-8127-afa6-e333f5119c42",
+      "title": "M03 — Operational Readiness — Agent Ecosystem",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778127afa6e333f5119c42"
+    },
+    {
+      "id": "423fd84a-d777-8136-8292-ecfcfc13acdb",
+      "title": "M03 — Evidence Verification — Agent Ecosystem",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781368292ecfcfc13acdb"
+    },
+    {
+      "id": "423fd84a-d777-815b-b9ca-eb324b3e9091",
+      "title": "M03 — Implementation — Agent Ecosystem",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815bb9caeb324b3e9091"
+    },
+    {
+      "id": "423fd84a-d777-81a5-afe8-dafa12d979cb",
+      "title": "M03 — Testing QA — Agent Ecosystem",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a5afe8dafa12d979cb"
+    },
+    {
+      "id": "423fd84a-d777-8183-9226-d543a48ba891",
+      "title": "M03 × D02 — Agent Ecosystem / Arquitetura organizacional",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781839226d543a48ba891"
+    },
+    {
+      "id": "423fd84a-d777-816f-8ccf-f1157869d18b",
+      "title": "M03 × D05 — Agent Ecosystem / Processos operacionais",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816f8ccff1157869d18b"
+    },
+    {
+      "id": "423fd84a-d777-8129-aec0-cc1b7bb5c316",
+      "title": "M03 × D13 — Agent Ecosystem / Indicadores e resultados",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778129aec0cc1b7bb5c316"
+    },
+    {
+      "id": "423fd84a-d777-8122-8369-cb51803fb13e",
+      "title": "M03 × D08 — Agent Ecosystem / Integrações externas",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781228369cb51803fb13e"
+    },
+    {
+      "id": "423fd84a-d777-81a5-bd34-f31e064ade92",
+      "title": "M03 × D04 — Agent Ecosystem / Documentação",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a5bd34f31e064ade92"
+    },
+    {
+      "id": "423fd84a-d777-81e8-a1d2-c66a2b9d3dc3",
+      "title": "M03 × D09 — Agent Ecosystem / Implementação funcional",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781e8a1d2c66a2b9d3dc3"
+    },
+    {
+      "id": "423fd84a-d777-81fd-99c8-c2f072b8da32",
+      "title": "M03 × D01 — Agent Ecosystem / Identidade e estratégia",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fd99c8c2f072b8da32"
+    },
+    {
+      "id": "423fd84a-d777-811e-8625-efc0f4fdd745",
+      "title": "M03 × D10 — Agent Ecosystem / Testes e qualidade",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777811e8625efc0f4fdd745"
+    },
+    {
+      "id": "410fd84a-d777-819a-b152-e3a09a7a64ad",
+      "title": "AIO-CEO-DECISION-PACK-001 — CEO Authority Decision Records — v0.1 Draft",
+      "queries": [
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M09",
+        "M10",
+        "M12",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/410fd84ad777819ab152e3a09a7a64ad"
+    },
+    {
+      "id": "423fd84a-d777-81e4-94cc-e022a8e7770c",
+      "title": "M03 × D14 — Agent Ecosystem / Operação e continuidade",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781e494cce022a8e7770c"
+    },
+    {
+      "id": "423fd84a-d777-8101-8397-f8b2574d2e5a",
+      "title": "M03 × D12 — Agent Ecosystem / Financeiro e viabilidade",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781018397f8b2574d2e5a"
+    },
+    {
+      "id": "423fd84a-d777-81a0-bf92-f255c6de2a42",
+      "title": "M03 × D15 — Agent Ecosystem / Escalabilidade e otimização",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a0bf92f255c6de2a42"
+    },
+    {
+      "id": "423fd84a-d777-8128-9e03-f7e2969c695c",
+      "title": "M03 × D06 — Agent Ecosystem / Tecnologia e infraestrutura",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781289e03f7e2969c695c"
+    },
+    {
+      "id": "423fd84a-d777-8104-a5b9-c7a96e2f5114",
+      "title": "M03 × D07 — Agent Ecosystem / Agentes e automações",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778104a5b9c7a96e2f5114"
+    },
+    {
+      "id": "423fd84a-d777-81b1-afea-f8be2d604671",
+      "title": "M03 × D11 — Agent Ecosystem / Segurança e riscos",
+      "queries": [
+        "M03"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b1afeaf8be2d604671"
+    },
+    {
+      "id": "411fd84a-d777-8105-9be2-d99dd7e6c1b7",
+      "title": "03 — AIO DIGITAL OFFICE",
+      "queries": [
+        "M03",
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/411fd84ad77781059be2d99dd7e6c1b7"
+    },
+    {
+      "id": "41cfd84a-d777-8142-8dd4-d9bcba983a7d",
+      "title": "UAA v2.3.2 — GAP-06 — v0.9 INDEPENDENTE — EM PREPARAÇÃO — NÃO APROVADA",
+      "queries": [
+        "M03",
+        "M05",
+        "M06",
+        "M07",
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/41cfd84ad77781428dd4d9bcba983a7d"
+    },
+    {
+      "id": "42dfd84a-d777-81fe-9989-d53bc6258d52",
+      "title": "Aplicação dos Estados Mínimos INC-043/048 — AIO Digital Office — 2026-12-05",
+      "queries": [
+        "M03",
+        "M05",
+        "M07",
+        "M11",
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/42dfd84ad77781fe9989d53bc6258d52"
+    },
+    {
+      "id": "41bfd84a-d777-8143-8698-e99c148f84bd",
+      "title": "AIO-SOLUTION-LAUNCHER-REG-001 — Registro Central de Soluções v0.1",
+      "queries": [
+        "M03",
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781438698e99c148f84bd"
+    },
+    {
+      "id": "409fd84a-d777-81b2-a5c0-f811949db4dd",
+      "title": "AIO-TOOL-CATALOG-001 — Tool & Integration Management Center — Especificação v0.1",
+      "queries": [
+        "M03",
+        "M08",
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/409fd84ad77781b2a5c0f811949db4dd"
+    },
+    {
+      "id": "41cfd84a-d777-8154-a252-e4aded4ed6d3",
+      "title": "UAA v2.3.2 — Proposta Documental GAP-06 — v0.5 INDEPENDENTE — NÃO APROVADA",
+      "queries": [
+        "M03",
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/41cfd84ad7778154a252e4aded4ed6d3"
+    },
+    {
+      "id": "41cfd84a-d777-8138-85d3-e517076762dc",
+      "title": "UAA v2.3.2 — GAP-06 — v0.9 INDEPENDENTE — EM PREPARAÇÃO — NÃO APROVADA (1)",
+      "queries": [
+        "M03",
+        "M05",
+        "M06",
+        "M07",
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/41cfd84ad777813885d3e517076762dc"
+    },
+    {
+      "id": "41cfd84a-d777-81e3-9e2a-d6c6299903f4",
+      "title": "UAA v2.3.2 — Crosswalk e Inventários GAP-06 — v0.6 INDEPENDENTE — AGUARDANDO AVALIAÇÃO",
+      "queries": [
+        "M03",
+        "M05",
+        "M07",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41cfd84ad77781e39e2ad6c6299903f4"
+    },
+    {
+      "id": "41cfd84a-d777-8175-b13f-dd15a78f30cd",
+      "title": "UAA v2.3.2 — Proposta Documental GAP-06 — v0.7 INDEPENDENTE — AGUARDANDO AVALIAÇÃO",
+      "queries": [
+        "M03",
+        "M07",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/41cfd84ad7778175b13fdd15a78f30cd"
+    },
+    {
+      "id": "41cfd84a-d777-81ff-8fb3-cc2fd27a8888",
+      "title": "UAA v2.3.2 — Proposta Documental GAP-06 — v0.4 INDEPENDENTE — AGUARDANDO AVALIAÇÃO",
+      "queries": [
+        "M03",
+        "M05",
+        "M06",
+        "M07",
+        "M12",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41cfd84ad77781ff8fb3cc2fd27a8888"
+    },
+    {
+      "id": "423fd84a-d777-8154-b663-dc5828e543b5",
+      "title": "M04 — Architecture — Digital Ops",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778154b663dc5828e543b5"
+    },
+    {
+      "id": "423fd84a-d777-818f-aa81-fdd6998db059",
+      "title": "M04 — Requirements — Digital Ops",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777818faa81fdd6998db059"
+    },
+    {
+      "id": "423fd84a-d777-8181-ae93-cd588d1632dd",
+      "title": "M04 — Strategy — Digital Ops",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778181ae93cd588d1632dd"
+    },
+    {
+      "id": "423fd84a-d777-81b2-9a81-f7f1a0ad53e4",
+      "title": "M04 — Implementation — Digital Ops",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b29a81f7f1a0ad53e4"
+    },
+    {
+      "id": "423fd84a-d777-81b4-b6d2-f3e81e9f0c10",
+      "title": "M04 — Digital Ops",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b4b6d2f3e81e9f0c10"
+    },
+    {
+      "id": "423fd84a-d777-81bc-b75e-dac042d0ad6c",
+      "title": "M04 — Testing QA — Digital Ops",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781bcb75edac042d0ad6c"
+    },
+    {
+      "id": "423fd84a-d777-81b3-ba90-ecfc7316c02b",
+      "title": "M04 — Operational Readiness — Digital Ops",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b3ba90ecfc7316c02b"
+    },
+    {
+      "id": "423fd84a-d777-8112-9071-d603be74eaaf",
+      "title": "M04 — Evidence Verification — Digital Ops",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781129071d603be74eaaf"
+    },
+    {
+      "id": "423fd84a-d777-819e-b033-d91038bbd9c1",
+      "title": "M04 × D05 — Digital Ops / Processos operacionais",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777819eb033d91038bbd9c1"
+    },
+    {
+      "id": "423fd84a-d777-81ee-a27f-ca685f17236e",
+      "title": "M04 × D02 — Digital Ops / Arquitetura organizacional",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781eea27fca685f17236e"
+    },
+    {
+      "id": "423fd84a-d777-815b-b152-f0ddef622fe4",
+      "title": "M04 × D13 — Digital Ops / Indicadores e resultados",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815bb152f0ddef622fe4"
+    },
+    {
+      "id": "423fd84a-d777-81ce-a952-c2bb5694b42a",
+      "title": "M04 × D09 — Digital Ops / Implementação funcional",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781cea952c2bb5694b42a"
+    },
+    {
+      "id": "423fd84a-d777-8163-a6d9-cee74865c5f8",
+      "title": "M04 × D08 — Digital Ops / Integrações externas",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778163a6d9cee74865c5f8"
+    },
+    {
+      "id": "423fd84a-d777-816e-b1e1-e28b7103448f",
+      "title": "M04 × D01 — Digital Ops / Identidade e estratégia",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816eb1e1e28b7103448f"
+    },
+    {
+      "id": "423fd84a-d777-81f7-998e-d2f0d4317ff6",
+      "title": "M04 × D04 — Digital Ops / Documentação",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f7998ed2f0d4317ff6"
+    },
+    {
+      "id": "423fd84a-d777-8112-b544-fda0c004302e",
+      "title": "M04 × D06 — Digital Ops / Tecnologia e infraestrutura",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778112b544fda0c004302e"
+    },
+    {
+      "id": "423fd84a-d777-817d-abaa-eb3aa6eb300a",
+      "title": "M04 × D12 — Digital Ops / Financeiro e viabilidade",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777817dabaaeb3aa6eb300a"
+    },
+    {
+      "id": "423fd84a-d777-816e-81c4-e4818b03c93c",
+      "title": "M04 × D14 — Digital Ops / Operação e continuidade",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816e81c4e4818b03c93c"
+    },
+    {
+      "id": "423fd84a-d777-813e-a169-ec6e8dd23c28",
+      "title": "M04 × D10 — Digital Ops / Testes e qualidade",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813ea169ec6e8dd23c28"
+    },
+    {
+      "id": "423fd84a-d777-81ed-a3d5-ebb76f3fe8a8",
+      "title": "M04 × D03 — Digital Ops / Governança e decisões",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781eda3d5ebb76f3fe8a8"
+    },
+    {
+      "id": "423fd84a-d777-8177-a204-db1d43cd0270",
+      "title": "M04 × D07 — Digital Ops / Agentes e automações",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778177a204db1d43cd0270"
+    },
+    {
+      "id": "423fd84a-d777-81a7-a18e-cfff5b014ff5",
+      "title": "M04 × D15 — Digital Ops / Escalabilidade e otimização",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a7a18ecfff5b014ff5"
+    },
+    {
+      "id": "41bfd84a-d777-813f-ab1d-cc4e16df6dcd",
+      "title": "AIO-DOPS-INDEX-001 — Índice Mestre do AIO Digital Ops v0.1",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad777813fab1dcc4e16df6dcd"
+    },
+    {
+      "id": "423fd84a-d777-8149-af4e-f14cfde25357",
+      "title": "M04 × D11 — Digital Ops / Segurança e riscos",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778149af4ef14cfde25357"
+    },
+    {
+      "id": "41bfd84a-d777-81a0-b907-e5fe6a4cb405",
+      "title": "M10 — Financial & Resource Intelligence",
+      "queries": [
+        "M04",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781a0b907e5fe6a4cb405"
+    },
+    {
+      "id": "41bfd84a-d777-8119-826b-d208c4071ed3",
+      "title": "M13 — Growth & Market Intelligence",
+      "queries": [
+        "M04",
+        "M06",
+        "M07",
+        "M08",
+        "M10",
+        "M12",
+        "M13",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad7778119826bd208c4071ed3"
+    },
+    {
+      "id": "421fd84a-d777-8145-8c45-d8b651c9dd1c",
+      "title": "AIO-N3-READY-001 — Pacote consolidado de elevação documental dos nove módulos N2",
+      "queries": [
+        "M04",
+        "M10",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/421fd84ad77781458c45d8b651c9dd1c"
+    },
+    {
+      "id": "413fd84a-d777-8136-a5b1-f5126815ec55",
+      "title": "AIO-DO-ATLAS-CLOSE-001 — Fechamento Documental dos Findings Parciais — v0.1",
+      "queries": [
+        "M04"
+      ],
+      "url": "https://app.notion.com/p/413fd84ad7778136a5b1f5126815ec55"
+    },
+    {
+      "id": "416fd84a-d777-8146-868f-f1e225470dd0",
+      "title": "AIO-CHAT-RECOVERY-COMPLETION-MATRIX-001 — Matriz de Conclusão Documental IA-05/06/08/09/10 — v0.1 CANDIDATE",
+      "queries": [
+        "M04",
+        "M08",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/416fd84ad7778146868ff1e225470dd0"
+    },
+    {
+      "id": "423fd84a-d777-8106-9f3b-caf8a9116b5a",
+      "title": "M09 × D04 — Organization Management / Documentação",
+      "queries": [
+        "M04",
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781069f3bcaf8a9116b5a"
+    },
+    {
+      "id": "423fd84a-d777-81f2-960c-d5d85621c6b3",
+      "title": "M06 × D04 — Security & Risk / Documentação",
+      "queries": [
+        "M04",
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f2960cd5d85621c6b3"
+    },
+    {
+      "id": "41bfd84a-d777-81cc-9260-e753ee94daab",
+      "title": "M05 — Universal Product Factory",
+      "queries": [
+        "M05",
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad77781cc9260e753ee94daab"
+    },
+    {
+      "id": "41afd84a-d777-81b5-be85-c5e251e7ea76",
+      "title": "M05-SK-02 — Adaptive Requirement Applicability & Checklist Review v0.1-DRAFT",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/41afd84ad77781b5be85c5e251e7ea76"
+    },
+    {
+      "id": "41afd84a-d777-8146-a793-e1a7643411cf",
+      "title": "M05-SK-01 — DPF Idea & Product Intake / Triage v0.1-DRAFT",
+      "queries": [
+        "M05",
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/41afd84ad7778146a793e1a7643411cf"
+    },
+    {
+      "id": "423fd84a-d777-817c-a17d-c851c1a62318",
+      "title": "M05 — Implementation — Universal Product Factory",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777817ca17dc851c1a62318"
+    },
+    {
+      "id": "423fd84a-d777-8160-83db-cdaf7197647d",
+      "title": "M05 — Universal Product Factory",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816083dbcdaf7197647d"
+    },
+    {
+      "id": "423fd84a-d777-819c-81b8-c6d68affa137",
+      "title": "M05 — Requirements — Universal Product Factory",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777819c81b8c6d68affa137"
+    },
+    {
+      "id": "423fd84a-d777-8164-aa90-c6ad305e7490",
+      "title": "M05 — Architecture — Universal Product Factory",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778164aa90c6ad305e7490"
+    },
+    {
+      "id": "423fd84a-d777-8138-b4d3-f842cd7888df",
+      "title": "M05 — Strategy — Universal Product Factory",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778138b4d3f842cd7888df"
+    },
+    {
+      "id": "423fd84a-d777-816d-a4be-d9eb583a3ca0",
+      "title": "M05 — Operational Readiness — Universal Product Factory",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816da4bed9eb583a3ca0"
+    },
+    {
+      "id": "423fd84a-d777-8197-913f-d0882559f355",
+      "title": "M05 — Evidence Verification — Universal Product Factory",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778197913fd0882559f355"
+    },
+    {
+      "id": "423fd84a-d777-810e-a78c-f6767ecc9038",
+      "title": "M05 — Testing QA — Universal Product Factory",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810ea78cf6767ecc9038"
+    },
+    {
+      "id": "423fd84a-d777-81ac-b64d-e5a9a46d7668",
+      "title": "M05 × D05 — Universal Product Factory / Processos operacionais",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781acb64de5a9a46d7668"
+    },
+    {
+      "id": "423fd84a-d777-8140-b52f-d8cfb57738c5",
+      "title": "M05 × D01 — Universal Product Factory / Identidade e estratégia",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778140b52fd8cfb57738c5"
+    },
+    {
+      "id": "423fd84a-d777-819b-9d85-e78f43bcacc3",
+      "title": "M05 × D03 — Universal Product Factory / Governança e decisões",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777819b9d85e78f43bcacc3"
+    },
+    {
+      "id": "423fd84a-d777-81fa-b18d-f91920569073",
+      "title": "M05 × D04 — Universal Product Factory / Documentação",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fab18df91920569073"
+    },
+    {
+      "id": "423fd84a-d777-8169-86dd-d21cb4dd137b",
+      "title": "M05 × D02 — Universal Product Factory / Arquitetura organizacional",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816986ddd21cb4dd137b"
+    },
+    {
+      "id": "423fd84a-d777-8115-b556-da6e194f6540",
+      "title": "M05 × D14 — Universal Product Factory / Operação e continuidade",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778115b556da6e194f6540"
+    },
+    {
+      "id": "423fd84a-d777-81b5-aa8f-d7e1dc548a9e",
+      "title": "M05 × D13 — Universal Product Factory / Indicadores e resultados",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b5aa8fd7e1dc548a9e"
+    },
+    {
+      "id": "423fd84a-d777-81fd-9680-fc358eb9ecfb",
+      "title": "M05 × D12 — Universal Product Factory / Financeiro e viabilidade",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fd9680fc358eb9ecfb"
+    },
+    {
+      "id": "423fd84a-d777-814e-93b0-e7ba594ff70f",
+      "title": "M05 × D10 — Universal Product Factory / Testes e qualidade",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777814e93b0e7ba594ff70f"
+    },
+    {
+      "id": "423fd84a-d777-81ce-bea9-f8b3ca34a7ef",
+      "title": "M05 × D06 — Universal Product Factory / Tecnologia e infraestrutura",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781cebea9f8b3ca34a7ef"
+    },
+    {
+      "id": "423fd84a-d777-8107-b286-f2476dcde5ff",
+      "title": "M05 × D11 — Universal Product Factory / Segurança e riscos",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778107b286f2476dcde5ff"
+    },
+    {
+      "id": "423fd84a-d777-81c2-9664-c8d734d96019",
+      "title": "M05 × D07 — Universal Product Factory / Agentes e automações",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c29664c8d734d96019"
+    },
+    {
+      "id": "423fd84a-d777-8171-b520-e4f0868353a7",
+      "title": "M05 × D08 — Universal Product Factory / Integrações externas",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778171b520e4f0868353a7"
+    },
+    {
+      "id": "423fd84a-d777-81f8-80e2-e13bd16d5b18",
+      "title": "M05 × D15 — Universal Product Factory / Escalabilidade e otimização",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f880e2e13bd16d5b18"
+    },
+    {
+      "id": "423fd84a-d777-8158-bc6e-f941fccd85df",
+      "title": "M05 × D09 — Universal Product Factory / Implementação funcional",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778158bc6ef941fccd85df"
+    },
+    {
+      "id": "420fd84a-d777-8158-a32d-ccfd0b63ac6d",
+      "title": "Inventário Consolidado — AIO Digital Office — 2026-11-22 — Decisões Pendentes do CEO",
+      "queries": [
+        "M05"
+      ],
+      "url": "https://app.notion.com/p/420fd84ad7778158a32dccfd0b63ac6d"
+    },
+    {
+      "id": "41afd84a-d777-816a-bd1c-d7fac03636b9",
+      "title": "M11-SK-02 — Product Quality / Release Readiness Review v0.1.0-DRAFT",
+      "queries": [
+        "M05",
+        "M06",
+        "M08",
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/41afd84ad777816abd1cd7fac03636b9"
+    },
+    {
+      "id": "423fd84a-d777-8122-87f2-dd43a1691f09",
+      "title": "M06 × D11 — Security & Risk / Segurança e riscos",
+      "queries": [
+        "M06",
+        "M10",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777812287f2dd43a1691f09"
+    },
+    {
+      "id": "423fd84a-d777-8104-a665-f870975465a3",
+      "title": "M06 — Strategy — Security & Risk",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778104a665f870975465a3"
+    },
+    {
+      "id": "423fd84a-d777-81fc-bb35-d785c4ee2dbb",
+      "title": "M06 — Requirements — Security & Risk",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fcbb35d785c4ee2dbb"
+    },
+    {
+      "id": "423fd84a-d777-81c1-b14e-f29a3668eebc",
+      "title": "M06 — Architecture — Security & Risk",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c1b14ef29a3668eebc"
+    },
+    {
+      "id": "423fd84a-d777-81ab-8dfc-c63a5b7e92a4",
+      "title": "M06 — Implementation — Security & Risk",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781ab8dfcc63a5b7e92a4"
+    },
+    {
+      "id": "423fd84a-d777-8160-b031-cd11f4e4a4e1",
+      "title": "M06 — Security & Risk",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778160b031cd11f4e4a4e1"
+    },
+    {
+      "id": "423fd84a-d777-818e-81f1-ee98933bc617",
+      "title": "M06 — Operational Readiness — Security & Risk",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777818e81f1ee98933bc617"
+    },
+    {
+      "id": "423fd84a-d777-81a5-a8ff-e6362490871b",
+      "title": "M06 — Testing QA — Security & Risk",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a5a8ffe6362490871b"
+    },
+    {
+      "id": "423fd84a-d777-814c-93d8-f4d440bc3b49",
+      "title": "M06 × D02 — Security & Risk / Arquitetura organizacional",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777814c93d8f4d440bc3b49"
+    },
+    {
+      "id": "423fd84a-d777-81d9-a323-d614ad4189d3",
+      "title": "M06 × D03 — Security & Risk / Governança e decisões",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d9a323d614ad4189d3"
+    },
+    {
+      "id": "423fd84a-d777-8129-b18e-f961e1ca3a73",
+      "title": "M06 × D05 — Security & Risk / Processos operacionais",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778129b18ef961e1ca3a73"
+    },
+    {
+      "id": "423fd84a-d777-814c-8997-d33d397ab058",
+      "title": "M06 × D06 — Security & Risk / Tecnologia e infraestrutura",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777814c8997d33d397ab058"
+    },
+    {
+      "id": "423fd84a-d777-81c0-90e4-eee095d88112",
+      "title": "M06 × D08 — Security & Risk / Integrações externas",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c090e4eee095d88112"
+    },
+    {
+      "id": "423fd84a-d777-815a-a253-c371dacc0978",
+      "title": "M06 × D01 — Security & Risk / Identidade e estratégia",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815aa253c371dacc0978"
+    },
+    {
+      "id": "423fd84a-d777-8135-8718-e7f8f9901df4",
+      "title": "M06 × D09 — Security & Risk / Implementação funcional",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781358718e7f8f9901df4"
+    },
+    {
+      "id": "423fd84a-d777-8149-885c-f11935503b85",
+      "title": "M06 × D13 — Security & Risk / Indicadores e resultados",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778149885cf11935503b85"
+    },
+    {
+      "id": "423fd84a-d777-81c2-af61-cb30c500fca9",
+      "title": "M06 × D07 — Security & Risk / Agentes e automações",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c2af61cb30c500fca9"
+    },
+    {
+      "id": "423fd84a-d777-81a7-ab16-c28b564c5266",
+      "title": "M06 × D12 — Security & Risk / Financeiro e viabilidade",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a7ab16c28b564c5266"
+    },
+    {
+      "id": "423fd84a-d777-816b-8d0d-de31b5a4f4b3",
+      "title": "M06 × D14 — Security & Risk / Operação e continuidade",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816b8d0dde31b5a4f4b3"
+    },
+    {
+      "id": "423fd84a-d777-8193-b275-fe57067324fd",
+      "title": "M06 × D10 — Security & Risk / Testes e qualidade",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778193b275fe57067324fd"
+    },
+    {
+      "id": "423fd84a-d777-813d-acf9-cb180cd0808b",
+      "title": "M06 × D15 — Security & Risk / Escalabilidade e otimização",
+      "queries": [
+        "M06"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813dacf9cb180cd0808b"
+    },
+    {
+      "id": "41bfd84a-d777-8121-affb-d5fbbd64dd4e",
+      "title": "M07 — Decision Intelligence",
+      "queries": [
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/41bfd84ad7778121affbd5fbbd64dd4e"
+    },
+    {
+      "id": "423fd84a-d777-8147-8905-ce1c77bc5ac2",
+      "title": "M07 — Evidence Verification — Decision Intelligence",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781478905ce1c77bc5ac2"
+    },
+    {
+      "id": "423fd84a-d777-812b-b8d6-f13249cd128a",
+      "title": "M07 — Operational Readiness — Decision Intelligence",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777812bb8d6f13249cd128a"
+    },
+    {
+      "id": "423fd84a-d777-815f-92db-e2513c95af7b",
+      "title": "M07 — Strategy — Decision Intelligence",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815f92dbe2513c95af7b"
+    },
+    {
+      "id": "423fd84a-d777-81a1-b618-e0b078545b0e",
+      "title": "M07 — Architecture — Decision Intelligence",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a1b618e0b078545b0e"
+    },
+    {
+      "id": "423fd84a-d777-812b-9359-ca1670090fb4",
+      "title": "M07 — Decision Intelligence",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777812b9359ca1670090fb4"
+    },
+    {
+      "id": "423fd84a-d777-81b4-8711-d2bd12d6b2ed",
+      "title": "M07 — Testing QA — Decision Intelligence",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b48711d2bd12d6b2ed"
+    },
+    {
+      "id": "423fd84a-d777-8170-92e1-fe9f6d3d13d8",
+      "title": "M07 — Implementation — Decision Intelligence",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777817092e1fe9f6d3d13d8"
+    },
+    {
+      "id": "423fd84a-d777-815e-bc95-cda302d39e1a",
+      "title": "M07 — Requirements — Decision Intelligence",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815ebc95cda302d39e1a"
+    },
+    {
+      "id": "423fd84a-d777-8168-8758-d166d5ac56a2",
+      "title": "M07 × D04 — Decision Intelligence / Documentação",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781688758d166d5ac56a2"
+    },
+    {
+      "id": "423fd84a-d777-811b-a2ae-da1c4e43a97c",
+      "title": "M07 × D07 — Decision Intelligence / Agentes e automações",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777811ba2aeda1c4e43a97c"
+    },
+    {
+      "id": "423fd84a-d777-817a-ad78-d50914f1e775",
+      "title": "M07 × D05 — Decision Intelligence / Processos operacionais",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777817aad78d50914f1e775"
+    },
+    {
+      "id": "423fd84a-d777-81f9-a451-e9cfe2e6fc85",
+      "title": "M07 × D02 — Decision Intelligence / Arquitetura organizacional",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f9a451e9cfe2e6fc85"
+    },
+    {
+      "id": "423fd84a-d777-8129-8f4e-e223295e1157",
+      "title": "M07 × D08 — Decision Intelligence / Integrações externas",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781298f4ee223295e1157"
+    },
+    {
+      "id": "423fd84a-d777-8166-8b86-fe1eba8436dc",
+      "title": "M07 × D11 — Decision Intelligence / Segurança e riscos",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781668b86fe1eba8436dc"
+    },
+    {
+      "id": "423fd84a-d777-81fc-8dc1-e881d7968f5a",
+      "title": "M07 × D09 — Decision Intelligence / Implementação funcional",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fc8dc1e881d7968f5a"
+    },
+    {
+      "id": "423fd84a-d777-81c8-aaab-ecb0883c32c0",
+      "title": "M07 × D01 — Decision Intelligence / Identidade e estratégia",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c8aaabecb0883c32c0"
+    },
+    {
+      "id": "423fd84a-d777-816c-856f-df15e2a24214",
+      "title": "M07 × D03 — Decision Intelligence / Governança e decisões",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816c856fdf15e2a24214"
+    },
+    {
+      "id": "423fd84a-d777-8191-ad9e-eec8391d438e",
+      "title": "M07 × D13 — Decision Intelligence / Indicadores e resultados",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778191ad9eeec8391d438e"
+    },
+    {
+      "id": "423fd84a-d777-813c-a282-e771ffa7f04b",
+      "title": "M07 × D14 — Decision Intelligence / Operação e continuidade",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813ca282e771ffa7f04b"
+    },
+    {
+      "id": "423fd84a-d777-8173-bf9d-fed30b1a4632",
+      "title": "M07 × D06 — Decision Intelligence / Tecnologia e infraestrutura",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778173bf9dfed30b1a4632"
+    },
+    {
+      "id": "423fd84a-d777-8196-8b27-d318f1360675",
+      "title": "M07 × D10 — Decision Intelligence / Testes e qualidade",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781968b27d318f1360675"
+    },
+    {
+      "id": "423fd84a-d777-810a-98fd-debaf7590271",
+      "title": "M07 × D12 — Decision Intelligence / Financeiro e viabilidade",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810a98fddebaf7590271"
+    },
+    {
+      "id": "423fd84a-d777-8105-b92e-d735d1d0c32a",
+      "title": "M07 × D15 — Decision Intelligence / Escalabilidade e otimização",
+      "queries": [
+        "M07"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778105b92ed735d1d0c32a"
+    },
+    {
+      "id": "416fd84a-d777-8165-b1ec-d9046c39e7e5",
+      "title": "AIO-CHAT-SOURCE-GAP-REGISTER-001 — IA-06/08/09/10 — v0.1 CANDIDATE",
+      "queries": [
+        "M07",
+        "M08",
+        "M12",
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/416fd84ad7778165b1ecd9046c39e7e5"
+    },
+    {
+      "id": "423fd84a-d777-811c-a4a1-c4f70db6742d",
+      "title": "M08 — Implementation — Integration & Tool Center",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777811ca4a1c4f70db6742d"
+    },
+    {
+      "id": "423fd84a-d777-81c9-a656-d9c073e38d45",
+      "title": "M08 — Architecture — Integration & Tool Center",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c9a656d9c073e38d45"
+    },
+    {
+      "id": "423fd84a-d777-81af-b18c-f4daaa709713",
+      "title": "M08 — Requirements — Integration & Tool Center",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781afb18cf4daaa709713"
+    },
+    {
+      "id": "423fd84a-d777-8163-9bf4-d74ba1c47e3d",
+      "title": "M08 — Integration & Tool Center",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781639bf4d74ba1c47e3d"
+    },
+    {
+      "id": "423fd84a-d777-8137-aee8-f81a5751d154",
+      "title": "M08 — Strategy — Integration & Tool Center",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778137aee8f81a5751d154"
+    },
+    {
+      "id": "423fd84a-d777-818c-81fb-e78809c27f0f",
+      "title": "M08 — Operational Readiness — Integration & Tool Center",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777818c81fbe78809c27f0f"
+    },
+    {
+      "id": "423fd84a-d777-81d2-b01e-d94774afb2f8",
+      "title": "M08 — Evidence Verification — Integration & Tool Center",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d2b01ed94774afb2f8"
+    },
+    {
+      "id": "423fd84a-d777-814b-bba3-fb7fa8e93100",
+      "title": "M08 — Testing QA — Integration & Tool Center",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777814bbba3fb7fa8e93100"
+    },
+    {
+      "id": "423fd84a-d777-8183-9166-db0fff5f085a",
+      "title": "M08 × D02 — Integration & Tool Center / Arquitetura organizacional",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781839166db0fff5f085a"
+    },
+    {
+      "id": "423fd84a-d777-818d-88fb-fbde695239a8",
+      "title": "M08 × D08 — Integration & Tool Center / Integrações externas",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777818d88fbfbde695239a8"
+    },
+    {
+      "id": "423fd84a-d777-8129-b190-d1fa46785229",
+      "title": "M08 × D04 — Integration & Tool Center / Documentação",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778129b190d1fa46785229"
+    },
+    {
+      "id": "423fd84a-d777-818a-8167-c4024cb4afcd",
+      "title": "M08 × D05 — Integration & Tool Center / Processos operacionais",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777818a8167c4024cb4afcd"
+    },
+    {
+      "id": "423fd84a-d777-8147-bd91-fec04b811fca",
+      "title": "M08 × D01 — Integration & Tool Center / Identidade e estratégia",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778147bd91fec04b811fca"
+    },
+    {
+      "id": "423fd84a-d777-8196-bdf0-cc46bed0dc16",
+      "title": "M08 × D03 — Integration & Tool Center / Governança e decisões",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778196bdf0cc46bed0dc16"
+    },
+    {
+      "id": "423fd84a-d777-81dc-aa6a-f70a1a8daab0",
+      "title": "M08 × D09 — Integration & Tool Center / Implementação funcional",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781dcaa6af70a1a8daab0"
+    },
+    {
+      "id": "423fd84a-d777-8109-b841-df98d8387095",
+      "title": "M08 × D14 — Integration & Tool Center / Operação e continuidade",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778109b841df98d8387095"
+    },
+    {
+      "id": "423fd84a-d777-81ef-ab8a-caf26204ec73",
+      "title": "M08 × D07 — Integration & Tool Center / Agentes e automações",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781efab8acaf26204ec73"
+    },
+    {
+      "id": "423fd84a-d777-81dd-a2de-d735d2246b8f",
+      "title": "M08 × D13 — Integration & Tool Center / Indicadores e resultados",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781dda2ded735d2246b8f"
+    },
+    {
+      "id": "423fd84a-d777-81da-8205-e1e92c243eea",
+      "title": "M08 × D06 — Integration & Tool Center / Tecnologia e infraestrutura",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781da8205e1e92c243eea"
+    },
+    {
+      "id": "423fd84a-d777-81d1-87a9-eb8b038dbb3d",
+      "title": "M08 × D10 — Integration & Tool Center / Testes e qualidade",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d187a9eb8b038dbb3d"
+    },
+    {
+      "id": "423fd84a-d777-813b-8062-ca26b1822947",
+      "title": "M08 × D15 — Integration & Tool Center / Escalabilidade e otimização",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813b8062ca26b1822947"
+    },
+    {
+      "id": "423fd84a-d777-81ea-bf27-c1844a03eeb4",
+      "title": "M08 × D12 — Integration & Tool Center / Financeiro e viabilidade",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781eabf27c1844a03eeb4"
+    },
+    {
+      "id": "423fd84a-d777-8192-9157-eb92673fc810",
+      "title": "M08 × D11 — Integration & Tool Center / Segurança e riscos",
+      "queries": [
+        "M08"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781929157eb92673fc810"
+    },
+    {
+      "id": "41afd84a-d777-8186-aa02-e22ebe5549e4",
+      "title": "M09-SK-03 — Portfolio Ownership & Relationship Integrity Review v0.1.0-DRAFT",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/41afd84ad7778186aa02e22ebe5549e4"
+    },
+    {
+      "id": "41afd84a-d777-8128-88db-d3da00a29aba",
+      "title": "ARQ-002 — AIO Universal Accelerator — v2.0",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/41afd84ad777812888dbd3da00a29aba"
+    },
+    {
+      "id": "423fd84a-d777-810b-9015-c0d9d1d9a10b",
+      "title": "M09 — Evidence Verification — Organization Management",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810b9015c0d9d1d9a10b"
+    },
+    {
+      "id": "423fd84a-d777-81f2-9f1c-c8b8866ae204",
+      "title": "M09 — Architecture — Organization Management",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f29f1cc8b8866ae204"
+    },
+    {
+      "id": "423fd84a-d777-81e2-9050-da49ef4bff1d",
+      "title": "M09 — Operational Readiness — Organization Management",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781e29050da49ef4bff1d"
+    },
+    {
+      "id": "423fd84a-d777-813d-b421-fc2d60451fb5",
+      "title": "M09 — Implementation — Organization Management",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813db421fc2d60451fb5"
+    },
+    {
+      "id": "423fd84a-d777-81df-98e5-c05c58cf0131",
+      "title": "M09 — Strategy — Organization Management",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781df98e5c05c58cf0131"
+    },
+    {
+      "id": "423fd84a-d777-81af-9308-e278ee35efd7",
+      "title": "M09 — Testing QA — Organization Management",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781af9308e278ee35efd7"
+    },
+    {
+      "id": "423fd84a-d777-81e6-9132-fcbe8c385a47",
+      "title": "M09 — Organization Management",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781e69132fcbe8c385a47"
+    },
+    {
+      "id": "423fd84a-d777-8144-b92c-dc36d05a0fa2",
+      "title": "M09 — Requirements — Organization Management",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778144b92cdc36d05a0fa2"
+    },
+    {
+      "id": "423fd84a-d777-815f-985f-d53bc159a139",
+      "title": "M09 × D09 — Organization Management / Implementação funcional",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815f985fd53bc159a139"
+    },
+    {
+      "id": "423fd84a-d777-81c0-9f75-faa7f28ed29b",
+      "title": "M09 × D05 — Organization Management / Processos operacionais",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c09f75faa7f28ed29b"
+    },
+    {
+      "id": "423fd84a-d777-8146-b596-c7a4e317b11b",
+      "title": "M09 × D01 — Organization Management / Identidade e estratégia",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778146b596c7a4e317b11b"
+    },
+    {
+      "id": "423fd84a-d777-8183-83f0-ff23534344ef",
+      "title": "M09 × D13 — Organization Management / Indicadores e resultados",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777818383f0ff23534344ef"
+    },
+    {
+      "id": "423fd84a-d777-8193-bc0d-d94b813010d6",
+      "title": "M09 × D10 — Organization Management / Testes e qualidade",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778193bc0dd94b813010d6"
+    },
+    {
+      "id": "423fd84a-d777-8199-b789-ed43551a4871",
+      "title": "M09 × D08 — Organization Management / Integrações externas",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778199b789ed43551a4871"
+    },
+    {
+      "id": "423fd84a-d777-81c1-8329-cff069028001",
+      "title": "M09 × D15 — Organization Management / Escalabilidade e otimização",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c18329cff069028001"
+    },
+    {
+      "id": "423fd84a-d777-811c-a25e-cdb4ddf06726",
+      "title": "M09 × D06 — Organization Management / Tecnologia e infraestrutura",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777811ca25ecdb4ddf06726"
+    },
+    {
+      "id": "423fd84a-d777-8174-98a3-e283597330c5",
+      "title": "M09 × D03 — Organization Management / Governança e decisões",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777817498a3e283597330c5"
+    },
+    {
+      "id": "423fd84a-d777-81fd-ba20-d2214fe18976",
+      "title": "M09 × D12 — Organization Management / Financeiro e viabilidade",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fdba20d2214fe18976"
+    },
+    {
+      "id": "423fd84a-d777-8148-a4f1-fca6bd666749",
+      "title": "M09 × D14 — Organization Management / Operação e continuidade",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778148a4f1fca6bd666749"
+    },
+    {
+      "id": "423fd84a-d777-8105-8f56-fd91a8a7a614",
+      "title": "M09 × D11 — Organization Management / Segurança e riscos",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781058f56fd91a8a7a614"
+    },
+    {
+      "id": "423fd84a-d777-81d1-8895-ff09b0cc70a9",
+      "title": "M09 × D07 — Organization Management / Agentes e automações",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d18895ff09b0cc70a9"
+    },
+    {
+      "id": "40bfd84a-d777-8113-9be7-db5052e5fa5f",
+      "title": "DPF — Digital Product Factory Master System & Governance v1.0",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/40bfd84ad77781139be7db5052e5fa5f"
+    },
+    {
+      "id": "428fd84a-d777-817e-9285-c2f59b8cf60e",
+      "title": "UAA-MI-001 — Universal Accelerator Maturity Index v0.1",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/428fd84ad777817e9285c2f59b8cf60e"
+    },
+    {
+      "id": "417fd84a-d777-8154-9e61-cb971cde5432",
+      "title": "AIO-DO-MPRF-001 — Minimum Product Reception Foundation v0.1",
+      "queries": [
+        "M09"
+      ],
+      "url": "https://app.notion.com/p/417fd84ad77781549e61cb971cde5432"
+    },
+    {
+      "id": "423fd84a-d777-8165-a31f-ee0b3ce687a9",
+      "title": "M10 — Strategy — Financial & Resource Intelligence",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778165a31fee0b3ce687a9"
+    },
+    {
+      "id": "423fd84a-d777-8192-8370-f9ccd39665c0",
+      "title": "M10 — Requirements — Financial & Resource Intelligence",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781928370f9ccd39665c0"
+    },
+    {
+      "id": "423fd84a-d777-814a-b33f-effef1fddbe6",
+      "title": "M10 — Architecture — Financial & Resource Intelligence",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777814ab33feffef1fddbe6"
+    },
+    {
+      "id": "423fd84a-d777-8110-ba1f-da21082dd8c4",
+      "title": "M10 — Implementation — Financial & Resource Intelligence",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778110ba1fda21082dd8c4"
+    },
+    {
+      "id": "423fd84a-d777-8121-9708-ed095f9f2fb6",
+      "title": "M10 — Financial & Resource Intelligence",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781219708ed095f9f2fb6"
+    },
+    {
+      "id": "423fd84a-d777-8189-a373-c904260063fd",
+      "title": "M10 — Testing QA — Financial & Resource Intelligence",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778189a373c904260063fd"
+    },
+    {
+      "id": "423fd84a-d777-81e6-92c3-e9f025989d06",
+      "title": "M10 — Operational Readiness — Financial & Resource Intelligence",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781e692c3e9f025989d06"
+    },
+    {
+      "id": "423fd84a-d777-8199-a6aa-c8dfeca7bf25",
+      "title": "M10 — Evidence Verification — Financial & Resource Intelligence",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778199a6aac8dfeca7bf25"
+    },
+    {
+      "id": "423fd84a-d777-8139-82da-f45796ce8537",
+      "title": "M10 × D04 — Financial & Resource Intelligence / Documentação",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813982daf45796ce8537"
+    },
+    {
+      "id": "423fd84a-d777-81b5-876b-e4d3884e4f25",
+      "title": "M10 × D01 — Financial & Resource Intelligence / Identidade e estratégia",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b5876be4d3884e4f25"
+    },
+    {
+      "id": "423fd84a-d777-8144-9d20-ce0a73e21391",
+      "title": "M10 × D02 — Financial & Resource Intelligence / Arquitetura organizacional",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781449d20ce0a73e21391"
+    },
+    {
+      "id": "423fd84a-d777-81a9-b6cb-fcc6eca0be45",
+      "title": "M10 × D10 — Financial & Resource Intelligence / Testes e qualidade",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a9b6cbfcc6eca0be45"
+    },
+    {
+      "id": "423fd84a-d777-8141-9d38-dca0b94a2681",
+      "title": "M10 × D05 — Financial & Resource Intelligence / Processos operacionais",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781419d38dca0b94a2681"
+    },
+    {
+      "id": "423fd84a-d777-81f7-b4f9-f57a19a442a4",
+      "title": "M10 × D08 — Financial & Resource Intelligence / Integrações externas",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f7b4f9f57a19a442a4"
+    },
+    {
+      "id": "423fd84a-d777-81e7-9f7b-dc012bbd5936",
+      "title": "M10 × D03 — Financial & Resource Intelligence / Governança e decisões",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781e79f7bdc012bbd5936"
+    },
+    {
+      "id": "423fd84a-d777-81ad-b39f-feec59a07bbf",
+      "title": "M10 × D09 — Financial & Resource Intelligence / Implementação funcional",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781adb39ffeec59a07bbf"
+    },
+    {
+      "id": "423fd84a-d777-81de-a03d-ee1308bc5f90",
+      "title": "M10 × D07 — Financial & Resource Intelligence / Agentes e automações",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781dea03dee1308bc5f90"
+    },
+    {
+      "id": "423fd84a-d777-8105-a54a-cce7231b923a",
+      "title": "M10 × D11 — Financial & Resource Intelligence / Segurança e riscos",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778105a54acce7231b923a"
+    },
+    {
+      "id": "423fd84a-d777-81ef-a877-c52fa4aa1db9",
+      "title": "M10 × D13 — Financial & Resource Intelligence / Indicadores e resultados",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781efa877c52fa4aa1db9"
+    },
+    {
+      "id": "423fd84a-d777-81fe-8ae2-c263ba3eb705",
+      "title": "M10 × D12 — Financial & Resource Intelligence / Financeiro e viabilidade",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fe8ae2c263ba3eb705"
+    },
+    {
+      "id": "423fd84a-d777-81be-8a30-f42c8e841447",
+      "title": "M10 × D06 — Financial & Resource Intelligence / Tecnologia e infraestrutura",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781be8a30f42c8e841447"
+    },
+    {
+      "id": "423fd84a-d777-81da-9a16-cc4e7456c9e1",
+      "title": "M10 × D15 — Financial & Resource Intelligence / Escalabilidade e otimização",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781da9a16cc4e7456c9e1"
+    },
+    {
+      "id": "423fd84a-d777-8137-ad13-ffb43cb91704",
+      "title": "M10 × D14 — Financial & Resource Intelligence / Operação e continuidade",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778137ad13ffb43cb91704"
+    },
+    {
+      "id": "421fd84a-d777-81e2-8dd1-c62dfa8f254b",
+      "title": "INV-001 — Registro Mestre de Dependências Transversais — v0.1",
+      "queries": [
+        "M10"
+      ],
+      "url": "https://app.notion.com/p/421fd84ad77781e28dd1c62dfa8f254b"
+    },
+    {
+      "id": "41afd84a-d777-8179-b4fa-e96080ba4256",
+      "title": "M11-SK-01 — Lifecycle Stage & Gate Evidence Review v0.1.1",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/41afd84ad7778179b4fae96080ba4256"
+    },
+    {
+      "id": "423fd84a-d777-81c5-bdd6-f1c6277cf14f",
+      "title": "M11 — Strategy — Product Lifecycle & Quality Management",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c5bdd6f1c6277cf14f"
+    },
+    {
+      "id": "423fd84a-d777-8190-9e99-e11c28d0a57a",
+      "title": "M11 — Architecture — Product Lifecycle & Quality Management",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781909e99e11c28d0a57a"
+    },
+    {
+      "id": "423fd84a-d777-8168-a053-e7ddedc63d73",
+      "title": "M11 — Requirements — Product Lifecycle & Quality Management",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778168a053e7ddedc63d73"
+    },
+    {
+      "id": "423fd84a-d777-81c6-9310-da2f9bb4ce86",
+      "title": "M11 — Product Lifecycle & Quality Management",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c69310da2f9bb4ce86"
+    },
+    {
+      "id": "423fd84a-d777-8102-a9be-d52a950806f2",
+      "title": "M11 — Implementation — Product Lifecycle & Quality Management",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778102a9bed52a950806f2"
+    },
+    {
+      "id": "423fd84a-d777-81dd-8aab-ead6f3b8de86",
+      "title": "M11 — Operational Readiness — Product Lifecycle & Quality Management",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781dd8aabead6f3b8de86"
+    },
+    {
+      "id": "423fd84a-d777-8100-9d4a-f2ec1e0de476",
+      "title": "M11 — Testing QA — Product Lifecycle & Quality Management",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781009d4af2ec1e0de476"
+    },
+    {
+      "id": "423fd84a-d777-815a-8306-c8f20a254991",
+      "title": "M11 — Evidence Verification — Product Lifecycle & Quality Management",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815a8306c8f20a254991"
+    },
+    {
+      "id": "423fd84a-d777-8168-b380-e23f3d6c1f21",
+      "title": "M11 × D04 — Product Lifecycle & Quality Management / Documentação",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778168b380e23f3d6c1f21"
+    },
+    {
+      "id": "423fd84a-d777-8174-ab18-f4a2ac909bbc",
+      "title": "M11 × D02 — Product Lifecycle & Quality Management / Arquitetura organizacional",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778174ab18f4a2ac909bbc"
+    },
+    {
+      "id": "423fd84a-d777-81d0-8ea7-c050177eac66",
+      "title": "M11 × D11 — Product Lifecycle & Quality Management / Segurança e riscos",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d08ea7c050177eac66"
+    },
+    {
+      "id": "423fd84a-d777-81c0-ac71-cf269befda02",
+      "title": "M11 × D03 — Product Lifecycle & Quality Management / Governança e decisões",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c0ac71cf269befda02"
+    },
+    {
+      "id": "423fd84a-d777-8153-9c80-e5a543f45e43",
+      "title": "M11 × D05 — Product Lifecycle & Quality Management / Processos operacionais",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781539c80e5a543f45e43"
+    },
+    {
+      "id": "423fd84a-d777-8142-bb26-ff38c9da84b1",
+      "title": "M11 × D01 — Product Lifecycle & Quality Management / Identidade e estratégia",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778142bb26ff38c9da84b1"
+    },
+    {
+      "id": "423fd84a-d777-813c-b6da-c8b5bb4fae8f",
+      "title": "M11 × D13 — Product Lifecycle & Quality Management / Indicadores e resultados",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813cb6dac8b5bb4fae8f"
+    },
+    {
+      "id": "423fd84a-d777-8127-bcee-f7ddb559f1a9",
+      "title": "M11 × D07 — Product Lifecycle & Quality Management / Agentes e automações",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778127bceef7ddb559f1a9"
+    },
+    {
+      "id": "423fd84a-d777-8155-8f87-ed309d0ef6da",
+      "title": "M11 × D09 — Product Lifecycle & Quality Management / Implementação funcional",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781558f87ed309d0ef6da"
+    },
+    {
+      "id": "423fd84a-d777-8194-9316-e697254faea6",
+      "title": "M11 × D08 — Product Lifecycle & Quality Management / Integrações externas",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781949316e697254faea6"
+    },
+    {
+      "id": "423fd84a-d777-8180-8c43-df44671f313c",
+      "title": "M11 × D14 — Product Lifecycle & Quality Management / Operação e continuidade",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781808c43df44671f313c"
+    },
+    {
+      "id": "423fd84a-d777-81dc-b928-ea24792f6e1b",
+      "title": "M11 × D10 — Product Lifecycle & Quality Management / Testes e qualidade",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781dcb928ea24792f6e1b"
+    },
+    {
+      "id": "423fd84a-d777-81d5-b450-d999b5b42232",
+      "title": "M11 × D15 — Product Lifecycle & Quality Management / Escalabilidade e otimização",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d5b450d999b5b42232"
+    },
+    {
+      "id": "423fd84a-d777-8138-b478-ee982b9f6fe7",
+      "title": "M11 × D12 — Product Lifecycle & Quality Management / Financeiro e viabilidade",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778138b478ee982b9f6fe7"
+    },
+    {
+      "id": "423fd84a-d777-81a1-9592-e601ae2e64f3",
+      "title": "M11 × D06 — Product Lifecycle & Quality Management / Tecnologia e infraestrutura",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a19592e601ae2e64f3"
+    },
+    {
+      "id": "425fd84a-d777-81da-97b4-e87a792f1aea",
+      "title": "ANOA-TECH-SPEC-001 — v0.2 Candidate — 2026-11-27",
+      "queries": [
+        "M11"
+      ],
+      "url": "https://app.notion.com/p/425fd84ad77781da97b4e87a792f1aea"
+    },
+    {
+      "id": "423fd84a-d777-8182-989a-f4eb860afa8a",
+      "title": "M12 — Requirements — Customer & Partner Experience",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778182989af4eb860afa8a"
+    },
+    {
+      "id": "423fd84a-d777-8173-a894-fad2e7816b67",
+      "title": "M12 — Customer & Partner Experience",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778173a894fad2e7816b67"
+    },
+    {
+      "id": "423fd84a-d777-8140-927d-de1bf1fc59c7",
+      "title": "M12 — Architecture — Customer & Partner Experience",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778140927dde1bf1fc59c7"
+    },
+    {
+      "id": "423fd84a-d777-81a8-b268-e093a92f2494",
+      "title": "M12 — Strategy — Customer & Partner Experience",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a8b268e093a92f2494"
+    },
+    {
+      "id": "423fd84a-d777-8195-9c57-df9035e4ae43",
+      "title": "M12 — Implementation — Customer & Partner Experience",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781959c57df9035e4ae43"
+    },
+    {
+      "id": "423fd84a-d777-812c-8a9c-c7d5f57a33e1",
+      "title": "M12 — Operational Readiness — Customer & Partner Experience",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777812c8a9cc7d5f57a33e1"
+    },
+    {
+      "id": "423fd84a-d777-81b6-a1f9-d7dfc1ec19a9",
+      "title": "M12 — Evidence Verification — Customer & Partner Experience",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b6a1f9d7dfc1ec19a9"
+    },
+    {
+      "id": "423fd84a-d777-81b4-a78a-ef85a53aa1cf",
+      "title": "M12 — Testing QA — Customer & Partner Experience",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b4a78aef85a53aa1cf"
+    },
+    {
+      "id": "423fd84a-d777-8124-a324-c3557124b926",
+      "title": "M12 × D03 — Customer & Partner Experience / Governança e decisões",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778124a324c3557124b926"
+    },
+    {
+      "id": "423fd84a-d777-8146-856c-e93f8b28e1a3",
+      "title": "M12 × D04 — Customer & Partner Experience / Documentação",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778146856ce93f8b28e1a3"
+    },
+    {
+      "id": "423fd84a-d777-81f7-bbc0-c0d2685aeed1",
+      "title": "M12 × D05 — Customer & Partner Experience / Processos operacionais",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f7bbc0c0d2685aeed1"
+    },
+    {
+      "id": "423fd84a-d777-8127-a32d-c61ae6549a08",
+      "title": "M12 × D01 — Customer & Partner Experience / Identidade e estratégia",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778127a32dc61ae6549a08"
+    },
+    {
+      "id": "423fd84a-d777-817c-88aa-c7cb964bef61",
+      "title": "M12 × D08 — Customer & Partner Experience / Integrações externas",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777817c88aac7cb964bef61"
+    },
+    {
+      "id": "423fd84a-d777-8156-abd5-eff8e5d9d95d",
+      "title": "M12 × D09 — Customer & Partner Experience / Implementação funcional",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778156abd5eff8e5d9d95d"
+    },
+    {
+      "id": "423fd84a-d777-813f-b42a-e8867a0b7ae0",
+      "title": "M12 × D12 — Customer & Partner Experience / Financeiro e viabilidade",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813fb42ae8867a0b7ae0"
+    },
+    {
+      "id": "423fd84a-d777-8199-970c-d71022ee873d",
+      "title": "M12 × D10 — Customer & Partner Experience / Testes e qualidade",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778199970cd71022ee873d"
+    },
+    {
+      "id": "423fd84a-d777-810a-970e-eba4678d9cf2",
+      "title": "M12 × D07 — Customer & Partner Experience / Agentes e automações",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810a970eeba4678d9cf2"
+    },
+    {
+      "id": "423fd84a-d777-8181-bdbe-e1b7371577fb",
+      "title": "M12 × D13 — Customer & Partner Experience / Indicadores e resultados",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778181bdbee1b7371577fb"
+    },
+    {
+      "id": "423fd84a-d777-813d-a5e6-d968891b265a",
+      "title": "M12 × D11 — Customer & Partner Experience / Segurança e riscos",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813da5e6d968891b265a"
+    },
+    {
+      "id": "423fd84a-d777-81dc-b100-e64003867ff4",
+      "title": "M12 × D06 — Customer & Partner Experience / Tecnologia e infraestrutura",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781dcb100e64003867ff4"
+    },
+    {
+      "id": "423fd84a-d777-817f-9073-eeb1683bb838",
+      "title": "M12 × D15 — Customer & Partner Experience / Escalabilidade e otimização",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777817f9073eeb1683bb838"
+    },
+    {
+      "id": "423fd84a-d777-81c3-9ab0-efe91711103f",
+      "title": "M12 × D14 — Customer & Partner Experience / Operação e continuidade",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781c39ab0efe91711103f"
+    },
+    {
+      "id": "410fd84a-d777-816e-ab35-e58001558b38",
+      "title": "AIO-BOUNDARY-DECISION-REGISTER-001 — Boundary Decision Register v0.1",
+      "queries": [
+        "M12"
+      ],
+      "url": "https://app.notion.com/p/410fd84ad777816eab35e58001558b38"
+    },
+    {
+      "id": "423fd84a-d777-8106-aeb1-f51fc228875f",
+      "title": "M13 — Growth & Market Intelligence",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778106aeb1f51fc228875f"
+    },
+    {
+      "id": "423fd84a-d777-8134-bf12-de03eba80012",
+      "title": "M13 — Architecture — Growth & Market Intelligence",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778134bf12de03eba80012"
+    },
+    {
+      "id": "423fd84a-d777-81fb-b37d-c17651b7cf97",
+      "title": "M13 — Requirements — Growth & Market Intelligence",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fbb37dc17651b7cf97"
+    },
+    {
+      "id": "423fd84a-d777-816a-92f4-f5a1085e430b",
+      "title": "M13 — Strategy — Growth & Market Intelligence",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816a92f4f5a1085e430b"
+    },
+    {
+      "id": "423fd84a-d777-8113-83a0-fd5aeba3ab24",
+      "title": "M13 — Implementation — Growth & Market Intelligence",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777811383a0fd5aeba3ab24"
+    },
+    {
+      "id": "423fd84a-d777-815f-8a96-d7b1bc0df92a",
+      "title": "M13 — Evidence Verification — Growth & Market Intelligence",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815f8a96d7b1bc0df92a"
+    },
+    {
+      "id": "423fd84a-d777-815b-b16c-d5045386ea85",
+      "title": "M13 — Operational Readiness — Growth & Market Intelligence",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815bb16cd5045386ea85"
+    },
+    {
+      "id": "423fd84a-d777-8117-8cfd-f8d09255cf25",
+      "title": "M13 — Testing QA — Growth & Market Intelligence",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781178cfdf8d09255cf25"
+    },
+    {
+      "id": "423fd84a-d777-81fd-b43f-cf0d4afc34a4",
+      "title": "M13 × D04 — Growth & Market Intelligence / Documentação",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fdb43fcf0d4afc34a4"
+    },
+    {
+      "id": "423fd84a-d777-814b-b0d8-d8231a3972a1",
+      "title": "M13 × D13 — Growth & Market Intelligence / Indicadores e resultados",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777814bb0d8d8231a3972a1"
+    },
+    {
+      "id": "423fd84a-d777-8145-ae47-eac38fc4e85d",
+      "title": "M13 × D03 — Growth & Market Intelligence / Governança e decisões",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778145ae47eac38fc4e85d"
+    },
+    {
+      "id": "423fd84a-d777-81e9-bd5b-deeb3350f6e2",
+      "title": "M13 × D02 — Growth & Market Intelligence / Arquitetura organizacional",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781e9bd5bdeeb3350f6e2"
+    },
+    {
+      "id": "423fd84a-d777-81fd-b359-d5849c58fe17",
+      "title": "M13 × D01 — Growth & Market Intelligence / Identidade e estratégia",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781fdb359d5849c58fe17"
+    },
+    {
+      "id": "423fd84a-d777-810c-8bda-d0776cb3e094",
+      "title": "M13 × D05 — Growth & Market Intelligence / Processos operacionais",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810c8bdad0776cb3e094"
+    },
+    {
+      "id": "423fd84a-d777-81f4-b797-cb1866189a46",
+      "title": "M13 × D08 — Growth & Market Intelligence / Integrações externas",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781f4b797cb1866189a46"
+    },
+    {
+      "id": "423fd84a-d777-81e2-a813-d14f50592ef8",
+      "title": "M13 × D11 — Growth & Market Intelligence / Segurança e riscos",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781e2a813d14f50592ef8"
+    },
+    {
+      "id": "423fd84a-d777-81cc-95eb-fb2f592374fe",
+      "title": "M13 × D15 — Growth & Market Intelligence / Escalabilidade e otimização",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781cc95ebfb2f592374fe"
+    },
+    {
+      "id": "423fd84a-d777-8191-98c3-c2157c4386f1",
+      "title": "M13 × D09 — Growth & Market Intelligence / Implementação funcional",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777819198c3c2157c4386f1"
+    },
+    {
+      "id": "423fd84a-d777-8105-b337-cc3d40b2ee87",
+      "title": "M13 × D12 — Growth & Market Intelligence / Financeiro e viabilidade",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778105b337cc3d40b2ee87"
+    },
+    {
+      "id": "423fd84a-d777-8183-ab19-dd05351a71ea",
+      "title": "M13 × D10 — Growth & Market Intelligence / Testes e qualidade",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778183ab19dd05351a71ea"
+    },
+    {
+      "id": "423fd84a-d777-81a3-8df8-da5e28176dc1",
+      "title": "M13 × D07 — Growth & Market Intelligence / Agentes e automações",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781a38df8da5e28176dc1"
+    },
+    {
+      "id": "423fd84a-d777-81d2-8620-d47740a41e36",
+      "title": "M13 × D14 — Growth & Market Intelligence / Operação e continuidade",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d28620d47740a41e36"
+    },
+    {
+      "id": "423fd84a-d777-8143-a20f-e063d456cba3",
+      "title": "M13 × D06 — Growth & Market Intelligence / Tecnologia e infraestrutura",
+      "queries": [
+        "M13"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778143a20fe063d456cba3"
+    },
+    {
+      "id": "423fd84a-d777-810f-bb52-eff2d4295ae5",
+      "title": "M14 — Innovation & Research",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810fbb52eff2d4295ae5"
+    },
+    {
+      "id": "423fd84a-d777-8160-b793-db1c988837db",
+      "title": "M14 — Strategy — Innovation & Research",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778160b793db1c988837db"
+    },
+    {
+      "id": "423fd84a-d777-8104-99f3-c007851c8f86",
+      "title": "M14 — Requirements — Innovation & Research",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810499f3c007851c8f86"
+    },
+    {
+      "id": "423fd84a-d777-8126-a7ea-de7df13514ee",
+      "title": "M14 — Architecture — Innovation & Research",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778126a7eade7df13514ee"
+    },
+    {
+      "id": "423fd84a-d777-819f-ab80-c0a47e38c950",
+      "title": "M14 — Implementation — Innovation & Research",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777819fab80c0a47e38c950"
+    },
+    {
+      "id": "423fd84a-d777-8140-8456-f44dff5d4ff8",
+      "title": "M14 — Evidence Verification — Innovation & Research",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781408456f44dff5d4ff8"
+    },
+    {
+      "id": "423fd84a-d777-81d2-8000-d7c2b0abab20",
+      "title": "M14 — Operational Readiness — Innovation & Research",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d28000d7c2b0abab20"
+    },
+    {
+      "id": "423fd84a-d777-81e2-9c30-c008e67c12af",
+      "title": "M14 — Testing QA — Innovation & Research",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781e29c30c008e67c12af"
+    },
+    {
+      "id": "423fd84a-d777-814a-b7d3-dac1841697fe",
+      "title": "M14 × D04 — Innovation & Research / Documentação",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777814ab7d3dac1841697fe"
+    },
+    {
+      "id": "423fd84a-d777-8149-a92a-cff2a5691488",
+      "title": "M14 × D02 — Innovation & Research / Arquitetura organizacional",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778149a92acff2a5691488"
+    },
+    {
+      "id": "423fd84a-d777-8172-9047-d74333d9f16e",
+      "title": "M14 × D05 — Innovation & Research / Processos operacionais",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781729047d74333d9f16e"
+    },
+    {
+      "id": "423fd84a-d777-8175-8fb9-c755956b0b62",
+      "title": "M14 × D03 — Innovation & Research / Governança e decisões",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781758fb9c755956b0b62"
+    },
+    {
+      "id": "423fd84a-d777-814c-ae10-e8bda1cbe8e9",
+      "title": "M14 × D14 — Innovation & Research / Operação e continuidade",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777814cae10e8bda1cbe8e9"
+    },
+    {
+      "id": "423fd84a-d777-81d9-b20f-edf89c88a913",
+      "title": "M14 × D09 — Innovation & Research / Implementação funcional",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d9b20fedf89c88a913"
+    },
+    {
+      "id": "423fd84a-d777-81d6-a4fe-f5212f17811c",
+      "title": "M14 × D08 — Innovation & Research / Integrações externas",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781d6a4fef5212f17811c"
+    },
+    {
+      "id": "423fd84a-d777-8103-99f8-e1eda0f046b2",
+      "title": "M14 × D13 — Innovation & Research / Indicadores e resultados",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777810399f8e1eda0f046b2"
+    },
+    {
+      "id": "423fd84a-d777-8180-886b-cd87184a015f",
+      "title": "M14 × D01 — Innovation & Research / Identidade e estratégia",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778180886bcd87184a015f"
+    },
+    {
+      "id": "423fd84a-d777-815a-ae72-e3a7ed697899",
+      "title": "M14 × D06 — Innovation & Research / Tecnologia e infraestrutura",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777815aae72e3a7ed697899"
+    },
+    {
+      "id": "423fd84a-d777-81b6-9e22-c02a523a5493",
+      "title": "M14 × D11 — Innovation & Research / Segurança e riscos",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad77781b69e22c02a523a5493"
+    },
+    {
+      "id": "423fd84a-d777-8158-ae02-dd43eeefdce5",
+      "title": "M14 × D15 — Innovation & Research / Escalabilidade e otimização",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778158ae02dd43eeefdce5"
+    },
+    {
+      "id": "423fd84a-d777-813b-9013-c0789a43e451",
+      "title": "M14 × D07 — Innovation & Research / Agentes e automações",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777813b9013c0789a43e451"
+    },
+    {
+      "id": "423fd84a-d777-8161-98bc-f1c5f5bb9ac5",
+      "title": "M14 × D10 — Innovation & Research / Testes e qualidade",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad777816198bcf1c5f5bb9ac5"
+    },
+    {
+      "id": "423fd84a-d777-8198-ac45-c186397d5579",
+      "title": "M14 × D12 — Innovation & Research / Financeiro e viabilidade",
+      "queries": [
+        "M14"
+      ],
+      "url": "https://app.notion.com/p/423fd84ad7778198ac45c186397d5579"
+    }
+  ]
+}
