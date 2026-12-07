@@ -179,6 +179,16 @@ def notion_markdown(block: dict, headers: dict) -> str:
     return ""
 
 
+def sync_status(candidate_count: int, skipped_unsupported: int = 0) -> str:
+    if candidate_count and skipped_unsupported:
+        return "synced_with_candidates_and_skips"
+    if candidate_count:
+        return "synced_with_candidates"
+    if skipped_unsupported:
+        return "synced_with_skips"
+    return "synced"
+
+
 def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
     token = env_value({}, provider, "token_env")
     root_id = provider.get("root_page_id")
@@ -233,7 +243,7 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
     if write_result in {"candidate_created", "candidate_exists"}:
         candidate_count += 1
 
-    status = "synced_with_candidates" if candidate_count else "synced"
+    status = sync_status(candidate_count)
     return {
         "status": status,
         "root": root_id,
@@ -328,14 +338,7 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(root_folder, "")
 
-    if candidate_count and skipped_unsupported:
-        status = "synced_with_candidates_and_skips"
-    elif candidate_count:
-        status = "synced_with_candidates"
-    elif skipped_unsupported:
-        status = "synced_with_skips"
-    else:
-        status = "synced"
+    status = sync_status(candidate_count, skipped_unsupported)
     return {
         "status": status,
         "root": root_folder,
