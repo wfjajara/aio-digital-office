@@ -1,94 +1,69 @@
 # Source Reconciliation Register
 
-**Status:** Pending evidence
+**Status:** Module identities reconciled from the Notion registry; independent verification pending
 
-This register tracks approved sources used to define the 14 official modules. It must not be populated from assumptions, inferred names, or implementation state.
+This register tracks source evidence for the 14 official modules. Do not infer repository ownership, implementation, or operational readiness from module names or approval state.
 
-## Registry fields
+## Canonical inventory source
 
-For every source:
+- Database: [AIO MODULE REGISTRY — Official Module Records](https://app.notion.com/p/41bfd84ad7778108a76ecdb32a977140)
+- Data source: `collection://41bfd84a-d777-8123-8ea1-000b1993e7ba`
+- Parent specification: [AIO-MODULE-REGISTRY-SPEC-001 v0.2 CANDIDATE](https://app.notion.com/p/41bfd84ad77781f7a8b5f721a3902b88)
+- Historical origin record: [AIO-14M-DOCUMENTARY-AND-DEVELOPMENT-REGISTER-001](https://app.notion.com/p/412fd84ad7778157bea8f6337c03afd1)
+- Source record ID in module rows: `AIO-14M-DOCUMENTARY-AND-DEVELOPMENT-REGISTER-001`
+- Reconciliation observation: 2026-12-06
+- Human acceptance: confirmed in this conversation on 2026-12-06 as the identity/name baseline for M01-M14 only; this does not change the source's `unverified` status or `PARTIAL` evidence states.
 
-- Source identifier
-- Source title
-- Source location
-- Source type
-- Source owner
-- Date observed
-- Scope covered
-- Trust and approval status
-- Conflicts or gaps
-- Reconciliation decision
+The data-source description states that it is the operational documentary registry for official modules M01-M14 and that the 14-module baseline is retained. The registry rows classify all 14 records as `Official`, `APPROVED`, and `INCLUDED`, with `Evidence State: PARTIAL`. Notion verification state is `unverified`; preserve that limitation. A later decision record documents M01's CEO-ratified functional mandate and preserves its registry name as a historical label pending a separate naming decision. The mandate does not appoint an owner or establish a runtime, SoR, or implementation.
 
 ## Module evidence register
 
-| Module | Approved source | Name | Responsibility | Repository | State |
+| ID | Official name | Registry status | Evidence | Functional owner | Repository mapping |
 |---|---|---|---|---|---|
-| M01 | Pending | AIO Hub identified | Pending reconciliation | Pending | Source needed |
-| M02 | Pending | Pending | Pending | Pending | Source needed |
-| M03 | Pending | Pending | Pending | Pending | Source needed |
-| M04 | Pending | Pending | Pending | Pending | Source needed |
-| M05 | Pending | Pending | Pending | Pending | Source needed |
-| M06 | Pending | Pending | Pending | Pending | Source needed |
-| M07 | Pending | Pending | Pending | Pending | Source needed |
-| M08 | Pending | Pending | Pending | Pending | Source needed |
-| M09 | Pending | Pending | Pending | Pending | Source needed |
-| M10 | Pending | Pending | Pending | Pending | Source needed |
-| M11 | Pending | Pending | Pending | Pending | Source needed |
-| M12 | Pending | Pending | Pending | Pending | Source needed |
-| M13 | Pending | Pending | Pending | Pending | Source needed |
-| M14 | Pending | Pending | Pending | Pending | Source needed |
+| M01 | Hub — Command & Orchestration (historical registry label); current functional mandate: Functional Catalog and Module Coordination | Official / APPROVED / INCLUDED | PARTIAL | Not established | wfjagara/aio-hub — CEO-approved (ceo-approval-pack.md item 5) |
+| M02 | Second Brain | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M03 | Agent Ecosystem | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M04 | Digital Ops | Official / APPROVED / INCLUDED | PARTIAL | CEO provisional for documentary preparation only; no operational/runtime mandate | Not established |
+| M05 | Universal Product Factory | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M06 | Security & Risk | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M07 | Decision Intelligence | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M08 | Integration & Tool Center | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M09 | Organization Management | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M10 | Financial & Resource Intelligence | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M11 | Product Lifecycle & Quality Management | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M12 | Customer & Partner Experience | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M13 | Growth & Market Intelligence | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M14 | Innovation & Research | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+
+Direct source records are linked in the [module catalog](../architecture/module-catalog.md).
 
 ## External repository evidence discovered
 
 | Repository | Evidence | Reconciled fact | Module relationship |
 |---|---|---|---|
-| `wfjajara/aio-hub` | README and governance documents | AIO Hub is the command center and institutional authority | M01 candidate; confirmed name, exact module number remains governed by this repository |
-| `wfjajara/aio-visual-atlas` | README and technical proposal v0.1 | Visual Atlas is a visual navigation and intelligence capability | Candidate capability or module; not assigned to M02-M14 |
-| `wfjajara/aio-prop-control-plane-dev` | README and implemented API routes | AIO Prop control plane has operational synchronization work | Candidate implementation or module; module number not established |
-| `wfjajara/aiomoney` | README | Repository exists but no scope evidence is present | Not assigned |
-| `wfjajara/gpt-openbot-bridge` | README and agent workflow | OpenBot is an integration bridge for agent specifications | Shared/platform integration candidate; not assigned |
-
-No repository name or description is sufficient to assign an official module number.
-
-## Canonical module inventory search
-
-**Status:** Blocked - source location unknown
-
-Repository searches performed:
-
-- `owner:wfjajara "14 módulos"`
-- `owner:wfjajara "M14"`
-- `owner:wfjajara "14 specialized modules"`
-- `owner:wfjajara "official modules"`
-
-Result: no approved canonical inventory was found in the accessible private repositories or in this checkout.
-
-The canonical inventory must identify:
-
-- Official name of every module
-- Official module number for every module
-- Canonical responsibility
-- Canonical owner
-- Canonical repository disposition
-- Approval evidence
+| `wfjajara/aio-hub` | README and governance documents | AIO Hub is an institutional and command capability | M01 CEO-approved mapping (ceo-approval-pack.md item 5); repository mapping remains non one-to-one established |
+| `wfjajara/aio-visual-atlas` | README and technical proposal v0.1 | Visual Atlas is a visual navigation and intelligence capability | No M02-M14 assignment evidenced in the registry rows |
+| `wfjajara/aio-prop-control-plane-dev` | README and implemented API routes | AIO Prop control plane has operational synchronization work | No module assignment evidenced in the registry rows |
+| `wfjajara/aiomoney` | README | Repository exists but has no scope evidence | Not assigned |
+| `wfjajara/gpt-openbot-bridge` | README and agent workflow | OpenBot is an integration bridge for agent specifications | No module assignment evidenced |
 
 ## Reconciliation rules
 
-1. A source is advisory until it is approved by the applicable authority.
-2. Conflicting sources must remain visible and unresolved.
-3. Existing implementation history must not overwrite architecture facts.
-4. Repository names do not establish module names or responsibilities.
-5. A module's implementation status is not evidence of architecture approval.
-6. Missing evidence must remain explicit.
+1. Registry approval state is not independent source verification.
+2. `Evidence State: PARTIAL` must remain visible for every module.
+3. Conflicting sources must remain visible and unresolved.
+4. Existing implementation history must not overwrite architecture facts.
+5. Repository names do not establish module ownership.
+6. Missing owner, contract, and repository evidence must remain explicit.
+7. M01's later functional mandate does not ratify technical boundaries, runtime, owners, SoRs, or implementation.
 
-## Completion criteria
+## Remaining completion criteria
 
-Source reconciliation is complete only when every module has:
+The module name and identity lookup is complete for M01-M14 against the retrieved registry records. Full reconciliation still requires:
 
-- An approved identification source
-- A reconciled name
-- A reconciled responsibility statement
-- A reconciled owner
-- A reconciled repository disposition
-- Explicitly resolved conflicts
-- Traceable review and approval records
+- Independent verification of the accepted registry baseline
+- Technical closure of the M01, AIO Hub, Portal, and Hub Platform Runtime boundaries
+- Explicit owners for modules
+- Canonical repository dispositions
+- Complete data ownership, interfaces, dependencies, and approval evidence
+- Independent verification of the Notion registry source

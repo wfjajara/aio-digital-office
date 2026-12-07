@@ -7,7 +7,7 @@ This inventory distinguishes module identity from repository topology. A reposit
 | Repository | URL or location | Module or shared domain | Relationship | Evidence | Status |
 |---|---|---|---|---|---|
 | aio-digital-office | https://github.com/wfjajara/aio-digital-office | Global architecture and governance | Canonical governance | Repository README and commit `1225e31` | Identified |
-| aio-hub | https://github.com/wfjajara/aio-hub | M01 - AIO Hub | Dedicated implementation/governance repository | README and committed repository evidence | Identified; implementation pending |
+| aio-hub | https://github.com/wfjajara/aio-hub | AIO Hub institutional capability; related to M01 | Project/architecture/governance repository | README and committed repository evidence; Notion M01 registry boundary note | Identified; one-to-one M01 mapping not established |
 | Pending | Pending | M02 | Pending reconciliation | Pending | Unknown |
 | Pending | Pending | M03 | Pending reconciliation | Pending | Unknown |
 | Pending | Pending | M04 | Pending reconciliation | Pending | Unknown |
