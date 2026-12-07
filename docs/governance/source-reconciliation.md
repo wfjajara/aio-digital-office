@@ -29,7 +29,7 @@ The data-source description states that it is the operational documentary regist
 | M07 | Decision Intelligence | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
 | M08 | Integration & Tool Center | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
 | M09 | Organization Management | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
-| M10 | Financial & Resource Intelligence | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
+| M10 | Financial & Resource Intelligence | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | `wfjajara/aiomoney` (candidato — domínio financeiro; pendente decisão do CEO) |
 | M11 | Product Lifecycle & Quality Management | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
 | M12 | Customer & Partner Experience | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |
 | M13 | Growth & Market Intelligence | Official / APPROVED / INCLUDED | PARTIAL | Not recorded | Not established |

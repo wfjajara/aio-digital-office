@@ -66,6 +66,24 @@
 | Módulo | Repositório | Status |
 |--------|-------------|--------|
 | M01 | `wfjagara/aio-hub` | ✅ Aprovado |
+| M02 | Não identificado | ⏸ Pendente |
+| M03 | Não identificado | ⏸ Pendente |
+| M04 | Não identificado | ⏸ Pendente |
+| M05 | Não identificado | ⏸ Pendente |
+| M06 | Não identificado | ⏸ Pendente |
+| M07 | Não identificado | ⏸ Pendente |
+| M08 | Não identificado | ⏸ Pendente |
+| M09 | Não identificado | ⏸ Pendente |
+| M10 | `wfjajara/aiomoney` (candidato) | ⏸ Pendente |
+| M11 | Não identificado | ⏸ Pendente |
+| M12 | Não identificado | ⏸ Pendente |
+| M13 | Não identificado | ⏸ Pendente |
+| M14 | Não identificado | ⏸ Pendente |
+| Shared platform | `wfjajara/aio-visual-atlas` (candidato) | ⏸ Pendente |
+| Shared platform | `wfjajara/aio-prop-control-plane-dev` (candidato) | ⏸ Pendente |
+| Shared platform | `wfjajara/gpt-openbot-bridge` (candidato) | ⏸ Pendente |
+| Shared platform | `wfjajara/aiomoney` (candidato) | ⏸ Pendente |
+| Shared platform | `wfjajara/aio.io` (candidato) | ⏸ Pendente |
 
 ---
 
