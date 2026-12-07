@@ -35,6 +35,39 @@ class SyncDocumentsTests(unittest.TestCase):
             second = (root / "source/example.md").stat().st_mtime_ns
             self.assertEqual(first, second)
 
+
+    def test_dropbox_error_classifier_distinguishes_unsupported(self):
+        entry = object()
+        self.assertEqual(
+            module.classify_dropbox_download_error(entry, RuntimeError("unsupported_file")),
+            "unsupported_file",
+        )
+
+    def test_dropbox_error_classifier_distinguishes_not_found(self):
+        entry = object()
+        self.assertEqual(
+            module.classify_dropbox_download_error(entry, RuntimeError("path not_found")),
+            "not_found",
+        )
+
+    def test_dropbox_error_classifier_preserves_unknown_errors(self):
+        entry = object()
+        self.assertEqual(
+            module.classify_dropbox_download_error(entry, RuntimeError("rate limited")),
+            "error",
+        )
+
+    def test_dropbox_entry_context_includes_name_path_and_id(self):
+        class Entry:
+            name = "report.paper"
+            path_lower = "/reports/report.paper"
+            id = "id:123"
+
+        context = module.dropbox_entry_context(Entry())
+        self.assertIn("report.paper", context)
+        self.assertIn("/reports/report.paper", context)
+        self.assertIn("id:123", context)
+
     def test_config_loader_accepts_sources(self):
         with tempfile.TemporaryDirectory() as temp:
             path = Path(temp) / "sync.yaml"
