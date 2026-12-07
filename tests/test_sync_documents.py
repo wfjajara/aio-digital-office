@@ -1,3 +1,4 @@
+import hashlib
 import importlib.util
 import tempfile
 import unittest
@@ -35,6 +36,46 @@ class SyncDocumentsTests(unittest.TestCase):
             second = (root / "source/example.md").stat().st_mtime_ns
             self.assertEqual(first, second)
 
+
+    def test_write_file_preserves_canonical_and_saves_changed_candidate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            original = b"approved source snapshot"
+            changed = b"new source content"
+            module.write_file(root, "dropbox/report.md", original, False)
+
+            result = module.write_file(root, "dropbox/report.md", changed, False)
+
+            digest = hashlib.sha256(changed).hexdigest()
+            candidate = (
+                root / ".candidates" / "dropbox" /
+                f"report.md.sha256-{digest}.candidate"
+            )
+            self.assertEqual(result, "candidate_created")
+            self.assertEqual((root / "dropbox/report.md").read_bytes(), original)
+            self.assertEqual(candidate.read_bytes(), changed)
+
+    def test_write_file_does_not_overwrite_existing_candidate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            original = b"canonical"
+            changed = b"candidate"
+            module.write_file(root, "notion/page.md", original, False)
+
+            first = module.write_file(root, "notion/page.md", changed, False)
+            second = module.write_file(root, "notion/page.md", changed, False)
+
+            self.assertEqual(first, "candidate_created")
+            self.assertEqual(second, "candidate_exists")
+            self.assertEqual((root / "notion/page.md").read_bytes(), original)
+
+    def test_write_file_dry_run_does_not_create_canonical_or_candidate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            result = module.write_file(root, "box/report.md", b"content", True)
+            self.assertEqual(result, "dry_run")
+            self.assertFalse((root / "box/report.md").exists())
+            self.assertFalse((root / ".candidates").exists())
 
     def test_dropbox_error_classifier_distinguishes_unsupported(self):
         entry = object()
