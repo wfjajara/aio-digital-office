@@ -38,7 +38,7 @@ Four destination files were already present on the work branch but were absent f
 ## 4. Limits and remaining work
 
 - The five source readbacks prove content retrievability/equality for these five files only; they do not prove complete Dropbox parity or source completeness.
-- Forty-seven? **Correction: 50** items in the 67-result scoped Dropbox inventory remain inventoried-only.
+- **50** items in the 67-result scoped Dropbox inventory remain inventoried-only.
 - Box still has 79 inventoried items, 29 selected content exports and 50 inventory-only items awaiting classification/deduplication.
 - Notion descendant/database enumeration remains selective.
 - The active scheduled GitHub document-sync workflow remains unresolved against the manual/documentary-only operating mode; it was not run or changed.
