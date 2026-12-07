@@ -194,7 +194,10 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
     root = response.json()
     title = notion_page_title(root)
 
+    candidate_count = 0
+
     def render_page(page_id: str) -> str:
+        nonlocal candidate_count
         parts = []
         for block in notion_children(page_id, headers):
             block_type = block.get("type")
@@ -207,12 +210,14 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
                 child_page = page_response.json()
                 child_title = notion_page_title(child_page)
                 child_content = f"# {child_title}\n\n" + render_page(block["id"])
-                write_file(
+                write_result = write_file(
                     output_root,
                     f"notion/{safe_name(child_title)}.md",
                     child_content.encode("utf-8"),
                     dry_run,
                 )
+                if write_result in {"candidate_created", "candidate_exists"}:
+                    candidate_count += 1
                 continue
             if block_type == "child_database":
                 continue
@@ -222,9 +227,19 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
         return "".join(parts)
 
     content = f"# {title}\n\n" + render_page(root_id)
-    write_file(output_root, f"notion/{safe_name(title)}.md", content.encode("utf-8"), dry_run)
+    write_result = write_file(
+        output_root, f"notion/{safe_name(title)}.md", content.encode("utf-8"), dry_run
+    )
+    if write_result in {"candidate_created", "candidate_exists"}:
+        candidate_count += 1
 
-    return {"status": "synced", "root": root_id, "documents": 1}
+    status = "synced_with_candidates" if candidate_count else "synced"
+    return {
+        "status": status,
+        "root": root_id,
+        "documents": 1,
+        "candidate_documents": candidate_count,
+    }
 
 
 def classify_dropbox_download_error(entry: object, exc: Exception) -> str:
@@ -260,10 +275,11 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
     )
 
     count = 0
+    candidate_count = 0
     skipped_unsupported = 0
 
     def walk(folder_path: str, relative_prefix: str) -> None:
-        nonlocal count, skipped_unsupported
+        nonlocal count, candidate_count, skipped_unsupported
         entries = client.files_list_folder(folder_path)
         while True:
             for entry in entries.entries:
@@ -295,7 +311,11 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
                         raise SyncError(
                             f"Dropbox download failed ({context}): {exc}"
                         ) from exc
-                    write_file(output_root, f"dropbox/{relative}", response.content, dry_run)
+                    write_result = write_file(
+                        output_root, f"dropbox/{relative}", response.content, dry_run
+                    )
+                    if write_result in {"candidate_created", "candidate_exists"}:
+                        candidate_count += 1
                     count += 1
                 elif isinstance(entry, dropbox.files.FolderMetadata):
                     walk(
@@ -308,11 +328,19 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(root_folder, "")
 
-    status = "synced_with_skips" if skipped_unsupported else "synced"
+    if candidate_count and skipped_unsupported:
+        status = "synced_with_candidates_and_skips"
+    elif candidate_count:
+        status = "synced_with_candidates"
+    elif skipped_unsupported:
+        status = "synced_with_skips"
+    else:
+        status = "synced"
     return {
         "status": status,
         "root": root_folder,
         "documents": count,
+        "candidate_documents": candidate_count,
         "skipped_unsupported": skipped_unsupported,
     }
 
@@ -329,9 +357,10 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
     folder = client.folder(folder_id=root_id)
 
     count = 0
+    candidate_count = 0
 
     def walk(current_folder, relative_prefix: str) -> None:
-        nonlocal count
+        nonlocal count, candidate_count
         offset = 0
         while True:
             items = current_folder.get_items(limit=100, offset=offset)
@@ -350,7 +379,11 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
                         timeout=60,
                     )
                     response.raise_for_status()
-                    write_file(output_root, f"box/{relative}", response.content, dry_run)
+                    write_result = write_file(
+                        output_root, f"box/{relative}", response.content, dry_run
+                    )
+                    if write_result in {"candidate_created", "candidate_exists"}:
+                        candidate_count += 1
                     count += 1
                 elif item.type == "folder":
                     nested = client.folder(folder_id=item.id)
@@ -362,7 +395,13 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(folder, "")
 
-    return {"status": "synced", "root": root_id, "documents": count}
+    status = "synced_with_candidates" if candidate_count else "synced"
+    return {
+        "status": status,
+        "root": root_id,
+        "documents": count,
+        "candidate_documents": candidate_count,
+    }
 
 
 def google_export_mime(suffix: str) -> tuple[str, str]:
@@ -396,9 +435,10 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
     drive = build("drive", "v3", credentials=credentials, cache_discovery=False)
 
     count = 0
+    candidate_count = 0
 
     def walk(folder_id: str, relative_prefix: str) -> None:
-        nonlocal count
+        nonlocal count, candidate_count
         page_token = None
         while True:
             query = f"'{folder_id}' in parents and trashed=false"
@@ -444,7 +484,11 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
                     safe_name(part)
                     for part in f"{relative_prefix}/{relative}".strip("/").split("/")
                 )
-                write_file(output_root, f"google-drive/{relative}", content, dry_run)
+                write_result = write_file(
+                    output_root, f"google-drive/{relative}", content, dry_run
+                )
+                if write_result in {"candidate_created", "candidate_exists"}:
+                    candidate_count += 1
                 count += 1
             page_token = response.get("nextPageToken")
             if not page_token:
@@ -452,7 +496,13 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(root_id, "")
 
-    return {"status": "synced", "root": root_id, "documents": count}
+    status = "synced_with_candidates" if candidate_count else "synced"
+    return {
+        "status": status,
+        "root": root_id,
+        "documents": count,
+        "candidate_documents": candidate_count,
+    }
 
 
 def load_config(path: Path) -> dict:
