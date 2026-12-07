@@ -46,14 +46,14 @@ This index records what the repository governs and what remains blocked by missi
 
 | Work item | Blocker | Next evidence required |
 |---|---|---|
-| Define Module 01 implementation scope | M01 identity and scope reconciled; implementation not established | Approved technical ADR and implementation scope |
-| Define Modules 02-14 | Names and responsibilities absent | Approved module inventory |
+| Define Module 01 implementation scope | Functional mandate is CEO-ratified; technical boundary closure, owner/SoR, and implementation remain unestablished | Technical ratification and implementation evidence |
+| Verify module registry baseline | Accepted by the user as the identity/name baseline; Notion verification remains unverified and evidence is partial | Independent source verification |
+| Define module owners | Functional owner fields are mostly blank; M04 has documentary-only provisional accountability | Approved owner assignments |
 | Assign shared capability owners | No canonical owner evidence | Approved owner assignments |
-| Map canonical repositories | Some repositories identified; module numbering and canonical mapping incomplete | Approved module inventory and repository disposition |
-| Map module contracts | Some route/event evidence found; normative contracts and ownership incomplete | Approved contract inventory |
-| Complete canonical 14-module inventory | Source location unknown after accessible repository searches | Approved module inventory and authority reference |
+| Map canonical repositories | Some repositories identified; no complete module-to-repository mapping | Approved repository dispositions |
+| Map module contracts | Box.com integration contract scope aprovado (AIO-BOX-INTEGRATION-001); contratos de módulo ainda pendentes | Aprovação de contratos de módulo (item 6) |
 | Assign data ownership | Module domains absent | Approved data inventory |
-| Approve security and privacy controls | Module and integration scope absent | Threat and privacy evidence |
+| Approve security and privacy controls | Box.com integration scope aprovado pelo CEO; revisão de segurança e privacidade (item 7) pendente | box-security-privacy-review.md pendente aprovação do item 7 antes do Gate G3 |
 | Approve implementation standards | Standards remain draft | Technical review and approval |
 
 ## Status meaning

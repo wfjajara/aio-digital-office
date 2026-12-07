@@ -8,8 +8,8 @@ This backlog sequences evidence reconciliation and architecture work before impl
 
 | ID | Work item | Gate | Deliverable | Exit criterion |
 |---|---|---|---|---|
-| EVO-001 | Reconcile the official 14-module inventory | G0-G1 | Approved module catalog | All names, IDs, and owners have source evidence |
-| EVO-002 | Reconcile AIO Hub scope | G0-G2 | M01 module record | Identity and scope reconciled; technical implementation remains gated |
+| EVO-001 | Reconcile the official 14-module inventory | G0-G1 | Registry-sourced module catalog | IDs and names transcribed; user accepted the identity/name baseline; independent verification and owner evidence remain separate |
+| EVO-002 | Reconcile the M01 mandate and boundaries | G0-G2 | M01 mandate and boundary record | Functional mandate documented; technical boundaries, owner/SoR, runtime, and implementation evidence remain separate gates |
 | EVO-003 | Map canonical repositories | G1-G3 | Repository inventory | Known candidates mapped; canonical 14-module relationship remains pending |
 
 ## Priority 2 - Platform and contracts

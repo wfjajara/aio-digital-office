@@ -34,6 +34,7 @@ This catalog is the global index of public interfaces between the unified portal
 | PEND-004 | Observability contract | Module-platform | Pending | Approved modules | Pending | Pending | Template only |
 | PROP-SYNC-001 | AIO Prop sync status | Integration or module-platform | AIO Prop control plane | AIO Prop clients | Implemented route; version not established | `wfjajara/aio-prop-control-plane-dev` | Route evidenced; normative contract pending |
 | OPENBOT-SPEC-001 | OpenBot agent spec updated event | Integration event | GPT-OpenBot bridge | OpenBot webhook | Implemented workflow; version not established | `wfjajara/gpt-openbot-bridge` | Workflow evidenced; acceptance not verified |
+| AIO-BOX-INTEGRATION-001 | Box.com file storage integration | Integration contract | Pending (M08 candidate) | Unified portal, M01, M08 | 0.1 | `docs/contracts/box-integration-scope.md` | Escopo aprovado pelo CEO; implementação aguarda Gate G3 |
 
 ## Confirmed contract inventory
 
