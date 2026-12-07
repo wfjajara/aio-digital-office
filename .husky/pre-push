@@ -1,0 +1,9 @@
+#!/usr/bin/env sh
+# AIOX project hook: run the Python test suite before pushing when a venv is available.
+if [ -x ".venv/Scripts/python.exe" ]; then
+  ".venv/Scripts/python.exe" -m unittest discover -s tests
+elif [ -x ".venv/bin/python" ]; then
+  ".venv/bin/python" -m unittest discover -s tests
+else
+  echo "AIOX pre-push: .venv not found, skipping tests (create with: python -m venv .venv && pip install -r requirements-document-sync.txt)"
+fi
