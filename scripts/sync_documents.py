@@ -398,7 +398,7 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(folder, "")
 
-    status = "synced_with_candidates" if candidate_count else "synced"
+    status = sync_status(candidate_count)
     return {
         "status": status,
         "root": root_id,
@@ -499,7 +499,7 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(root_id, "")
 
-    status = "synced_with_candidates" if candidate_count else "synced"
+    status = sync_status(candidate_count)
     return {
         "status": status,
         "root": root_id,
