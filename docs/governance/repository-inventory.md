@@ -54,17 +54,17 @@ Result: **7 repositories, all private; 0 public, 0 forks, 0 archived, 0 template
 
 ### Local clone cross-reference (2026-12-07)
 
-Local `.git` scan under `C:\Users\WFJA` (depth ≤ 4, including `orca\projects`, `source`, and `Documents\GitHub`). Ahead/behind originally used pre-existing local remote-tracking refs — no `git fetch` was performed, so scan-time values were indicative only. **REST resolution (2026-12-07):** re-checked through pure REST endpoints (`GET /user/repos`, `GET /repos/{owner}/{repo}/branches|tags|releases|contributors`, and the compare API). The only remote drift against this snapshot was `aio-digital-office.pushed_at` (13:25:27Z → 18:00:22Z), caused by the push of inventory commit `9f4d65f` itself — that field advances on every later push, so it is inherently point-in-time. Clone sync below was resolved against REST branch tips; `source\aio-hub` remains divergent with an unpublished local commit.
+Local `.git` scan under `C:\Users\WFJA` (depth ≤ 4, including `orca\projects`, `source`, and `Documents\GitHub`). Ahead/behind originally used pre-existing local remote-tracking refs — no `git fetch` was performed, so scan-time values were indicative only. **REST resolution (2026-12-07):** re-checked through pure REST endpoints (`GET /user/repos`, `GET /repos/{owner}/{repo}/branches|tags|releases|contributors`, and the compare API). The only remote drift against this snapshot was `aio-digital-office.pushed_at` (13:25:27Z → 18:00:22Z), caused by the push of inventory commit `9f4d65f` itself — that field advances on every later push, so it is inherently point-in-time. Clone sync below was resolved against REST branch tips; `source\aio-hub` was divergent with an unpublished local commit (preserved in the verified bundle backup taken before its removal — see Findings).
 
 | Repository | Local clones | Notes |
 |---|---|---|
 | aiomoney | none found | No clone in the scanned roots |
 | aio-prop-control-plane-dev | 1 | `orca\projects\…`, `main`, clean, last commit 2026-09-07 (`cc53fd5`) |
-| aio-hub | 2 | `source\aio-hub` on `feat/aio-hub-durable-vertical-slice-001`, divergent vs REST tip `f79bdb4` (local HEAD `db75e9a` unpublished/not in remote), 3 dirty entries; `orca\aio-hub` on `main`, 1 dirty entry |
+| aio-hub | 1 (canonical) | `orca\aio-hub` on `main`, 1 dirty entry (tracked doc). Duplicate `source\aio-hub` removed 2026-12-07 after verified bundle backup (see Findings) |
 | aio-digital-office | 1 | `orca\projects\…`, `docs/aiox-architecture-governance`, in sync with REST tip `9f4d65f` (ahead 2 at scan; resolved by push), clean |
-| aio-visual-atlas | 2 | Root clone on `spike/n3-knowledge-map-2026-11-26`, behind 32 vs REST tip (stale local ref said 30), 4 dirty entries; `orca\…` on `main`, clean |
-| gpt-openbot-bridge | 2 | Root clone on `main`, behind 13 vs REST tip `2364338` (confirmed via REST compare), clean; `orca\…` on `main`, clean, older commit |
-| aio.io | 2 | `orca\projects\aio.io` (1 dirty entry) and `orca\aio.io` (clean), both `master` at `30b83fc` |
+| aio-visual-atlas | 1 (canonical) | `orca\aio-visual-atlas` on `main`, clean. Duplicate root clone removed 2026-12-07 after verified bundle+patch backup |
+| gpt-openbot-bridge | 1 (canonical) | `orca\gpt-openbot-bridge` on `fix/event-driven-webhook-hardening-2026-12-07`, clean. Duplicate root clone removed 2026-12-07 after verified bundle backup |
+| aio.io | 1 (canonical) | `orca\projects\aio.io` on `master` at `30b83fc` (1 untracked entry: `.vscode/`). Duplicate `orca\aio.io` removed 2026-12-07; its Orca registration is hidden |
 
 Third-party clones found locally (excluded from the totals above): `elder-plinius/G0DM0D3`, `xai-org/plugin-marketplace` (cache), and `NousResearch/hermes-agent`.
 
@@ -76,8 +76,8 @@ Third-party clones found locally (excluded from the totals above): `elder-pliniu
 - **Branch sprawl:** 52 branches concentrated in `aio-prop-control-plane-dev` (19) and `aio-hub` (16).
 - **Synchronized push cluster (observation only):** four repositories show `pushed_at` within minutes on 2026-11-27 (03:13:19Z–03:17:41Z); cause not established by this inventory.
 - **`aio.io` anomaly:** size/disk usage 0 KB and no detected language, yet `isEmpty=false`, with `master` as the only non-`main` default branch.
-- **Duplicate local clones:** `aio-hub`, `aio-visual-atlas`, `gpt-openbot-bridge`, and `aio.io` each have two clones in different roots — divergence risk; `aiomoney` has no local clone.
-- **Dirty worktrees at scan time:** `source\aio-hub` (3), `orca\aio-hub` (1), root `aio-visual-atlas` (4), `orca\projects\aio.io` (1).
+- **Duplicate local clones — resolved 2026-12-07:** redundant clones (`source\aio-hub`, root `aio-visual-atlas`, root `gpt-openbot-bridge`, `orca\aio.io`) were removed after verified backups (`git bundle --all`, tracked-dirty patches, untracked/dirty file copies, per-clone `MANIFEST.json`) archived under `C:\Users\WFJA\archive-duplicate-clones-2026-12-07`. Exactly one clone per repository remains (6 total; `aiomoney` has none). The redundant `aio.io` Orca registration is hidden (Orca protects that path from `worktree rm`, and has no repo-remove command). Linked git worktrees (e.g. Orca `remora`, Grok detached worktrees) share the canonical `.git` and are not independent clones.
+- **Dirty worktrees (post-resolution):** `orca\aio-hub` (1 tracked modification) and `orca\projects\aio.io` (1 untracked entry: `.vscode/`); all other canonical clones clean. Dirty state from the removed duplicates was preserved in the archive patches/copies.
 
 ## Confirmed local inventory
 

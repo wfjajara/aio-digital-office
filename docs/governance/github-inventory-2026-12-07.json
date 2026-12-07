@@ -150,7 +150,6 @@
       "has_pages": false,
       "has_discussions_enabled": false,
       "local_clones": [
-        {"path": "C:/Users/WFJA/source/aio-hub", "branch": "feat/aio-hub-durable-vertical-slice-001", "status_vs_upstream_local_refs": "divergent vs REST tip f79bdb464ed765fa9eab417850c0268052e5d4c7: local HEAD db75e9ac559cb83809bbfe0711aa242ce881618d is not present in remote; 1 local commit ahead of stale origin ref c63f29a395bbdf79a491be12f84eeee9487da37a, and REST tip is 58 commits ahead of that stale ref (REST compare)", "dirty_entries": 3, "last_commit": "2026-10-31 21:43:08 -0400 db75e9a test: stabilize PostgreSQL 18 integration suite"},
         {"path": "C:/Users/WFJA/orca/aio-hub", "branch": "main", "status_vs_upstream_local_refs": "main...origin/main", "dirty_entries": 1, "last_commit": "2026-11-04 19:14:12 -0400 2b4da4e test(sync): fix multi-page cursor reset fixture"}
       ]
     },
@@ -233,7 +232,6 @@
       "has_pages": false,
       "has_discussions_enabled": false,
       "local_clones": [
-        {"path": "C:/Users/WFJA/aio-visual-atlas", "branch": "spike/n3-knowledge-map-2026-11-26", "status_vs_upstream_local_refs": "behind 32 vs REST tip 2c877400426a48037eef2904fbf0c5bf8e55257e (REST compare local...tip: ahead_by=32, behind_by=0; stale local ref said behind 30)", "dirty_entries": 4, "last_commit": "2026-11-26 12:14:13 -0400 a65d3af docs(visual-atlas): record mobile target-size coverage"},
         {"path": "C:/Users/WFJA/orca/aio-visual-atlas", "branch": "main", "status_vs_upstream_local_refs": "main...origin/main", "dirty_entries": 0, "last_commit": "2026-11-26 16:33:19 -0400 a694605 Add logged N3 V5 runner using installed Python 3.13"}
       ]
     },
@@ -275,8 +273,7 @@
       "has_pages": false,
       "has_discussions_enabled": false,
       "local_clones": [
-        {"path": "C:/Users/WFJA/gpt-openbot-bridge", "branch": "main", "status_vs_upstream_local_refs": "behind 13 vs REST tip 23643382f4466cc1ecbdaf12cc4890111d26f03c (confirmed via REST compare local...tip: ahead_by=13, behind_by=0)", "dirty_entries": 0, "last_commit": "2026-12-01 01:59:07 +0000 103fe62 feat: resultado da analise da spec redefinicao-mandato-ag21-2026-11-30"},
-        {"path": "C:/Users/WFJA/orca/gpt-openbot-bridge", "branch": "main", "status_vs_upstream_local_refs": "main...origin/main", "dirty_entries": 0, "last_commit": "2026-11-30 23:57:43 -0400 2364338 fix: corrigir relatorio de auditoria (status, reporting, timestamp)"}
+        {"path": "C:/Users/WFJA/orca/gpt-openbot-bridge", "branch": "fix/event-driven-webhook-hardening-2026-12-07", "status_vs_upstream_local_refs": "fix/event-driven-webhook-hardening-2026-12-07...origin/fix/event-driven-webhook-hardening-2026-12-07", "dirty_entries": 0, "last_commit": "2026-12-07 13:33:58 -0400 dd0e3fc refactor: delegate spec delivery to tested local script"}
       ]
     },
     {
@@ -317,8 +314,7 @@
       "has_pages": false,
       "has_discussions_enabled": false,
       "local_clones": [
-        {"path": "C:/Users/WFJA/orca/projects/aio.io", "branch": "master", "status_vs_upstream_local_refs": "master...origin/master", "dirty_entries": 1, "last_commit": "2026-12-04 22:27:11 -0400 30b83fc Initial commit"},
-        {"path": "C:/Users/WFJA/orca/aio.io", "branch": "master", "status_vs_upstream_local_refs": "master...origin/master", "dirty_entries": 0, "last_commit": "2026-12-04 22:27:11 -0400 30b83fc Initial commit"}
+        {"path": "C:/Users/WFJA/orca/projects/aio.io", "branch": "master", "status_vs_upstream_local_refs": "master...origin/master", "dirty_entries": 1, "last_commit": "2026-12-04 22:27:11 -0400 30b83fc Initial commit"}
       ]
     }
   ],
@@ -327,6 +323,7 @@
     "Local ahead/behind values use pre-existing local remote-tracking refs; no git fetch was performed for this inventory, so treat behind/ahead as indicative only.",
     "aio-digital-office contributors_count=2 and gpt-openbot-bridge contributors_count=2 per REST contributors endpoint; all other repositories report 1.",
     "Third-party local clones found during the scan (not owned by wfjajara, excluded from the totals above): elder-plinius/G0DM0D3 at C:/Users/WFJA/Documents/GitHub/G0DM0D3; xai-org/plugin-marketplace at C:/Users/WFJA/.grok/marketplace-cache/c6b314fa671daf8c; NousResearch/hermes-agent at C:/Users/WFJA/AppData/Local/hermes/hermes-agent; plus a remote-less .codex/.tmp/plugins cache at C:/Users/WFJA/.codex/.tmp/plugins.",
-    "REST resolution 2026-12-07: re-checked via pure REST endpoints (GET /user/repos with affiliation owner,collaborator,organization_member; GET /repos/{owner}/{repo}; branches/tags/releases/contributors; compare API). Only remote drift vs the original snapshot was aio-digital-office pushed_at 2026-12-07T13:25:27Z -> 2026-12-07T18:00:22Z, caused by pushing inventory commit 9f4d65f itself; note that any later push advances pushed_at again, so that field is inherently point-in-time. Local clone sync was resolved against REST branch tips (see per-clone status_vs_upstream_local_refs)."
+    "REST resolution 2026-12-07: re-checked via pure REST endpoints (GET /user/repos with affiliation owner,collaborator,organization_member; GET /repos/{owner}/{repo}; branches/tags/releases/contributors; compare API). Only remote drift vs the original snapshot was aio-digital-office pushed_at 2026-12-07T13:25:27Z -> 2026-12-07T18:00:22Z, caused by pushing inventory commit 9f4d65f itself; note that any later push advances pushed_at again, so that field is inherently point-in-time. Local clone sync was resolved against REST branch tips (see per-clone status_vs_upstream_local_refs).",
+    "Duplicate clones resolution 2026-12-07: redundant clones C:/Users/WFJA/source/aio-hub, C:/Users/WFJA/aio-visual-atlas, C:/Users/WFJA/gpt-openbot-bridge, and C:/Users/WFJA/orca/aio.io were removed after verified backups (git bundle --all, tracked-dirty patches, untracked/dirty file copies, per-clone MANIFEST.json) archived under C:/Users/WFJA/archive-duplicate-clones-2026-12-07. Canonical clones kept: one per repository (6 total; aiomoney has no local clone). The redundant orca/aio.io Orca registration was hidden via 'orca repo hide' (Orca refuses worktree rm on that protected path and has no repo-remove command)."
   ]
 }
