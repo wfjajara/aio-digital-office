@@ -83,16 +83,16 @@ Aceita o registro do Notion (`AIO MODULE REGISTRY`) como baseline de identidade 
 | M07 | Não identificado | ⏸ Pendente |
 | M08 | Não identificado | ⏸ Pendente |
 | M09 | Não identificado | ⏸ Pendente |
-| M10 | Não identificado | ⏸ Pendente |
+| M10 | `wfjajara/aiomoney` (candidato — domínio financeiro) | ⏸ Pendente |
 | M11 | Não identificado | ⏸ Pendente |
 | M12 | Não identificado | ⏸ Pendente |
 | M13 | Não identificado | ⏸ Pendente |
 | M14 | Não identificado | ⏸ Pendente |
-| Shared platform | `wfjajara/aio-visual-atlas` (candidato) | ⏸ Pendente |
-| Shared platform | `wfjajara/aio-prop-control-plane-dev` (candidato) | ⏸ Pendente |
-| Shared platform | `wfjajara/gpt-openbot-bridge` (candidato) | ⏸ Pendente |
-| Shared platform | `wfjajara/aiomoney` (candidato) | ⏸ Pendente |
-| Shared platform | `wfjajara/aio.io` (candidato) | ⏸ Pendente |
+| Shared platform | `wfjajara/aio-visual-atlas` (candidato — navegação) | ⏸ Pendente |
+| Shared platform | `wfjajara/aio-prop-control-plane-dev` (candidato — control plane) | ⏸ Pendente |
+| Shared platform | `wfjajara/gpt-openbot-bridge` (candidato — agentes OpenBot) | ⏸ Pendente |
+| Shared platform | `wfjajara/aiomoney` (candidato — domínio financeiro) | ⏸ Pendente |
+| Shared platform | `wfjajara/aio.io` (candidato — portal institucional) | ⏸ Pendente |
 
 ---
 
