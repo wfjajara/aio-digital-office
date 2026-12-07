@@ -54,16 +54,16 @@ Result: **7 repositories, all private; 0 public, 0 forks, 0 archived, 0 template
 
 ### Local clone cross-reference (2026-12-07)
 
-Local `.git` scan under `C:\Users\WFJA` (depth ≤ 4, including `orca\projects`, `source`, and `Documents\GitHub`). Ahead/behind uses pre-existing local remote-tracking refs — no `git fetch` was performed, so treat those values as indicative only.
+Local `.git` scan under `C:\Users\WFJA` (depth ≤ 4, including `orca\projects`, `source`, and `Documents\GitHub`). Ahead/behind originally used pre-existing local remote-tracking refs — no `git fetch` was performed, so scan-time values were indicative only. **REST resolution (2026-12-07):** re-checked through pure REST endpoints (`GET /user/repos`, `GET /repos/{owner}/{repo}/branches|tags|releases|contributors`, and the compare API). The only remote drift against this snapshot was `aio-digital-office.pushed_at` (13:25:27Z → 18:00:22Z), caused by the push of inventory commit `9f4d65f` itself — that field advances on every later push, so it is inherently point-in-time. Clone sync below was resolved against REST branch tips; `source\aio-hub` remains divergent with an unpublished local commit.
 
 | Repository | Local clones | Notes |
 |---|---|---|
 | aiomoney | none found | No clone in the scanned roots |
 | aio-prop-control-plane-dev | 1 | `orca\projects\…`, `main`, clean, last commit 2026-09-07 (`cc53fd5`) |
-| aio-hub | 2 | `source\aio-hub` on `feat/aio-hub-durable-vertical-slice-001`, ahead 1, 3 dirty entries; `orca\aio-hub` on `main`, 1 dirty entry |
-| aio-digital-office | 1 | `orca\projects\…`, `docs/aiox-architecture-governance`, ahead 2, clean |
-| aio-visual-atlas | 2 | Root clone on `spike/n3-knowledge-map-2026-11-26`, behind 30, 4 dirty entries; `orca\…` on `main`, clean |
-| gpt-openbot-bridge | 2 | Root clone on `main`, behind 13, clean; `orca\…` on `main`, clean, older commit |
+| aio-hub | 2 | `source\aio-hub` on `feat/aio-hub-durable-vertical-slice-001`, divergent vs REST tip `f79bdb4` (local HEAD `db75e9a` unpublished/not in remote), 3 dirty entries; `orca\aio-hub` on `main`, 1 dirty entry |
+| aio-digital-office | 1 | `orca\projects\…`, `docs/aiox-architecture-governance`, in sync with REST tip `9f4d65f` (ahead 2 at scan; resolved by push), clean |
+| aio-visual-atlas | 2 | Root clone on `spike/n3-knowledge-map-2026-11-26`, behind 32 vs REST tip (stale local ref said 30), 4 dirty entries; `orca\…` on `main`, clean |
+| gpt-openbot-bridge | 2 | Root clone on `main`, behind 13 vs REST tip `2364338` (confirmed via REST compare), clean; `orca\…` on `main`, clean, older commit |
 | aio.io | 2 | `orca\projects\aio.io` (1 dirty entry) and `orca\aio.io` (clean), both `master` at `30b83fc` |
 
 Third-party clones found locally (excluded from the totals above): `elder-plinius/G0DM0D3`, `xai-org/plugin-marketplace` (cache), and `NousResearch/hermes-agent`.
