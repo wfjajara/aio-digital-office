@@ -1,0 +1,25 @@
+schema: 1
+story: '0.1'
+gate: CONCERNS
+status_reason: 'All acceptance criteria are met with doctor/validate/test evidence; non-blocking concerns remain on unavailable CodeRabbit automation and undefined npm lint/typecheck gates for this Python/docs repository.'
+reviewer: 'Quinn'
+reviewed_revision: 'base:f6d38e9bb7db7da4414cfab62d858ef4f worktree:story=2475c0f454f47b350a13036065ae08a803bba7d1,report=f69fad87d1369f5d49c206c9275763e58f6f3e73'
+updated: '2026-12-07T20:56:37Z'
+top_issues:
+  - id: 'TEST-001'
+    severity: medium
+    finding: 'CodeRabbit CLI is not installed (~/.local/bin/coderabbit absent in WSL), so the automated self-healing review loop could not run; manual review fallback was used per core-config graceful_degradation.'
+    suggested_action: 'Install and authenticate CodeRabbit before merging framework/vendor changes to main.'
+  - id: 'MNT-001'
+    severity: medium
+    finding: 'Constitution Article V gates (npm run lint/typecheck/build) have no scripts in this Python/docs repository root package.json; quality evidence relied on .venv unittest plus aiox doctor/validate.'
+    suggested_action: 'Define real lint/typecheck/test commands for this repo or formally record them as N/A in lifecycle docs before scaling SDC.'
+  - id: 'DOC-001'
+    severity: low
+    finding: 'Generated AGENTS.md template assumes a framework-dev layout (bin/, packages/ at root), which does not match this installed-project layout (.aiox-core/ + sibling aio-framework repo).'
+    suggested_action: 'Align the template at the next pinned core update via installer merge; do not hand-edit protected generated surfaces.'
+  - id: 'REQ-001'
+    severity: low
+    finding: 'Standalone pilot story has no parent epic; traceability rests on the audit/installation evidence references instead of an epic contract.'
+    suggested_action: 'Link this pilot to a parent epic/initiative when promoting the installation beyond smoke-test scope.'
+waiver: { active: false }
