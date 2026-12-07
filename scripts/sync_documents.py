@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -42,14 +43,45 @@ def safe_name(name: str) -> str:
     return name or "untitled"
 
 
-def write_file(output_root: Path, relative_path: str, content: bytes, dry_run: bool) -> None:
-    if dry_run:
-        return
+def write_file(output_root: Path, relative_path: str, content: bytes, dry_run: bool) -> str:
+    """
+    Write a new snapshot, leave identical snapshots untouched, and preserve
+    changed content as a hash-addressed candidate instead of replacing it.
+    Candidate promotion is deliberately a separate reviewed operation.
+    """
     destination = output_root / relative_path
+    if dry_run:
+        return "dry_run"
+
     destination.parent.mkdir(parents=True, exist_ok=True)
-    if destination.exists() and destination.read_bytes() == content:
-        return
-    destination.write_bytes(content)
+    if not destination.exists():
+        destination.write_bytes(content)
+        return "created"
+
+    existing = destination.read_bytes()
+    if existing == content:
+        return "unchanged"
+
+    digest = hashlib.sha256(content).hexdigest()
+    candidate_name = f"{destination.name}.sha256-{digest}.candidate"
+    candidate = output_root / ".candidates" / Path(relative_path).parent / candidate_name
+    candidate.parent.mkdir(parents=True, exist_ok=True)
+
+    if candidate.exists():
+        if candidate.read_bytes() != content:
+            raise SyncError(
+                f"Candidate hash-path collision for {relative_path}: {candidate}"
+            )
+        return "candidate_exists"
+
+    candidate.write_bytes(content)
+    print(
+        "Snapshot changed; canonical file preserved and candidate saved: "
+        f"path={relative_path!r}, candidate={candidate.relative_to(output_root)!s}, "
+        f"sha256={digest}",
+        file=sys.stderr,
+    )
+    return "candidate_created"
 
 
 def notion_rich_text(rich_text: Iterable[dict]) -> str:
