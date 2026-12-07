@@ -195,7 +195,7 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
     return {"status": "synced", "root": root_id, "documents": 1}
 
 
-def classify_dropbox_download_error(entry: dict, exc: Exception) -> str:
+def classify_dropbox_download_error(entry: object, exc: Exception) -> str:
     """Classify download errors without silently losing the source entry."""
     message = str(exc)
     if "unsupported_file" in message:
@@ -205,7 +205,7 @@ def classify_dropbox_download_error(entry: dict, exc: Exception) -> str:
     return "error"
 
 
-def dropbox_entry_context(entry: dict) -> str:
+def dropbox_entry_context(entry: object) -> str:
     name = getattr(entry, "name", "unknown")
     path = getattr(entry, "path_lower", "unknown")
     file_id = getattr(entry, "id", "unknown")
