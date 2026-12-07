@@ -28,6 +28,57 @@ This inventory distinguishes module identity from repository topology. A reposit
 | aio.io | https://github.com/wfjajara/aio.io | Candidate portal or experience capability | Repository identity; contents require reconciliation | Repository inventory | Scope pending |
 | Shared platform candidates | Not mapped | Cross-cutting shared platform | Ownership pending | Repository inventory | Unknown |
 
+## GitHub inventory snapshot — 2026-12-07
+
+Complete remote inventory obtained with the GitHub CLI (`gh`) for account `wfjajara` ("aio.io", account created 2026-08-19T23:35:47Z). Sources cross-checked:
+
+- GraphQL `viewer.repositories` with owner affiliations `OWNER`, `COLLABORATOR`, `ORGANIZATION_MEMBER`: **7 repositories**, **0 organizations**.
+- `gh repo list wfjajara --limit 1000` (including languages, topics, homepage, sizes).
+- REST `repos/{owner}/{repo}` plus `branches`, `tags`, `releases`, and `contributors` per repository (paginated).
+
+Structured snapshot: `docs/governance/github-inventory-2026-12-07.json`.
+
+Result: **7 repositories, all private; 0 public, 0 forks, 0 archived, 0 templates, 0 mirrors.** This confirms the seven repositories already listed in the table above — no remote repository exists outside that list, and the account belongs to no organization. Confirmation of the list does **not** establish any M01–M14 mapping (see "Mapping limitations").
+
+| Repository | Default branch | Primary language | Size (KB) | Created (UTC) | Last push (UTC) | Branches | Tags / Releases | Contributors | Open issues* | Homepage | Description |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| aiomoney | main | — | 2 | 2026-08-26 | 2026-11-27 | 2 | 0 / 0 | 1 | 1 | — | — |
+| aio-prop-control-plane-dev | main | JavaScript | 409 | 2026-09-06 | 2026-11-27 | 19 | 0 / 0 | 1 | 9 | aio-prop-control-plane-dev.vercel.app | — |
+| aio-hub | main | JavaScript | 811 | 2026-10-30 | 2026-11-27 | 16 | 0 / 0 | 1 | 8 | aio-hub-rouge.vercel.app | — |
+| aio-digital-office | main | Python | 7,461 | 2026-11-04 | 2026-12-07 | 6 | 0 / 0 | 2 | 2 | — | — |
+| aio-visual-atlas | main | Batchfile | 287 | 2026-11-25 | 2026-11-27 | 5 | 0 / 0 | 1 | 1 | — | — |
+| gpt-openbot-bridge | main | — | 51 | 2026-11-30 | 2026-12-07 | 3 | 0 / 0 | 2 | 1 | — | OpenBot agent specs and webhook automation |
+| aio.io | master | — | 0 | 2026-12-05 | 2026-12-05 | 1 | 0 / 0 | 1 | 0 | — | — |
+
+\* REST `open_issues_count`, which includes pull requests. Totals: 9,021 KB disk usage, 52 branches, 0 tags, 0 releases, 22 open issues/PRs, 0 stars, 0 forks, 0 watchers. No repository has a license, topics, wiki, pages, or discussions; issues and projects are enabled on all seven.
+
+### Local clone cross-reference (2026-12-07)
+
+Local `.git` scan under `C:\Users\WFJA` (depth ≤ 4, including `orca\projects`, `source`, and `Documents\GitHub`). Ahead/behind uses pre-existing local remote-tracking refs — no `git fetch` was performed, so treat those values as indicative only.
+
+| Repository | Local clones | Notes |
+|---|---|---|
+| aiomoney | none found | No clone in the scanned roots |
+| aio-prop-control-plane-dev | 1 | `orca\projects\…`, `main`, clean, last commit 2026-09-07 (`cc53fd5`) |
+| aio-hub | 2 | `source\aio-hub` on `feat/aio-hub-durable-vertical-slice-001`, ahead 1, 3 dirty entries; `orca\aio-hub` on `main`, 1 dirty entry |
+| aio-digital-office | 1 | `orca\projects\…`, `docs/aiox-architecture-governance`, ahead 2, clean |
+| aio-visual-atlas | 2 | Root clone on `spike/n3-knowledge-map-2026-11-26`, behind 30, 4 dirty entries; `orca\…` on `main`, clean |
+| gpt-openbot-bridge | 2 | Root clone on `main`, behind 13, clean; `orca\…` on `main`, clean, older commit |
+| aio.io | 2 | `orca\projects\aio.io` (1 dirty entry) and `orca\aio.io` (clean), both `master` at `30b83fc` |
+
+Third-party clones found locally (excluded from the totals above): `elder-plinius/G0DM0D3`, `xai-org/plugin-marketplace` (cache), and `NousResearch/hermes-agent`.
+
+### Findings
+
+- **Coverage confirmed:** the 7 remote repositories match the governance table exactly; no organization repositories exist for this account.
+- **All private, none released:** 7 private, 0 public; 0 tags and 0 releases in every repository; no licenses or topics anywhere; descriptions missing in 6 of 7; homepages present in only 2.
+- **Size concentrated:** `aio-digital-office` accounts for 7,461 of 9,021 KB (≈83%).
+- **Branch sprawl:** 52 branches concentrated in `aio-prop-control-plane-dev` (19) and `aio-hub` (16).
+- **Synchronized push cluster (observation only):** four repositories show `pushed_at` within minutes on 2026-11-27 (03:13:19Z–03:17:41Z); cause not established by this inventory.
+- **`aio.io` anomaly:** size/disk usage 0 KB and no detected language, yet `isEmpty=false`, with `master` as the only non-`main` default branch.
+- **Duplicate local clones:** `aio-hub`, `aio-visual-atlas`, `gpt-openbot-bridge`, and `aio.io` each have two clones in different roots — divergence risk; `aiomoney` has no local clone.
+- **Dirty worktrees at scan time:** `source\aio-hub` (3), `orca\aio-hub` (1), root `aio-visual-atlas` (4), `orca\projects\aio.io` (1).
+
 ## Confirmed local inventory
 
 - Branch: `main`
