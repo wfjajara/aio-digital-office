@@ -195,6 +195,23 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
     return {"status": "synced", "root": root_id, "documents": 1}
 
 
+def classify_dropbox_download_error(entry: dict, exc: Exception) -> str:
+    """Classify download errors without silently losing the source entry."""
+    message = str(exc)
+    if "unsupported_file" in message:
+        return "unsupported_file"
+    if "not_found" in message:
+        return "not_found"
+    return "error"
+
+
+def dropbox_entry_context(entry: dict) -> str:
+    name = getattr(entry, "name", "unknown")
+    path = getattr(entry, "path_lower", "unknown")
+    file_id = getattr(entry, "id", "unknown")
+    return f"name={name!r}, path_lower={path!r}, file_id={file_id!r}"
+
+
 def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
     import dropbox
 
@@ -211,9 +228,10 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
     )
 
     count = 0
+    skipped_unsupported = 0
 
     def walk(folder_path: str, relative_prefix: str) -> None:
-        nonlocal count
+        nonlocal count, skipped_unsupported
         entries = client.files_list_folder(folder_path)
         while True:
             for entry in entries.entries:
@@ -225,12 +243,26 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
                     try:
                         _, response = client.files_download(entry.path_lower)
                     except dropbox.exceptions.ApiError as exc:
+                        classification = classify_dropbox_download_error(entry, exc)
+                        context = dropbox_entry_context(entry)
                         if (
                             getattr(exc.error, "is_folder", lambda: False)()
-                            or "unsupported_file" in str(exc)
+                            or classification == "unsupported_file"
                         ):
+                            skipped_unsupported += 1
+                            print(
+                                f"Dropbox skipped unsupported entry ({context}): {exc}",
+                                file=sys.stderr,
+                            )
                             continue
-                        raise
+                        if classification == "not_found":
+                            raise SyncError(
+                                "Dropbox entry disappeared or moved after listing "
+                                f"({context}): {exc}"
+                            ) from exc
+                        raise SyncError(
+                            f"Dropbox download failed ({context}): {exc}"
+                        ) from exc
                     write_file(output_root, f"dropbox/{relative}", response.content, dry_run)
                     count += 1
                 elif isinstance(entry, dropbox.files.FolderMetadata):
@@ -244,7 +276,13 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(root_folder, "")
 
-    return {"status": "synced", "root": root_folder, "documents": count}
+    status = "synced_with_skips" if skipped_unsupported else "synced"
+    return {
+        "status": status,
+        "root": root_folder,
+        "documents": count,
+        "skipped_unsupported": skipped_unsupported,
+    }
 
 
 def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
