@@ -8,7 +8,7 @@ The Box folder inventory contains 79 files. Grouping by filename/version pattern
 | Family | Files |
 |---|---:|
 | IA-05 Chat Activity Log | 4 |
-| AIO Documentary Recovery Register v0.1/v0.2 (main family) | 2, plus C001-C029 variant |
+| AIO Documentary Recovery Register v0.1/v0.2 (main family) | 2; C001-C029 variant is counted among the 38 single-occurrence names |
 | AIO-DO Visual Atlas Skill | 5 |
 | AIO E-book Publishing Standard | 3 |
 | AIO-M08-SK-01 | 2 |
@@ -22,7 +22,7 @@ The Box folder inventory contains 79 files. Grouping by filename/version pattern
 | M09-SK-03 | 4 |
 | PROP-SK-03 | 2 |
 
-The listed family counts sum to 41 files when the Recovery Register C001-C029 variant is treated as a separate variant rather than part of the two-file main family. 38 other filenames occur once. Total: 79.
+The 14 multi-file families sum to 41 files. The C001-C029 Recovery Register variant is a separate filename and is included among the 38 single-occurrence names. Total: 41 + 38 = 79.
 
 ## 2. Content comparisons performed
 
@@ -36,3 +36,7 @@ The listed family counts sum to 41 files when the Recovery Register C001-C029 va
 The other multi-file families were identified by names, sizes and metadata but were not fully text-compared in this pass. Preserve all revisions. Do not delete, merge, overwrite or collapse any family. For each family, still identify the canonical source, effective latest revision, material differences, approval state and destination.
 
 **State:** filename grouping and four family comparisons IMPLEMENTED; sample content readback VERIFIED; no technical tests; no SYNCED claim. Classification of all 79 Box files remains PARTIAL.
+
+## 4. Count clarification — 2026-12-10
+
+This revision corrects the prior sentence that ambiguously included the C001-C029 variant in the 41-file multi-file-family sum. The 14 listed families total 41 files; the C001-C029 Recovery Register variant is one of the 38 single-occurrence filenames under the applied grouping rule. Total inventory remains 79. No source classification or file identity changed.
