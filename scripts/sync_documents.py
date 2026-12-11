@@ -534,7 +534,6 @@ def main() -> int:
     }
 
     manifest = {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
         "dry_run": args.dry_run,
         "sources": {},
     }
