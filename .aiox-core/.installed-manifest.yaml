@@ -3,10 +3,10 @@
 # Used for brownfield upgrades to detect changes
 # DO NOT EDIT MANUALLY
 #
-installed_at: '2026-12-07T20:14:02.814Z'
-installed_from: aiox-core@5.4.0
-installed_version: 5.4.0
-source_manifest_hash: sha256:a74062751256cb094da487cae82a9e9998d3c02c2ee09084412a56ae7b63c4ba
+installed_at: '2026-12-11T22:43:56.413Z'
+installed_from: aiox-core@5.4.1
+installed_version: 5.4.1
+source_manifest_hash: sha256:ec06b843f98a26ad8ac4a701d8a405a9fd341c7be69df5da4b3bf5892cdde47a
 file_count: 1172
 files:
   - path: cli/commands/config/index.js
@@ -2899,7 +2899,7 @@ files:
     hash: sha256:af57dca79ef55cdf274432f4abb4c20a9778b95e107ca148f47ace14782c5828
     modified_by_user: false
   - path: package.json
-    hash: sha256:bc9e3ffae60d398652ac6f1732e49cb01373f33d47ef32e7f46c081263d1fe72
+    hash: sha256:f7de5907215c34b2a28ad1ce7c9cf6696e6eacec15681902b9408cc062a27e1f
     modified_by_user: false
   - path: product/checklists/accessibility-wcag-checklist.md
     hash: sha256:56126182b25e9b7bdde43f75315e33167eb49b1f9a9cb0e9a37bc068af40aeab

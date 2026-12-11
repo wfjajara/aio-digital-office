@@ -1,6 +1,6 @@
 {
-  "version": "5.4.0",
-  "installedAt": "2026-12-07T20:14:02.809Z",
+  "version": "5.4.1",
+  "installedAt": "2026-12-11T22:43:56.407Z",
   "mode": "project-development",
   "fileHashes": {
     "cli/commands/config/index.js": "sha256:356d0cac24747a323fe52089a933d5e5583777cb1f07568e01e43ab0e2c3bcdc",
@@ -966,7 +966,7 @@
     "monitor/hooks/stop.py": "sha256:edb382f0cf46281a11a8588bc20eafa7aa2b5cc3f4ad775d71b3d20a7cfab385",
     "monitor/hooks/subagent_stop.py": "sha256:fa5357309247c71551dba0a19f28dd09bebde749db033d6657203b50929c0a42",
     "monitor/hooks/user_prompt_submit.py": "sha256:af57dca79ef55cdf274432f4abb4c20a9778b95e107ca148f47ace14782c5828",
-    "package.json": "sha256:bc9e3ffae60d398652ac6f1732e49cb01373f33d47ef32e7f46c081263d1fe72",
+    "package.json": "sha256:f7de5907215c34b2a28ad1ce7c9cf6696e6eacec15681902b9408cc062a27e1f",
     "product/checklists/accessibility-wcag-checklist.md": "sha256:56126182b25e9b7bdde43f75315e33167eb49b1f9a9cb0e9a37bc068af40aeab",
     "product/checklists/architect-checklist.md": "sha256:ecbcc8e6b34f813bc73ebcc28482c045ef12c6b17808ee6f70a808eee1818911",
     "product/checklists/change-checklist.md": "sha256:edaa126d5db726fce3a422be6441928b1177fe13e5e8defe2d2cb8959acd1439",
