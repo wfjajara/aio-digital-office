@@ -1,8 +1,10 @@
 import hashlib
 import importlib.util
+import os
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 
 spec = importlib.util.spec_from_file_location(
@@ -126,6 +128,73 @@ class SyncDocumentsTests(unittest.TestCase):
             path.write_text("sources:\n  notion:\n    enabled: false\n", encoding="utf-8")
             config = module.load_config(path)
             self.assertFalse(config["sources"]["notion"]["enabled"])
+
+
+    def test_promote_candidates_moves_verified_candidate_to_canonical(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            module.write_file(root, "notion/page.md", b"old", False)
+            self.assertEqual(module.write_file(root, "notion/page.md", b"new-content", False), "candidate_created")
+            summary = module.promote_candidates(root, False)
+            self.assertEqual(summary["promoted"], 1)
+            self.assertEqual(summary["skipped"], 0)
+            self.assertEqual((root / "notion" / "page.md").read_bytes(), b"new-content")
+            self.assertEqual(list((root / ".candidates").rglob("*.candidate")), [])
+
+    def test_promote_candidates_skips_hash_mismatch(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            module.write_file(root, "notion/page.md", b"old", False)
+            module.write_file(root, "notion/page.md", b"new", False)
+            candidate = next((root / ".candidates").rglob("*.candidate"))
+            candidate.write_bytes(b"tampered")
+            summary = module.promote_candidates(root, False)
+            self.assertEqual(summary["promoted"], 0)
+            self.assertEqual(summary["skipped"], 1)
+            self.assertEqual((root / "notion" / "page.md").read_bytes(), b"old")
+
+    def test_notion_incremental_skips_unchanged_subtree(self):
+        class Resp:
+            def __init__(self, payload):
+                self._payload = payload
+
+            def json(self):
+                return self._payload
+
+        calls = []
+
+        def fake_request(method, url, headers=None, params=None, **_kwargs):
+            calls.append(url)
+            if url.endswith("/pages/root1"):
+                return Resp({
+                    "id": "root1",
+                    "last_edited_time": "2026-12-01T00:00:00Z",
+                    "properties": {"title": {"type": "title", "title": [{"plain_text": "Root"}]}},
+                })
+            if url.endswith("/pages/child1"):
+                return Resp({
+                    "id": "child1",
+                    "last_edited_time": "2026-12-01T00:00:00Z",
+                    "properties": {"title": {"type": "title", "title": [{"plain_text": "Child"}]}},
+                })
+            if url.endswith("/blocks/root1/children"):
+                return Resp({"results": [{"id": "child1", "type": "child_page", "child_page": {"title": "Child"}}], "has_more": False})
+            if url.endswith("/blocks/child1/children"):
+                return Resp({"results": [{"id": "b2", "type": "paragraph", "paragraph": {"rich_text": [{"plain_text": "hello", "annotations": {}}]}, "has_children": False}], "has_more": False})
+            raise AssertionError(f"unexpected url {url}")
+
+        provider = {"token_env": "NOTION_TOKEN", "root_page_id": "root1"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            with mock.patch.dict(os.environ, {"NOTION_TOKEN": "test-token"}):
+                with mock.patch.object(module, "notion_request", fake_request):
+                    first = module.sync_notion(root, provider, False, cache=None)
+                    self.assertTrue((root / "notion" / "Child.md").exists())
+                    self.assertEqual(sum(1 for u in calls if "blocks/child1/children" in u), 1)
+                    calls.clear()
+                    second = module.sync_notion(root, provider, False, cache={"pages": first["pages"]})
+                    self.assertEqual([u for u in calls if "blocks/child1/children" in u], [])
+                    self.assertGreaterEqual(second["skipped_documents"], 1)
 
 
 if __name__ == "__main__":
