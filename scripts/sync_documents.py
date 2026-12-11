@@ -84,6 +84,52 @@ def write_file(output_root: Path, relative_path: str, content: bytes, dry_run: b
     return "candidate_created"
 
 
+def load_existing_manifest(output_root: Path) -> dict:
+    """Best-effort read of the previous run's manifest (incremental cache)."""
+    path = output_root / "manifest.json"
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def promote_candidates(output_root: Path, dry_run: bool) -> dict:
+    """
+    Promote hash-verified .candidates files to their canonical snapshot paths.
+
+    This is the deliberate, separately-invoked second half of the candidate
+    flow: sync never overwrites a canonical snapshot with changed content;
+    a human (or a workflow_dispatch with promote enabled) reviews and runs
+    this to land the candidate. Hash mismatch = skip, never promote.
+    """
+    candidates_root = output_root / ".candidates"
+    promoted: list[str] = []
+    skipped: list[str] = []
+    if not candidates_root.exists():
+        return {"promoted": 0, "skipped": 0, "files": promoted}
+    for candidate in sorted(candidates_root.rglob("*.candidate")):
+        rel_str = str(candidate.relative_to(output_root))
+        match = re.search(r"\.sha256-([0-9a-f]{64})\.candidate$", candidate.name)
+        if not match:
+            skipped.append(rel_str)
+            continue
+        content = candidate.read_bytes()
+        if hashlib.sha256(content).hexdigest() != match.group(1):
+            skipped.append(rel_str)
+            continue
+        canonical_rel = candidate.relative_to(candidates_root).with_name(candidate.name[: match.start()])
+        if not dry_run:
+            destination = output_root / canonical_rel
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_bytes(content)
+            candidate.unlink()
+        promoted.append(str(canonical_rel))
+    return {"promoted": len(promoted), "skipped": len(skipped), "files": promoted}
+
+
 def notion_rich_text(rich_text: Iterable[dict]) -> str:
     output = []
     for item in rich_text:
@@ -189,7 +235,7 @@ def sync_status(candidate_count: int, skipped_unsupported: int = 0) -> str:
     return "synced"
 
 
-def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
+def sync_notion(output_root: Path, provider: dict, dry_run: bool, cache: dict | None = None) -> dict:
     token = env_value({}, provider, "token_env")
     root_id = provider.get("root_page_id")
     if not root_id:
@@ -205,9 +251,28 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
     title = notion_page_title(root)
 
     candidate_count = 0
+    skipped = 0
+    cached_pages = cache.get("pages") if isinstance(cache, dict) and isinstance(cache.get("pages"), dict) else {}
+    pages_cache: dict = {}
+
+    def _record_page(page_id: str, relative_path: str, last_edited: str | None, write_result: str) -> None:
+        # Only advance the cache when the canonical file holds the rendered
+        # content (created/unchanged). Candidate-pending pages keep the old
+        # cache entry so the next run re-renders until promotion lands.
+        if write_result in {"created", "unchanged"}:
+            dest = output_root / relative_path
+            if dest.exists():
+                pages_cache[page_id] = {
+                    "path": relative_path,
+                    "last_edited_time": last_edited,
+                    "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
+                }
+                return
+        if page_id in cached_pages:
+            pages_cache[page_id] = cached_pages[page_id]
 
     def render_page(page_id: str) -> str:
-        nonlocal candidate_count
+        nonlocal candidate_count, skipped
         parts = []
         for block in notion_children(page_id, headers):
             block_type = block.get("type")
@@ -219,15 +284,28 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
                 )
                 child_page = page_response.json()
                 child_title = notion_page_title(child_page)
+                child_rel = f"notion/{safe_name(child_title)}.md"
+                cached = cached_pages.get(block["id"])
+                if (
+                    cached
+                    and cached.get("last_edited_time") == child_page.get("last_edited_time")
+                    and cached.get("path") == child_rel
+                ):
+                    dest = output_root / child_rel
+                    if dest.exists() and hashlib.sha256(dest.read_bytes()).hexdigest() == cached.get("sha256"):
+                        skipped += 1
+                        pages_cache[block["id"]] = cached
+                        continue
                 child_content = f"# {child_title}\n\n" + render_page(block["id"])
                 write_result = write_file(
                     output_root,
-                    f"notion/{safe_name(child_title)}.md",
+                    child_rel,
                     child_content.encode("utf-8"),
                     dry_run,
                 )
                 if write_result in {"candidate_created", "candidate_exists"}:
                     candidate_count += 1
+                _record_page(block["id"], child_rel, child_page.get("last_edited_time"), write_result)
                 continue
             if block_type == "child_database":
                 continue
@@ -237,11 +315,13 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
         return "".join(parts)
 
     content = f"# {title}\n\n" + render_page(root_id)
+    root_rel = f"notion/{safe_name(title)}.md"
     write_result = write_file(
-        output_root, f"notion/{safe_name(title)}.md", content.encode("utf-8"), dry_run
+        output_root, root_rel, content.encode("utf-8"), dry_run
     )
     if write_result in {"candidate_created", "candidate_exists"}:
         candidate_count += 1
+    _record_page(root_id, root_rel, root.get("last_edited_time"), write_result)
 
     status = sync_status(candidate_count)
     return {
@@ -249,6 +329,8 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool) -> dict:
         "root": root_id,
         "documents": 1,
         "candidate_documents": candidate_count,
+        "skipped_documents": skipped,
+        "pages": pages_cache,
     }
 
 
@@ -269,7 +351,7 @@ def dropbox_entry_context(entry: object) -> str:
     return f"name={name!r}, path_lower={path!r}, file_id={file_id!r}"
 
 
-def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
+def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict | None = None) -> dict:
     import dropbox
 
     app_key = env_value({}, provider, "app_key_env")
@@ -287,9 +369,13 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
     count = 0
     candidate_count = 0
     skipped_unsupported = 0
+    skipped_missing = 0
+    skipped_incremental = 0
+    cached_files = cache.get("files") if isinstance(cache, dict) and isinstance(cache.get("files"), dict) else {}
+    files_cache: dict = {}
 
     def walk(folder_path: str, relative_prefix: str) -> None:
-        nonlocal count, candidate_count, skipped_unsupported
+        nonlocal count, candidate_count, skipped_unsupported, skipped_missing, skipped_incremental
         entries = client.files_list_folder(folder_path)
         while True:
             for entry in entries.entries:
@@ -298,6 +384,17 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
                         safe_name(part)
                         for part in f"{relative_prefix}/{entry.name}".strip("/").split("/")
                     )
+                    dest_rel = f"dropbox/{relative}"
+                    sm_value = getattr(entry, "server_modified", None)
+                    server_modified = sm_value.isoformat() if hasattr(sm_value, "isoformat") else (str(sm_value) if sm_value else None)
+                    cached = cached_files.get(dest_rel)
+                    if cached and cached.get("size") == getattr(entry, "size", None) and cached.get("server_modified") == server_modified:
+                        dest = output_root / dest_rel
+                        if dest.exists() and hashlib.sha256(dest.read_bytes()).hexdigest() == cached.get("sha256"):
+                            skipped_incremental += 1
+                            files_cache[dest_rel] = cached
+                            count += 1
+                            continue
                     try:
                         _, response = client.files_download(entry.path_lower)
                     except dropbox.exceptions.ApiError as exc:
@@ -314,18 +411,33 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
                             )
                             continue
                         if classification == "not_found":
-                            raise SyncError(
-                                "Dropbox entry disappeared or moved after listing "
-                                f"({context}): {exc}"
-                            ) from exc
+                            # Entry vanished between listing and download (TOCTOU):
+                            # the next listing is the truth, so skip instead of
+                            # failing the whole provider (and the whole job).
+                            skipped_missing += 1
+                            print(
+                                f"Dropbox skipped vanished entry ({context}): {exc}",
+                                file=sys.stderr,
+                            )
+                            continue
                         raise SyncError(
                             f"Dropbox download failed ({context}): {exc}"
                         ) from exc
                     write_result = write_file(
-                        output_root, f"dropbox/{relative}", response.content, dry_run
+                        output_root, dest_rel, response.content, dry_run
                     )
                     if write_result in {"candidate_created", "candidate_exists"}:
                         candidate_count += 1
+                    if write_result in {"created", "unchanged"}:
+                        dest = output_root / dest_rel
+                        if dest.exists():
+                            files_cache[dest_rel] = {
+                                "size": getattr(entry, "size", None),
+                                "server_modified": server_modified,
+                                "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
+                            }
+                    elif dest_rel in cached_files:
+                        files_cache[dest_rel] = cached_files[dest_rel]
                     count += 1
                 elif isinstance(entry, dropbox.files.FolderMetadata):
                     walk(
@@ -338,13 +450,16 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(root_folder, "")
 
-    status = sync_status(candidate_count, skipped_unsupported)
+    status = sync_status(candidate_count, skipped_unsupported + skipped_missing)
     return {
         "status": status,
         "root": root_folder,
         "documents": count,
         "candidate_documents": candidate_count,
         "skipped_unsupported": skipped_unsupported,
+        "skipped_missing": skipped_missing,
+        "skipped_documents": skipped_incremental,
+        "files": files_cache,
     }
 
 
@@ -520,11 +635,24 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Synchronize external project documentation")
     parser.add_argument("--config", default="config/document-sync.yaml")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument(
+        "--promote-candidates",
+        action="store_true",
+        help="Promote hash-verified .candidates snapshots to their canonical paths instead of syncing",
+    )
     args = parser.parse_args()
 
     config = load_config(Path(args.config))
     sync_config = config.get("sync", {})
     output_root = Path(sync_config.get("output_root", "docs/sources"))
+
+    if args.promote_candidates:
+        result = promote_candidates(output_root, args.dry_run)
+        print(json.dumps({"promote_candidates": result}, indent=2, sort_keys=True))
+        return 0 if result["skipped"] == 0 else 1
+
+    existing_manifest = load_existing_manifest(output_root)
+    existing_sources = existing_manifest.get("sources") if isinstance(existing_manifest.get("sources"), dict) else {}
 
     providers = {
         "notion": sync_notion,
@@ -545,7 +673,10 @@ def main() -> int:
             manifest["sources"][name] = {"status": "disabled"}
             continue
         try:
-            manifest["sources"][name] = runner(output_root, provider, args.dry_run)
+            if name in ("notion", "dropbox"):
+                manifest["sources"][name] = runner(output_root, provider, args.dry_run, existing_sources.get(name))
+            else:
+                manifest["sources"][name] = runner(output_root, provider, args.dry_run)
         except Exception as exc:
             failures.append(name)
             manifest["sources"][name] = {"status": "failed", "error": str(exc)}
