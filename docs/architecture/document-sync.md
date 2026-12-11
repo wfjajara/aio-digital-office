@@ -66,3 +66,14 @@ Synchronization is pull-only for the initial implementation. External platforms 
 - Mocked provider tests for pagination and download behavior.
 - Configuration validation tests for missing source locations.
 - Workflow validation for scheduled and manual execution.
+
+## Incremental sync, candidates, and promotion (2026-12-11)
+
+Implemented per ADR 0005 (`docs/adr/0005-candidate-promotion-and-incremental-sync.md`):
+
+- **Candidates:** changed snapshots are written as hash-addressed files under `docs/sources/.candidates/`; canonical files are overwritten only by promotion.
+- **Promotion:** `python scripts/sync_documents.py --promote-candidates` (hash-verified), also exposed as a `workflow_dispatch` input on the scheduled workflow.
+- **Incremental cache:** the previous `manifest.json` records per-page (`last_edited_time`, sha256) and per-file (size, `server_modified`, sha256) state; unchanged Notion subtrees and Dropbox files are skipped without re-download/re-render.
+- **Partial progress:** provider failures are isolated per source; the workflow commits whatever was produced (manifest included) and fails afterwards, preserving evidence instead of discarding the run.
+- **Single source:** the skill copy under `.agents/skills/notion-document-sync/` is canonical; installed copies (`scripts/`, `config/`, `requirements-*.txt`) must be byte-identical — enforced by a step in the test workflow. The committed `dist/*.zip` snapshot was removed (package on demand).
+- **Tests:** `tests/test_sync_documents.py` runs in `.github/workflows/test-sync.yml` without secrets.
