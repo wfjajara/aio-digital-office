@@ -1,30 +1,53 @@
 # AIO Digital Office
 
-Private architecture and governance repository for the AIO Digital Office ecosystem.
+Private institutional repository for the global architecture, governance, module boundaries, shared-platform ownership, contracts, and engineering standards of the AIO Digital Office ecosystem.
 
-## Repository purpose
+## Product identity
 
-This repository is the global source of architecture, governance, module boundaries, shared-platform ownership, contracts, and engineering standards for the AIO Digital Office.
+AIO Digital Office is the AI-first platform and organizational environment for creating, developing, managing, and evolving digital businesses, products, and services across multiple offices and portfolio ventures.
 
-The AIO Digital Office is delivered through one unified portal with 14 specialized modules. The portal is not a fifteenth module. Shared platform capabilities are cross-cutting services, not additional modules.
+The Ecosystem Portal provides unified access and navigation. It is not a fifteenth module and does not replace the canonical source systems of projects or products.
 
-## Scope controls
+## The 14-module structure
 
-- In scope: AIO Digital Office ecosystem architecture and its 14 official modules.
-- AIO Hub is Module 01, not the entire ecosystem.
-- Module-specific repositories may be linked as implementation repositories; this repository owns global architecture and governance.
-- No assumption that each module must be a separate application or repository.
-- No bulk migration, overwrite, deletion, production deployment, or external integration is authorized by repository creation.
-- Existing project histories and source artifacts must be preserved.
-- Changes require traceable evidence and the applicable approval gates.
+The AIO Digital Office retains exactly 14 functional modules (M01–M14). Their names, boundaries, and responsibilities are governed by the canonical architecture and module registry. Shared and transversal capabilities do not create additional modules.
 
-## Initial state
+Historical references to M01 as “Hub / Command & Orchestration” require reconciliation against the current institutional architecture. Do not use that historical label to redefine AIO Hub as an operational dispatcher or to create a fifteenth module.
 
-This is the repository bootstrap. Detailed architecture, module ownership, shared-platform boundaries, source reconciliation, and implementation standards are to be added in reviewed working branches.
+## AIO Hub and operational authority
 
-## Governance
+AIO Hub is the transversal institutional authority for ecosystem governance: mandates, policies, contracts, requirements, approval gates, human decisions, traceability, observability, and institutional coordination.
 
-The CEO is the final approval authority for strategic and high-risk decisions. Digital role assignments describe responsibilities, not human appointments. Status claims must distinguish approved, implemented, tested, and independently verified work.
+AIO Hub is not the operational task dispatcher or execution orchestrator. Paperclip is the selected operational control plane for agent tasks and Runs, operating only within AIO-defined mandates, scopes, permissions, and approval gates. Specialized engineering and execution tools remain replaceable and subordinate to AIO contracts.
+
+## Repository scope
+
+This repository is the institutional home for:
+- Global ecosystem architecture and module boundaries.
+- Shared-platform and transversal-capability ownership.
+- Domain, interface, and integration contracts.
+- Source-of-record and data-ownership decisions.
+- Security, identity, permissions, audit, and evidence standards.
+- Engineering, quality, lifecycle, and change-control standards.
+
+Project-specific code and canonical business records remain in their respective repositories and source systems. This repository may link to those sources but must not silently absorb or replace them.
+
+## Governance and change control
+
+- The CEO is the final human approval authority for reserved strategic, financial, legal, risk, permission, publication, and production decisions.
+- Preserve existing history, IDs, versions, branches, and evidence.
+- Distinguish APPROVED, IMPLEMENTED, TESTED, VERIFIED, and SYNCED.
+- A documented decision is not proof of implementation; a passing test is not institutional acceptance.
+- Prefer additive, reviewable changes with explicit ownership, rationale, evidence, and rollback.
+- No bulk migration, destructive change, production deployment, paid service, or external integration is authorized by repository existence or documentation alone.
+
+## Current repository status
+
+The default branch is the institutional baseline. Architecture work may be developed in dedicated branches and proposed through pull requests. A branch containing architecture material is not automatically ratified or integrated. Review each proposal against the canonical Notion decision and architecture records before merge.
+
+## Security
+
+Never commit credentials, tokens, private keys, personal data, or live operational datasets. Apply least privilege and fail closed when identity, ownership, authorization, provenance, or evidence is uncertain. See also [`SECURITY.md`](SECURITY.md).
 
 ## Architecture documentation
 
