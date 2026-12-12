@@ -145,7 +145,7 @@ files:
     hash: sha256:39e35395961404bdb255522b6fc8f9742f7b39e6f168ae68e9a165c2f057b158
     modified_by_user: false
   - path: core-config.yaml
-    hash: sha256:329f452b296b6c2f1fa80056b0905ac78a4323e5200a6f8aeba907c3a0056247
+    hash: sha256:ba1bcca8c8c2682df7ce7a6cdc729cfe9bfe31488ee9dde1b577a5d476e5f7dd
     modified_by_user: false
   - path: core/code-intel/code-intel-client.js
     hash: sha256:6c9a08a37775acf90397aa079a4ad2c5edcc47f2cfd592b26ae9f3d154d1deb8
@@ -1045,7 +1045,7 @@ files:
     hash: sha256:317d1b51b5cda2e35ac6d468e33e05c0948e6d7f05f51d750d7ce6ff5a58535a
     modified_by_user: false
   - path: data/entity-registry.yaml
-    hash: sha256:092e179bd47166b633ece3ca5998c87c31c0bba95423c977b6d32cfbb7147e2d
+    hash: sha256:171e419a8aa9cc5f79d043abe77bd1b753824aabdcf38b0dffd2ea4f162947eb
     modified_by_user: false
   - path: data/learned-patterns.yaml
     hash: sha256:24ac0b160615583a0ff783d3da8af80b7f94191575d6db2054ec8e10a3f945dc
@@ -3319,7 +3319,7 @@ files:
     hash: sha256:141280a67daaca0a211d40f95f45fe4b8bf3575ce8920aa8c89dea0ca39ec7ae
     modified_by_user: false
   - path: scripts/diagnostics/health-dashboard/package-lock.json
-    hash: sha256:ce35c3be7a5f0c4e96b8b39078abd3c7878a007aa405d95d0b80cfd980f79baa
+    hash: sha256:f619780838c6f4a27bf3fe25015c2ffac30c46e2e7805d34b6d92a191b1d8ba6
     modified_by_user: false
   - path: scripts/diagnostics/health-dashboard/package.json
     hash: sha256:573522e429102d4a5f8151ccea8b862ce2b1fb2bb93ff08f10e2cccaada65e62
