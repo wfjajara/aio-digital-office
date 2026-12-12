@@ -193,7 +193,7 @@ files:
     type: cli
     size: 5907
   - path: core-config.yaml
-    hash: sha256:329f452b296b6c2f1fa80056b0905ac78a4323e5200a6f8aeba907c3a0056247
+    hash: sha256:ba1bcca8c8c2682df7ce7a6cdc729cfe9bfe31488ee9dde1b577a5d476e5f7dd
     type: config
     size: 11653
   - path: core/code-intel/code-intel-client.js
@@ -1393,7 +1393,7 @@ files:
     type: data
     size: 9590
   - path: data/entity-registry.yaml
-    hash: sha256:092e179bd47166b633ece3ca5998c87c31c0bba95423c977b6d32cfbb7147e2d
+    hash: sha256:171e419a8aa9cc5f79d043abe77bd1b753824aabdcf38b0dffd2ea4f162947eb
     type: data
     size: 596246
   - path: data/learned-patterns.yaml
@@ -4425,7 +4425,7 @@ files:
     type: script
     size: 373
   - path: scripts/diagnostics/health-dashboard/package-lock.json
-    hash: sha256:ce35c3be7a5f0c4e96b8b39078abd3c7878a007aa405d95d0b80cfd980f79baa
+    hash: sha256:f619780838c6f4a27bf3fe25015c2ffac30c46e2e7805d34b6d92a191b1d8ba6
     type: script
     size: 178926
   - path: scripts/diagnostics/health-dashboard/package.json
