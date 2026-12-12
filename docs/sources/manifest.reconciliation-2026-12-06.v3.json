@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.2",
+  "record_id": "AIO-DOC-SYNC-RECON-001",
+  "observed_on": "2026-12-06",
+  "repository": "wfjajara/aio-digital-office",
+  "branch": "docs/cross-repository-reconciliation-2026-12-06",
+  "mode": "manual-additive-documentary",
+  "source_authority": {
+    "notion": "canonical for governance, decisions, history and project state",
+    "dropbox": "primary working/document repository",
+    "box": "complementary repository and archive",
+    "github": "versioned engineering snapshot; not authority to approve source content"
+  },
+  "totals": {
+    "notion_snapshots": 16,
+    "dropbox_snapshots": 15,
+    "box_snapshots": 29,
+    "total_source_snapshots": 60
+  },
+  "artifacts": [
+    {
+      "source": "Notion",
+      "id": "42dfd84ad77781fe9989d53bc6258d52",
+      "path": "docs/sources/notion/AIO-STATE-INC-043-048_2026-12-05.md",
+      "decision_state": "PROPOSTO — not approved baseline"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD_Q",
+      "path": "docs/sources/dropbox/AIO-DO-ARCH-REPO-001_master-architecture-repository-governance_v1.0_excerpt.md",
+      "decision_state": "APROVADO — architecture/repository governance; excerpt only"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD8g",
+      "path": "docs/sources/dropbox/AIO-DO-BOM-STRAT-001_build-once-operate-many_v1.0.md",
+      "decision_state": "APROVADO — strategic directive"
+    },
+    {
+      "source": "Notion",
+      "id": "40efd84ad77781c9885be187713d620b",
+      "path": "docs/sources/notion/GITHUB-STD-001_institutional-repository-standard_v1.0.md",
+      "decision_state": "DOCUMENTADO; final owner/name validation pending"
+    },
+    {
+      "source": "Notion",
+      "id": "412fd84ad77781379791f77ce401d006",
+      "path": "docs/sources/notion/AIOX-engineering-framework-decision_2026-11-08.md",
+      "decision_state": "APPROVED selection only; technical implementation not declared"
+    },
+    {
+      "source": "Notion",
+      "id": "41afd84ad777812888dbd3da00a29aba",
+      "path": "docs/sources/notion/ARQ-002_AIO-Universal-Accelerator_v2.0.md",
+      "decision_state": "Approved for documentation; technical implementation not authorized by source"
+    },
+    {
+      "source": "Notion",
+      "id": "413fd84ad77781e2bb52c18f03f24021",
+      "path": "docs/sources/notion/AIO-DO-Visual-Atlas-scope-register_v1.0.md",
+      "decision_state": "source state preserved; large source snapshot"
+    },
+    {
+      "source": "Notion",
+      "id": "423fd84ad7778110ab74c1ff17022390",
+      "path": "docs/sources/notion/AIO-DO-Global-MMI_2026-11-24.md",
+      "decision_state": "historical snapshot; no maturity upgrade inferred"
+    },
+    {
+      "source": "Notion",
+      "id": "42dfd84ad777815dbb2eea6c43b3d1a0",
+      "path": "docs/sources/notion/AIO-DO-pending-approvals-and-open-items_2026-12-05.md",
+      "decision_state": "pending approvals/open items as at 2026-12-05"
+    },
+    {
+      "source": "Notion",
+      "id": "408fd84ad77781cf8a33ed861dddfe98",
+      "path": "docs/sources/notion/ARQ-001_consolidated-AIO-Digital-Office-architecture_v1.0.md",
+      "decision_state": "architecture source; individual states preserved"
+    },
+    {
+      "source": "Notion",
+      "id": "408fd84ad7778117921bcdc4a1676934",
+      "path": "docs/sources/notion/CC-SPEC-001_institutional-governance_v1.0.md",
+      "decision_state": "institutional specification; source states preserved"
+    },
+    {
+      "source": "Notion",
+      "id": "40afd84ad777817fbac3e6369b3e26d3",
+      "path": "docs/sources/notion/CEO-execution-authorization-integrated-delivery-register_v1.0.md",
+      "decision_state": "authorization/delivery register; scope as source"
+    },
+    {
+      "source": "Notion",
+      "id": "420fd84ad7778158a32dccfd0b63ac6d",
+      "path": "docs/sources/notion/consolidated-inventory-pending-CEO-decisions_2026-11-22.md",
+      "decision_state": "historical inventory; reconcile with later records"
+    },
+    {
+      "source": "Notion",
+      "id": "40afd84ad77781f7b7e3db148582c430",
+      "path": "docs/sources/notion/separation-restructuring-operationalization-master-plan_v1.0.md",
+      "decision_state": "master plan; implementation not inferred"
+    },
+    {
+      "source": "Notion",
+      "id": "412fd84ad7778157bea8f6337c03afd1",
+      "path": "docs/sources/notion/AIO-14M-documentary-development-register_v0.1.md",
+      "decision_state": "14-module register; per-module state preserved"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad77781038307e25aa2d8655f",
+      "path": "docs/sources/notion/AIO-DOC-INDEX-001_master-index_v1.1.md",
+      "decision_state": "master index; historical state preserved"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad77781e0a945de48cefdb548",
+      "path": "docs/sources/notion/AIO-HUB-master-architecture_v3.0.md",
+      "decision_state": "Hub architecture; boundaries per source"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad7778182b928cf9f5c1c7999",
+      "path": "docs/sources/notion/AIO-HUB-governance-security_v3.0.md",
+      "decision_state": "governance/security; status per source"
+    },
+    {
+      "source": "Box",
+      "id": "2610909637229",
+      "path": "docs/sources/box/AIO-DOC-ARCHIVE-RECONCILIATION-001_ADDENDUM-04_2026-11-23.md",
+      "decision_state": "archive reconciliation addendum"
+    },
+    {
+      "source": "Box",
+      "id": "2594047379721",
+      "path": "docs/sources/box/AIO-DO-VISUAL-ATLAS-SK-001_v0.1_r5_2026-11-16.md",
+      "decision_state": "operational skill; reconcile against later decisions"
+    },
+    {
+      "source": "Box",
+      "id": "2602298041780",
+      "path": "docs/sources/box/AIO-UAA-SK-001_v1.1_r4_2026-11-19.md",
+      "decision_state": "skill snapshot; not blanket execution approval"
+    },
+    {
+      "source": "Box",
+      "id": "2625577091565",
+      "path": "docs/sources/box/AIO-GITHUB-OPENBOT-SK-001_v1.0_r1_2026-11-30.md",
+      "decision_state": "integration skill; source state preserved"
+    },
+    {
+      "source": "Box",
+      "id": "2622853645770",
+      "path": "docs/sources/box/AIO-E-book-Publishing-Standard_v1.0_r3_2026-11-29.md",
+      "decision_state": "publishing standard; external publication requires specific approval"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADlQ",
+      "path": "docs/sources/dropbox/AIO-DIGITAL-OFFICE-DROPBOX-INSTITUTIONAL-SOURCE-OF-TRUTH-AUDIT_v1.0.md",
+      "decision_state": "source audit snapshot"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADmA",
+      "path": "docs/sources/dropbox/AIO-DROPBOX-FULL-RECURSIVE-INVENTORY_v1.0.md",
+      "decision_state": "historical inventory snapshot; not current recursive scan"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD4g",
+      "path": "docs/sources/dropbox/AIO-DIGITAL-OFFICE-BENCHMARKING-POSITIONING_v1.0.md",
+      "decision_state": "strategic positioning principle; status per source"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD1g",
+      "path": "docs/sources/dropbox/AIO-STRATEGIC-DIRECTIVE-AI-FIRST-DIGITAL-BUSINESS-ECOSYSTEM_v1.0.md",
+      "decision_state": "CEO-approved strategic directive"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADrg",
+      "path": "docs/sources/dropbox/AIO-SHARED-SERVICES-INVENTORY-EVIDENCE-AUDIT_v1.0.md",
+      "decision_state": "Audit artifact"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADfw",
+      "path": "docs/sources/dropbox/AIO-SHARED-SERVICES-CATALOGUE-VENTURE-AUTONOMY_v1.0.md",
+      "decision_state": "Shared services and venture autonomy framework"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADfQ",
+      "path": "docs/sources/dropbox/AIO-GLOBAL-MATURITY-AUDIT-CEO-DASHBOARD_v0.1_2026-11-05.md",
+      "decision_state": "Historical maturity snapshot"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD9A",
+      "path": "docs/sources/dropbox/AIO-MASTER-STRATEGIC-RECONCILIATION-EXPANSION-READINESS_v1.0.md",
+      "decision_state": "Controlled strategic reconstruction"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADwg",
+      "path": "docs/sources/dropbox/AIO-CENTRAL-ECOSYSTEM-INFRASTRUCTURE-STRATEGIC-MANDATE_v1.0.md",
+      "decision_state": "Strategic infrastructure mandate"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADpg",
+      "path": "docs/sources/dropbox/AIO-TECHNICAL-SOURCE-EXECUTABLE-EVIDENCE-AUDIT_v1.0.md",
+      "decision_state": "Technical evidence audit"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADZA",
+      "path": "docs/sources/dropbox/AIO-HUB-GITHUB-SOURCE-RECOVERY-LINEAGE-AUDIT_v1.0.md",
+      "decision_state": "GitHub source recovery and lineage audit"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADpQ",
+      "path": "docs/sources/dropbox/AIO-MKT-CEO-CONTROLLED-DECISIONS_D01-D06_v0.1.md",
+      "decision_state": "CEO decision register"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADgQ",
+      "path": "docs/sources/dropbox/AIO-BPO-MAP-OPERATIONAL-REGISTER_v0.1.md",
+      "decision_state": "Business product opportunity map"
+    }
+  ],
+  "inventory_files": [
+    "docs/sources/box/box-canonical-folder-inventory_2026-12-06.json",
+    "docs/sources/dropbox/dropbox-active-project-search-inventory_2026-12-06.json"
+  ],
+  "limitations": [
+    "Notion search/fetch coverage is selective; all descendants/databases are not yet enumerated.",
+    "Dropbox scoped search returned 67 matching items; 15 source contents exported, 52 not yet content-reviewed. Search is not a recursive filesystem listing.",
+    "Box has 79 inventoried items; 29 selected contents exported, 50 remain metadata-only pending deduplication and review.",
+    "Snapshots do not promote drafts/proposals to approved status.",
+    "Existing GitHub sync config/manifest mismatch remains unresolved; no automation was executed.",
+    "No source originals, GitHub main, scheduled workflows or production deployments were modified."
+  ],
+  "states": {
+    "exported": "GitHub file created",
+    "readback_verified": "must be claimed only after fetching exact destination file",
+    "approved": "only when source records explicit approval",
+    "implemented": "not implied by snapshot",
+    "tested": "not implied by snapshot",
+    "verified": "not implied by snapshot",
+    "synced": "not implied by export alone"
+  },
+  "status": "PARTIAL — 60 selected source snapshots exported; complete parity not achieved"
+}

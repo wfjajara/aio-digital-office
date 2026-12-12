@@ -1,0 +1,1076 @@
+{
+  "record_id": "AIO-DROPBOX-RECURSIVE-INVENTORY-2026-12-06",
+  "observed_on": "2026-12-06",
+  "root_path": "/01 — PROJETOS ATIVOS/AIO Digital Office",
+  "recursive": true,
+  "complete_listing": true,
+  "total_entries": 118,
+  "folders": 7,
+  "files": 111,
+  "previously_snapshotted_files": 12,
+  "not_yet_snapshotted_files": 99,
+  "entries": [
+    {
+      "name": "00 Governança & Índice",
+      "type": "folder",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/00 Governança & Índice",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOlw",
+      "size": null,
+      "modified_time": "2026-11-18T04:53:53Z",
+      "client_modified": "2026-11-18T04:53:52Z"
+    },
+    {
+      "name": "03 Entregáveis & Releases",
+      "type": "folder",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/03 Entregáveis & Releases",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOmg",
+      "size": null,
+      "modified_time": "2026-11-18T04:54:02Z",
+      "client_modified": "2026-11-18T04:54:02Z"
+    },
+    {
+      "name": "01 Fontes Canônicas Aprovadas",
+      "type": "folder",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 Fontes Canônicas Aprovadas",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOmA",
+      "size": null,
+      "modified_time": "2026-11-18T04:53:53Z",
+      "client_modified": "2026-11-18T04:53:53Z"
+    },
+    {
+      "name": "01 — AIO DIGITAL OFFICE (Repositório Mestre)",
+      "type": "folder",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADWw",
+      "size": null,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:36:23Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.1 Snapshot—parte04de5.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Documentary Recovery Register — v0.1 Snapshot—parte04de5.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOjA",
+      "size": 61997,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:52:39Z"
+    },
+    {
+      "name": "M09-SK-03_v0.1.0-DRAFT_2026-11-16_r3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M09-SK-03_v0.1.0-DRAFT_2026-11-16_r3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAObg",
+      "size": 20119,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:59Z"
+    },
+    {
+      "name": "M05-SK-01_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M05-SK-01_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAObA",
+      "size": 20655,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:56Z"
+    },
+    {
+      "name": "M09-SK-02_v0.1.0-DRAFT_2026-11-16_r3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M09-SK-02_v0.1.0-DRAFT_2026-11-16_r3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOcA",
+      "size": 19490,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:02Z"
+    },
+    {
+      "name": "M07-SK-02_v0.1_TC-016-Review_2026-11-16_r2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M07-SK-02_v0.1_TC-016-Review_2026-11-16_r2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOVg",
+      "size": 39182,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:16Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot—parte03de3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot—parte03de3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOUA",
+      "size": 78483,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:03Z"
+    },
+    {
+      "name": "M05-SK-01_v0.1.0-DRAFT_2026-11-16_r2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M05-SK-01_v0.1.0-DRAFT_2026-11-16_r2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOaQ",
+      "size": 21388,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:51Z"
+    },
+    {
+      "name": "AIO DIGITAL OFFICE — BPO MAP — Initial External Market Scan v0.1 — Five Opportunity Seeds.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO DIGITAL OFFICE — BPO MAP — Initial External Market Scan v0.1 — Five Opportunity Seeds.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD5w",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:39:30Z"
+    },
+    {
+      "name": "M07-SK-02_v0.1_TC-016-Review_2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M07-SK-02_v0.1_TC-016-Review_2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOVw",
+      "size": 38373,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:18Z"
+    },
+    {
+      "name": "MONEY-SK-01_Financial-Evidence-Reconciliation-Audit_v0.1.0_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/MONEY-SK-01_Financial-Evidence-Reconciliation-Audit_v0.1.0_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOdw",
+      "size": 17154,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:14Z"
+    },
+    {
+      "name": "AIO-SEC-SK-01_v0.1.0_TC01-10-SMOKE_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-SEC-SK-01_v0.1.0_TC01-10-SMOKE_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOaw",
+      "size": 20788,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:54Z"
+    },
+    {
+      "name": "AIO-MKT — Registro Controlado de Decisões CEO D01–D06 — v0.1.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-MKT — Registro Controlado de Decisões CEO D01–D06 — v0.1.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADpQ",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:38:27Z"
+    },
+    {
+      "name": "M08-SK-02_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M08-SK-02_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOWA",
+      "size": 36805,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:20Z"
+    },
+    {
+      "name": "AIO Digital Office — Shared Services Inventory & Evidence Audit — v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Digital Office — Shared Services Inventory & Evidence Audit — v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADrg",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:16:58Z"
+    },
+    {
+      "name": "AIO Digital Office — Central Ecosystem Infrastructure & Strategic Mandate — v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Digital Office — Central Ecosystem Infrastructure & Strategic Mandate — v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADwg",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:39:25Z"
+    },
+    {
+      "name": "EIP_v0.3-DRAFT_2026-11-16_snapshot_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/EIP_v0.3-DRAFT_2026-11-16_snapshot_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOUw",
+      "size": 56653,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:12Z"
+    },
+    {
+      "name": "UPRDF — Executive & Technical Specification v1.0 — Draft for CEO Review.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — Executive & Technical Specification v1.0 — Draft for CEO Review.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADnw",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:15:57Z"
+    },
+    {
+      "name": "EIP_v0.1_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/EIP_v0.1_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOdA",
+      "size": 18029,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:09Z"
+    },
+    {
+      "name": "M07-SK-02_v0.1_regularization_2026-11-16_r3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M07-SK-02_v0.1_regularization_2026-11-16_r3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOVQ",
+      "size": 42697,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:15Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot C001-C029—parte01de3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot C001-C029—parte01de3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOhA",
+      "size": 103366,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:42:10Z"
+    },
+    {
+      "name": "EIP_v0.3-DRAFT_2026-11-16_snapshot_r2—parte02de2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/EIP_v0.3-DRAFT_2026-11-16_snapshot_r2—parte02de2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOkA",
+      "size": 738,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:52:44Z"
+    },
+    {
+      "name": "AIO-MKT — Matriz de Rastreabilidade e Pacote de Prontidão QA — v0.1.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-MKT — Matriz de Rastreabilidade e Pacote de Prontidão QA — v0.1.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD2A",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:39:39Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.1 Snapshot—parte02de3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Documentary Recovery Register — v0.1 Snapshot—parte02de3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOTg",
+      "size": 103147,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:02Z"
+    },
+    {
+      "name": "AIO-SKILL-FACTORY_v0.3_2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-SKILL-FACTORY_v0.3_2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOWw",
+      "size": 32780,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:24Z"
+    },
+    {
+      "name": "HPR-v1_HPR-T01-04_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/HPR-v1_HPR-T01-04_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOeg",
+      "size": 16402,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:19Z"
+    },
+    {
+      "name": "UPRDF — Human Specialist Sourcing & Preliminary Shortlist v1.0 — Draft for CEO Selection.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — Human Specialist Sourcing & Preliminary Shortlist v1.0 — Draft for CEO Selection.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADug",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:40:25Z"
+    },
+    {
+      "name": "AIO DIGITAL OFFICE — Deep Internal & External Strategic Intelligence v0.1 — Comprehensive Research.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO DIGITAL OFFICE — Deep Internal & External Strategic Intelligence v0.1 — Comprehensive Research.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD3A",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:17:04Z"
+    },
+    {
+      "name": "M11-SK-01_v0.1.1_2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M11-SK-01_v0.1.1_2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOgg",
+      "size": 11807,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:32Z"
+    },
+    {
+      "name": "AIO-DO-SK-04_Agent-Capability-Role-Inventory_v0.1.0-DRAFT_snapshot-2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-DO-SK-04_Agent-Capability-Role-Inventory_v0.1.0-DRAFT_snapshot-2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOXw",
+      "size": 25273,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:33Z"
+    },
+    {
+      "name": "AIO Digital Office — Ecosystem Component Architecture Reconciliation Matrix v1.0 — 2026-11-03.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Digital Office — Ecosystem Component Architecture Reconciliation Matrix v1.0 — 2026-11-03.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAEBQ",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:39:48Z"
+    },
+    {
+      "name": "AIO Hub — GitHub Source Recovery & Lineage Audit — v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Hub — GitHub Source Recovery & Lineage Audit — v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADZA",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:38:24Z"
+    },
+    {
+      "name": "AIO Digital Office — Benchmarking para Evolução, não para Antagonismo — Princípio de Posicionamento v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Digital Office — Benchmarking para Evolução, não para Antagonismo — Princípio de Posicionamento v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD4g",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:16:57Z"
+    },
+    {
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOYg",
+      "size": 23602,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:37Z"
+    },
+    {
+      "name": "AIO-M08-SK-01_v0.1.2-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-M08-SK-01_v0.1.2-DRAFT_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOgw",
+      "size": 245,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:45Z"
+    },
+    {
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOaA",
+      "size": 21620,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:49Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Chat Activity Log IA-05 — v0.1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Chat Activity Log IA-05 — v0.1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOgQ",
+      "size": 8970,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:32Z"
+    },
+    {
+      "name": "AIO Digital Office — Shared Services Catalogue & Venture Autonomy Framework — v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Digital Office — Shared Services Catalogue & Venture Autonomy Framework — v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADfw",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:16:55Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot C001-C029—parte02de3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot C001-C029—parte02de3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOTw",
+      "size": 103147,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:02Z"
+    },
+    {
+      "name": "EIP_v0.3-DRAFT_2026-11-16_snapshot_r2—parte01de2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/EIP_v0.3-DRAFT_2026-11-16_snapshot_r2—parte01de2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOjQ",
+      "size": 62544,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:52:41Z"
+    },
+    {
+      "name": "AIO DIGITAL OFFICE — BUSINESS PRODUCT OPPORTUNITY MAP (BPO MAP) — Operational Register v0.1 — Controlled Baseline.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO DIGITAL OFFICE — BUSINESS PRODUCT OPPORTUNITY MAP (BPO MAP) — Operational Register v0.1 — Controlled Baseline.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADgQ",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:38:28Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Chat Activity Log IA-05 — v0.2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Chat Activity Log IA-05 — v0.2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOdQ",
+      "size": 17850,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:11Z"
+    },
+    {
+      "name": "AIO-M08-SK-01_v0.1.2-DRAFT_2026-11-16_r2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-M08-SK-01_v0.1.2-DRAFT_2026-11-16_r2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOWg",
+      "size": 34373,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:22Z"
+    },
+    {
+      "name": "AIO Digital Office — Technical Source & Executable Evidence Audit — v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Digital Office — Technical Source & Executable Evidence Audit — v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADpg",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:39:24Z"
+    },
+    {
+      "name": "EIP-v0.1_EIP1-T01-08_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/EIP-v0.1_EIP1-T01-08_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOcw",
+      "size": 18041,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:07Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Chat Activity Log IA-05 — v0.3 C001-C029.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Chat Activity Log IA-05 — v0.3 C001-C029.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOYA",
+      "size": 24272,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:35Z"
+    },
+    {
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r4.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r4.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOXA",
+      "size": 30681,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:27Z"
+    },
+    {
+      "name": "AIO-SEC-SK-01_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-SEC-SK-01_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOag",
+      "size": 20800,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:53Z"
+    },
+    {
+      "name": "HPR_v1_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/HPR_v1_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOew",
+      "size": 16386,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:20Z"
+    },
+    {
+      "name": "AIO Digital Office — Global Maturity Audit & CEO Dashboard — v0.1 — 2026-11-05.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Digital Office — Global Maturity Audit & CEO Dashboard — v0.1 — 2026-11-05.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADfQ",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:41:26Z"
+    },
+    {
+      "name": "AIO-DO-SK-03_Finding-to-Remediation-to-Reaudit_v0.1.0-DRAFT_snapshot-2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-DO-SK-03_Finding-to-Remediation-to-Reaudit_v0.1.0-DRAFT_snapshot-2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOXg",
+      "size": 29006,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:30Z"
+    },
+    {
+      "name": "EIP_v0.3-DRAFT_2026-11-16_snapshot_r3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/EIP_v0.3-DRAFT_2026-11-16_snapshot_r3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOUg",
+      "size": 70599,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:10Z"
+    },
+    {
+      "name": "UPRDF — P0 Architecture Review Results v1.0 — AI-Assisted Internal Review.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — P0 Architecture Review Results v1.0 — AI-Assisted Internal Review.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADbQ",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T06:03:48Z"
+    },
+    {
+      "name": "M09-SK-03_v0.1.0-DRAFT_2026-11-16_r4.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M09-SK-03_v0.1.0-DRAFT_2026-11-16_r4.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAObQ",
+      "size": 20557,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:58Z"
+    },
+    {
+      "name": "UPRDF — Individual Specialist Diligence Workstreams & Primary Verification Plan v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — Individual Specialist Diligence Workstreams & Primary Verification Plan v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD-Q",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:17:00Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.1 Snapshot—parte05de5.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Documentary Recovery Register — v0.1 Snapshot—parte05de5.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOjw",
+      "size": 33270,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:52:43Z"
+    },
+    {
+      "name": "HUMANOVA-SK-02_Department-Template-Package-Assembly-QA_v0.1.0_2026-11-16_r2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/HUMANOVA-SK-02_Department-Template-Package-Assembly-QA_v0.1.0_2026-11-16_r2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOYw",
+      "size": 23315,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:39Z"
+    },
+    {
+      "name": "M09-SK-02_v0.1.0-DRAFT_2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M09-SK-02_v0.1.0-DRAFT_2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOfQ",
+      "size": 15459,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:24Z"
+    },
+    {
+      "name": "M09-SK-03_v0.1.0-DRAFT_2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M09-SK-03_v0.1.0-DRAFT_2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOcQ",
+      "size": 19036,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:05Z"
+    },
+    {
+      "name": "M09-SK-01_v0.1.0-DRAFT_2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M09-SK-01_v0.1.0-DRAFT_2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOfg",
+      "size": 14823,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:25Z"
+    },
+    {
+      "name": "M05-SK-01_v0.1.0-DRAFT_2026-11-16_r3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M05-SK-01_v0.1.0-DRAFT_2026-11-16_r3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOig",
+      "size": 21597,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:46:59Z"
+    },
+    {
+      "name": "M09-SK-04_v0.1.0-DRAFT_2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M09-SK-04_v0.1.0-DRAFT_2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOeA",
+      "size": 16849,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:15Z"
+    },
+    {
+      "name": "UPRDF — CEO Specialist Selection & Due Diligence Pack v1.0 — Draft.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — CEO Specialist Selection & Due Diligence Pack v1.0 — Draft.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADsw",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T06:03:50Z"
+    },
+    {
+      "name": "UPRDF — Technical Design Review & Architecture Validation — Review Pack v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — Technical Design Review & Architecture Validation — Review Pack v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADcg",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:38:26Z"
+    },
+    {
+      "name": "M09-SK-02_v0.1.0-DRAFT_2026-11-16_r2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M09-SK-02_v0.1.0-DRAFT_2026-11-16_r2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOeQ",
+      "size": 16560,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:18Z"
+    },
+    {
+      "name": "HUMANOVA-SK-02_Department-Template-Package-Assembly-QA_v0.1.0_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/HUMANOVA-SK-02_Department-Template-Package-Assembly-QA_v0.1.0_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOZQ",
+      "size": 22540,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:43Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot—parte02de3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot—parte02de3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOhQ",
+      "size": 103147,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:42:12Z"
+    },
+    {
+      "name": "AIO-DO-SK-02_Architecture-Artifact-Reconciliation-Evidence-Gates_v0.1.0-DRAFT_snapshot-2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-DO-SK-02_Architecture-Artifact-Reconciliation-Evidence-Gates_v0.1.0-DRAFT_snapshot-2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOYQ",
+      "size": 23790,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:36Z"
+    },
+    {
+      "name": "M09-SK-03_v0.1.0-DRAFT_2026-11-16_r2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M09-SK-03_v0.1.0-DRAFT_2026-11-16_r2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAObw",
+      "size": 19527,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:01Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Chat Activity Log IA-05 — v0.3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Chat Activity Log IA-05 — v0.3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOiQ",
+      "size": 22901,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:46:57Z"
+    },
+    {
+      "name": "AIO Digital Office — AI-First Digital Business Ecosystem — Strategic Directive v1.0 — CEO Approved.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Digital Office — AI-First Digital Business Ecosystem — Strategic Directive v1.0 — CEO Approved.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD1g",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:17:56Z"
+    },
+    {
+      "name": "PROP-SK-03_P0-Data-Source-Authority-Reconciliation_v0.1.0-DRAFT_2026-11-16_snapshot_r2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/PROP-SK-03_P0-Data-Source-Authority-Reconciliation_v0.1.0-DRAFT_2026-11-16_snapshot_r2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOfA",
+      "size": 15998,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:22Z"
+    },
+    {
+      "name": "UPRDF — Limited Specialist Information Requests & Contact Authorization Pack v1.0 — Draft for CEO Decision.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — Limited Specialist Information Requests & Contact Authorization Pack v1.0 — Draft for CEO Decision.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADcw",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:16:03Z"
+    },
+    {
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r5.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r5.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOWQ",
+      "size": 34499,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:21Z"
+    },
+    {
+      "name": "UPRDF — Primary Credential Verification Round 2 & Missing Information Register v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — Primary Credential Verification Round 2 & Missing Information Register v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD5g",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:40:24Z"
+    },
+    {
+      "name": "UPRDF — Detailed Technical Design v1.0 — Draft for CEO Review.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — Detailed Technical Design v1.0 — Draft for CEO Review.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD0A",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:16:56Z"
+    },
+    {
+      "name": "AIO-SKILL-FACTORY_v0.2_2026-11-16_r2.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-SKILL-FACTORY_v0.2_2026-11-16_r2.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOZA",
+      "size": 23104,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:41Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot C001-C029—parte03de3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot C001-C029—parte03de3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOhg",
+      "size": 88341,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:42:16Z"
+    },
+    {
+      "name": "AIO Digital Office — Build Once, Operate Many & Strategic Reconciliation Directive — v1.0.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO Digital Office — Build Once, Operate Many & Strategic Reconciliation Directive — v1.0.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD8g",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:39:29Z"
+    },
+    {
+      "name": "PROP-SK-03_P0-Data-Source-Authority-Reconciliation_v0.1.0-DRAFT_2026-11-16_snapshot_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/PROP-SK-03_P0-Data-Source-Authority-Reconciliation_v0.1.0-DRAFT_2026-11-16_snapshot_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOfw",
+      "size": 12907,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:27Z"
+    },
+    {
+      "name": "2026-11-12 — IA-05 Owner Decision Analysis — v0.1-CANDIDATE.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — IA-05 Owner Decision Analysis — v0.1-CANDIDATE.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOgA",
+      "size": 12642,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:29Z"
+    },
+    {
+      "name": "AIO-DO-SK-01_Documentary-Technical-Maturity-Audit_v0.1.0-DRAFT_snapshot-2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-DO-SK-01_Documentary-Technical-Maturity-Audit_v0.1.0-DRAFT_snapshot-2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOcg",
+      "size": 18847,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:05Z"
+    },
+    {
+      "name": "AIO DIGITAL OFFICE — MASTER STRATEGIC RECONCILIATION & EXPANSION READINESS v1.0 — CONTROLLED RECONSTRUCTION.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO DIGITAL OFFICE — MASTER STRATEGIC RECONCILIATION & EXPANSION READINESS v1.0 — CONTROLLED RECONSTRUCTION.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAD9A",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:39:30Z"
+    },
+    {
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.1 Snapshot—parte03de3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/2026-11-12 — AIO Documentary Recovery Register — v0.1 Snapshot—parte03de3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOUQ",
+      "size": 74570,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:06Z"
+    },
+    {
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOjg",
+      "size": 27335,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:52:42Z"
+    },
+    {
+      "name": "M07-SK-02_v0.1_TC01-15-SMOKE_2026-11-16_r3.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M07-SK-02_v0.1_TC01-15-SMOKE_2026-11-16_r3.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOVA",
+      "size": 42708,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:14Z"
+    },
+    {
+      "name": "UPRDF — Specialist Review Assignment & Readiness Pack v1.0 — Draft.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/UPRDF — Specialist Review Assignment & Readiness Pack v1.0 — Draft.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADiQ",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T05:15:57Z"
+    },
+    {
+      "name": "GCES-001_v1.0_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/GCES-001_v1.0_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOZw",
+      "size": 22125,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:48Z"
+    },
+    {
+      "name": "AIO-SKILL-FACTORY_v0.2_2026-11-16.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO-SKILL-FACTORY_v0.2_2026-11-16.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOZg",
+      "size": 22412,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:45Z"
+    },
+    {
+      "name": "M05-SK-02_v0.1-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M05-SK-02_v0.1-DRAFT_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOXQ",
+      "size": 30553,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:34:29Z"
+    },
+    {
+      "name": "M11-SK-02_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/M11-SK-02_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOdg",
+      "size": 17449,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-17T22:35:12Z"
+    },
+    {
+      "name": "AIO DIGITAL OFFICE — COMPETITIVE LANDSCAPE & STRATEGIC DIFFERENTIATION MATRIX v0.1 — Initial Evidence-Based Pass.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/01 — AIO DIGITAL OFFICE (Repositório Mestre)/AIO DIGITAL OFFICE — COMPETITIVE LANDSCAPE & STRATEGIC DIFFERENTIATION MATRIX v0.1 — Initial Evidence-Based Pass.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAADcA",
+      "size": 200,
+      "modified_time": "2026-11-18T05:49:31Z",
+      "client_modified": "2026-11-06T04:43:32Z"
+    },
+    {
+      "name": "90 Staging",
+      "type": "folder",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/90 Staging",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOnA",
+      "size": null,
+      "modified_time": "2026-11-18T04:54:06Z",
+      "client_modified": "2026-11-18T04:54:06Z"
+    },
+    {
+      "name": "99 Histórico & Arquivo",
+      "type": "folder",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOnQ",
+      "size": null,
+      "modified_time": "2026-11-18T04:54:08Z",
+      "client_modified": "2026-11-18T04:54:08Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2-C001-C029 — Parte 2 de 3 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2-C001-C029 — Parte 2 de 3 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPIA",
+      "size": 200,
+      "modified_time": "2026-11-23T22:37:25Z",
+      "client_modified": "2026-11-23T22:37:25Z"
+    },
+    {
+      "name": "AIO — Snapshot Histórico de Fontes Exclusivas do Box — Parte 01 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Snapshot Histórico de Fontes Exclusivas do Box — Parte 01 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPCA",
+      "size": 200,
+      "modified_time": "2026-11-23T22:54:22Z",
+      "client_modified": "2026-11-23T22:54:21Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2 — Parte 2 de 3 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2 — Parte 2 de 3 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPJg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:39:23Z",
+      "client_modified": "2026-11-23T22:39:22Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — EIP_v0.3-DRAFT_OIRP-v0.1_2026-11-23_r4.md.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — EIP_v0.3-DRAFT_OIRP-v0.1_2026-11-23_r4.md.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPFA",
+      "size": 200,
+      "modified_time": "2026-11-23T22:36:22Z",
+      "client_modified": "2026-11-23T22:36:21Z"
+    },
+    {
+      "name": "AIO — Registro Histórico de Arquivamento e Reconciliação — 2026-11-23 v0.1.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Registro Histórico de Arquivamento e Reconciliação — 2026-11-23 v0.1.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPBg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:26:21Z",
+      "client_modified": "2026-11-23T22:26:21Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2 — Parte 3 de 3 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2 — Parte 3 de 3 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPKA",
+      "size": 200,
+      "modified_time": "2026-11-23T22:39:24Z",
+      "client_modified": "2026-11-23T22:39:23Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.1 — Parte 1 de 3 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.1 — Parte 1 de 3 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPGA",
+      "size": 200,
+      "modified_time": "2026-11-23T22:36:26Z",
+      "client_modified": "2026-11-23T22:36:25Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — GCES-001_v1.0_AT01-04_2026-11-16_r1.md.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — GCES-001_v1.0_AT01-04_2026-11-16_r1.md.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPFg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:35:22Z",
+      "client_modified": "2026-11-23T22:35:22Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-Balanced-Workspace-Repository-Operations_v0.1.0_2026-11-17_r1.md.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-Balanced-Workspace-Repository-Operations_v0.1.0_2026-11-17_r1.md.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPCg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:33:24Z",
+      "client_modified": "2026-11-23T22:33:23Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2-C001-C029 — Parte 3 de 3 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2-C001-C029 — Parte 3 de 3 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPIg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:38:23Z",
+      "client_modified": "2026-11-23T22:38:23Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-UAA-SK-001_v1.1_2026-11-19_r4.md.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-UAA-SK-001_v1.1_2026-11-19_r4.md.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPEg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:34:24Z",
+      "client_modified": "2026-11-23T22:34:24Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-UAA-SK-001_v1.1_2026-11-19_r2.md.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-UAA-SK-001_v1.1_2026-11-19_r2.md.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPDg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:34:22Z",
+      "client_modified": "2026-11-23T22:34:21Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-UAA-SK-001_v1.1_2026-11-19_r1.md.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-UAA-SK-001_v1.1_2026-11-19_r1.md.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPDA",
+      "size": 200,
+      "modified_time": "2026-11-23T22:33:24Z",
+      "client_modified": "2026-11-23T22:33:24Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — Cópia de Preservação Box — M07-SK-02_v0.1_TC-016-Review_2026-11-16_r2.md.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — Cópia de Preservação Box — M07-SK-02_v0.1_TC-016-Review_2026-11-16_r2.md.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPLA",
+      "size": 200,
+      "modified_time": "2026-11-23T23:17:54Z",
+      "client_modified": "2026-11-23T23:17:54Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-UAA-SK-001_v1.1_2026-11-19_r3.md.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-UAA-SK-001_v1.1_2026-11-19_r3.md.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPEA",
+      "size": 200,
+      "modified_time": "2026-11-23T22:34:23Z",
+      "client_modified": "2026-11-23T22:34:22Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.1 — Parte 3 de 3 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.1 — Parte 3 de 3 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPHA",
+      "size": 200,
+      "modified_time": "2026-11-23T22:37:22Z",
+      "client_modified": "2026-11-23T22:37:22Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2 — Parte 1 de 3 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2 — Parte 1 de 3 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPJA",
+      "size": 200,
+      "modified_time": "2026-11-23T22:38:24Z",
+      "client_modified": "2026-11-23T22:38:24Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — Cópia de Preservação Box — M07-SK-02_v0.1_TC-016-Review_2026-11-16.md.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — Cópia de Preservação Box — M07-SK-02_v0.1_TC-016-Review_2026-11-16.md.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPKg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:40:23Z",
+      "client_modified": "2026-11-23T22:40:22Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2-C001-C029 — Parte 1 de 3 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.2-C001-C029 — Parte 1 de 3 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPHg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:37:24Z",
+      "client_modified": "2026-11-23T22:37:23Z"
+    },
+    {
+      "name": "AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.1 — Parte 2 de 3 — 2026-11-23.paper",
+      "type": "file",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/99 Histórico & Arquivo/AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.1 — Parte 2 de 3 — 2026-11-23.paper",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAPGg",
+      "size": 200,
+      "modified_time": "2026-11-23T22:36:25Z",
+      "client_modified": "2026-11-23T22:36:25Z"
+    },
+    {
+      "name": "04 Testes & Evidências",
+      "type": "folder",
+      "path": "ns:13849106449//01 — PROJETOS ATIVOS/AIO Digital Office/04 Testes & Evidências",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOmw",
+      "size": null,
+      "modified_time": "2026-11-18T04:54:04Z",
+      "client_modified": "2026-11-18T04:54:04Z"
+    }
+  ]
+}

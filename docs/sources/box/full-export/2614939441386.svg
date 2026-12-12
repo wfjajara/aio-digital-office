@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <linearGradient id="navy" x2="1" y2="1"><stop stop-color="#0b2748"/><stop offset="1" stop-color="#174a79"/></linearGradient>
+  <linearGradient id="teal" x2="1" y2="0"><stop stop-color="#087f8c"/><stop offset="1" stop-color="#12a39a"/></linearGradient>
+  <style>
+    .w{font-family:Arial,Helvetica,sans-serif;fill:#fff}.d{font-family:Arial,Helvetica,sans-serif;fill:#10243d}
+    .h{font-size:30px;font-weight:700}.sub{font-size:19px}.track{font-size:22px;font-weight:700}.body{font-size:18px}.small{font-size:15px}.metric{font-size:28px;font-weight:700}.metriclabel{font-size:15px}
+  </style>
+</defs>
+<rect width="1600" height="900" fill="#f3f6fa"/>
+<rect x="24" y="20" width="1552" height="76" rx="18" fill="url(#navy)"/>
+<text class="w h" x="58" y="67">AIO DIGITAL OFFICE — ROADMAP VISUAL</text>
+<text class="w sub" x="1110" y="66">BASELINE N3 · 24/11/2026</text>
+<rect x="24" y="112" width="1552" height="64" rx="14" fill="url(#teal)"/>
+<text class="w h" x="58" y="153">N3 DOCUMENTAL: 14/14 MÓDULOS APROVADOS</text>
+<text class="w h" x="925" y="153">PENDÊNCIAS DOCUMENTAIS N3: ZERO</text>
+<rect x="24" y="190" width="1552" height="45" rx="10" fill="#dbe6f2"/>
+<text class="d body" x="800" y="219" text-anchor="middle" font-weight="700">Maturidade documental não significa implementação, testes, verificação técnica ou operação.</text>
+<!-- track rows -->
+<g>
+<rect x="24" y="252" width="1552" height="94" rx="14" fill="#fff" stroke="#c7d5e4" stroke-width="2"/>
+<rect x="24" y="252" width="470" height="94" rx="14" fill="url(#navy)"/>
+<text class="w track" x="54" y="291">A · FUNDAÇÃO DOCUMENTAL</text><text class="w track" x="54" y="320">E GOVERNANÇA</text>
+<text class="d body" x="530" y="290">Arquitetura, escopo, fontes canônicas, autoridade, critérios</text><text class="d body" x="530" y="317">de aceite e rastreabilidade consolidados.</text>
+<rect x="1190" y="266" width="366" height="66" rx="10" fill="#168653"/><text class="w track" x="1373" y="307" text-anchor="middle">N3 CONSOLIDADO</text>
+</g>
+<g>
+<rect x="24" y="358" width="1552" height="94" rx="14" fill="#fff" stroke="#c7d5e4" stroke-width="2"/>
+<rect x="24" y="358" width="470" height="94" rx="14" fill="url(#navy)"/>
+<text class="w track" x="54" y="397">B · SEGURANÇA E</text><text class="w track" x="54" y="426">PRONTIDÃO TÉCNICA</text>
+<text class="d body" x="530" y="394">Identidade, acesso, segregação, auditoria, proveniência,</text><text class="d body" x="530" y="421">privacidade e tratamento de falhas: documentação N3 fechada.</text>
+<rect x="1190" y="372" width="366" height="66" rx="10" fill="#168653"/><text class="w track" x="1373" y="413" text-anchor="middle">N3 DOCUMENTAL FECHADO</text>
+</g>
+<g>
+<rect x="24" y="464" width="1552" height="94" rx="14" fill="#fff" stroke="#c7d5e4" stroke-width="2"/>
+<rect x="24" y="464" width="470" height="94" rx="14" fill="url(#navy)"/>
+<text class="w track" x="54" y="503">C · PROTÓTIPO ESTÁTICO</text><text class="w track" x="54" y="532">LOCAL — FASE 1</text>
+<text class="d body" x="530" y="500">Especificação e critérios documentais consolidados;</text><text class="d body" x="530" y="527">protótipo histórico registrado, binário original não recuperado.</text>
+<rect x="1190" y="478" width="366" height="66" rx="10" fill="#f2b544"/><text class="d track" x="1373" y="506" text-anchor="middle">ARTEFATO NÃO</text><text class="d track" x="1373" y="530" text-anchor="middle">RECUPERADO</text>
+</g>
+<g>
+<rect x="24" y="570" width="1552" height="78" rx="14" fill="#fff" stroke="#c7d5e4" stroke-width="2"/>
+<rect x="24" y="570" width="470" height="78" rx="14" fill="url(#navy)"/>
+<text class="w track" x="54" y="617">D · IMPLEMENTAÇÃO INTEGRADA E VALIDAÇÃO</text>
+<text class="d body" x="530" y="617">Integração, implementação, testes funcionais/segurança e homologação.</text>
+<rect x="1190" y="581" width="366" height="56" rx="10" fill="#f5cbd0"/><text class="d track" x="1373" y="617" text-anchor="middle">NÃO AUTORIZADA</text>
+</g>
+<g>
+<rect x="24" y="660" width="1552" height="78" rx="14" fill="#fff" stroke="#c7d5e4" stroke-width="2"/>
+<rect x="24" y="660" width="470" height="78" rx="14" fill="url(#navy)"/>
+<text class="w track" x="54" y="707">E · OPERAÇÃO CONTROLADA E EVOLUÇÃO</text>
+<text class="d body" x="530" y="707">Ativação, monitoramento, incidentes e otimização.</text>
+<rect x="1190" y="671" width="366" height="56" rx="10" fill="#f5cbd0"/><text class="d track" x="1373" y="707" text-anchor="middle">NÃO AUTORIZADA</text>
+</g>
+<rect x="24" y="754" width="1552" height="50" rx="10" fill="#e5ebf2"/>
+<text class="d body" x="800" y="785" text-anchor="middle" font-weight="700">A → B → C → NOVA DECISÃO EXPLÍCITA DO CEO → D → E  |  Não existe autorização automática entre fases.</text>
+<rect x="24" y="820" width="1552" height="60" rx="12" fill="#102d50"/>
+<text class="w metric" x="85" y="856">14/14</text><text class="w metriclabel" x="85" y="874">MÓDULOS N3</text>
+<text class="w metric" x="315" y="856">210/210</text><text class="w metriclabel" x="315" y="874">CÉLULAS DA MATRIZ</text>
+<text class="w metric" x="570" y="856">70/210</text><text class="w metriclabel" x="570" y="874">D01–D05 APROVADAS N3</text>
+<text class="w metric" x="825" y="856">140/210</text><text class="w metriclabel" x="825" y="874">D06–D15 = GATES N4–N6</text>
+<text class="w metric" x="1100" y="856">98/98</text><text class="w metriclabel" x="1100" y="874">SCORECARDS CRIADOS</text>
+<text class="w metric" x="1365" y="856">0/14</text><text class="w metriclabel" x="1365" y="874">MMI ELEGÍVEIS</text>
+</svg>

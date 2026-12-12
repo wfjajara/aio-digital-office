@@ -1,0 +1,801 @@
+{
+  "record_id": "AIO-BOX-CANONICAL-INVENTORY-2026-12-06",
+  "observed_on": "2026-12-06",
+  "folder_id": "436543355977",
+  "folder_path": "07 — ECOSYSTEM MASTER REPOSITORY / 01 — AIO DIGITAL OFFICE",
+  "total_entries": 79,
+  "previously_snapshotted_files": 29,
+  "not_yet_snapshotted_files": 50,
+  "entries": [
+    {
+      "id": "2587242637938",
+      "name": "2026-11-12 — AIO Chat Activity Log IA-05 — v0.1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2587243850323",
+      "name": "2026-11-12 — AIO Chat Activity Log IA-05 — v0.2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2587247649523",
+      "name": "2026-11-12 — AIO Chat Activity Log IA-05 — v0.3 C001-C029.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2587247517482",
+      "name": "2026-11-12 — AIO Chat Activity Log IA-05 — v0.3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2587247821380",
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.1 Snapshot.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2587248002159",
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot C001-C029.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2587245894216",
+      "name": "2026-11-12 — AIO Documentary Recovery Register — v0.2 Snapshot.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2587244449574",
+      "name": "2026-11-12 — IA-05 Owner Decision Analysis — v0.1-CANDIDATE.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2597263096652",
+      "name": "AIO-Balanced-Workspace-Repository-Operations_v0.1.0_2026-11-17_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2614939441386",
+      "name": "AIO-DO-M03-Roadmap-Visual-Baseline-N3-2026-11-24.svg",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595393707762",
+      "name": "AIO-DO-SK-02_Architecture-Artifact-Reconciliation-Evidence-Gates_v0.1.0-DRAFT_snapshot-2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595411661586",
+      "name": "AIO-DO-SK-03_Finding-to-Remediation-to-Reaudit_v0.1.0-DRAFT_snapshot-2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595418063144",
+      "name": "AIO-DO-SK-04_Agent-Capability-Role-Inventory_v0.1.0-DRAFT_snapshot-2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594017257221",
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594017804393",
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594024003247",
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594024080074",
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r4.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594047379721",
+      "name": "AIO-DO-VISUAL-ATLAS-SK-001_v0.1_2026-11-16_r5.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610878543813",
+      "name": "AIO-DOC-ARCHIVE-BOX-ONLY-SOURCES-PART-01_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610887783730",
+      "name": "AIO-DOC-ARCHIVE-DROPBOX-ONLY-SOURCES-PART-01_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610881884482",
+      "name": "AIO-DOC-ARCHIVE-DROPBOX-ONLY-SOURCES-PART-02_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610879716664",
+      "name": "AIO-DOC-ARCHIVE-DROPBOX-ONLY-SOURCES-PART-03_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610889473539",
+      "name": "AIO-DOC-ARCHIVE-DROPBOX-ONLY-SOURCES-PART-04_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610885119728",
+      "name": "AIO-DOC-ARCHIVE-DROPBOX-ONLY-SOURCES-PART-05_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610870042855",
+      "name": "AIO-DOC-ARCHIVE-RECONCILIATION-001_ADDENDUM-01_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610887505162",
+      "name": "AIO-DOC-ARCHIVE-RECONCILIATION-001_ADDENDUM-02_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610902072796",
+      "name": "AIO-DOC-ARCHIVE-RECONCILIATION-001_ADDENDUM-03_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610909637229",
+      "name": "AIO-DOC-ARCHIVE-RECONCILIATION-001_ADDENDUM-04.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610869781234",
+      "name": "AIO-DOC-ARCHIVE-RECONCILIATION-001_v0.1_2026-11-23.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2622853023637",
+      "name": "AIO-E-book-Publishing-Standard_v1.0_2026-11-29_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2622850036515",
+      "name": "AIO-E-book-Publishing-Standard_v1.0_2026-11-29_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2622853645770",
+      "name": "AIO-E-book-Publishing-Standard_v1.0_2026-11-29_r3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2625577091565",
+      "name": "AIO-GITHUB-OPENBOT-SK-001_v1.0_2026-11-30_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595274302648",
+      "name": "AIO-M08-SK-01_v0.1.2-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595270515694",
+      "name": "AIO-M08-SK-01_v0.1.2-DRAFT_2026-11-16_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595165088611",
+      "name": "AIO-SEC-SK-01_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595169559486",
+      "name": "AIO-SEC-SK-01_v0.1.0_TC01-10-SMOKE_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594906279816",
+      "name": "AIO-SKILL-FACTORY_v0.2_2026-11-16.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594910517835",
+      "name": "AIO-SKILL-FACTORY_v0.2_2026-11-16_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594910543991",
+      "name": "AIO-SKILL-FACTORY_v0.3_2026-11-16.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2602179901667",
+      "name": "AIO-UAA-SK-001_v1.1_2026-11-19_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2602175656791",
+      "name": "AIO-UAA-SK-001_v1.1_2026-11-19_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2602292056749",
+      "name": "AIO-UAA-SK-001_v1.1_2026-11-19_r3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2602298041780",
+      "name": "AIO-UAA-SK-001_v1.1_2026-11-19_r4.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595162347966",
+      "name": "EIP-v0.1_EIP1-T01-08_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595176598593",
+      "name": "EIP_v0.1_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595440762214",
+      "name": "EIP_v0.3-DRAFT_2026-11-16_snapshot_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595439960035",
+      "name": "EIP_v0.3-DRAFT_2026-11-16_snapshot_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595448609909",
+      "name": "EIP_v0.3-DRAFT_2026-11-16_snapshot_r3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2610622307430",
+      "name": "EIP_v0.3-DRAFT_OIRP-v0.1_2026-11-23_r4.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595159157846",
+      "name": "GCES-001_v1.0_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595162208404",
+      "name": "GCES-001_v1.0_AT01-04_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595160117766",
+      "name": "HPR-v1_HPR-T01-04_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595160890600",
+      "name": "HPR_v1_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595492515363",
+      "name": "HUMANOVA-SK-02_Department-Template-Package-Assembly-QA_v0.1.0_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595487618974",
+      "name": "HUMANOVA-SK-02_Department-Template-Package-Assembly-QA_v0.1.0_2026-11-16_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595195068805",
+      "name": "M05-SK-01_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595197934574",
+      "name": "M05-SK-01_v0.1.0-DRAFT_2026-11-16_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595194403743",
+      "name": "M05-SK-01_v0.1.0-DRAFT_2026-11-16_r3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595241744735",
+      "name": "M05-SK-02_v0.1-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595170168443",
+      "name": "M07-SK-02_v0.1_regularization_2026-11-16_r3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594905026373",
+      "name": "M07-SK-02_v0.1_TC-016-Review_2026-11-16.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594908480493",
+      "name": "M07-SK-02_v0.1_TC-016-Review_2026-11-16_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595160681682",
+      "name": "M07-SK-02_v0.1_TC01-15-SMOKE_2026-11-16_r3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595257788494",
+      "name": "M08-SK-02_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595073154179",
+      "name": "M09-SK-01_v0.1.0-DRAFT_2026-11-16.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595085569236",
+      "name": "M09-SK-02_v0.1.0-DRAFT_2026-11-16.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595087654858",
+      "name": "M09-SK-02_v0.1.0-DRAFT_2026-11-16_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595089504806",
+      "name": "M09-SK-02_v0.1.0-DRAFT_2026-11-16_r3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595098116588",
+      "name": "M09-SK-03_v0.1.0-DRAFT_2026-11-16.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595096423769",
+      "name": "M09-SK-03_v0.1.0-DRAFT_2026-11-16_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595098999871",
+      "name": "M09-SK-03_v0.1.0-DRAFT_2026-11-16_r3.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595096157343",
+      "name": "M09-SK-03_v0.1.0-DRAFT_2026-11-16_r4.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595126500889",
+      "name": "M09-SK-04_v0.1.0-DRAFT_2026-11-16.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2594936502474",
+      "name": "M11-SK-01_v0.1.1_2026-11-16.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595106463649",
+      "name": "M11-SK-02_v0.1.0-DRAFT_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595556199421",
+      "name": "MONEY-SK-01_Financial-Evidence-Reconciliation-Audit_v0.1.0_2026-11-16_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595457643621",
+      "name": "PROP-SK-03_P0-Data-Source-Authority-Reconciliation_v0.1.0-DRAFT_2026-11-16_snapshot_r1.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    },
+    {
+      "id": "2595461219733",
+      "name": "PROP-SK-03_P0-Data-Source-Authority-Reconciliation_v0.1.0-DRAFT_2026-11-16_snapshot_r2.md",
+      "type": "file",
+      "etag": "0",
+      "sha1": null,
+      "size": null,
+      "modified_at": null,
+      "content_modified_at": null
+    }
+  ]
+}
