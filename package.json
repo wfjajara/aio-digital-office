@@ -2,10 +2,12 @@
   "name": "aio-digital-office",
   "version": "0.1.0",
   "private": true,
-  "description": "AIO Digital Office — architecture and governance repository with AIOX Core installed",
+  "description": "AIO Digital Office - architecture and governance repository with AIOX Core installed",
   "scripts": {
     "prepare": "husky",
-    "test": "python -m unittest discover -s tests"
+    "test": "python -m unittest discover -s tests",
+    "test:venv": "powershell -ExecutionPolicy Bypass -Command \"& .\\.venv\\Scripts\\python.exe -m unittest discover -s tests -v\"",
+    "verify": "powershell -ExecutionPolicy Bypass -File scripts/verify.ps1"
   },
   "devDependencies": {
     "husky": "^9.1.7"
