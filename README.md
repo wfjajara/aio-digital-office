@@ -10,9 +10,9 @@ The Ecosystem Portal provides unified access and navigation. It is not a fifteen
 
 ## The 14-module structure
 
-The AIO Digital Office retains exactly 14 functional modules (M01–M14). Their names, boundaries, and responsibilities are governed by the canonical architecture and module registry. Shared and transversal capabilities do not create additional modules.
+The AIO Digital Office retains exactly 14 functional modules (M01-M14). Their names, boundaries, and responsibilities are governed by the canonical architecture and module registry. Shared and transversal capabilities do not create additional modules.
 
-Historical references to M01 as “Hub / Command & Orchestration” require reconciliation against the current institutional architecture. Do not use that historical label to redefine AIO Hub as an operational dispatcher or to create a fifteenth module.
+Historical references to M01 as "Hub / Command & Orchestration" require reconciliation against the current institutional architecture. Do not use that historical label to redefine AIO Hub as an operational dispatcher or to create a fifteenth module.
 
 ## AIO Hub and operational authority
 

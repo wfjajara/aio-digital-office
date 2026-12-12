@@ -1,18 +1,18 @@
-# Política de Segurança
+# Politica de Seguranca
 
 ## Reportando uma vulnerabilidade
 
-Este repositório é privado e mantido por um único owner. Para reportar uma vulnerabilidade, **não abra uma issue pública**. Contate o mantenedor pelo perfil no GitHub (<https://github.com/wfjajara>) com descrição, passos para reproduzir (sem segredos reais — use valores fictícios) e, se houver, logs ou provas de conceito.
+Este repositorio e privado e mantido por um unico owner. Para reportar uma vulnerabilidade, **nao abra uma issue publica**. Contate o mantenedor pelo perfil no GitHub (<https://github.com/wfjajara>) com descricao, passos para reproduzir (sem segredos reais - use valores ficticios) e, se houver, logs ou provas de conceito.
 
-## Versões suportadas
+## Versoes suportadas
 
-| Versão | Suporte |
+| Versao | Suporte |
 |---|---|
-| branch padrão (HEAD) | ✅ correções de segurança |
-| releases antigas | ❌ |
+| branch padrao (HEAD) | Sim - correcoes de seguranca |
+| releases antigas | Nao |
 
 ## Escopo de interesse
 
-- exposição de segredos em código/workflows/artefatos;
+- exposicao de segredos em codigo/workflows/artefatos;
 - abuso de tokens de Actions;
-- bypass de autenticação/autorização ou execução remota de código via entradas não confiáveis.
+- bypass de autenticacao/autorizacao ou execucao remota de codigo via entradas nao confiaveis.
