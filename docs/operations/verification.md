@@ -1,27 +1,26 @@
-# Verification ? aio-digital-office
+﻿# Verification — aio-digital-office
 
-## Local (Windows, can?nico para este repo)
+## Local (Windows, canônico para este repo)
 Usar o venv do projeto (evita falha por deps ausentes no Python do sistema).
 
 ```powershell
 # testes
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 
-# paridade de c?pias (mesmo check do CI)
+# paridade de cópias (mesmo check do CI)
 Compare-Object (Get-FileHash config\document-sync.yaml).Hash (Get-FileHash .agents\skills\notion-document-sync\references\document-sync.yaml).Hash
 Compare-Object (Get-FileHash requirements-document-sync.txt).Hash (Get-FileHash .agents\skills\notion-document-sync\references\requirements-document-sync.txt).Hash
 Compare-Object (Get-FileHash scripts\sync_documents.py).Hash (Get-FileHash .agents\skills\notion-document-sync\scripts\sync_documents.py).Hash
 
-# smoke
-.\.venv\Scripts\python.exe -c "import scripts.sync_documents as m; print('ok')"
+# script canônico
+powershell -ExecutionPolicy Bypass -File scripts/verify.ps1
 ```
 
-Ou usar o script: `powershell -ExecutionPolicy Bypass -File scripts/verify.ps1`
-
 ## CI
-- `.github/workflows/test-sync.yml`: instala deps, compara c?pias, roda unittest (Python 3.12).
-- `.github/workflows/document-sync.yml`: sync agendado/manual (06:00 UTC).
+- `.github/workflows/test-sync.yml` roda em push/PR para paths relevantes.
+- Se CI estiver bloqueado por billing (ver CONTRIBUTING.md), registrar verificação local + revisão manual.
 
-## O que N?O cobre
-- Execu??o real contra Notion/Dropbox/Box/Drive (requer segredos/rede).
-- Estado de billing do GitHub Actions (verificar no GitHub).
+## Smoke (opcional, seguro)
+```powershell
+.\.venv\Scripts\python.exe scripts\sync_documents.py --config config\document-sync.yaml --once --dry-run
+```
