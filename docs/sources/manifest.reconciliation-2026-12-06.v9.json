@@ -1,0 +1,1103 @@
+{
+  "schema_version": "1.7",
+  "record_id": "AIO-DOC-SYNC-RECON-001",
+  "observed_on": "2026-12-06",
+  "repository": "wfjajara/aio-digital-office",
+  "branch": "docs/cross-repository-reconciliation-2026-12-06",
+  "mode": "manual-additive-documentary",
+  "source_authority": {
+    "notion": "canonical for governance, decisions, history and project state",
+    "dropbox": "primary working/document repository",
+    "box": "complementary repository and archive",
+    "github": "versioned engineering snapshot; not authority to approve source content"
+  },
+  "totals": {
+    "notion_snapshots": 26,
+    "dropbox_snapshots": 69,
+    "box_snapshots": 79,
+    "total_source_snapshots": 174
+  },
+  "artifacts": [
+    {
+      "source": "Notion",
+      "id": "42dfd84ad77781fe9989d53bc6258d52",
+      "path": "docs/sources/notion/AIO-STATE-INC-043-048_2026-12-05.md",
+      "decision_state": "PROPOSTO — not approved baseline"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD_Q",
+      "path": "docs/sources/dropbox/AIO-DO-ARCH-REPO-001_master-architecture-repository-governance_v1.0_excerpt.md",
+      "decision_state": "APROVADO — architecture/repository governance; excerpt only"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD8g",
+      "path": "docs/sources/dropbox/AIO-DO-BOM-STRAT-001_build-once-operate-many_v1.0.md",
+      "decision_state": "APROVADO — strategic directive"
+    },
+    {
+      "source": "Notion",
+      "id": "40efd84ad77781c9885be187713d620b",
+      "path": "docs/sources/notion/GITHUB-STD-001_institutional-repository-standard_v1.0.md",
+      "decision_state": "DOCUMENTADO; final owner/name validation pending"
+    },
+    {
+      "source": "Notion",
+      "id": "412fd84ad77781379791f77ce401d006",
+      "path": "docs/sources/notion/AIOX-engineering-framework-decision_2026-11-08.md",
+      "decision_state": "APPROVED selection only; technical implementation not declared"
+    },
+    {
+      "source": "Notion",
+      "id": "41afd84ad777812888dbd3da00a29aba",
+      "path": "docs/sources/notion/ARQ-002_AIO-Universal-Accelerator_v2.0.md",
+      "decision_state": "Approved for documentation; technical implementation not authorized by source"
+    },
+    {
+      "source": "Notion",
+      "id": "413fd84ad77781e2bb52c18f03f24021",
+      "path": "docs/sources/notion/AIO-DO-Visual-Atlas-scope-register_v1.0.md",
+      "decision_state": "source state preserved; large source snapshot"
+    },
+    {
+      "source": "Notion",
+      "id": "423fd84ad7778110ab74c1ff17022390",
+      "path": "docs/sources/notion/AIO-DO-Global-MMI_2026-11-24.md",
+      "decision_state": "historical snapshot; no maturity upgrade inferred"
+    },
+    {
+      "source": "Notion",
+      "id": "42dfd84ad777815dbb2eea6c43b3d1a0",
+      "path": "docs/sources/notion/AIO-DO-pending-approvals-and-open-items_2026-12-05.md",
+      "decision_state": "pending approvals/open items as at 2026-12-05"
+    },
+    {
+      "source": "Notion",
+      "id": "408fd84ad77781cf8a33ed861dddfe98",
+      "path": "docs/sources/notion/ARQ-001_consolidated-AIO-Digital-Office-architecture_v1.0.md",
+      "decision_state": "architecture source; individual states preserved"
+    },
+    {
+      "source": "Notion",
+      "id": "408fd84ad7778117921bcdc4a1676934",
+      "path": "docs/sources/notion/CC-SPEC-001_institutional-governance_v1.0.md",
+      "decision_state": "institutional specification; source states preserved"
+    },
+    {
+      "source": "Notion",
+      "id": "40afd84ad777817fbac3e6369b3e26d3",
+      "path": "docs/sources/notion/CEO-execution-authorization-integrated-delivery-register_v1.0.md",
+      "decision_state": "authorization/delivery register; scope as source"
+    },
+    {
+      "source": "Notion",
+      "id": "420fd84ad7778158a32dccfd0b63ac6d",
+      "path": "docs/sources/notion/consolidated-inventory-pending-CEO-decisions_2026-11-22.md",
+      "decision_state": "historical inventory; reconcile with later records"
+    },
+    {
+      "source": "Notion",
+      "id": "40afd84ad77781f7b7e3db148582c430",
+      "path": "docs/sources/notion/separation-restructuring-operationalization-master-plan_v1.0.md",
+      "decision_state": "master plan; implementation not inferred"
+    },
+    {
+      "source": "Notion",
+      "id": "412fd84ad7778157bea8f6337c03afd1",
+      "path": "docs/sources/notion/AIO-14M-documentary-development-register_v0.1.md",
+      "decision_state": "14-module register; per-module state preserved"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad77781038307e25aa2d8655f",
+      "path": "docs/sources/notion/AIO-DOC-INDEX-001_master-index_v1.1.md",
+      "decision_state": "master index; historical state preserved"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad77781e0a945de48cefdb548",
+      "path": "docs/sources/notion/AIO-HUB-master-architecture_v3.0.md",
+      "decision_state": "Hub architecture; boundaries per source"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad7778182b928cf9f5c1c7999",
+      "path": "docs/sources/notion/AIO-HUB-governance-security_v3.0.md",
+      "decision_state": "governance/security; status per source"
+    },
+    {
+      "source": "Box",
+      "id": "2610909637229",
+      "path": "docs/sources/box/AIO-DOC-ARCHIVE-RECONCILIATION-001_ADDENDUM-04_2026-11-23.md",
+      "decision_state": "archive reconciliation addendum"
+    },
+    {
+      "source": "Box",
+      "id": "2594047379721",
+      "path": "docs/sources/box/AIO-DO-VISUAL-ATLAS-SK-001_v0.1_r5_2026-11-16.md",
+      "decision_state": "operational skill; reconcile against later decisions"
+    },
+    {
+      "source": "Box",
+      "id": "2602298041780",
+      "path": "docs/sources/box/AIO-UAA-SK-001_v1.1_r4_2026-11-19.md",
+      "decision_state": "skill snapshot; not blanket execution approval"
+    },
+    {
+      "source": "Box",
+      "id": "2625577091565",
+      "path": "docs/sources/box/AIO-GITHUB-OPENBOT-SK-001_v1.0_r1_2026-11-30.md",
+      "decision_state": "integration skill; source state preserved"
+    },
+    {
+      "source": "Box",
+      "id": "2622853645770",
+      "path": "docs/sources/box/AIO-E-book-Publishing-Standard_v1.0_r3_2026-11-29.md",
+      "decision_state": "publishing standard; external publication requires specific approval"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADlQ",
+      "path": "docs/sources/dropbox/AIO-DIGITAL-OFFICE-DROPBOX-INSTITUTIONAL-SOURCE-OF-TRUTH-AUDIT_v1.0.md",
+      "decision_state": "source audit snapshot"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADmA",
+      "path": "docs/sources/dropbox/AIO-DROPBOX-FULL-RECURSIVE-INVENTORY_v1.0.md",
+      "decision_state": "historical inventory snapshot; not current recursive scan"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD4g",
+      "path": "docs/sources/dropbox/AIO-DIGITAL-OFFICE-BENCHMARKING-POSITIONING_v1.0.md",
+      "decision_state": "strategic positioning principle; status per source"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD1g",
+      "path": "docs/sources/dropbox/AIO-STRATEGIC-DIRECTIVE-AI-FIRST-DIGITAL-BUSINESS-ECOSYSTEM_v1.0.md",
+      "decision_state": "CEO-approved strategic directive"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADrg",
+      "path": "docs/sources/dropbox/AIO-SHARED-SERVICES-INVENTORY-EVIDENCE-AUDIT_v1.0.md",
+      "decision_state": "Audit artifact"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADfw",
+      "path": "docs/sources/dropbox/AIO-SHARED-SERVICES-CATALOGUE-VENTURE-AUTONOMY_v1.0.md",
+      "decision_state": "Shared services and venture autonomy framework"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADfQ",
+      "path": "docs/sources/dropbox/AIO-GLOBAL-MATURITY-AUDIT-CEO-DASHBOARD_v0.1_2026-11-05.md",
+      "decision_state": "Historical maturity snapshot"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD9A",
+      "path": "docs/sources/dropbox/AIO-MASTER-STRATEGIC-RECONCILIATION-EXPANSION-READINESS_v1.0.md",
+      "decision_state": "Controlled strategic reconstruction"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADwg",
+      "path": "docs/sources/dropbox/AIO-CENTRAL-ECOSYSTEM-INFRASTRUCTURE-STRATEGIC-MANDATE_v1.0.md",
+      "decision_state": "Strategic infrastructure mandate"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADpg",
+      "path": "docs/sources/dropbox/AIO-TECHNICAL-SOURCE-EXECUTABLE-EVIDENCE-AUDIT_v1.0.md",
+      "decision_state": "Technical evidence audit"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADZA",
+      "path": "docs/sources/dropbox/AIO-HUB-GITHUB-SOURCE-RECOVERY-LINEAGE-AUDIT_v1.0.md",
+      "decision_state": "GitHub source recovery and lineage audit"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADpQ",
+      "path": "docs/sources/dropbox/AIO-MKT-CEO-CONTROLLED-DECISIONS_D01-D06_v0.1.md",
+      "decision_state": "CEO decision register"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADgQ",
+      "path": "docs/sources/dropbox/AIO-BPO-MAP-OPERATIONAL-REGISTER_v0.1.md",
+      "decision_state": "Business product opportunity map"
+    },
+    {
+      "source": "Box",
+      "id": "2587248002159",
+      "path": "docs/sources/box/AIO-Documentary-Recovery-Register_v0.2_C001-C029_2026-11-12.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2597263096652",
+      "path": "docs/sources/box/AIO-Balanced-Workspace-Repository-Operations_v0.1.0_r1_2026-11-17.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595393707762",
+      "path": "docs/sources/box/AIO-DO-SK-02_Architecture-Artifact-Reconciliation-Evidence-Gates_DRAFT_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595411661586",
+      "path": "docs/sources/box/AIO-DO-SK-03_Finding-to-Remediation-to-Reaudit_DRAFT_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595418063144",
+      "path": "docs/sources/box/AIO-DO-SK-04_Agent-Capability-Role-Inventory_DRAFT_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595270515694",
+      "path": "docs/sources/box/AIO-M08-SK-01_v0.1.2-DRAFT_r2_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595169559486",
+      "path": "docs/sources/box/AIO-SEC-SK-01_TC01-10-SMOKE_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2594910543991",
+      "path": "docs/sources/box/AIO-SKILL-FACTORY_v0.3_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2610622307430",
+      "path": "docs/sources/box/EIP_v0.3-DRAFT_OIRP-v0.1_r4_2026-11-23.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595162208404",
+      "path": "docs/sources/box/GCES-001_v1.0_AT01-04_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595160117766",
+      "path": "docs/sources/box/HPR_v1_T01-04_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595487618974",
+      "path": "docs/sources/box/HUMANOVA-SK-02_Department-Template-Package-Assembly-QA_v0.1.0_r2_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595194403743",
+      "path": "docs/sources/box/M05-SK-01_v0.1.0_r3_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595241744735",
+      "path": "docs/sources/box/M05-SK-02_v0.1_DRAFT_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595170168443",
+      "path": "docs/sources/box/M07-SK-02_v0.1_regularization_r3_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595257788494",
+      "path": "docs/sources/box/M08-SK-02_v0.1.0-DRAFT_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595089504806",
+      "path": "docs/sources/box/M09-SK-02_v0.1.0-DRAFT_r3_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595096157343",
+      "path": "docs/sources/box/M09-SK-03_v0.1.0-DRAFT_r4_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595073154179",
+      "path": "docs/sources/box/M09-SK-01_v0.1.0-DRAFT_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595126500889",
+      "path": "docs/sources/box/M09-SK-04_v0.1.0-DRAFT_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2594936502474",
+      "path": "docs/sources/box/M11-SK-01_v0.1.1_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595106463649",
+      "path": "docs/sources/box/M11-SK-02_v0.1.0-DRAFT_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595556199421",
+      "path": "docs/sources/box/MONEY-SK-01_Financial-Evidence-Reconciliation-Audit_v0.1.0_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Box",
+      "id": "2595461219733",
+      "path": "docs/sources/box/PROP-SK-03_P0-Data-Source-Authority-Reconciliation_v0.1.0-DRAFT_r2_2026-11-16.md",
+      "decision_state": "Exported source snapshot; exact approval/draft/test state is preserved in the artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "40afd84ad7778117a8dae74212086102",
+      "path": "docs/sources/notion/AIO-DO-GOV-INTEGRATION-001_authority-matrix-integration_v1.0.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad7778198920dcea07d47a999",
+      "path": "docs/sources/notion/AIO-ARCH-DEC-TOOL-FREEDOM-001_universal-tool-freedom_v1.0.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "413fd84ad777811a9d1ed2db147bdb3e",
+      "path": "docs/sources/notion/AIO-DO-ADR-ATLAS-001_AIO-Atlas-positioning-decision_2026-11-09.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad777816485acee1ec08489b2",
+      "path": "docs/sources/notion/AIO-TECH-CONTRACT-001_shared-technical-contracts_v0.1.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad77781d580d6e402063bbc59",
+      "path": "docs/sources/notion/AIO-HUB-SYSTEM-BLUEPRINT_v3.0.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad77781939a3cc3bad4a4138d",
+      "path": "docs/sources/notion/AIO-HUB-AGENT-ORGANIZATION_v3.0.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad77781a89d13dca46eadc410",
+      "path": "docs/sources/notion/AIO-HUB-DATA-ARCHITECTURE_v3.0.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "409fd84ad77781ce8c32f897f4ee7c12",
+      "path": "docs/sources/notion/AIO-HUB-INTEGRATION-CONTRACTS_v3.0.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "41bfd84ad777813fab1dcc4e16df6dcd",
+      "path": "docs/sources/notion/AIO-DOPS-INDEX-001_master-index_v0.1.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Notion",
+      "id": "410fd84ad77781b8900ffa3f064a98b6",
+      "path": "docs/sources/notion/AIO-BOUNDARY-OWNERSHIP-CLOSURE-001_v0.1.md",
+      "decision_state": "Snapshot exported; source decision/maturity state preserved in artifact"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD3A",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAD3A.md",
+      "decision_state": "PESQUISA DOCUMENTAL — não é validação comercial, due diligence ou aprovação de investimento"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAADcA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAADcA.md",
+      "decision_state": "Initial evidence-based pass; no practical competitor test or buyer validation"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAEBQ",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAEBQ.md",
+      "decision_state": "Reconciliação documental implementada; readback pendente no original; implementação operacional não avalizada"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD2A",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAD2A.md",
+      "decision_state": "Preparado para revisão; não executado"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAD5w",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAD5w.md",
+      "decision_state": "Pesquisa documental externa inicial; não é validação de mercado"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPGg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPGg.md",
+      "decision_state": "Historical documentary archive — AIO-DOC-RECOVERY-v0.1 — Parte 2 de 3; source status preserved, no approval or implementation inferred"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPHA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPHA.md",
+      "decision_state": "Historical documentary archive — AIO-DOC-RECOVERY-v0.1 — Parte 3 de 3; source status preserved, no approval or implementation inferred"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPHg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPHg.md",
+      "decision_state": "Historical documentary archive — AIO-DOC-RECOVERY-v0.2-C001-C029 — Parte 1 de 3; source status preserved, no approval or implementation inferred"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPIA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPIA.md",
+      "decision_state": "Historical documentary archive — AIO-DOC-RECOVERY-v0.2-C001-C029 — Parte 2 de 3; source status preserved, no approval or implementation inferred"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPIg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPIg.md",
+      "decision_state": "Historical documentary archive — AIO-DOC-RECOVERY-v0.2-C001-C029 — Parte 3 de 3; source status preserved, no approval or implementation inferred"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPJA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPJA.md",
+      "decision_state": "Historical documentary archive — AIO-DOC-RECOVERY-v0.2 — Parte 1 de 3; source status preserved, no approval or implementation inferred"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPJg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPJg.md",
+      "decision_state": "Historical documentary archive — AIO-DOC-RECOVERY-v0.2 — Parte 2 de 3; source status preserved, no approval or implementation inferred"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPKA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPKA.md",
+      "decision_state": "Historical documentary archive — AIO-DOC-RECOVERY-v0.2 — Parte 3 de 3; source status preserved, no approval or implementation inferred"
+    },
+    {
+      "source": "Box",
+      "id": "2587242637938",
+      "path": "docs/sources/box/full-export/2587242637938.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2587243850323",
+      "path": "docs/sources/box/full-export/2587243850323.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2587247649523",
+      "path": "docs/sources/box/full-export/2587247649523.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2587247517482",
+      "path": "docs/sources/box/full-export/2587247517482.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2587247821380",
+      "path": "docs/sources/box/full-export/2587247821380.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2587245894216",
+      "path": "docs/sources/box/full-export/2587245894216.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2587244449574",
+      "path": "docs/sources/box/full-export/2587244449574.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2594017257221",
+      "path": "docs/sources/box/full-export/2594017257221.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2594017804393",
+      "path": "docs/sources/box/full-export/2594017804393.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2594024003247",
+      "path": "docs/sources/box/full-export/2594024003247.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2594024080074",
+      "path": "docs/sources/box/full-export/2594024080074.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610878543813",
+      "path": "docs/sources/box/full-export/2610878543813.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610887783730",
+      "path": "docs/sources/box/full-export/2610887783730.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610881884482",
+      "path": "docs/sources/box/full-export/2610881884482.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610879716664",
+      "path": "docs/sources/box/full-export/2610879716664.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610889473539",
+      "path": "docs/sources/box/full-export/2610889473539.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610885119728",
+      "path": "docs/sources/box/full-export/2610885119728.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610870042855",
+      "path": "docs/sources/box/full-export/2610870042855.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610887505162",
+      "path": "docs/sources/box/full-export/2610887505162.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610902072796",
+      "path": "docs/sources/box/full-export/2610902072796.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2610869781234",
+      "path": "docs/sources/box/full-export/2610869781234.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2622853023637",
+      "path": "docs/sources/box/full-export/2622853023637.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2622850036515",
+      "path": "docs/sources/box/full-export/2622850036515.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595274302648",
+      "path": "docs/sources/box/full-export/2595274302648.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595165088611",
+      "path": "docs/sources/box/full-export/2595165088611.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2594906279816",
+      "path": "docs/sources/box/full-export/2594906279816.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2594910517835",
+      "path": "docs/sources/box/full-export/2594910517835.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2602179901667",
+      "path": "docs/sources/box/full-export/2602179901667.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2602175656791",
+      "path": "docs/sources/box/full-export/2602175656791.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2602292056749",
+      "path": "docs/sources/box/full-export/2602292056749.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595162347966",
+      "path": "docs/sources/box/full-export/2595162347966.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595176598593",
+      "path": "docs/sources/box/full-export/2595176598593.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595440762214",
+      "path": "docs/sources/box/full-export/2595440762214.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595439960035",
+      "path": "docs/sources/box/full-export/2595439960035.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595448609909",
+      "path": "docs/sources/box/full-export/2595448609909.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595159157846",
+      "path": "docs/sources/box/full-export/2595159157846.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595160890600",
+      "path": "docs/sources/box/full-export/2595160890600.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595492515363",
+      "path": "docs/sources/box/full-export/2595492515363.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595195068805",
+      "path": "docs/sources/box/full-export/2595195068805.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595197934574",
+      "path": "docs/sources/box/full-export/2595197934574.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2594905026373",
+      "path": "docs/sources/box/full-export/2594905026373.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2594908480493",
+      "path": "docs/sources/box/full-export/2594908480493.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595160681682",
+      "path": "docs/sources/box/full-export/2595160681682.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595085569236",
+      "path": "docs/sources/box/full-export/2595085569236.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595087654858",
+      "path": "docs/sources/box/full-export/2595087654858.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595098116588",
+      "path": "docs/sources/box/full-export/2595098116588.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595096423769",
+      "path": "docs/sources/box/full-export/2595096423769.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595098999871",
+      "path": "docs/sources/box/full-export/2595098999871.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2595457643621",
+      "path": "docs/sources/box/full-export/2595457643621.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPLA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPLA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPCA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPCA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPKg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPKg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPGA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPGA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPFA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPFA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPFg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPFg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPEg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPEg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPEA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPEA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPDg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPDg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPDA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPDA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPCg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPCg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAPBg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPBg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOjw",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOjw.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOjg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOjg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOjA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOjA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOiQ",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOiQ.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOhg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOhg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOhQ",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOhQ.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOhA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOhA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOgw",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOgw.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOgQ",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOgQ.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOdQ",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOdQ.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOcg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOcg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOaw",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOaw.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOag",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOag.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOaA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOaA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOZg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOZg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOZA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOZA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOYg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOYg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOYQ",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOYQ.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOYA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOYA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOXw",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOXw.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOXg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOXg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOXA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOXA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOWw",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOWw.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOWg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOWg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOWQ",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOWQ.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOUQ",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOUQ.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOUA",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOUA.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOTg",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOTg.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Dropbox",
+      "id": "id:R0dSpLSZfuUAAAAAAAAOTw",
+      "path": "docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAOTw.md",
+      "decision_state": "CONTENT-READBACK-VERIFIED — source snapshot present; newly registered in manifest v9"
+    },
+    {
+      "source": "Box",
+      "id": "2614939441386",
+      "path": "docs/sources/box/full-export/2614939441386.svg",
+      "decision_state": "SOURCE-BINARY-RECOVERED; SHA-1 VERIFIED; GitHub snapshot readback verified"
+    }
+  ],
+  "inventory_files": [
+    "docs/sources/box/box-canonical-folder-inventory_2026-12-06.json",
+    "docs/sources/dropbox/dropbox-active-project-search-inventory_2026-12-06.json",
+    "docs/sources/dropbox/dropbox-active-project-search-inventory_2026-12-06.v4.json",
+    "docs/sources/box/box-canonical-folder-inventory_2026-12-06.v4.json",
+    "docs/sources/dropbox/dropbox-active-project-search-inventory_2026-12-06.v5.json"
+  ],
+  "limitations": [
+    "Notion search/fetch coverage is selective; all descendants/databases are not yet enumerated.",
+    "Dropbox active-project search remains a scoped 67-item result set; the separate recursive inventory covers 118 entries (7 folders, 111 files) and is a distinct universe.",
+    "Dropbox source id id:R0dSpLSZfuUAAAAAAAAD_Q remains an excerpt-only snapshot: the full source is retained in Dropbox and omitted sections have not been exported; complete Dropbox parity is not verified.",
+    "Box folder inventory contains 79 files; all 79 now have GitHub snapshots and readback evidence, but this does not prove parity outside the inventoried folder.",
+    "Snapshots do not promote drafts/proposals to approved status.",
+    "Existing GitHub sync workflow/config/manifest mismatch remains unresolved; no automation was executed or changed.",
+    "No source originals, GitHub main, scheduled workflows or production deployments were modified."
+  ],
+  "states": {
+    "exported": "GitHub file created",
+    "readback_verified": "must be claimed only after fetching exact destination file",
+    "approved": "only when source records explicit approval",
+    "implemented": "not implied by snapshot",
+    "tested": "not implied by snapshot",
+    "verified": "not implied by snapshot",
+    "synced": "not implied by export alone"
+  },
+  "status": "PARTIAL — 174 selected source snapshots registered; complete cross-repository source parity NOT VERIFIED",
+  "notes": [
+    "Manifest v3 omitted the 24 additional Box artifacts from its artifact array; this v4 corrects the inventory without modifying v3.",
+    "All 60 artifact entries are now listed: 16 Notion, 15 Dropbox and 29 Box.",
+    "The 24 additional Box artifacts were individually fetched from GitHub after creation.",
+    "Ten additional Notion architecture, governance, contracts and index pages added in v5; all ten destination readbacks completed.",
+    "Manifest v6 registers five additional Dropbox source artifacts. Four destination files were already present on the work branch but absent from manifest v5; one file was created in this pass. All five source texts were fetched from Dropbox and verified as contained in the exact GitHub destination files.",
+    "Dropbox inventory v3 updates the five items to CONTENT_EXPORTED and records their destination paths; inventory v2 is preserved.",
+    "Correction in v7: Dropbox scoped inventory has 17/67 exported/readback-verified and 50 inventoried-only; three of the 20 consolidated Dropbox manifest entries are not part of the 67-result scoped search.",
+    "Manifest v8 adds eight historical Dropbox recovery-register parts already present on the work branch. Each of the eight Dropbox source texts was fetched directly and confirmed fully contained in its exact GitHub destination file. The active-project search inventory v4 records these eight as exported/readback-verified; no source approval, implementation, test, or verification status is inferred.",
+    "Manifest v9 preserves v8 and adds 49 Box full-export snapshots plus 41 Dropbox active-search files, each previously content-readback-verified, and the recovered Box SVG baseline. The SVG source SHA-1 is e080660eb592073de47ba817ab397f8b63d5943c; the GitHub snapshot was fetched back and matched the authored UTF-8 content. New totals: Notion 26, Dropbox 69, Box 79; 174 selected snapshots. The separate Dropbox recursive universe and excerpt-only architecture source remain limitations."
+  ]
+}

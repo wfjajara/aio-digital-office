@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.1",
+  "record_id": "AIO-DOC-SYNC-RECON-001",
+  "observed_on": "2026-12-06",
+  "repository": "wfjajara/aio-digital-office",
+  "branch": "docs/cross-repository-reconciliation-2026-12-06",
+  "mode": "manual-additive-documentary",
+  "totals": {
+    "notion_snapshots": 16,
+    "dropbox_snapshots": 5,
+    "box_snapshots": 29,
+    "total_source_snapshots": 50
+  },
+  "status": "PARTIAL — selected canonical/relevant sources exported; complete parity not achieved",
+  "inventory_files": [
+    "docs/sources/box/box-canonical-folder-inventory_2026-12-06.v2.json",
+    "docs/sources/dropbox/dropbox-active-project-search-inventory_2026-12-06.json"
+  ],
+  "limitations": [
+    "Notion search and fetch coverage is selective; all descendants/databases are not yet enumerated.",
+    "Dropbox scoped search returned 67 matching items; only 5 source contents exported in this round. The search result is not a recursive listing.",
+    "Box contains 79 inventoried items; 29 selected contents exported, 50 remain metadata-only pending deduplication and review.",
+    "Snapshots are additive and do not promote proposals/drafts to approved status.",
+    "GitHub main, source content in Notion/Dropbox/Box, scheduled workflows and production deployments were not changed."
+  ]
+}
