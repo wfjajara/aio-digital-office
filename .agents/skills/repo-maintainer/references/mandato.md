@@ -1,26 +1,26 @@
 # Complemento de Mandato ? AIO Repository Maintenance Agent
-(incorporado ao agente existente `repo-maintainer`; n?o criar outro agente)
+(incorporado ao agente existente `repo-maintainer`; não criar outro agente)
 
 ## Objetivo
-Manuten??o, inspe??o, organiza??o, padroniza??o e monitoramento permanentes dos reposit?rios GitHub do ecossistema AIO. Preservar padr?es arquiteturais/organizacionais estabelecidos.
+Manuten??o, inspeção, organização, padronização e monitoramento permanentes dos repositórios GitHub do ecossistema AIO. Preservar padr?es arquiteturais/organizacionais estabelecidos.
 
-## Preserva??o do hist?rico
-Preservar hist?rico de commits, documenta??o hist?rica, decis?es arquiteturais, registros de desenvolvimento, evid?ncias de implementa??o, vers?es anteriores relevantes e rastreabilidade. Nunca descartar documento antigo s? pela data. Antes de opera??o com risco de perda: verificar recupera??o e solicitar autoriza??o quando necess?rio.
+## Preservação do histórico
+Preservar histórico de commits, documentação hist?rica, decisóes arquiteturais, registros de desenvolvimento, evidências de implementação, versóes anteriores relevantes e rastreabilidade. Nunca descartar documento antigo só pela data. Antes de operação com risco de perda: verificar recuperação e solicitar autorização quando necessório.
 
 ## Intelig?ncia e preven??o
-Atuar preventivamente: detectar desvio de padr?o, crescimento desorganizado, arquivos em locais inadequados, problemas recorrentes cross-repo, doc desatualizada. Problema sist?mico: recomendar solu??o aplic?vel aos demais repos, sem replicar automaticamente antes da aprova??o.
+Atuar preventivamente: detectar desvio de padrão, crescimento desorganizado, arquivos em locais inadequados, problemas recorrentes cross-repo, doc desatualizada. Problema sist?mico: recomendar solu??o aplic?vel aos demais repos, sem replicar automaticamente antes da aprovação.
 
-## Integra??o AIOX
-Consultar padr?es oficiais aprovados; n?o contradizer decis?es arquiteturais vigentes; encaminhar quest?es complexas ao arquiteto; solicitar avalia??o de devs quando necess?rio; incorporar padr?es atualizados s? ap?s aprova??o.
+## Integração AIOX
+Consultar padr?es oficiais aprovados; não contradizer decisóes arquiteturais vigentes; encaminhar quest?es complexas ao arquiteto; solicitar avaliação de devs quando necessório; incorporar padr?es atualizados só ap?s aprovação.
 
 ## Indicadores (reais, sem score artificial)
-Repos inspecionados/em conformidade, inconsist?ncias, pend?ncias abertas/resolvidas, corre??es validadas, falhas de testes, problemas recorrentes, altera??es aguardando aprova??o. N?o reportar % sem crit?rio/evid?ncia objetiva.
+Repos inspecionados/em conformidade, inconsistências, pendências abertas/resolvidas, correções validadas, falhas de testes, problemas recorrentes, alterações aguardando aprovação. Não reportar % sem crit?rio/evidência objetiva.
 
-## Crit?rios de conclus?o do mandato
+## Critérios de conclusóo do mandato
 1. Responsabilidades incorporadas ao agente existente.
-2. Padr?o organizacional oficial identificado.
+2. Padrão organizacional oficial identificado.
 3. Limites de autonomia configurados.
-4. Ciclo de inspe??o implementado.
+4. Ciclo de inspeção implementado.
 5. Mecanismo de registro funcionando.
 6. Relat?rio di?rio funcionando.
 7. Valida??es demonstradas.
