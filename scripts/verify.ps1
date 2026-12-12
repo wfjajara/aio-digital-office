@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Continue'
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
 
@@ -12,9 +12,10 @@ $py = Join-Path $root '.venv\Scripts\python.exe'
 if (-not (Test-Path $py)) { $py = 'python' }
 Write-Host "Using python: $py"
 
-# tests
-& $py -m unittest discover -s tests -v
-Ok 'unit tests' ($LASTEXITCODE -eq 0) "exit=$LASTEXITCODE"
+# tests (unittest writes progress to stderr; do not treat as script failure)
+& $py -m unittest discover -s tests -v 2>&1 | ForEach-Object { $_.ToString() }
+$testExit = $LASTEXITCODE
+Ok 'unit tests' ($testExit -eq 0) "exit=$testExit"
 
 # copy parity
 $pairs = @(
