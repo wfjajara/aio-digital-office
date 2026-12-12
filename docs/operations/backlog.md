@@ -1,4 +1,4 @@
-# Backlog / pend?ncias ? aio-digital-office
+﻿# Backlog / pend?ncias ? aio-digital-office
 
 Status: atualizado 2026-12-12 (auditoria + estrutura??o aplicada).
 
@@ -21,3 +21,9 @@ Status: atualizado 2026-12-12 (auditoria + estrutura??o aplicada).
 
 ## Baseline
 - 2026-12-12: 16/16 testes OK no `.venv`; falha no Python de sistema sem deps (registrado). CI workflow presente.
+
+## Revisao 2026-12-12
+- [x] Revisao/inventario multi-lente registrada: docs/audits/review-2026-12-12.md | Notion: https://app.notion.com/p/434fd84ad77781c5b247d4e707350d5d?pvs=204 (evidencia: verify.ps1 ALL OK, 16/16 testes; git limpo/sync).
+- [ ] Pendencias CEO: triagem 3 branches remotos nao-mergeados + PR/dependabot/billing + politica docs/sources + decisao sobre branch backup local.
+
+
