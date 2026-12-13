@@ -1,6 +1,6 @@
 # Public snapshot publication security gate
 
-Status: IMPLEMENTED IN PROPOSAL BRANCH; NOT MERGED OR ACTIVE ON MAIN.
+Status: IMPLEMENTED, MERGED TO MAIN, AND POST-MERGE CI VERIFIED on 2026-12-13.
 
 ## Default-deny rule
 
