@@ -21,12 +21,25 @@ Ok 'unit tests' ($testExit -eq 0) "exit=$testExit"
 $pairs = @(
   @('config\document-sync.yaml', '.agents\skills\notion-document-sync\references\document-sync.yaml'),
   @('requirements-document-sync.txt', '.agents\skills\notion-document-sync\references\requirements-document-sync.txt'),
-  @('scripts\sync_documents.py', '.agents\skills\notion-document-sync\scripts\sync_documents.py')
+  @('scripts\sync_documents.py', '.agents\skills\notion-document-sync\scripts\sync_documents.py'),
+  @('.github\workflows\document-sync.yml', '.agents\skills\notion-document-sync\references\document-sync.yml')
 )
 foreach ($p in $pairs) {
   $a = (Get-FileHash (Join-Path $root $p[0])).Hash
   $b = (Get-FileHash (Join-Path $root $p[1])).Hash
   Ok "parity $($p[0])" ($a -eq $b)
+}
+
+# mojibake guard: strict UTF-8 + no '?' where an accented letter was lost
+$livingDocs = @('README.md','AGENTS.md','docs/README.md','docs/operations/backlog.md','docs/operations/verification.md','docs/operations/env-baseline.md','docs/operations/maintenance-routine.md','docs/operations/aiox-runtime.md')
+$utf8Strict = New-Object System.Text.UTF8Encoding($false, $true)
+foreach ($d in $livingDocs) {
+  $p = Join-Path $root $d
+  if (-not (Test-Path $p)) { continue }
+  try { $txt = $utf8Strict.GetString([System.IO.File]::ReadAllBytes($p)) } catch { Ok "utf8 $d" $false 'decode error'; continue }
+  Ok "utf8 $d" $true
+  $clean = $txt -replace 'https?://\S+', ''
+  Ok "mojibake $d" ($clean -notmatch '[A-Za-z]\?[A-Za-z]')
 }
 
 # required files
