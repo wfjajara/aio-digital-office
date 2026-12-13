@@ -27,6 +27,36 @@ def is_oversized(size: object) -> bool:
 class SyncError(RuntimeError):
     pass
 
+# Publication is deny-by-default. A path is publishable only when its exact
+# SHA-256 is explicitly approved in config/document-sync.yaml.
+PUBLICATION_POLICY: dict | None = None
+BLOCKED_PUBLICATIONS: list[dict] = []
+
+
+def configure_publication_policy(config: dict) -> None:
+    global PUBLICATION_POLICY
+    policy = config.get("publication")
+    if not isinstance(policy, dict) or policy.get("mode") != "sha256_allowlist":
+        raise SyncError("Missing fail-closed publication policy (mode: sha256_allowlist)")
+    approved = policy.get("approved_sha256")
+    if not isinstance(approved, dict):
+        raise SyncError("publication.approved_sha256 must be a mapping")
+    for path, digest in approved.items():
+        if not isinstance(path, str) or not path or Path(path).is_absolute() or ".." in Path(path).parts:
+            raise SyncError(f"Invalid publication path: {path!r}")
+        if digest != "REVIEW" and (not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest)):
+            raise SyncError(f"Invalid SHA-256 approval for {path!r}")
+    PUBLICATION_POLICY = policy
+
+
+def provider_has_approved_paths(provider_name: str) -> bool:
+    if PUBLICATION_POLICY is None:
+        return False
+    return any(
+        isinstance(path, str) and path.startswith(f"{provider_name}/")
+        for path in PUBLICATION_POLICY.get("approved_sha256", {})
+    )
+
 
 def env_value(config: dict, provider: dict, key: str) -> str:
     env_name = provider.get(key)
@@ -48,11 +78,33 @@ def safe_name(name: str) -> str:
 
 def write_file(output_root: Path, relative_path: str, content: bytes, dry_run: bool) -> str:
     """
-    Write a new snapshot, leave identical snapshots untouched, and preserve
-    changed content as a hash-addressed candidate instead of replacing it.
-    Candidate promotion is deliberately a separate reviewed operation.
+    Write only when the exact path AND content SHA-256 are approved.
+    In strict mode, unapproved content is never written to canonical paths
+    or candidate files; only path/hash/size metadata is recorded.
     """
-    destination = output_root / relative_path
+    relative = Path(relative_path)
+    if relative.is_absolute() or ".." in relative.parts:
+        raise SyncError(f"Unsafe publication path: {relative_path!r}")
+    destination = output_root / relative
+    digest = hashlib.sha256(content).hexdigest()
+
+    if PUBLICATION_POLICY is not None:
+        approved = PUBLICATION_POLICY.get("approved_sha256", {})
+        expected = approved.get(relative.as_posix())
+        if expected != digest:
+            record = {"path": relative.as_posix(), "sha256": digest, "size": len(content)}
+            if record not in BLOCKED_PUBLICATIONS:
+                BLOCKED_PUBLICATIONS.append(record)
+            return "blocked_unapproved"
+        if dry_run:
+            return "dry_run"
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        if destination.exists() and destination.read_bytes() == content:
+            return "unchanged"
+        existed = destination.exists()
+        destination.write_bytes(content)
+        return "updated_approved" if existed else "created"
+
     if dry_run:
         return "dry_run"
 
@@ -65,7 +117,6 @@ def write_file(output_root: Path, relative_path: str, content: bytes, dry_run: b
     if existing == content:
         return "unchanged"
 
-    digest = hashlib.sha256(content).hexdigest()
     candidate_name = f"{destination.name}.sha256-{digest}.candidate"
     candidate = output_root / ".candidates" / Path(relative_path).parent / candidate_name
     candidate.parent.mkdir(parents=True, exist_ok=True)
@@ -192,10 +243,16 @@ def promote_candidates(output_root: Path, dry_run: bool) -> dict:
             skipped.append(rel_str)
             continue
         content = candidate.read_bytes()
-        if hashlib.sha256(content).hexdigest() != match.group(1):
+        digest = hashlib.sha256(content).hexdigest()
+        if digest != match.group(1):
             skipped.append(rel_str)
             continue
         canonical_rel = candidate.relative_to(candidates_root).with_name(candidate.name[: match.start()])
+        if PUBLICATION_POLICY is not None:
+            approved = PUBLICATION_POLICY.get("approved_sha256", {})
+            if approved.get(canonical_rel.as_posix()) != digest:
+                skipped.append(rel_str)
+                continue
         if not dry_run:
             destination = output_root / canonical_rel
             destination.parent.mkdir(parents=True, exist_ok=True)
@@ -812,6 +869,12 @@ def main() -> int:
     args = parser.parse_args()
 
     config = load_config(Path(args.config))
+    try:
+        configure_publication_policy(config)
+    except SyncError as exc:
+        print(f"Publication policy error: {exc}", file=sys.stderr)
+        return 2
+    BLOCKED_PUBLICATIONS.clear()
     sync_config = config.get("sync", {})
     output_root = Path(sync_config.get("output_root", "docs/sources"))
 
@@ -841,11 +904,18 @@ def main() -> int:
         if not provider or not provider.get("enabled"):
             manifest["sources"][name] = {"status": "disabled"}
             continue
+        if not provider_has_approved_paths(name):
+            manifest["sources"][name] = {"status": "blocked_no_approved_paths"}
+            continue
         try:
+            blocked_before = len(BLOCKED_PUBLICATIONS)
             # All four providers accept the previous manifest entry as an
             # incremental cache (DO-3); runners that cannot prove a hit
             # fall back to a full download (fail-safe).
-            manifest["sources"][name] = runner(output_root, provider, args.dry_run, existing_sources.get(name))
+            result = runner(output_root, provider, args.dry_run, existing_sources.get(name))
+            if len(BLOCKED_PUBLICATIONS) > blocked_before:
+                result["status"] = "blocked_unapproved_content"
+            manifest["sources"][name] = result
         except Exception as exc:
             failures.append(name)
             manifest["sources"][name] = {"status": "failed", "error": str(exc)}
@@ -856,6 +926,7 @@ def main() -> int:
     # `prune_stale_files` stays unwired on purpose until pruning is approved.
     manifest["stale_files"] = detect_stale_files(existing_sources, manifest["sources"])
     manifest["candidate_files"] = inventory_candidates(output_root)
+    manifest["blocked_publications"] = BLOCKED_PUBLICATIONS
 
     if not args.dry_run:
         manifest_bytes = json.dumps(manifest, indent=2, sort_keys=True).encode("utf-8")
