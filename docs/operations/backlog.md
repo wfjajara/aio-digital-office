@@ -2,6 +2,15 @@
 
 Status: atualizado 2026-12-12 (revisao + triagem + correcoes + merges aprovados pelo CEO).
 
+## Resolvido (2026-12-13) — seguranca do repo publico (branch feat/security-public-repo-2026-12-13)
+- [x] Visibilidade **publica confirmada como intencional pelo CEO** (maximizar Actions gratuitos); nao retornar a privado sem decisao contraria. README e SECURITY.md alinhados.
+- [x] Auditoria de segredos: `.env`/`*.pem`/`*.key` nunca commitados (log historico); nenhum padrao de alta confianca (ghp_/github_pat_/AKIA/chave privada/secret_ notion/JWT) na arvore atual, inclusive docs/sources.
+- [x] **GitHub Secret Scanning + Push Protection habilitados** via API (2026-12-13). Limitacao: non-provider patterns e validity checks permanecem disabled pela conta.
+- [x] Guard de padroes de segredo em `verify.ps1` + CI `test-sync.yml` (testado negativo: token fake em arquivo rastreado e detectado).
+- [x] Workflows: permissoes minimas (`contents: read` default; write so no job de sync) e actions pinadas por SHA (checkout/setup-python v7). Paridade da copia da skill mantida.
+- [x] `.gitignore` ampliado (.env.*, !.env.example, *.p12/*.pfx, *credentials*.json, *service-account*.json); `SECURITY.md` reescrito para repo publico (nunca expor + rotacao em caso de vazamento).
+- [ ] PR `feat/security-public-repo-2026-12-13` aguardando revisao/merge do CEO. Branch protection em main e limpeza de branches dependabot seguem pendentes de decisao (item 5 original).
+
 ## Resolvido (2026-12-13) — execucao N4 em branch feat/n4-evolucao-2026-12-13
 - [x] Placeholders de arquitetura corrigidos (docs/architecture/README.md: 14 modulos nomeados do catalogo oficial; M01 com mandato CEO-ratificado) - N4-BASE-03. Evidencia: docs/operations/n4-execution-report-2026-12-13.md.
 - [x] Divergencia de visibilidade registrada (GitHub reporta public; README nao afirma mais private; nenhuma mudanca de visibilidade feita) - N4-BASE-07 aguarda confirmacao do CEO.
