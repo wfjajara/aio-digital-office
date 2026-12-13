@@ -42,6 +42,11 @@ foreach ($d in $livingDocs) {
   Ok "mojibake $d" ($clean -notmatch '[A-Za-z]\?[A-Za-z]')
 }
 
+# secret-pattern guard (public repo): high-confidence credential shapes in tracked files.
+# Lists filenames only, never content. Zero matches today (verified 2026-12-13).
+$secretHits = git grep -I -l -E 'ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY|secret_[A-Za-z0-9]{20,}' 2>$null
+Ok 'secret-pattern guard' ($null -eq $secretHits -or @($secretHits).Count -eq 0) ($(if ($secretHits) { 'hits: ' + (@($secretHits) -join ', ') } else { 'clean' }))
+
 # required files
 $required = @('README.md','AGENTS.md','docs/README.md','docs/operations/backlog.md','docs/operations/verification.md','docs/operations/env-baseline.md','config/document-sync.yaml','scripts/sync_documents.py')
 foreach ($r in $required) { Ok "exists $r" (Test-Path (Join-Path $root $r)) }
