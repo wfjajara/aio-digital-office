@@ -36,10 +36,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Setup Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
           cache: pip
@@ -54,6 +54,15 @@ jobs:
           cmp requirements-document-sync.txt .agents/skills/notion-document-sync/references/requirements-document-sync.txt
           cmp scripts/sync_documents.py .agents/skills/notion-document-sync/scripts/sync_documents.py
           cmp .github/workflows/document-sync.yml .agents/skills/notion-document-sync/references/document-sync.yml
+
+      - name: Secret pattern guard (tracked files)
+        run: |
+          hits=$(git grep -I -l -E 'ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY|secret_[A-Za-z0-9]{20,}' || true)
+          if [ -n "$hits" ]; then
+            echo "::error::High-confidence secret pattern found in tracked files: $hits"
+            exit 1
+          fi
+          echo "Secret pattern guard: clean"
 
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
