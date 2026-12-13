@@ -4,6 +4,7 @@ Status: atualizado 2026-12-12 (revisao + triagem + correcoes + merges aprovados 
 
 ## Resolvido (2026-12-13)
 - [x] Box + Google Drive habilitados no sync documental (config/document-sync.yaml, env do workflow, paridade da skill, env-baseline) - autorizacao CEO. Secrets `BOX_ROOT_FOLDER_ID`/`BOX_JWT_CONFIG`/`GOOGLE_DRIVE_ROOT_FOLDER_ID`/`GOOGLE_SERVICE_ACCOUNT_JSON` pendentes no GitHub Secrets (CEO); ate la os providers falham fechado e o desfecho e registrado no manifest.
+- [x] Manifest do sync agora e escrito direto no caminho canonico (`write_manifest`): antes, mudancas iam para `.candidates` e o cache incremental nunca avancava (todo run baixava tudo). Snapshots de conteudo mantem o fluxo candidato/promocao. Evidencia: runs 49031037971 (cancelado no meio, commit parcial 6c8b6af com 966 arquivos, manifest intacto de 2026-12-06).
 - [x] GitHub Actions billing resolvido pelo CEO (cartao + repos publicos); runs executam. Registro Notion da frota 2026-12-13.
 
 ## Resolvido (2026-12-12)

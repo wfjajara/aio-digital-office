@@ -57,6 +57,16 @@ class SyncDocumentsTests(unittest.TestCase):
             self.assertEqual((root / "dropbox/report.md").read_bytes(), original)
             self.assertEqual(candidate.read_bytes(), changed)
 
+    def test_write_manifest_overwrites_canonical_without_candidate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "manifest.json").write_bytes(b"old manifest")
+
+            module.write_manifest(root, b"new manifest")
+
+            self.assertEqual((root / "manifest.json").read_bytes(), b"new manifest")
+            self.assertFalse((root / ".candidates").exists())
+
     def test_write_file_does_not_overwrite_existing_candidate(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
