@@ -1,0 +1,268 @@
+{
+  "freeze_cut": "2026-09-07T14:33:00-04:00",
+  "gate": "NOT_EMITTED",
+  "status": "HOLD_PARITY_DRIFT",
+  "manifest_sha256": "2a7c3b2d9a3689c8e0126acf2a636c575d53aed3d6bb4935cef5ab3935072a12",
+  "entries": [
+    {
+      "code": "ADM-REG-001",
+      "title": "RMD v1.24",
+      "pt_drive_id": "1XHK1SOcmqtzMUwUpX5k8GJ-xtFSY7Cje",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1730K-vh9Oql5GylS-pcE5doxrmMKlWUF",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "fff3d52c604f63dc560114297a5a5bc467aaea89d364b516128f39e5f6a198ed"
+    },
+    {
+      "code": "ADM-ARQ-001",
+      "title": "Master Documentation Architecture v1.1",
+      "pt_drive_id": "1VcCwkYGzm42T1yAbZI5qCPM0KYp1SlyA",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1tupya-z0MGAqHUefAFEi2CK4J071b86X",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "7c763d524d01ef5d6575faa71d07523e6e502fc023c4a5229e84b85059ae4b1b"
+    },
+    {
+      "code": "ADM-HIS-001",
+      "title": "Master History v1.1",
+      "pt_drive_id": "1-LxyVwWmdTrUUy8ZnYCIZdL-q7bTEl6G",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1DjcqyzI3IDo5suwgXgDP--8G7MRFk-3u",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "df148bf1a1d6052b812008c61639f3d3d07ea556a228dee36808d01afa09fb73"
+    },
+    {
+      "code": "DOC-00",
+      "title": "Master Documentation Index",
+      "pt_drive_id": "1hzotXkuawMNmsAEVL81pBI0H4kFtKDKV_pY9fdPBVzw",
+      "pt_revision_anchor": "59",
+      "en_drive_id": "123ay6YEifQyuD_qk-ywubfLr2QApU5OYZ0w1Pk-eFk8",
+      "en_revision_anchor": "8",
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "f3f4d017f1effc6a7aeb6c126dcc97c424d9a3840091af8c18b8085e389d81ad"
+    },
+    {
+      "code": "DOC-01",
+      "title": "Product Hypothesis",
+      "pt_drive_id": "1sJAI8X7Rtp1tqciwIpoFudzTUcyTYe948_wsVpF3mjk",
+      "pt_revision_anchor": "6",
+      "en_drive_id": "1X4wvYQmMGM12qinqBi9yikfiQbGc0rY14mpepH1WDoE",
+      "en_revision_anchor": "3",
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "f6522e20aba6c8ecc5794fe1be95ee4aa27d26a9268fd36ea562b04ea54daaff"
+    },
+    {
+      "code": "DOC-02",
+      "title": "Validation Script",
+      "pt_drive_id": "1ISbonkDYqRglwilG-SRxaV76H1NXBmNfEVKt1lyxLmU",
+      "pt_revision_anchor": "4",
+      "en_drive_id": "1MQKhBKfpmJ6puGxKhl39iRV5bUcGVqEjL5iVf-MMo_E",
+      "en_revision_anchor": "2",
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "f73d73f7cc23c07ddff2deb613310f220451b44ad6537aaa246c8d65ebbfbfd0"
+    },
+    {
+      "code": "DOC-03",
+      "title": "Product Description",
+      "pt_drive_id": "1bpEDcCvD6AT6YEdWJbaT697c0QfxCjPtIAvhMCQyB1g",
+      "pt_revision_anchor": "6",
+      "en_drive_id": "1xtpJE5egvE4m4QRwbMcrmOyqLRw0hxRsqOf5EgB1y7c",
+      "en_revision_anchor": "2",
+      "state": "PARITY_DRIFT_CONFIRMED",
+      "composite_fingerprint_sha256": "05fada88123c9ffc3fea63e5a3ca9563b39fa89ecbcd517a848a0feba172676a"
+    },
+    {
+      "code": "DOC-04",
+      "title": "Roadmap",
+      "pt_drive_id": "1JEgCl0eN5ziQzhNRQZFvBzaiO6ZTaFIATfpsTZa5hZA",
+      "pt_revision_anchor": "5",
+      "en_drive_id": "1dptlC92QbZvkbqBDRg-xgRckIZL4BaUJG1urCxx8Xls",
+      "en_revision_anchor": "2",
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "a3e430ed18dcda8e2975709eec307f10be3c08aeb0ab76f43e5d3d9b6972232a"
+    },
+    {
+      "code": "DOC-05",
+      "title": "MVP Checklist",
+      "pt_drive_id": "17jBuQl-Vq9Ab45pAVVgoRfv7rDbIRGD7Jxhk0H6-HgY",
+      "pt_revision_anchor": "5",
+      "en_drive_id": "1NLLi8woyGwcRM07uGZz-hRuc3ZHdWQpzsf0DhMpgDC4",
+      "en_revision_anchor": "2",
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "8ebd2407d4000926c58419e93101f000eec26ae1c7a63ba80021933f94c68c8f"
+    },
+    {
+      "code": "DOC-06",
+      "title": "Time & Budget",
+      "pt_drive_id": "1icZ9flhOeeysGKfG3jfIV-H6wRskN7U98u-7BDIAEa4",
+      "pt_revision_anchor": "3",
+      "en_drive_id": "1hKTM_BHzklWyNRSqA0aORp2hQFLvNr-x6JRdTM_Eo8g",
+      "en_revision_anchor": "2",
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "e1a74040d7123e85a64ecd627cde8f73f130abfd0dcaf3aa4d42df3b6dffe0e3"
+    },
+    {
+      "code": "DOC-07",
+      "title": "Final Prompt",
+      "pt_drive_id": "1TIhyranRgNooT6V0iam7QXbw1Pdj-YROaQcSQtzRRXk",
+      "pt_revision_anchor": "5",
+      "en_drive_id": "1YoySJM5AygBje95PiHQsgUvmurZ6SYP6PTXfxOOUgEI",
+      "en_revision_anchor": null,
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "788a6b172c571736e6f42b729b9d3085382189969bf0122f4f50bdcdc5a87d37"
+    },
+    {
+      "code": "DOC-08",
+      "title": "Learning Guide",
+      "pt_drive_id": "14ywvAFKCzBlifcHYF-_5Yl59H2Ypj9lYUdBpAVrTz9o",
+      "pt_revision_anchor": "3",
+      "en_drive_id": "1Aj0LuZ12Zhlobn_HJb-ZCCao_KPqo1Y1p3nYME4k9gQ",
+      "en_revision_anchor": null,
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "71bd95f56da05b0f79ed9d7e9990ca9d63a14d0e4d34722d074a40e6eb405922"
+    },
+    {
+      "code": "DOC-09",
+      "title": "Technical Dictionary",
+      "pt_drive_id": "1gmAqoJXvmHAy0knPIvlg5ixGPULPtl35AP-QhlHhIZg",
+      "pt_revision_anchor": "4",
+      "en_drive_id": "13KKDynqQQlHrwIfGr4Sax-7oxGMNPhAP6BvxE7TqLTY",
+      "en_revision_anchor": null,
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "7d9b49d3e218bd7c97b270238632e7e582173fb85dfa445775628861fefca27d"
+    },
+    {
+      "code": "DOC-10",
+      "title": "Prototype Technical Notes",
+      "pt_drive_id": "1cgwyAy2B6n8yZGoBqY-0meCjoeeQCVcmUnufvKIYC5g",
+      "pt_revision_anchor": "7",
+      "en_drive_id": "1wm2MDe0drRuGmIJuJehrpNQPh6Qt5Yh9SwALxDlt0TM",
+      "en_revision_anchor": null,
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "cb0c04e960e8e5ad7962254fdf10a47890422da0463899c755dfaf29fc1c595b"
+    },
+    {
+      "code": "DOC-11",
+      "title": "Design References",
+      "pt_drive_id": "1ENS59nB-eqTWil86IPZ36AxK6vx8T-fmLNpCTiOTltQ",
+      "pt_revision_anchor": "10",
+      "en_drive_id": "17YL5xwvvTiPldxXQkXrP7K6m9FLJ7TS3MjaPLu00iPg",
+      "en_revision_anchor": null,
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "bcb042fb801eec18c24d3f1d39ae9a152e26675e5fa7dbd1f50aace3d495df0c"
+    },
+    {
+      "code": "DOC-12",
+      "title": "Official Definitions",
+      "pt_drive_id": "12LCVDi29o2eP41qFq9-i8x87YPaQH9sKktZEmtKig9E",
+      "pt_revision_anchor": "9",
+      "en_drive_id": "1BfjTcnS2LaKmRBawRmZsTD1t54MCooqFcdwD9fPXPXk",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "3f77b23632e99a8fc5023255e8db46459179657f44610f9362dd264c9dea448f"
+    },
+    {
+      "code": "DOC-13",
+      "title": "Brazil Pilot Case",
+      "pt_drive_id": "1o94OW7SgK1aPKwIAzD1w9MKzWveYV2eHGVlhFJEyldE",
+      "pt_revision_anchor": "8",
+      "en_drive_id": "1CiTTtXXiZHab6f__s8V3SagDOdKZquj5MGe9s_GwabQ",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED_POST_CONCURRENT_WAVE",
+      "composite_fingerprint_sha256": "ef01b206ce342959fbcb4f21c20c2a058e8f0d92e629f92f2bf0f498fca7e9f8"
+    },
+    {
+      "code": "DOC-14",
+      "title": "Global Tax/Patrimonial Vision",
+      "pt_drive_id": "1WvAINO6aRAOUe6G_coyTeGUexxm3guPIN4UNSmqe5co",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1_g-QA7YjWVorh0tyIsDkyPIYRx-KqfmsriVCBW0-nbY",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED_POST_CONCURRENT_WAVE",
+      "composite_fingerprint_sha256": "64d54e2829fe704a0ed1038848a3de0d4b72511730c7c03c97d510d23a11d238"
+    },
+    {
+      "code": "DOC-15",
+      "title": "Business Model & Monetization",
+      "pt_drive_id": "1n4JsOGbyMJ7qMVB6IgGt6WyFCTashBX6hStiJ16_MQo",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1Jg3XHzuhGv2LGaca1_53VaKmaZDxAb9pD8VH8lkag5U",
+      "en_revision_anchor": null,
+      "state": "PARITY_REVALIDATION_REQUIRED",
+      "composite_fingerprint_sha256": "8123c635054b5b7d9192c43ab12c08306511737bc910914303f1f9d443d318d1"
+    },
+    {
+      "code": "DOC-16",
+      "title": "Decisions v1.3",
+      "pt_drive_id": "1ZfAw4s3HlY5QKibnSbJYdK0ze92Thdx2",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1zv_O7cMc9DeEdFegTCQcddpuKiEZDxKC",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "01869dcdcd00ad4fcc8090b9cb02e601d817aa763b739c2e61ebb6a76677b0e7"
+    },
+    {
+      "code": "DOC-17",
+      "title": "Official Catalog v1.4",
+      "pt_drive_id": "18MpqE7r6dwve-6D0J8ftXhX-2bChBzP0gjwJd8dKLiM",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1haXJRlLsgnzf0i78ROdSL8Qoj8MEjrE_",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "7426362c59a0994e443089a3f68141762590aa9f5ede431e09a96b7fdc030d3f"
+    },
+    {
+      "code": "MAP-DOC-16",
+      "title": "Mind Map DOC-16",
+      "pt_drive_id": "1WD7NOiNaIJ7b6M2gzr5fQg7TZNTOYNq4",
+      "pt_revision_anchor": null,
+      "en_drive_id": "14OG339N9cXUECUyIZzsDaat6efc1nuJ0",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "5f71981271f8930d2bb73ca23a3d410b8ebdb5a3286d4555a957fca56c59682b"
+    },
+    {
+      "code": "MAP-DOC-17",
+      "title": "Mind Map DOC-17",
+      "pt_drive_id": "1rFcn5y_p_ZFFCIyVgUzUTJ5Bo2xHdf1e",
+      "pt_revision_anchor": null,
+      "en_drive_id": "195V5f-h2IrvKQLmK4LKFjDXzSrWL_SlK",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "6f13ca375246dc303baf137091a9bf1ddd39bbbe07e480d68375c98d3488f3e0"
+    },
+    {
+      "code": "VIS-MACRO",
+      "title": "Macro v3.4",
+      "pt_drive_id": "1V-08CA5oUL2sIdpQlPrfgmjAf4MemGPU",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1sibb6625wYS7fok-eqk8KzBRZZOoiAXG",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "dda45ba6b6e9aec4edc874fdf39ac7e71ec7c596b6363bb6e0b5de821f18a85a"
+    },
+    {
+      "code": "VIS-INVENTORY",
+      "title": "Inventory v1.9",
+      "pt_drive_id": "1zHShhs7gWQtp1J3ZmDH-0DbriBZ9rNZA",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1tUSPG2_IGvs9ILL_RrD5lxyGj3ypbEr4",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "efaa8430953db17225f4ff000ab4984ab9f2964fb9a150789873c50697aa0975"
+    },
+    {
+      "code": "VIS-DETAILED",
+      "title": "Detailed v1.10",
+      "pt_drive_id": "1ALmqe7Ln9u1tp-06_8CpeY9ts5tLmhgJ",
+      "pt_revision_anchor": null,
+      "en_drive_id": "1YgSOWhzAXKT91ryNiCliS1AHW8pJMjkJ",
+      "en_revision_anchor": null,
+      "state": "PASS_CONFIRMED",
+      "composite_fingerprint_sha256": "4020557bfa7a956303848e3ba04ff795ef11f27f9863aff64c97ed6075ff2133"
+    }
+  ]
+}

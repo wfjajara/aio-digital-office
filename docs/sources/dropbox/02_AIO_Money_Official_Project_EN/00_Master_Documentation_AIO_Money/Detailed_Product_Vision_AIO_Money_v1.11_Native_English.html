@@ -1,0 +1,2204 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Detailed Product Vision ��� AIO Money ��� v1.11 ��� Native English</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Detailed Product Vision ��� AIO Money ��� v1.11 ���
+Native English</h1>
+</header>
+<h1 id="detailed-product-vision-aio-money">Detailed Product Vision — AIO
+Money</h1>
+<h2 id="document-control">Document Control</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Information</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Project</td>
+<td>AIO Money</td>
+</tr>
+<tr class="even">
+<td>Document</td>
+<td>Detailed Product Vision</td>
+</tr>
+<tr class="odd">
+<td>Permanent code</td>
+<td><code>AIO-VIS-DET-002</code></td>
+</tr>
+<tr class="even">
+<td>Document family</td>
+<td>Official Vision Documents</td>
+</tr>
+<tr class="odd">
+<td>Version</td>
+<td>1.11</td>
+</tr>
+<tr class="even">
+<td>Status</td>
+<td>Approved and Current</td>
+</tr>
+<tr class="odd">
+<td>Base date</td>
+<td>September 11, 2026</td>
+</tr>
+<tr class="even">
+<td>Last update</td>
+<td>September 11, 2026</td>
+</tr>
+<tr class="odd">
+<td>Scope</td>
+<td>Global, multimarket, multi-currency and multi-jurisdictional</td>
+</tr>
+<tr class="even">
+<td>Horizon</td>
+<td>MVP, expansion and complete ecosystem</td>
+</tr>
+<tr class="odd">
+<td>Parent document</td>
+<td>Updated Macro Vision — <code>AIO-VIS-MAC-001</code>, v3.4</td>
+</tr>
+<tr class="even">
+<td>Related document</td>
+<td>Updated Inventory View — <code>AIO-VIS-INV-003</code>, v1.9</td>
+</tr>
+<tr class="odd">
+<td>Central control</td>
+<td>Official Master Document Register — <code>ADM-REG-001</code></td>
+</tr>
+<tr class="even">
+<td>Implementation</td>
+<td>Planned and phased across four stages</td>
+</tr>
+<tr class="odd">
+<td>Current refresh</td>
+<td>September 11, 2026 — AIO Trade Core / AIO Trader / AIO Prop Trade
+Operation System, Automation Compatibility, and DIS-19 exact-head state
+incorporated; no automatic promotion</td>
+</tr>
+<tr class="even">
+<td>Authoritative source language</td>
+<td>Brazilian Portuguese — PT-BR</td>
+</tr>
+<tr class="odd">
+<td>Language parity</td>
+<td>PT-BR → EN mandatory within 24 hours</td>
+</tr>
+<tr class="even">
+<td>English review status — v1.7</td>
+<td>Native English Approved; Semantic Parity Verified</td>
+</tr>
+<tr class="odd">
+<td>English parity status — v1.8</td>
+<td>Native English parity pending at the time of the PT-BR v1.8
+promotion; preserved as historical state</td>
+</tr>
+<tr class="even">
+<td>English parity status — v1.9</td>
+<td>Native English Approved; Semantic Parity Verified for the current
+v1.9 reference-only promotion</td>
+</tr>
+<tr class="odd">
+<td>English parity status — v1.10</td>
+<td>Native English v1.10 materialized; semantic equivalence and PT↔︎EN
+readback approved</td>
+</tr>
+<tr class="even">
+<td>English parity status — v1.11</td>
+<td>Native English v1.11 materialized; structural equivalence and
+physical PT-BR↔︎EN readback across MD+HTML completed on September 11,
+2026 — <code>PARITY_READBACK_PASS</code></td>
+</tr>
+<tr class="odd">
+<td>Document owner</td>
+<td>Founder and owner of AIO Money</td>
+</tr>
+<tr class="even">
+<td>Authority</td>
+<td>Official AIO Money Master Documentation</td>
+</tr>
+</tbody>
+</table>
+<h3 id="version-history">Version History</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Version</th>
+<th>Date</th>
+<th>Change</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.1</td>
+<td>Aug 26, 2026</td>
+<td>Initial consolidation of the Detailed Product Vision</td>
+<td>Superseded</td>
+</tr>
+<tr class="even">
+<td>1.2</td>
+<td>Aug 27, 2026</td>
+<td>Added 00–16 governance, Document 16 and PT-BR → EN parity</td>
+<td>Superseded</td>
+</tr>
+<tr class="odd">
+<td>1.3</td>
+<td>Aug 30, 2026</td>
+<td>Incorporated the DEC-026 through DEC-031 operational foundation, AIO
+Prop Intelligence, multimarket learning and bilingual terminology</td>
+<td>Superseded</td>
+</tr>
+<tr class="even">
+<td>1.4</td>
+<td>Aug 30, 2026</td>
+<td>Incorporated DEC-032 and formalized the AIO Native English
+Standard</td>
+<td>Superseded</td>
+</tr>
+<tr class="odd">
+<td>1.5</td>
+<td>Sep 1, 2026</td>
+<td>Incorporated the AIO Intelligence Orchestrator, canonical execution,
+O38, portfolio and completeness controls, primary-authority governance,
+and evidence-driven decision standards</td>
+<td>Superseded</td>
+</tr>
+<tr class="even">
+<td>1.6</td>
+<td>Sep 3, 2026</td>
+<td>Incorporated Decision Readiness, the professional prototype
+architecture, canonical dossiers, the Enforcement Composite, CM-RVS, the
+Availability Gate, AGRC, telemetry, canonical synchronization, WFS, CDM,
+EVL, and Jarvis</td>
+<td>Superseded</td>
+</tr>
+<tr class="odd">
+<td>1.7</td>
+<td>Sep 6, 2026</td>
+<td>Incorporated the Jarvis–Orchestrator–Hermes operating architecture,
+governed Prop Web evolution, P0 reconciliation, the SaaS Control Plane,
+RBAC, entitlements, and the validated D1–D3 status</td>
+<td>Superseded</td>
+</tr>
+<tr class="even">
+<td>1.8</td>
+<td>Sep 6, 2026</td>
+<td>Controlled parent-reference hotfix: Macro v3.1 and Inventory v1.8;
+full preservation of v1.7 technical content and explicit EN parity
+control</td>
+<td>Superseded</td>
+</tr>
+<tr class="odd">
+<td>1.9</td>
+<td>Sep 6, 2026</td>
+<td>Version-cascade closure: parent reference updated exclusively from
+Macro v3.1 to v3.3; Inventory v1.8 and substantive content
+preserved</td>
+<td>Superseded</td>
+</tr>
+<tr class="even">
+<td>1.10</td>
+<td>Sep 6, 2026</td>
+<td>Context Baseline Remediation; Sep 7 current-state refresh with no
+version cascade: Macro v3.4, Inventory v1.9, DOC-16 v1.3, 141-tab Base,
+25-surface Runtime, and promotion governance under
+<code>PROMOTION_HOLD</code></td>
+<td>Superseded</td>
+</tr>
+<tr class="odd">
+<td>1.11</td>
+<td>Sep 11, 2026</td>
+<td>Incorporated AIO Trade Core / AIO Trader / AIO Prop Trade Operation
+System, policy/risk/portfolio/compatibility/allocation engines,
+Automation Compatibility Dataset, Intelligence → Execution boundary, and
+current DIS-19 exact-head state</td>
+<td>Approved and Current; Cross-View/RMD reconciliation pending</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="strategic-definition">1. Strategic Definition</h2>
+<blockquote>
+<p><strong>AIO Money is a global, multimarket financial intelligence
+platform that brings together capital, transactions, performance, and
+net worth; turns data into useful information and insights; and
+maintains the traceability needed to support each user’s financial, tax,
+and asset management needs based on their circumstances and
+jurisdiction.</strong></p>
+</blockquote>
+<p>AIO Money will be more than a performance dashboard. It will serve as
+a personal financial intelligence infrastructure that evolves with the
+user while preserving the origin, movement, outcome, and destination of
+funds.</p>
+<p><strong>AIO Money</strong>, as the primary financial organization and
+intelligence product, does not autonomously execute financial
+transactions. Trading execution belongs to a separate ecosystem track —
+<strong>AIO Trader / AIO Prop Trade Operation System</strong> —
+initially private and governed by policy, risk, eligibility, and a Kill
+Switch. This separation does not change the responsible positioning: the
+ecosystem does not guarantee returns, does not promise easy money, and
+does not replace user responsibility or accountants, lawyers,
+consultants, or other qualified professionals.</p>
+<h2 id="problem-statement">2. Problem Statement</h2>
+<p>Multimarket users keep data fragmented across banks, brokers,
+exchanges, betting platforms, digital wallets, Prop Firms, spreadsheets
+and isolated platforms. This fragmentation makes it difficult to:</p>
+<ul>
+<li>see their actual capital position and net worth;</li>
+<li>separate own capital, operating capital and third-party
+resources;</li>
+<li>measure net results accurately;</li>
+<li>identify fees, costs and currency conversions;</li>
+<li>track pending amounts, receivables and amounts actually
+received;</li>
+<li>compare markets, strategies, institutions and currencies;</li>
+<li>preserve documents and evidence;</li>
+<li>understand the origin and destination of money;</li>
+<li>organize tax, asset, and net worth information;</li>
+<li>maintain historical continuity when tax residence changes;</li>
+<li>produce reliable data for specialists.</li>
+</ul>
+<p>AIO Money turns this fragmentation into a unified, organized,
+historical, traceable and progressively intelligent view.</p>
+<h2 id="value-proposition">3. Value Proposition</h2>
+<p>AIO Money should allow users to:</p>
+<ol type="1">
+<li>centralize accounts, institutions, markets, currencies and financial
+activities;</li>
+<li>record financial facts and multimarket transactions;</li>
+<li>track capital, cash flows, results, costs and balances;</li>
+<li>understand performance by period, market, strategy and
+institution;</li>
+<li>distinguish personal net worth, operating capital, and third-party
+funds;</li>
+<li>preserve the traceability of facts and evidence;</li>
+<li>generate universal financial reports;</li>
+<li>organize information for specialists and future tax
+interpretations;</li>
+<li>receive progressively intelligent analysis and insights;</li>
+<li>understand the origin, formula and confidence level of displayed
+numbers;</li>
+<li>import data through a controlled flow that does not change balances
+before confirmation;</li>
+<li>progress from basic recordkeeping to a structured, global approach
+to financial management.</li>
+</ol>
+<h2 id="structural-principles">4. Structural Principles</h2>
+<h3 id="invisible-complexity">4.1 Invisible Complexity</h3>
+<p>The architecture may be sophisticated, but the user experience must
+remain simple, progressive and understandable.</p>
+<h3 id="universal-financial-fact-versus-tax-interpretation">4.2
+Universal Financial Fact versus Tax Interpretation</h3>
+<p>Each financial event will be recorded in a universal format,
+independently of its tax treatment. Deposits, withdrawals, purchases,
+sales, profits, losses, fees, transfers, conversions, payouts, and asset
+acquisitions will remain preserved as originally recorded.</p>
+<p>The Multi-Jurisdictional Tax Engine will interpret those facts
+according to tax residence, jurisdiction, period, transaction nature,
+asset, institution, currency and applicable legislation, without
+rewriting the original history.</p>
+<h3 id="historical-and-temporal-continuity">4.3 Historical and Temporal
+Continuity</h3>
+<p>Financial history follows the person. Tax interpretation follows the
+tax residence and rules applicable to each period.</p>
+<h3 id="continuous-traceability">4.4 Continuous Traceability</h3>
+<p>Every relevant financial event must be traceable from the moment it
+is recorded, remain preserved in the historical record, and be linkable
+to an account, institution, owner, beneficiary, transaction, strategy,
+market, document, currency, asset, tax obligation, and the origin and
+destination of the funds.</p>
+<h3 id="wealth-separation">4.5 Wealth Separation</h3>
+<p>Personal net worth, operating capital, business capital, third-party
+funds, nominal Prop Firm capital, restricted balances, pending amounts,
+receivables, funds actually received, obligations, and liabilities may
+not be combined and presented as a single available balance.</p>
+<h3 id="currency-neutrality">4.6 Currency Neutrality</h3>
+<p>The original currency and amount, conversion rate, conversion date,
+exchange-rate source, and converted amount must remain traceable.
+Brazilian tax calculations may require a final conversion into BRL, but
+that conversion must not erase the original currency or the path the
+funds followed.</p>
+<h3 id="numeric-trust">4.7 Numeric Trust</h3>
+<p>Every material figure must be explainable, traceable, and classified
+by status: confirmed, estimated, simulated, or incomplete. The
+calculation formula, currency, fees, exchange rate, source, and
+last-updated time must be preserved when applicable.</p>
+<h3 id="controlled-data-ingestion">4.8 Controlled Data Ingestion</h3>
+<p>External data will not change official balances before preview,
+mapping, validation, duplicate detection and confirmation.</p>
+<h3 id="security-before-the-pilot">4.9 Security Before the Pilot</h3>
+<p>Per-user isolation, object-level authorization, import protection,
+resource limits, change audit trails, credential protection, data
+integrity and cross-user access testing are mandatory gates before real
+users are admitted.</p>
+<h3 id="responsible-positioning">4.10 Responsible Positioning</h3>
+<p>The product provides control, organization, intelligence, and
+decision support. It does not promise profits, financial success, or
+guaranteed results, and it does not replace human judgment.</p>
+<h3 id="progressive-implementation">4.11 Progressive Implementation</h3>
+<blockquote>
+<p>Complete detail protects product direction, but does not
+automatically expand the scope of Phase 1.</p>
+</blockquote>
+<p>Advanced capabilities enter according to priority, dependencies,
+testing, evidence and validation.</p>
+<h2 id="product-architecture">5. Product Architecture</h2>
+<h3 id="multimarket-financial-core">5.1 Multimarket Financial Core</h3>
+<p>Responsible for recording and consolidating inflows, outflows,
+deposits, withdrawals, transfers, balances, costs, fees, profits,
+losses, internal cash movements, transfers between institutions,
+multiple currencies, and currency conversions.</p>
+<h3 id="accounts-and-institutions">5.2 Accounts and Institutions</h3>
+<p>Users will be able to organize banks, brokers, exchanges, digital
+wallets, betting platforms, Prop Firms, investment platforms, payment
+institutions and domestic and international accounts.</p>
+<p>Each account must have a distinct identity, owner, institution,
+purpose, jurisdiction, base currency, balance, status, data source, and
+history.</p>
+<h3 id="multimarket-transactions">5.3 Multimarket Transactions</h3>
+<p>The architecture must progressively support trading, spot markets,
+futures, options, Forex, stocks, ETFs, funds, fixed income,
+cryptoassets, betting, Prop Firms and other markets compatible with
+product evolution.</p>
+<h3 id="performance-center">5.4 Performance Center</h3>
+<p>The platform must analyze gross and net results, percentage returns,
+ROI, capital evolution, costs, fees, drawdown, consistency and
+performance by period, market, strategy, institution, account, currency
+and transaction.</p>
+<h3 id="risk-management">5.5 Risk Management</h3>
+<p>It must track exposure, concentration, accumulated losses, drawdown,
+user-defined limits, risk by market, account and strategy, currency
+risk, behavioral alerts and deviations from plan.</p>
+<h3 id="goals-alerts-and-monitoring">5.6 Goals, Alerts and
+Monitoring</h3>
+<p>It may provide financial goals, loss limits, savings and net-worth
+growth targets, operating limits, and alerts related to risk,
+inconsistencies, documentation, and obligations.</p>
+<h2 id="first-value-action-and-mvp-core">6. First Value Action and MVP
+Core</h2>
+<p>The First Value Action, approved through <code>DEC-026</code>, must
+make the central benefit observable within five minutes:</p>
+<blockquote>
+<p><strong>The user enters initial capital, records a transaction and
+views balance, net result, costs and ROI by market and in the
+consolidated view.</strong></p>
+</blockquote>
+<p>This flow serves as the operational contract for Phase 1. The MVP
+must include user access, essential records, accounts, markets, cash
+flows, transactions, results, a central view, empty states, error and
+success messages, PWA installation, testing, and real-world
+validation.</p>
+<h2 id="aio-multimarket-golden-dataset">7. AIO Multimarket Golden
+Dataset</h2>
+<p>The AIO Golden Dataset, approved through <code>DEC-027</code>, will
+be the official, permanent and versioned base of fictional scenarios
+used for construction, testing, demonstration and validation.</p>
+<p>It must cover:</p>
+<ul>
+<li>the seven initial markets;</li>
+<li>BRL, USD, EUR, GBP, USDT and other relevant currencies;</li>
+<li>deposits, withdrawals, fees and transfers;</li>
+<li>positive, negative and neutral transactions;</li>
+<li>Prop Firms, challenges and payouts;</li>
+<li>currency conversions;</li>
+<li>duplicates;</li>
+<li>missing or incomplete data;</li>
+<li>extreme and inconsistent situations;</li>
+<li>different numeric-confidence states.</li>
+</ul>
+<p>The dataset still needs to be materialized and must not contain real
+personal data.</p>
+<h2 id="data-import-and-quarantine">8. Data Import and Quarantine</h2>
+<p><code>DEC-028</code> establishes the official flow:</p>
+<p><strong>Import → Preview → Map → Validate → Detect duplicates →
+Confirm</strong></p>
+<p>Imported data may not affect official balances, performance, or net
+worth until it has been confirmed. The system must preserve the source,
+original file, field mapping, transformations, errors, warnings,
+duplicates, and the identity of the person who confirmed the import.</p>
+<h2 id="aio-numeric-trust-standard">9. AIO Numeric Trust Standard</h2>
+<p><code>DEC-029</code> requires relevant indicators to preserve:</p>
+<ul>
+<li>original value and currency;</li>
+<li>calculation formula;</li>
+<li>costs and fees considered;</li>
+<li>exchange rate and source;</li>
+<li>update date and time;</li>
+<li>data origin;</li>
+<li>confirmation state;</li>
+<li>quality and completeness.</li>
+</ul>
+<p>Gains and losses will not depend exclusively on color; text, symbols
+and context must ensure understanding and accessibility.</p>
+<h2 id="financial-security-baseline">10. Financial Security
+Baseline</h2>
+<p><code>DEC-030</code> defines the following pre-pilot gates:</p>
+<ul>
+<li>per-user data isolation;</li>
+<li>authentication and object-level authorization;</li>
+<li>protection against cross-user access;</li>
+<li>import validation;</li>
+<li>resource and abuse limits;</li>
+<li>audit trail for relevant changes;</li>
+<li>protection of credentials and secrets;</li>
+<li>data integrity, recovery and consistency;</li>
+<li>security testing appropriate to the product stage.</li>
+</ul>
+<h2 id="prop-firms-and-proprietary-trading-accounts">11. Prop Firms and
+Proprietary Trading Accounts</h2>
+<p>AIO Money must track the complete lifecycle of a Prop Firm
+account:</p>
+<ol type="1">
+<li>company and associated legal entity;</li>
+<li>challenge purchase;</li>
+<li>currency, payment method and beneficiary;</li>
+<li>fees and costs;</li>
+<li>evaluation stages;</li>
+<li>result of each stage;</li>
+<li>approval or failure;</li>
+<li>funded account;</li>
+<li>nominal capital provided;</li>
+<li>transactions executed;</li>
+<li>payout requested;</li>
+<li>payout approved;</li>
+<li>amount receivable;</li>
+<li>funds received;</li>
+<li>currency received;</li>
+<li>currency conversion;</li>
+<li>addition to the user’s personal net worth.</li>
+</ol>
+<p>Key indicators include total investment, average cost per attempt,
+approval and stage-completion rates, payouts received, time to first
+payout, ROI and performance by company and account model.</p>
+<p>Nominal challenge or funded-account capital is not part of the user’s
+personal net worth.</p>
+<h2 id="aio-prop-intelligence">12. AIO Prop Intelligence</h2>
+<p><strong>AIO Prop Intelligence</strong> is an official part of the
+ecosystem and serves as a specialized intelligence vertical for Prop
+Firms. Its purpose is to discover, verify, classify, and monitor
+companies, rules, legal entities, platforms, payment methods, risks,
+changes, and evidence.</p>
+<h3 id="master-pipeline">12.1 Master Pipeline</h3>
+<p><strong>Discovery → Entity Resolution → Corporate Registry
+Verification → Regulatory Verification/Relevance → Corporate Identity
+Graph → Risk &amp; Evidence Assessment → Seed/Staging → Master Company
+Directory</strong></p>
+<h3 id="state-rule">12.2 State Rule</h3>
+<blockquote>
+<p><strong>DISCOVERED ≠ VERIFIED ≠ APPROVED</strong></p>
+</blockquote>
+<p>A discovered company will not be presented as verified; a verified
+entity will not automatically be approved, recommended or considered
+low-risk.</p>
+<h3 id="entity-resolution-and-institutional-classification">12.3 Entity
+Resolution and Institutional Classification</h3>
+<p>Before final classification, the system must distinguish Prop Firm,
+Broker, Exchange, Fund, Asset Manager, Platform and hybrid models.
+Brands, domains, legal entities and payment beneficiaries will not
+automatically be treated as equivalent.</p>
+<h3 id="claim-verification-and-discrepancies">12.4 Claim Verification
+and Discrepancies</h3>
+<p>Public claims must be compared with official or independent sources.
+Discrepancies follow:</p>
+<p><strong>Investigate → Explain → Classify</strong></p>
+<p>Planned classifications: <code>RESOLVED</code>, <code>MINOR</code>,
+<code>MATERIAL</code>, <code>UNRESOLVED</code> and
+<code>CRITICAL</code>.</p>
+<p>Private, restricted or confidential evidence will be classified as
+not publicly verifiable, without automatically generating a red
+flag.</p>
+<h3 id="payment-identity-verification">12.5 Payment Identity
+Verification</h3>
+<p>The system must compare checkout, processor and actual payment
+beneficiary with the brand, legal entity, Terms and Corporate Identity
+Graph.</p>
+<h3 id="corporate-identity-graph">12.6 Corporate Identity Graph</h3>
+<p>The graph may connect:</p>
+<p><strong>Brand → Domain → Legal Entity → Registration Number →
+Directors/Officers → Parent/Group → Broker → Trading Platform → Payment
+Processor → Related Prop Firms</strong></p>
+<p>Changes in legal name, holding company, acquisition, rebranding,
+domain and payment structure must remain historically traceable.</p>
+<h3 id="independent-scores">12.7 Independent Scores</h3>
+<ul>
+<li><strong>AIO Entity Trust Score:</strong> corporate identity,
+transparency and evidence consistency.</li>
+<li><strong>AIO Prop Overall Score:</strong> overall assessment of
+product, risk, rules, experience and other dimensions, incorporating but
+not limited to the Trust Score.</li>
+</ul>
+<p>Methodology, weights, sources, uncertainties and history must be
+governed and versioned.</p>
+<h3 id="discovery-audit-and-revalidation">12.8 Discovery, Audit and
+Revalidation</h3>
+<ul>
+<li><strong>Daily Discovery:</strong> identity, availability,
+lightweight fields, new developments and changes.</li>
+<li><strong>Rotating Audit:</strong> deep rules and fields, distributed
+according to priority and risk.</li>
+<li><strong>Revalidation:</strong> updates to old or divergent data and
+data affected by events.</li>
+<li><strong>Legacy Backfill:</strong> retrospective audit of 100% of the
+legacy register until completion.</li>
+</ul>
+<p>The daily report must highlight New Today, Automated Actions
+Completed, and the Review Queue.</p>
+<h3 id="master-field-taxonomy">12.9 Master Field Taxonomy</h3>
+<p>All useful fields found in the initial base of 221 companies and in
+other reliable sources must be assessed and incorporated into a
+<strong>proprietary, normalized, extensible and versioned Master Field
+Taxonomy</strong>.</p>
+<p>The taxonomy will not copy an external source. It will consolidate
+synonyms, definitions, types, required status, source, confidence,
+validity, history and purpose for each field.</p>
+<h3 id="prototype-operational-base">12.10 Prototype Operational
+Base</h3>
+<p>The Google Sheet <strong>“AIO Prop Intelligence — Official Prototype
+Database v1”</strong> is the prototype’s live operational source of
+truth. <code>.xlsx</code> files serve a secondary role as snapshots,
+backups, and periodic exports.</p>
+<h3 id="global-corporate-registry-resolver">12.11 Global Corporate
+Registry Resolver</h3>
+<p>The <strong>AIO Global Corporate Registry Resolver</strong> must
+identify the jurisdiction and, whenever possible, query the
+corresponding official registers. Coverage will evolve through
+tiers:</p>
+<ol type="1">
+<li>Tier 1 — Prop Core;</li>
+<li>Tier 2 — Related Ecosystem;</li>
+<li>Tier 3 — Long Tail.</li>
+</ol>
+<p>The future <strong>AIO Global Company Registry API</strong> will
+follow a Prop-First approach and expand according to jurisdiction and
+evidence.</p>
+<h3 id="aio-prop-news-and-distribution">12.12 AIO Prop News and
+Distribution</h3>
+<p>The editorial flow may follow:</p>
+<p><strong>Discovery Watch → Evidence and validation → Classification →
+AIO Prop News → Multiformat content → Human review when required →
+Distribution</strong></p>
+<p>Future distribution may include the portal, YouTube, Shorts/Reels,
+newsletter, Telegram and X. Routing will combine the <strong>Content
+Opportunity Score</strong> and <strong>Editorial Risk
+Score</strong>.</p>
+<h3 id="native-first-multilingual-research">12.13 Native-First
+Multilingual Research</h3>
+<blockquote>
+<p><strong>Research locally → Validate globally → Distribute
+natively.</strong></p>
+</blockquote>
+<p>Agents by jurisdiction and language may research local sources,
+preserve evidence in its original language and produce natural content
+for each audience. The Discovery Feedback Loop must continuously adjust
+queries, sources and weights.</p>
+<h3 id="independence-and-integrity">12.14 Independence and
+Integrity</h3>
+<p>Advertising, subscriptions, partnerships or payments may not
+influence evidence, methodology, scores, rankings or editorial
+conclusions.</p>
+<blockquote>
+<p><strong>Money buys advertising exposure, not evidence, trust or
+scores.</strong></p>
+</blockquote>
+<blockquote>
+<p><strong>A company may buy audience reach, not opinions, evidence or
+methodology.</strong></p>
+</blockquote>
+<p>The system will adopt Anti-Pay-to-Rank and Anti-Pay-to-Influence
+safeguards, advertising transparency, a technical firewall between
+commercial operations and intelligence, integrity incident records, and
+the <code>COMPANY_RESPONSE</code> and <code>CORRECTION_STATUS</code>
+fields.</p>
+<h3 id="aio-intelligence-orchestrator">12.15 AIO Intelligence
+Orchestrator</h3>
+<p>The <strong>AIO Intelligence Orchestrator</strong> is the central
+coordination layer for the ecosystem’s routines, agents, research, and
+decisions. Its role is to determine <strong>what should be investigated,
+why it matters, how deep the research should go, what order it should
+follow, and when it should stop</strong>.</p>
+<p>Official operating method:</p>
+<p><strong>Observe → Detect → Score → Prioritize → Route → Select Depth
+→ Research → Validate Evidence → Decide → Persist → Measure Outcome →
+Learn → Recalibrate</strong></p>
+<p>The Orchestrator must:</p>
+<ul>
+<li>coordinate daily and weekly routines, deep audits, revalidation, and
+backfills;</li>
+<li>apply Stop Rules and Evidence Sufficiency while prioritizing risk,
+uncertainty, impact, and information value;</li>
+<li>select the right agents, sources, jurisdictions, and research depth
+for each case;</li>
+<li>track contradictions, prevented merges, incidents, false positives,
+and false negatives;</li>
+<li>measure cost, elapsed time, coverage, source quality, and
+investigation outcomes;</li>
+<li>learn from decisions, errors, human review, and later outcomes;</li>
+<li>recalibrate weights, thresholds, routes, sources, and criteria when
+the evidence supports a clear improvement;</li>
+<li>improve the existing methodology before creating parallel
+routines.</li>
+</ul>
+<blockquote>
+<p><strong>Legacy Backfill = Data + Orchestrator Training.</strong></p>
+</blockquote>
+<p>Each legacy-record audit must improve both the database and the
+method. Missing fields, effective sources, difficult jurisdictions,
+recurring corporate patterns, common discrepancies, and investigation
+effort must feed the Orchestrator’s periodic self-audits.</p>
+<h3 id="orchestrator-authority-and-the-agent-mesh">12.16 Orchestrator
+Authority and the Agent Mesh</h3>
+<p>The ecosystem will operate with <strong>one Orchestrator as the
+primary authority and a subordinate Agent Mesh</strong> distributed
+across domains, jurisdictions, languages, and functions.</p>
+<blockquote>
+<p><strong>Parallelize work, not authority.</strong></p>
+</blockquote>
+<p>Agents may discover, collect, compare, validate, and propose.
+Consolidation of canonical state, final routing, and execution closeout
+remain governed by the Orchestrator and the official records. No
+individual agent may promote evidence, change the methodology, or
+declare completion outside the approved gates.</p>
+<p>The first operational stage of the mesh prioritizes four
+capabilities:</p>
+<ol type="1">
+<li>primary authority and official registries;</li>
+<li>entity resolution and jurisdiction;</li>
+<li>rules and change intelligence;</li>
+<li>evidence validation.</li>
+</ol>
+<h3 id="canonical-execution-and-the-execution-trace">12.17 Canonical
+Execution and the Execution Trace</h3>
+<p>Every governed run will follow this sequence:</p>
+<p><strong>Command → Orchestrator → Execution Trace → Research,
+routines, and decisions → Readback → Validation → Run Close →
+Post-execution report</strong></p>
+<p>A run may be declared complete only after:</p>
+<p><strong>Write → Readback → Validation → Run Close → Final
+Report</strong></p>
+<p>The <strong>Execution Trace</strong> must preserve the command,
+scope, agents and sources used, intermediate decisions, evidence,
+blockers, persisted changes, validation, closeout, and final report.
+Human feedback recorded in the Trace is informative. It does not
+automatically change a score, gate, ranking, item of evidence,
+methodology, or canonical state. Any such change must pass through the
+official analysis, decision, and persistence flow.</p>
+<h3 id="o38-strict-resolution-engine">12.18 O38 Strict Resolution
+Engine</h3>
+<p>The <strong>O38 Strict Resolution Engine</strong> is part of the
+Orchestrator and provides rigorous corporate-identity resolution. A
+record may reach <strong>Strict Resolved</strong> only after satisfying
+the evidence gate in full; the criteria may not be relaxed to accelerate
+promotion.</p>
+<p>Operational distance states:</p>
+<ul>
+<li><strong>Near Strict — 1 blocker</strong>;</li>
+<li><strong>2 blockers remaining</strong>;</li>
+<li><strong>3+ blockers remaining</strong>;</li>
+<li><strong>Primary Authority available</strong>;</li>
+<li><strong>Primary Authority missing</strong>;</li>
+<li><strong>Material contradiction open</strong>.</li>
+</ul>
+<p>Full operating flow:</p>
+<p><strong>Observe → Identify Strict Blocker → Calculate Distance →
+Estimate Information Gain → Select Source → Resolve Blocker →
+Re-evaluate Gate → Promote or Route Next Blocker</strong></p>
+<p>Short operational loop:</p>
+<p><strong>Detect Blocker → Calculate Distance → Rank Quick Wins →
+Resolve → Re-test Strict Gate</strong></p>
+<p>Execution will be organized into:</p>
+<ul>
+<li><strong>Wave B — Identity Resolution</strong>;</li>
+<li><strong>Wave C — Multi-Entity Graph</strong>;</li>
+<li><strong>Wave D — Hard Cases</strong>.</li>
+</ul>
+<h3 id="primary-authorities-and-known-routes">12.19 Primary Authorities
+and Known Routes</h3>
+<p>When a known primary route exists, the following rule applies:</p>
+<p><strong>Known Primary Route → Query Official Registry → Capture
+Primary Authority → Re-test Strict Gate</strong></p>
+<p>The <strong>Permanent Jurisdiction and Primary Authority
+Reference</strong> must record, for each jurisdiction, the competent
+authority, query route, search requirements, limitations, coverage, and
+evidence required by the Strict Gate.</p>
+<p>The <strong>Sunbiz — Florida Division of Corporations</strong> is a
+formal source for the AIO Global Corporate Registry Resolver when an
+entity is routed to Florida. A matching name alone does not resolve
+identity: the legal name, document number, status, and the entity’s role
+must be reconciled. Conditional or insufficient results will be
+preserved as limited negative evidence, never as automatic proof that an
+entity does not exist.</p>
+<h3 id="aio-portfolio-system-and-profile-completeness-meter">12.20 AIO
+Portfolio System and Profile Completeness Meter</h3>
+<p>The <strong>AIO Portfolio System</strong> will organize and monitor
+registered companies as a consolidated portfolio. Its <strong>Profile
+Completeness Meter</strong> will classify each field and profile as:</p>
+<ul>
+<li>complete;</li>
+<li>partial;</li>
+<li>pending;</li>
+<li>invalid;</li>
+<li>missing.</li>
+</ul>
+<p>The mere presence of a value is not enough to establish completeness.
+The calculation must account for validity, sufficiency, consistency,
+freshness, and evidence quality so that blockers, quick wins,
+revalidation work, and high-impact investigations can be
+prioritized.</p>
+<h3 id="stop-rules-reopening-and-saturation">12.21 Stop Rules,
+Reopening, and Saturation</h3>
+<p>The Orchestrator will apply the following controls together:</p>
+<ul>
+<li><strong>Evidence Sufficiency:</strong> continue only when the next
+research step could materially change the decision;</li>
+<li><strong>Stop Rule:</strong> stop repetitive searches when the
+evidence already supports the permitted state or no additional
+high-value route remains;</li>
+<li><strong>Event-Triggered Reopen:</strong> reopen a closed case only
+when a relevant event, new source, corporate change, material
+contradiction, or previously unavailable primary evidence emerges;</li>
+<li><strong>Negative Discovery Evidence:</strong> record unsuccessful
+searches as limited methodological evidence without treating lack of
+discovery as proof of nonexistence;</li>
+<li><strong>Native-First Discovery:</strong> search within the local
+language, jurisdiction, and ecosystem before global validation;</li>
+<li><strong>Discovery Saturation:</strong> measure coverage, marginal
+novelty, source repetition, yield per query, and regions or languages
+that remain underrepresented.</li>
+</ul>
+<p>Sources observed in real registration, checkout, payment, and
+transaction flows may reveal beneficiaries, processors, contracting
+entities, and corporate relationships. Every such finding remains
+subject to evidence verification and classification.</p>
+<h3 id="aio-evidence-driven-decision-standard">12.22 AIO Evidence-Driven
+Decision Standard</h3>
+<p>AIO Prop Intelligence must turn data into useful comparative
+decisions without hiding uncertainty. Where applicable, every decision
+response must:</p>
+<ul>
+<li>distinguish <strong>confirmed fact</strong>,
+<strong>insight</strong>, and <strong>hypothesis</strong>;</li>
+<li>avoid treating missing information as negative evidence;</li>
+<li>state evidence confidence, profile completeness, and data
+freshness;</li>
+<li>identify blockers, contradictions, gaps, and pending or stale
+information;</li>
+<li>explain why each company was included in or excluded from a
+comparison;</li>
+<li>identify what still needs to be verified before a final
+decision;</li>
+<li>preserve neutrality, commercial independence, and source-level
+traceability.</li>
+</ul>
+<p>The product’s question library must progress from <strong>data →
+evidence → insight → comparison → responsible decision</strong>.
+Rankings and shortlists will be contextual, explainable, and conditional
+on evidence sufficiency; they will never be presented as a guarantee of
+outcomes.</p>
+<h3 id="progression-toward-comparative-intelligence">12.23 Progression
+Toward Comparative Intelligence</h3>
+<p>The official intelligence-maturity flow is:</p>
+<p><strong>Discover → Identify → Verify → Complete → Monitor → Compare →
+Decide</strong></p>
+<p>After passing the Strict Gate, each record will proceed through:</p>
+<p><strong>Complete Decision-Critical Data → Decision Readiness →
+Comparative Intelligence</strong></p>
+<p>The following dimensions must remain independent and visible:</p>
+<ul>
+<li><strong>Strict Resolution:</strong> corporate identity resolved
+through the evidence gate;</li>
+<li><strong>Completeness:</strong> the share of the required profile
+populated to the applicable quality standard;</li>
+<li><strong>Evidence Confidence:</strong> the authority, strength,
+freshness, and consistency of the evidence;</li>
+<li><strong>Decision Readiness:</strong> whether the available data is
+sufficient for a specific contextual decision;</li>
+<li><strong>Availability:</strong> whether a new purchase can actually
+be made for the country, market, program, and point in time under
+review;</li>
+<li><strong>Firm Quality:</strong> assessment of the firm’s product,
+operations, rules, risk, and customer experience.</li>
+</ul>
+<p>High completeness does not automatically establish strict identity,
+strong evidence, decision readiness, availability, or firm quality. None
+of these dimensions may stand in for another.</p>
+<h3 id="professional-prototype-architecture">12.24 Professional
+Prototype Architecture</h3>
+<p>AIO Prop Intelligence formally separates three roles:</p>
+<ol type="1">
+<li><strong>Official Prototype Database v1:</strong> the live canonical
+operational data source;</li>
+<li><strong>Prop Web/Central Dashboard:</strong> the navigable interface
+and functional validation lab;</li>
+<li><strong>Future production environment:</strong> dedicated frontend,
+backend, API, and database components that consume the canonical model
+without redefining it.</li>
+</ol>
+<blockquote>
+<p><strong>Prototype UI ≠ Database ≠ Production Backend.</strong></p>
+</blockquote>
+<p>The prototype must evolve through semantic, accessible HTML; the
+CSS-based AIO Design System; modular JavaScript; a formal versioned Data
+Schema; validation before persistence; a Data Access Layer; autosave,
+snapshots, and recoverable history; structured error handling;
+critical-flow tests; PWA preparation; and explicit <code>Local</code>,
+<code>Pending Sync</code>, <code>Synced</code>, and
+<code>Conflict</code> states.</p>
+<p>The architecture may prepare for TypeScript, React/Next.js, APIs,
+Supabase, Vercel, and other future dependencies without presenting that
+preparation as a completed migration or production deployment.</p>
+<h3
+id="canonical-dossier-universal-search-and-operational-centers">12.25
+Canonical Dossier, Universal Search, and Operational Centers</h3>
+<p>Each firm will have one canonical dossier that can be opened by:</p>
+<ul>
+<li>PF-ID;</li>
+<li>brand or trading name;</li>
+<li>legal entity;</li>
+<li>registration number;</li>
+<li>recognized aliases;</li>
+<li>natural-language commands such as “open the firm’s complete
+dossier.”</li>
+</ul>
+<p>All identifiers must converge on the same record without duplicating
+firms, incidents, or case files. The dossier will bring together
+identity, jurisdiction, primary authority, rules, programs, platforms,
+payments, instruments, the Corporate Identity Graph, evidence,
+completeness, confidence, risks, incidents, changes, history, and
+comparative intelligence.</p>
+<p>The interface will progressively include a universal Command Bar,
+Strict Resolution Center, Evidence Center, Conflict Center, Change &amp;
+Diff Center, Sync &amp; Reconciliation Center, Research Mission Center,
+Next Best Action, timeline, field-level provenance, freshness,
+comparison, workspaces, and exports that preserve facts, insights,
+hypotheses, open items, conflicts, and evidence levels.</p>
+<h3 id="aio-enforcement-composite-model">12.26 AIO Enforcement Composite
+Model</h3>
+<p>The <strong>AIO Enforcement Composite Model</strong> will present
+independent axes:</p>
+<ul>
+<li><strong>ECS — Enforcement Case Strength:</strong> the strength and
+composition of the evidence in observed cases;</li>
+<li><strong>EFS — Enforcement Fairness Score:</strong> the consistency,
+transparency, and fairness of the firm’s enforcement process;</li>
+<li><strong>Enforcement Risk:</strong> the structural risk created by
+rules, discretion, execution, and user exposure.</li>
+</ul>
+<p>The axes will not be prematurely collapsed into a single score. The
+model may classify profiles such as strong evidence with a fair process,
+weak evidence with a weak process, a reasonable process with high
+structural discretion, or
+<code>insufficient enforcement visibility</code>.</p>
+<p>The dossier must display ECS and Evidence Mix, EFS, Enforcement Risk,
+the Composite Profile, the primary caution, evidence coverage, and
+drill-down access to case files. Isolated cases, missing information, or
+uncertainty must not produce an automatic adverse conclusion.</p>
+<h3 id="cm-rvs-eligibility-and-combined-eligibility-quick-wins">12.27
+CM-RVS, Eligibility, and Combined Eligibility Quick Wins</h3>
+<p>The <strong>CM-RVS — Cross-Metric Research Value Score</strong> will
+rank research that can remove blockers across multiple dimensions. It
+measures priority and expected research value, not the probability of
+success.</p>
+<p><strong>Combined Eligibility Quick Wins</strong> will focus on
+short-distance missions capable of unlocking comparison or eligibility.
+Each mission must record its prediction, elapsed time, realized outcome,
+resulting unlock, and the reason for any variance.</p>
+<p>Versioned metrics may include:</p>
+<p><strong>CM Information Gain = Resolution Units Removed × Authority
+Closure Factor</strong></p>
+<p><strong>Research Efficiency = Research Minutes × CM Information Gain
+× Eligibility Unlock</strong></p>
+<p>The Orchestrator must compare predicted and realized gains before
+recalibrating weights. No small sample or isolated outcome may
+automatically change the methodology.</p>
+<h3 id="availability-gate-and-decision-readiness">12.28 Availability
+Gate and Decision Readiness</h3>
+<p>The <strong>Availability Gate</strong> must remain separate from
+identity, completeness, evidence, quality, eligibility, and
+recommendation. A program may be presented as currently purchasable only
+after availability has been validated for the applicable country,
+market, program, cohort/version, and date.</p>
+<p>Official states:</p>
+<ul>
+<li><code>AVAILABLE_NEW_PURCHASE</code>;</li>
+<li><code>AVAILABLE_CONDITIONAL_LIFECYCLE</code>;</li>
+<li><code>EXISTING_ONLY_NO_NEW_PURCHASE</code>;</li>
+<li><code>TEMPORARILY_UNAVAILABLE</code>;</li>
+<li><code>DISCONTINUED</code>;</li>
+<li><code>REGION_RESTRICTED</code>;</li>
+<li><code>CONFLICTING_OFFICIAL_EVIDENCE</code>;</li>
+<li><code>CONFLICTING_VERSION_SCOPE</code>;</li>
+<li><code>UNKNOWN</code>.</li>
+</ul>
+<p>Programs in <code>HOLD</code>, <code>FAIL</code>,
+<code>UNKNOWN</code>, or <code>CONFLICT</code> states may not be
+presented as <code>BUYABLE_NOW</code>.</p>
+<p>The gate’s minimum contract must require consistent identity,
+contextual availability, sufficient evidence, valid freshness, explicit
+conflicts, confirmed readback, and a complete <strong>data → evidence →
+decision → display</strong> trail. The Availability Gate may become
+operational only after the corresponding canonical integration has been
+validated; architectural approval does not constitute production
+activation.</p>
+<p>Eligibility responses will use four states:
+<strong>Eligible</strong>, <strong>Potential Match</strong>, <strong>Not
+Eligible</strong>, and <strong>Insufficient Evidence</strong>.</p>
+<h3 id="agrc-profile-compression-and-research-lanes">12.29 AGRC Profile
+Compression and Research Lanes</h3>
+<p><strong>AGRC Profile Compression</strong> is the permanent method for
+reducing profile debt while weighting work by expected gain:</p>
+<p><code>PROFILE_DEPTH_FIRST + EVIDENCE_CONVERSION + HYBRID_STRICT_PROFILE</code></p>
+<p>Only fields directly supported by an <strong>Authority-A</strong>
+source may be promoted. Insufficiently supported data must remain
+<code>GAP</code> or <code>PARTIAL</code>. Primary Registry resolution
+will remain a dedicated <strong>Primary Registry Hard Lane</strong> and
+will not be artificially blended into ordinary profile completion.</p>
+<p>Before each wave, the Orchestrator will rerank the remaining debt by
+source feasibility, expected gain, and realized AGRC per minute. A new
+wave will proceed only while expected marginal gain remains high;
+otherwise, work will shift to selective <strong>Strict Quick
+Wins</strong> or the <strong>Primary Registry Hard Lane</strong>.</p>
+<h3 id="telemetry-and-canonical-synchronization">12.30 Telemetry and
+Canonical Synchronization</h3>
+<p>Every comparable run must measure:</p>
+<ul>
+<li>total elapsed time and time per case;</li>
+<li>source calls, authority, and quality;</li>
+<li>native units of information gain;</li>
+<li>closures, unlocks, and blockers removed;</li>
+<li>evidence reuse;</li>
+<li>direct gain per minute;</li>
+<li>predicted versus realized outcomes.</li>
+</ul>
+<p>Unmeasured runs may not be compared as though they carried equivalent
+telemetry.</p>
+<p>The integration contract is:</p>
+<p><strong>Official Database → Orchestrator → Canonical Prop Web →
+PAER/Execution Trace → Readback → Validation → Run Close → Final
+Report</strong></p>
+<p>For canonical artifacts:</p>
+<p><strong>Rebuild → Publish → Read the Same File Back → Validate
+Snapshot → Finalize Metrics → Close Run</strong></p>
+<p>Synchronization is complete only after readback and 100% validation
+of the canonical artifact. The <strong>PAER — Primary Authentic Evidence
+Register</strong> and <strong>Io Execution Trace Log</strong> will
+preserve sources, primary evidence, decisions, mutations, states,
+exceptions, validations, and closeout.</p>
+<p>The <strong>No False Synced Guard</strong> applies permanently: no
+dashboard, report, or register may claim <code>SYNCED</code>,
+<code>VALIDATED</code>, or an equivalent state while the Official
+Database, the published artifact, and the readback disagree. During
+reconciliation, status must remain <code>PENDING_RECONCILIATION</code>,
+<code>PENDING_SYNC</code>, or another explicit pending state until final
+validation succeeds.</p>
+<h3 id="wfs-cdm-and-evl">12.31 WFS, CDM, and EVL</h3>
+<p>The specialized indicators remain independent:</p>
+<ul>
+<li><strong>WFS — AIO Withdrawal Freedom Score:</strong> practical
+withdrawal freedom, frequency, limits, buffers, consistency rules,
+minimum payout, and restrictions;</li>
+<li><strong>CDM — Confidence Deterioration Monitor:</strong> changes in
+confidence across
+<code>Stable → Watch → Deteriorating → Confidence Event</code>,
+accompanied by Coverage Confidence;</li>
+<li><strong>EVL — Enforcement Verifiability Level:</strong> the extent
+to which an enforcement action or payout denial can be verified through
+deterministic rules, observable evidence, or black-box/discretionary
+mechanisms.</li>
+</ul>
+<p>WFS must be interpreted alongside
+<strong>Time-to-First-Cash</strong>, <strong>Expected Value</strong>,
+<strong>Survival Probability</strong>, and account cost. CDM does not
+measure absolute quality; it tracks deterioration over time. EVL does
+not independently decide whether a violation occurred; it expresses how
+auditable the conclusion is.</p>
+<p>The <code>Incident_Log</code> must preserve <code>EVL Level</code>,
+<code>Required Evidence</code>, <code>Adjudication State</code>,
+<code>Firm Assertion</code>, <code>Independent Reconstruction</code>,
+<code>False-Positive Risk</code>, and
+<code>Final Enforcement Confidence</code>.</p>
+<p>The equity-exposure taxonomy will distinguish
+<code>STOCK_NATIVE</code>, <code>MULTI_ASSET_STOCK_CONFIRMED</code>, and
+<code>EQUITY_ADJACENT_NOT_STOCK_CONFIRMED</code>.</p>
+<h3 id="fast-answer-architecture-and-jarvis">12.32 Fast-Answer
+Architecture and Jarvis</h3>
+<p>To reduce latency without sacrificing quality, the prototype must
+incorporate:</p>
+<ul>
+<li><code>Answer_Index</code>;</li>
+<li><code>Materialized_Rankings</code>;</li>
+<li><code>Query_Router</code>;</li>
+<li><code>Answer_Cache</code>;</li>
+<li><code>Answer_Latency_Metrics</code>.</li>
+</ul>
+<p>Queries fully answered by current canonical data will follow the
+<strong>Known-Data Zero-Research</strong> route. Material changes to the
+Official Database will invalidate affected caches and rankings. Missing,
+stale, or conflicting evidence will continue to require research or an
+explicit insufficient-evidence classification.</p>
+<p><strong>Jarvis/Pre-Jarvis</strong> is the official
+operational-continuity layer. At the end of an analysis, it will present
+the next recommended question or action based on the current blocker,
+information gain, and priority. Jarvis does not replace the
+Orchestrator, change canonical state, or schedule work independently; it
+translates the next methodological step into a direct command the user
+can execute.</p>
+<h3
+id="jarvis-master-orchestrator-and-hermes-operating-architecture">12.33
+Jarvis, Master Orchestrator, and Hermes Operating Architecture</h3>
+<p>The official AIO Prop Intelligence operating architecture is:</p>
+<p><strong>User → Jarvis → AIO Master Orchestrator → Hermes AIO →
+Specialist Agent Mesh → Evidence &amp; Quality Gates → Canonical
+Intelligence → Publishing Gate</strong></p>
+<p>Responsibilities remain clearly separated:</p>
+<ul>
+<li><strong>Jarvis:</strong> strategic interface, synthesis,
+explanation, and recommendation of the next command;</li>
+<li><strong>AIO Master Orchestrator:</strong> prioritization, decisions,
+routing, research depth, methodology, and authority over strategic
+changes;</li>
+<li><strong>Hermes AIO Operations Agent:</strong> operational execution,
+continuity, task and blocker tracking, handoffs, readback, and
+closeout;</li>
+<li><strong>Specialist Agent Mesh:</strong> domain-, jurisdiction-,
+source-, or function-specific investigation;</li>
+<li><strong>Evidence &amp; Quality Gates:</strong> prevention of
+promotions, publications, or recommendations without sufficient
+evidence.</li>
+</ul>
+<p>Hermes initially operates in <strong>Assisted pilot mode</strong> and
+is bound by the permanent rule:</p>
+<blockquote>
+<p><strong>Hermes does not invent strategy to justify its own
+execution.</strong></p>
+</blockquote>
+<p>Whenever a task requires a priority change, broader scope, new
+authority, or a strategic decision, Hermes must escalate to the Master
+Orchestrator/Jarvis rather than expanding its own operating
+contract.</p>
+<h3 id="governed-prop-web-evolution">12.34 Governed Prop Web
+Evolution</h3>
+<p><code>aio-prop-web.html</code> remains the canonical prototype for
+the future <strong>Customer Plane</strong> experience. It is not a
+database, CRM, billing system, or production backend.</p>
+<p>The approved Prop Web roadmap is incremental and gate-driven:</p>
+<ul>
+<li><strong>Phase 1:</strong> dashboard foundation, search, comparison,
+and the canonical dossier;</li>
+<li><strong>Phase 2:</strong> <code>What Changed Since Last Visit</code>
+and a field-level <strong>Evidence Drawer</strong>, limited to changes
+that materially affect a decision and backed by complete
+provenance;</li>
+<li><strong>Phase 3:</strong> improvements to search, comparison, and
+dossiers, beginning only after P0 source reconciliation and complete
+representation of the canonical universe.</li>
+</ul>
+<p>Every phase must preserve a recoverable snapshot, controlled changes,
+structural and—where applicable—visual validation, publication to the
+same canonical file, readback, reconciliation with the Official
+Database, and a recorded outcome. Approval of one phase does not
+authorize simultaneous changes to every downstream module.</p>
+<h3 id="p0-reconciliation-and-complete-representation">12.35 P0
+Reconciliation and Complete Representation</h3>
+<p>The Phase 3 P0 reconciliation established that no firm or operational
+state may disappear from the metrics simply because it is outside the
+primary group being displayed. Primary buckets and diagnostic overlays
+must remain semantically distinct and mathematically reconcilable.</p>
+<p>In validated snapshot <code>DATA-20260905-P0-13-RECON-v0105</code>,
+the canonical universe of 228 firms was reconciled into four mutually
+exclusive buckets:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Bucket</th>
+<th style="text-align: right;">Firms</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>STRICT_RESOLVED</code></td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr class="even">
+<td><code>NEAR_STRICT</code></td>
+<td style="text-align: right;">94</td>
+</tr>
+<tr class="odd">
+<td><code>TWO_BLOCKERS</code></td>
+<td style="text-align: right;">33</td>
+</tr>
+<tr class="even">
+<td><code>THREE_PLUS_BLOCKERS</code></td>
+<td style="text-align: right;">48</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>228</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The <code>BLOCKED_NEGATIVE_IDENTITY_EVIDENCE</code> overlay—12
+firms—and the <code>RESEARCH_IN_PROGRESS</code> overlay—1 firm—are
+explicitly included in <code>THREE_PLUS_BLOCKERS</code> and must not be
+added again. The validated AGRC for this snapshot is 69.9%, with 100%
+Base/Web synchronization.</p>
+<p>These figures are a <strong>traceable operational snapshot</strong>,
+not immutable vision targets. Future updates must preserve the same
+reconciliation rule, identify the dataset version, and prevent double
+counting, silent omission, or false synchronization.</p>
+<h3 id="saas-control-plane-and-environment-separation">12.36 SaaS
+Control Plane and Environment Separation</h3>
+<p>AIO Prop Intelligence adopts the structural separation:</p>
+<blockquote>
+<p><strong>Customer Plane ≠ Control Plane ≠ Intelligence Operations
+Plane</strong></p>
+</blockquote>
+<ul>
+<li><strong>Customer Plane:</strong> delivers search, comparison,
+dossiers, rankings, publishable Evidence Center content, Decision
+Readiness, the Availability Gate, alerts, workspaces, and other
+customer-authorized experiences;</li>
+<li><strong>Control Plane:</strong> manages organizations, users, plans,
+subscriptions, entitlements, billing, support, analytics, feature flags,
+publishing, incidents, audit, and system health;</li>
+<li><strong>Intelligence Operations Plane:</strong> researches,
+validates, reconciles, measures, learns, and prepares intelligence for
+publication through Jarvis, the Orchestrator, Hermes, specialist agents,
+and gates.</li>
+</ul>
+<p>Customers will access only <strong>published views</strong> through
+an API/BFF. They will never have direct access to the Official Database,
+internal queues, unapproved evidence, operational prompts, private logs,
+tokens, research attempts, or administrative data.</p>
+<p>Identity and authorization will follow <strong>Organization/Tenant →
+Users → Memberships → Roles → Permissions → Entitlements</strong>, with
+least privilege, server-side authorization, tenant isolation,
+append-only audit trails, and—where policy requires it—step-up
+authentication or dual approval for material actions.</p>
+<p>Entitlements are the source of truth for feature access. Search,
+cache, and analytics are not transactional sources of truth. Billing
+events may change subscription and access state only after validation,
+idempotent processing, reconciliation, and audit recording.</p>
+<h3 id="canonical-backend-transition-and-d1d3-status">12.37 Canonical
+Backend Transition and D1–D3 Status</h3>
+<blockquote>
+<p><strong>Controlled historical baseline:</strong> the D1–D3 state
+below preserves the Development trail that predates the current refresh.
+Current promotion decisions are governed by section 12.38 and the
+September 7, 2026 Current-State Refresh.</p>
+</blockquote>
+<p>The official Google Sheet remains the live operational base for the
+Intelligence Operations prototype, while Prop Web remains the Customer
+Plane experience reference. Neither will be promoted directly into a
+transactional production backend.</p>
+<p>Migration will proceed through progressive gates:</p>
+<p><strong>M0 — read-only mirror → M1 — dual-read validation → M2 —
+controlled ingestion → M3 — backend becomes the production source of
+truth → M4 — Sheets remains an operational interface where it still adds
+value</strong></p>
+<p>Within Control Plane Development:</p>
+<ul>
+<li><strong>D1:</strong> the technical foundation and Development
+identity layer are established, preserving the separation between
+provider identity and AIO authorization;</li>
+<li><strong>D2:</strong> RBAC, tenant isolation, and the audit writer
+are validated;</li>
+<li><strong>D3:</strong> the data and authorization layer for customers,
+organizations, subscriptions, and entitlements is validated, including
+8/8 passing isolation tests and enforced blocking of <code>UPDATE</code>
+and <code>DELETE</code> operations against the append-only audit
+log;</li>
+<li><strong>Global D3:</strong> remains <code>D3_PARTIAL_PASS</code>
+because the shared build/deploy route, D3 Preview, and final smoke tests
+still depend on an available and validated canonical CI/CD path;</li>
+<li><strong>Production, Stripe Live, and D4:</strong> remain
+unstarted.</li>
+</ul>
+<p><code>D3_PASS</code> may not be issued merely because the code or
+data layer exists. The gate requires canonical source, a completed
+pipeline, successful build and tests, a <code>READY</code> Preview,
+validation of the APIs and Customer 360, readback, and confirmation that
+no unauthorized production promotion occurred.</p>
+<h3 id="governance-promotion-blocker-closure-wave-a">12.38 Governance
+Promotion Blocker Closure — Wave A</h3>
+<p>On September 7, 2026, the AIO Prop Intelligence promotion track
+advanced to governed candidate closure, <strong>without authorization
+for automatic production promotion</strong>.</p>
+<p>Current state recorded by the operational control surface:</p>
+<ul>
+<li><code>PILOT_GOVERNANCE / LIVE_PRODUCTION_VALIDATED / PROMOTION_HOLD</code>;</li>
+<li><code>PRC_W1_CANDIDATE_PASS</code>;</li>
+<li><code>D10_MATRIX_READBACK</code>;</li>
+<li><code>A3 = NOT_STARTED</code>;</li>
+<li><code>no_synthetic_evidence = true</code>.</li>
+</ul>
+<p><code>PRC_W1_CANDIDATE_PASS</code> proves closure of the Wave 1
+<strong>candidate</strong>, but it <strong>does not constitute
+Production-real closure</strong>. Promotion remains conditional on
+primary evidence and readback for real Production SLO/canary and
+Canonical Auth UX, an explicit recalculation of the
+<code>Promotion Decision</code>, and the absence of independent
+blockers.</p>
+<p><code>DIS-20 Billing Hardening</code> and
+<code>DIS-19 Decision API Resilience</code> remain separate gates. Each
+requires its own primary source + readback and may not be absorbed by
+PRC, D10, Jarvis, or another gate.</p>
+<p>This vision alone authorizes neither a merge nor a production
+promotion. A3 does not start in this wave.</p>
+<h2 id="betting-module">13. Betting Module</h2>
+<p>The betting area must track platforms, deposits, withdrawals,
+bonuses, bets, odds, markets, strategies, results, fees, balances,
+exposure, profit and loss, and performance by sport, competition,
+strategy and period.</p>
+<h2 id="cryptoassets-and-multiple-currencies">14. Cryptoassets and
+Multiple Currencies</h2>
+<p>The platform must support fiat currencies, cryptocurrencies,
+stablecoins, tokens, networks, network fees, conversions, transfers,
+payments made in one currency and received in another, original and
+converted amounts, exchange rates, dates, and exchange-rate sources.</p>
+<p>A transaction may be paid in BRL, executed in USD and received in
+USDT. The system must preserve every step of that movement.</p>
+<h2 id="wealth-management">15. Wealth Management</h2>
+<p>The asset and net worth module must progressively consolidate
+available cash, bank balances, investments, cryptoassets, property,
+ownership interests, receivables, obligations, debts, liabilities, total
+net worth, and net worth by country, currency, and institution.</p>
+<p>The platform must distinguish an operating balance, available funds,
+and assets that have actually been incorporated into the user’s net
+worth.</p>
+<h2 id="universal-financial-report">16. Universal Financial Report</h2>
+<p>The <strong>Universal Financial Report — UFR</strong> will provide a
+jurisdiction-neutral layer that consolidates capital, accounts,
+institutions, transactions, cash flows, gains, losses, fees, balances,
+currencies, conversions, received and pending amounts, net worth, and
+related documents.</p>
+<p>The UFR may be used even when no specific Tax Engine exists for the
+user’s jurisdiction.</p>
+<h2 id="multi-jurisdictional-tax-engine-and-master-tax-matrix">17.
+Multi-Jurisdictional Tax Engine and Master Tax Matrix</h2>
+<p>The Tax Engine will interpret facts according to country, tax
+residence, period, income category, market, asset, currency, origin,
+destination and applicable rules.</p>
+<p>The Master Tax Matrix will organize jurisdictions, rules, effective
+periods, income and asset types, obligations, rates, thresholds,
+exceptions, documents, regulatory sources and the need for professional
+validation.</p>
+<p>Temporal control will prevent legislative changes from rewriting
+historical interpretations. Implementation will occur after the initial
+core and must not be presented as definitive professional advice without
+appropriate validation.</p>
+<h2 id="regulatory-horizon">18. Regulatory Horizon</h2>
+<p><code>DEC-031</code> establishes a versioned radar of jurisdictions,
+rules, sources, effective periods, affected events and fields that must
+be preserved.</p>
+<p>This architecture prepares for the future without implementing the
+Tax Engine or expanding the functional scope of the MVP.</p>
+<h2 id="tax-snapshot">19. Tax Snapshot</h2>
+<p>The Tax Snapshot captures the user’s circumstances at a specific
+point in time or over a defined period: nationalities, immigration
+status and tax residence, business jurisdictions, income sources,
+markets, institutions, accounts, currencies, assets and net worth,
+companies, obligations, filings, outstanding matters, and available
+documentation.</p>
+<h2 id="performance-intelligence-assistant">20. Performance Intelligence
+Assistant</h2>
+<p>The <strong>Performance Intelligence Assistant — PIA</strong> will
+analyze user data and surface useful information even when the user does
+not know what to ask. It may identify efficient markets, consistent
+strategies, recurring sources of loss, concentration, costs, risk
+patterns, behavioral changes, inconsistencies, missing documents, and
+unclassified cash flows.</p>
+<p>The assistant must explain the basis of its conclusions and will not
+execute financial decisions on the user’s behalf.</p>
+<p>Within AIO Prop Intelligence, Jarvis/Pre-Jarvis will complement that
+experience by proposing the next useful question after each analysis
+without replacing human judgment, Orchestrator governance, or evidence
+gates.</p>
+<h2 id="documents-evidence-and-reports">21. Documents, Evidence and
+Reports</h2>
+<p>The platform must link receipts, statements, notes, contracts,
+invoices, reports, payout records, and tax and corporate documents to
+financial facts. Each item of evidence must have metadata, origin, date,
+category, links, language, confidence, validity and history.</p>
+<p>The Global Reporting Center must evolve to provide financial,
+operational, performance, risk, asset and net worth, Prop Firm, betting,
+foreign-exchange, tax, and document reports, as well as information
+packages for specialists.</p>
+<h2 id="intelligence-learning-and-product-transformation">22.
+Intelligence, Learning and Product Transformation</h2>
+<p>The ecosystem adopts the <strong>AIO Continuous Multimarket Learning
+Principle</strong>: continuous learning guided by multimarket
+evolution.</p>
+<p>Discoveries must pass through the <strong>AIO Knowledge-to-Product
+Pipeline</strong>:</p>
+<p><strong>Discovery → Evidence → Knowledge → Application → Validation →
+Methodology → Content → Education → Product</strong></p>
+<p>A discovery does not automatically become a capability,
+recommendation or official content. Each transition requires the
+appropriate level of evidence, validation and governance.</p>
+<p>The following remain architecturally approved:</p>
+<ul>
+<li><strong>AIO Multimarket Maturity Model:</strong> Learn → Operate →
+Organize → Integrate → Analyze → Manage → Evolve;</li>
+<li><strong>AIO Contextual Learning Layer:</strong> future contextual
+education integrated into the product;</li>
+<li><strong>AIO Market Knowledge Graph:</strong> knowledge graph for the
+multimarket ecosystem;</li>
+<li><strong>AIO Intelligence Network:</strong> agent network by domain,
+jurisdiction and function;</li>
+<li><strong>AIO Portfolio Governance:</strong> coordinated governance of
+initiatives and verticals;</li>
+<li><strong>Intelligence-to-Audience Flywheel:</strong> Intelligence →
+Trust → Content → Distribution → Audience → Product → Retention →
+Data.</li>
+</ul>
+<p>Official daily and weekly routines must run under Orchestrator
+control, be recorded in the Execution Trace, and close only after
+readback, validation, Run Close, and a final report. Operational
+learning may produce recommendations, but no recommendation may
+automatically alter a canonical source or an approved methodology.</p>
+<h2 id="aio-academy-and-aio-specialist-network">23. AIO Academy and AIO
+Specialist Network</h2>
+<p>AIO Academy will be a future educational initiative covering
+financial organization, multimarket control, capital and risk
+management, performance, traceability, tax organization, and asset
+management—without promising profits.</p>
+<p>The AIO Specialist Network may eventually connect users with
+accountants, lawyers, tax consultants, financial planners and wealth
+specialists. The platform organizes the data; professionals validate,
+advise and execute when necessary.</p>
+<h2 id="user-maturity-journey">24. User Maturity Journey</h2>
+<ol type="1">
+<li>financial disorganization;</li>
+<li>basic recordkeeping;</li>
+<li>centralization;</li>
+<li>understanding capital and results;</li>
+<li>risk management;</li>
+<li>operating consistency;</li>
+<li>multimarket expansion;</li>
+<li>asset and net worth organization;</li>
+<li>tax organization;</li>
+<li>structured international activity.</li>
+</ol>
+<p>Onboarding, interface, alerts, reports, PIA, contextual learning and
+Academy must respect the user’s maturity stage.</p>
+<h2 id="implementation-roadmap">25. Implementation Roadmap</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Objective</th>
+<th>Main scope</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phase 1 — PWA</td>
+<td>Make it work</td>
+<td>First Value Action, financial core, essential records, numeric
+trust, architectural quarantine, security, testing and validation</td>
+</tr>
+<tr class="even">
+<td>Phase 2 — Web App</td>
+<td>Expand</td>
+<td>Advanced reports, integrations, imports, reconciliation, AI,
+automation, asset and net worth management, and initial tax layers</td>
+</tr>
+<tr class="odd">
+<td>Phase 3 — Website</td>
+<td>Present and acquire</td>
+<td>Institutional presence, content, SEO, commercial pages and
+acquisition</td>
+</tr>
+<tr class="even">
+<td>Phase 4 — Platform</td>
+<td>Form the ecosystem</td>
+<td>Product and service unification, AI, universal reports, Tax Engine,
+Academy, specialists and global expansion</td>
+</tr>
+</tbody>
+</table>
+<p>AIO Prop Intelligence and the other specialized verticals will follow
+their own coordinated prototyping and validation tracks, without
+diverting the execution priority from the Phase 1 financial core.</p>
+<h2 id="current-delivery-priorities">26. Current Delivery
+Priorities</h2>
+<p>As of September 7, 2026, the primary product’s strategic priorities
+remain:</p>
+<ol type="1">
+<li>define the initial MVP indicators — <code>DEC-P02</code>;</li>
+<li>materialize the AIO Golden Dataset;</li>
+<li>implement the First Value Action;</li>
+<li>prepare the numeric-trust, import, and security gates;</li>
+<li>validate the financial core before expanding advanced
+capabilities.</li>
+</ol>
+<p>Decisions <code>DEC-026</code> through <code>DEC-031</code> are
+approved and documented, but technical implementation remains
+progressive. Conceptual, architectural, or documentary approval is not
+equivalent to completed implementation.</p>
+<p>The AIO Intelligence Orchestrator, O38 Strict Resolution Engine, AIO
+Portfolio System, Profile Completeness Meter, and governed routines
+remain approved within their respective contracts. This expansion does
+not change or inflate the Phase 1 financial MVP.</p>
+<p>Within AIO Prop Intelligence, the current operational priority is
+<strong>Governance Promotion Blocker Closure</strong>, not automatic
+functional expansion. The governing contract is:</p>
+<ol type="1">
+<li>preserve <code>PROMOTION_HOLD</code> until the Promotion Decision is
+recalculated;</li>
+<li>recognize <code>PRC_W1_CANDIDATE_PASS</code> and
+<code>D10_MATRIX_READBACK</code> as candidate-closure evidence, not
+promotion;</li>
+<li>close real Production SLO/canary and Canonical Auth UX only with
+primary evidence + readback;</li>
+<li>keep <code>DIS-20 Billing Hardening</code> and
+<code>DIS-19 Decision API Resilience</code> as independent gates;</li>
+<li>merge/promote only after readback and explicit recalculation of the
+Promotion Decision;</li>
+<li>keep <code>A3 = NOT_STARTED</code> and
+<code>no_synthetic_evidence = true</code> in this wave.</li>
+</ol>
+<p>The <strong>Official Base → Orchestrator → Prop Web → PAER →
+readback/validation</strong> flow remains the operational
+synchronization contract. Availability/Decision Readiness and evidence
+gates remain independent: no score, DIS state, or production candidate
+replaces the specific applicable gate.</p>
+<h2 id="documentation-governance">27. Documentation Governance</h2>
+<p>Official documentation covers sequence <code>00–17</code>.
+<code>AIO-DEC-016</code> — Document 16 — Decisions — preserves
+decisions, rationale, impact, ownership, implementation status,
+superseded decisions, and open items.
+<code>DEC-032 — AIO Native English Standard</code> is formally included
+in this decision record. Document 17 is the Official Catalog of AIO
+Ecosystem Components, Functions &amp; Intelligence.</p>
+<p>Document 16 does not replace the Official Master Document Register:
+the Master Document Register governs the document collection, while
+Document 16 governs the decisions that shape the product and its
+documentation.</p>
+<p>Rules:</p>
+<ul>
+<li>each document has a permanent code and universal header;</li>
+<li>each document has one direct parent document;</li>
+<li>dependencies, related documents and derivatives are recorded
+separately;</li>
+<li><code>ADM-REG-001</code> is the canonical source for the
+collection;</li>
+<li>superseded versions are preserved in history;</li>
+<li>relevant decisions must be materialized in affected documents;</li>
+<li>full synchronization may not be declared without the corresponding
+audit;</li>
+<li>document approval does not mean technical implementation;</li>
+<li>this view alone does not authorize permanent deletion or premature
+advancement.</li>
+</ul>
+<h2 id="bilingual-governance-and-the-aio-native-english-standard">28.
+Bilingual Governance and the AIO Native English Standard</h2>
+<p>PT-BR documentation is the authoritative source for preparing and
+updating the English version.</p>
+<p>Every document created or updated in Portuguese must achieve English
+parity within 24 hours, preserving permanent code, version, status,
+structure, meaning, decisions, dependencies, dates, history, authority
+and hierarchy.</p>
+<p>Strategic, technical, financial, tax, asset, net worth, and
+operational terms must follow the controlled bilingual terminology
+standard. The English version must use natural technical English and
+avoid literal wording that changes the underlying concept.</p>
+<p>Images containing text must be effectively regenerated in English.
+Translating only the title or creating a file without full semantic
+equivalence does not constitute complete synchronization.</p>
+<h3 id="aio-native-english-standard-dec-032">28.1 AIO Native English
+Standard — DEC-032</h3>
+<p>All official content produced in PT-BR must have a semantically
+equivalent English version written in <strong>International Native
+English</strong>, using <strong>EN-US</strong> as its editorial
+baseline, as though the content had originally been written in
+English.</p>
+<p>The English version:</p>
+<ul>
+<li>will not be a literal translation;</li>
+<li>will use natural, internationally accessible technical English;</li>
+<li>will avoid artificial phrasing and obvious signs of
+translation;</li>
+<li>will fully preserve meaning, decisions, scope, figures, priorities,
+constraints, and hierarchy;</li>
+<li>will avoid regional language that could hinder international
+readers;</li>
+<li>will remain consistent with the AIO ecosystem’s official
+terminology;</li>
+<li>may not add, remove, or alter decisions from the source
+document.</li>
+</ul>
+<p>The standard must be clear and professional for teams in the United
+States, United Kingdom, Europe, Africa, Asia, and other regions where
+English serves as a shared working language.</p>
+<h3 id="required-english-production-process">28.2 Required English
+Production Process</h3>
+<p><strong>PT-BR source → Native adaptation → Controlled terminology →
+Semantic audit → Natural-language review → EN publication</strong></p>
+<p>The adaptation may restructure sentences and choose more natural
+phrasing, but it may not change the documentary truth approved in
+Portuguese.</p>
+<h3 id="review-statuses">28.3 Review Statuses</h3>
+<ul>
+<li><code>EN Translation Complete</code>;</li>
+<li><code>EN Semantic Parity Verified</code>;</li>
+<li><code>Native English Review Pending</code>;</li>
+<li><code>Native English Approved</code>.</li>
+</ul>
+<p>No document may be labeled <code>Native English Approved</code>
+without a specific review for naturalness and semantic equivalence.
+Critical public, commercial, legal, or tax materials may later receive
+additional validation from a qualified native-language specialist.</p>
+<h3 id="core-rule">28.4 Core Rule</h3>
+<blockquote>
+<p><strong>Parity does not mean literal translation. Parity means
+expressing the same documentary truth naturally in each
+language.</strong></p>
+</blockquote>
+<h2 id="project-rule-and-advancement-criteria">29. Project Rule and
+Advancement Criteria</h2>
+<blockquote>
+<p><strong>We do not move forward because the next stage is technically
+possible. We move forward because the previous stage has been built,
+tested, documented and, where applicable, validated.</strong></p>
+</blockquote>
+<p>Official flow:</p>
+<p><strong>Build → Test → Document → Validate</strong></p>
+<p>Guidelines:</p>
+<ul>
+<li>build less and stay focused;</li>
+<li>test more;</li>
+<li>validate before expanding;</li>
+<li>develop one capability at a time;</li>
+<li>record decisions and evidence;</li>
+<li>preserve traceability;</li>
+<li>control scope growth;</li>
+<li>clearly separate design, approval, implementation and
+validation.</li>
+</ul>
+<h2 id="executive-summary">30. Executive Summary</h2>
+<p>AIO Money must operate as a personal, global, multimarket financial
+intelligence infrastructure that can support users from their first
+recorded transaction through structured financial, operational, asset,
+net worth, and tax management.</p>
+<p>The platform will combine ease of use, numeric trust, security,
+analytical depth, continuous traceability, governed learning, and
+progressive expansion. <strong>AIO Prop Intelligence</strong> expands
+the ecosystem with specialized Prop Firm intelligence; <strong>AIO
+Trader / AIO Prop Trade Operation System</strong> is a separate,
+initially private execution track that may consume that intelligence
+without converting intelligence into automatic order authorization.</p>
+<p>The structural separation is now explicit:</p>
+<ul>
+<li><strong>AIO Money:</strong> financial organization, consolidation,
+and intelligence;</li>
+<li><strong>AIO Prop Intelligence / Prop Web:</strong> intelligence,
+evidence, rules, eligibility, and decision support;</li>
+<li><strong>AIO Trade Core:</strong> reusable operational core for
+signals, strategy, policy, risk, portfolio, eligibility, routing, Kill
+Switch, execution, reconciliation, and monitoring;</li>
+<li><strong>AIO Trader / AIO Prop Trade Operation System:</strong>
+trading product/track using the Trade Core, with Prop Capital as the
+first operating context and Trader Capital as a complementary
+context;</li>
+<li><strong>Jarvis:</strong> conversational interface for inquiry,
+explanation, supervision, and governance; it is neither the final
+operational decision-maker nor a critical-path dependency for an
+order.</li>
+</ul>
+<p><strong>Document status:</strong> Detailed Product Vision
+<strong>v1.11 — CURRENT in this issuance</strong>, preserving the v1.10
+base content while incorporating a substantive delta on September 11,
+2026. The parent reference remains <strong>Macro v3.4</strong>, the
+related reference remains <strong>Inventory v1.9</strong>, and central
+control remains <strong>ADM-REG-001 v1.24</strong> pending later
+reconciliation. Historical documentary gates remain preserved as
+evidence for their respective baselines, but <strong>are not
+automatically re-issued for v1.11</strong>. Control Plane promotion
+remains under <code>PROMOTION_HOLD</code>;
+<code>DIS-19 = HOLD / PASS_NOT_EMITTED</code>,
+<code>DIS-20 = NOT_STARTED</code>, <code>A3 = NOT_STARTED</code>, and
+<code>no_synthetic_evidence = true</code>.</p>
+<h2 id="context-baseline-remediation-v1.10">31. Context Baseline
+Remediation — v1.10</h2>
+<h3 id="operating-roles-and-authority">31.1 Operating roles and
+authority</h3>
+<ul>
+<li><strong>Jarvis v2.0</strong> — strategic interface, classification,
+synthesis and intelligence reuse; status
+<code>PILOT / LIVE_VALIDATED</code>.</li>
+<li><strong>AIO Master Orchestrator</strong> — strategic/methodological
+authority for prioritization, routing, method and closure criteria.</li>
+<li><strong>Hermes AIO</strong> — operational executor responsible for
+continuity, handoffs, pending work, readback and operational closure; it
+may not create strategy to justify its own execution.</li>
+<li><strong>Specialist Agent Mesh</strong> — specialist agents invoked
+under the Orchestrator/Hermes contract according to domain and expected
+information gain.</li>
+</ul>
+<h3 id="three-planes">31.2 Three planes</h3>
+<ol type="1">
+<li><strong>Customer Plane:</strong> user-facing surfaces.</li>
+<li><strong>Control Plane:</strong> governance, configuration, internal
+execution and observability; <code>PILOT/STAGING</code> until formally
+promoted by evidence.</li>
+<li><strong>Intelligence Operations Plane:</strong> research, evidence,
+the Official Base, PAER, agents, metrics, scoring, gates and Decision
+Intelligence.</li>
+</ol>
+<h3 id="data-store-runtime-and-contracts">31.3 Data store, runtime and
+contracts</h3>
+<p>The <strong>Official Prototype Base v1</strong> contains <strong>141
+tabs</strong> in the Context Baseline Remediation v2 readback and is the
+canonical operational store for AIO Prop Intelligence. <strong>AIO
+Decision Intelligence — Runtime v1</strong> materializes <strong>25
+surfaces</strong> in the current readback, including: Product Registry,
+Rule DNA, Rule Compatibility, Digital Twin, Decision Impact, Risk &amp;
+Unknowns, Research Autopilot, Evidence Knowledge Graph, Decision API
+Contract, Scenario &amp; Portfolio, Decision Pro, Outcome Feedback,
+Confidence Budget, Program Lifecycle, Counterfactual Engine, Decision
+SLA, Cohort Intelligence and Economics Simulator.</p>
+<p>The <strong>Decision Intelligence Suite v1</strong> is
+<code>VALIDATED</code> through <code>DIS_V1_VALIDATED</code>: 89 tests,
+89 PASS, 0 FAIL. This validates tested capabilities and invariants; it
+does not automatically make a program <code>READY_NOW</code>, an answer
+<code>READY_TO_CONSIDER</code>, or the Control Plane
+<code>PRODUCTION</code>.</p>
+<h3 id="gate-independence">31.4 Gate independence</h3>
+<p>Evidence/Quality, Strict Resolution, Availability Gate, Decision
+Readiness, Answer Readiness, GQB and Triple Admission remain independent
+and cumulative where applicable. AGRC, RRBE, EUS, CM-RVS or DIS alone do
+not authorize a final recommendation.</p>
+<h3 id="baseline-and-dependencies">31.5 Baseline and dependencies</h3>
+<p>Baseline: <strong>ADM-ARQ-001 v1.1 → ADM-REG-001 v1.24 → DOC-16 v1.3
+/ DOC-17 v1.4 → Macro v3.4 → Detailed v1.10 / Inventory
+v1.9</strong>.</p>
+<h2 id="current-state-refresh-september-7-2026-no-version-cascade">32.
+Current-State Refresh — September 7, 2026 — no version cascade</h2>
+<p>This update is a <strong>semantic refresh of the current
+state</strong>, with no version cascade and no authority promotion. The
+original v1.10 issuance history remains preserved under
+<code>99 — Archive &amp; History</code>.</p>
+<h3 id="current-documentary-authority">32.1 Current documentary
+authority</h3>
+<ul>
+<li><strong>RMD:</strong> <code>ADM-REG-001 v1.24</code> — current
+central authority.</li>
+<li><strong>DOC-16:</strong> <strong>v1.3 — CANONICAL /
+APPROVED_CURRENT</strong>; the former v1.2 × v1.3 dispute is superseded
+in the J3 baseline.</li>
+<li><strong>DOC-17:</strong> <strong>PT-BR v1.4 / Native English v1.4 —
+PARITY_PASS</strong>.</li>
+<li><strong>Views:</strong> <strong>Macro v3.4 / Detailed v1.10 /
+Inventory v1.9 — CURRENT</strong>.</li>
+<li>Authority chain: <strong>ADM-ARQ-001 → ADM-REG-001 v1.24 → DOC-00 /
+DOC-16 v1.3 / DOC-17 v1.4 → Macro v3.4 → Detailed v1.10 / Inventory v1.9
+→ Official Base / Decision Intelligence Runtime / specific gates and
+evidence</strong>.</li>
+</ul>
+<h3 id="documentation-closure">32.2 Documentation closure</h3>
+<p>The <code>DOCUMENT_VIEWS_SYNCED_J3</code>,
+<code>CURRENT_VIEWS_CROSS_READBACK_PASS</code>,
+<code>DOCUMENTATION_CORE_CLOSED</code>, and
+<code>DOCUMENTATION_CORE_INTEGRITY_PASS</code> gates remain <strong>PASS
+/ ISSUED</strong> within documentary scope. <code>PLANNED_FUTURE</code>
+and <code>OPEN_BY_NATURE</code> items are not falsely converted into
+closure.</p>
+<h3 id="incorporated-operational-state">32.3 Incorporated operational
+state</h3>
+<ul>
+<li><strong>Official Prototype Base v1:</strong>
+<code>CANONICAL / CURRENT_OPERATIONAL</code> — <strong>141 tabs</strong>
+in the current authority baseline.</li>
+<li><strong>AIO Decision Intelligence — Runtime v1:</strong>
+<code>IMPLEMENTED / OPERATIONAL_RUNTIME</code> — <strong>25
+surfaces</strong>.</li>
+<li><strong>Capability Reconciliation:</strong> 27 capabilities;
+<strong>25 <code>M4_PRODUCTION_CANDIDATE</code></strong> and <strong>2
+<code>M1_SAMPLE_GATED</code></strong>.
+<code>M4_PRODUCTION_CANDIDATE</code> <strong>does not mean
+PRODUCTION</strong>.</li>
+<li><strong>Jarvis v2.0:</strong> baseline
+<code>PILOT / LIVE_VALIDATED</code>; the latest operational control
+preserves the composite governance state
+<code>PILOT_GOVERNANCE / LIVE_PRODUCTION_VALIDATED / PROMOTION_HOLD</code>.</li>
+<li><strong>DIS × Prop Web:</strong> <code>DIS_V1_VALIDATED</code>
+remains bound to the fingerprint actually tested. If the canonical
+fingerprint drifts, the state is
+<code>VALIDATION_FINGERPRINT_DRIFT</code> until revalidation; 89/89 PASS
+is not inherited automatically.</li>
+</ul>
+<h3 id="promotion-governance-wave-a">32.4 Promotion Governance — Wave
+A</h3>
+<p>The current promotion-track state is
+<code>PRC_W1_CANDIDATE_PASS</code> + <code>D10_MATRIX_READBACK</code>,
+with <code>PROMOTION_HOLD</code>. This state <strong>is not
+Production-real closure</strong>.</p>
+<p>Promotion depends on:</p>
+<ol type="1">
+<li>real Production SLO/canary proven by primary source and
+readback;</li>
+<li>Canonical Auth UX proven by applicable browser E2E/readback;</li>
+<li><code>DIS-20 Billing Hardening</code> closed as its own gate;</li>
+<li><code>DIS-19 Decision API Resilience</code> closed as its own
+gate;</li>
+<li>explicit recalculation of the <code>Promotion Decision</code>;</li>
+<li>absence of synthetic evidence
+(<code>no_synthetic_evidence = true</code>).</li>
+</ol>
+<p><code>A3</code> remains <code>NOT_STARTED</code> in this wave.
+Nothing in this vision authorizes an automatic merge or production
+promotion.</p>
+<h2
+id="aio-trade-core-aio-trader-and-aio-prop-trade-operation-system">33.
+AIO Trade Core, AIO Trader, and AIO Prop Trade Operation System</h2>
+<h3 id="official-product-and-responsibility-separation">33.1 Official
+product and responsibility separation</h3>
+<p>The <strong>AIO Prop Trade Operation System</strong>, also referred
+to in research/architecture as <strong>AIO Automatic Trade</strong>, is
+a project separate from the informational <strong>AIO Prop Intelligence
+/ Prop Web</strong> SaaS and from the <strong>AIO Money</strong>
+financial core. Initial use is private. Any future commercialization
+requires its own product, security, risk, operations, compliance, and
+validation gates.</p>
+<p>The approved architecture uses <strong>AIO Trade Core</strong> as a
+reusable operational core and <strong>AIO Trader</strong> as the trading
+product/layer. The Trade Core may serve different contexts without
+duplicating critical engines.</p>
+<h3 id="initial-scope-and-capital-contexts">33.2 Initial scope and
+capital contexts</h3>
+<p>The first operational specialization is <strong>Forex</strong>, with
+two capital contexts kept separate:</p>
+<ol type="1">
+<li><strong>Prop Strategy Portfolio / Prop Capital:</strong> challenges,
+evaluations, funded phases, and payout, always subject to the external
+rules of the firm, program, phase, and account;</li>
+<li><strong>Own Capital Strategy Portfolio / Trader Capital:</strong>
+own-capital accounts without Prop-Firm-specific restrictions, while
+remaining subject to AIO internal risk, policy, and capital limits.</li>
+</ol>
+<p>The architecture should support other markets later without mixing
+state, risk, compatibility, or performance across modules.</p>
+<h3 id="deterministic-operating-chain">33.3 Deterministic operating
+chain</h3>
+<p>The official chain is:</p>
+<p><strong>Signal → Strategy → Policy Contract → Objective → Risk →
+Portfolio → Eligibility → Router → Kill Switch → Execution →
+Reconciliation → Monitoring</strong></p>
+<p>A signal represents <strong>intent</strong>, not an order. No source
+— human, Telegram, TradingView, MT4/MT5, EA, algorithm, API,
+social/copy, or proprietary strategy — may bypass Policy, Risk,
+Portfolio, Eligibility, or Kill Switch.</p>
+<p>Jarvis remains outside the critical path. It may explain, query,
+supervise, and govern; the final operational decision must be
+deterministic/quantitative and grounded in verified rules, scores,
+account state, and gates.</p>
+<h3 id="approved-execution-modes">33.4 Approved execution modes</h3>
+<p>The system recognizes five modes, selected according to the actual
+compatibility of each firm, program, phase, and account:</p>
+<ol type="1">
+<li><strong>Native EA/Algo Execution</strong>;</li>
+<li><strong>API/Official Automation Execution</strong>;</li>
+<li><strong>External UI Automation Execution</strong>, only when
+compatible with applicable rules and controls;</li>
+<li><strong>Hybrid Execution</strong>, where automation prepares and
+final execution remains human;</li>
+<li><strong>Manual Assisted Execution</strong>, with system-supported
+decision/risk/objective and fully manual execution.</li>
+</ol>
+<p>Technical availability does not imply permission. When EA, copy, API,
+or automation is prohibited, the corresponding mode must be restricted
+or blocked rather than bypassing the rule.</p>
+<h3 id="operational-engines-and-components">33.5 Operational engines and
+components</h3>
+<p>The approved architecture includes:</p>
+<ul>
+<li><strong>AIO Signal Hub:</strong> signal/provider ingestion,
+normalization, and registration;</li>
+<li><strong>AIO Prop Policy Engine:</strong> permissions/restrictions by
+firm, program, phase, and account;</li>
+<li><strong>AIO Kill Switch:</strong> fail-closed gate based on Account
+Status + Policy/Rules Status + Risk Status + Execution Permission;</li>
+<li><strong>AIO Strategy Intelligence Engine:</strong> strategy
+assessment and selection based on performance and risk;</li>
+<li><strong>AIO Portfolio Risk Orchestrator:</strong> aggregate
+exposure, correlation, concentration, drawdown, and risk budget above
+individual accounts;</li>
+<li><strong>AIO Strategy Pool:</strong> central catalog of strategies
+independent from the technical execution source;</li>
+<li><strong>AIO Strategy Quality Score:</strong> intrinsic quality using
+performance, drawdown, expectancy, profit factor, stability, sample
+size, live vs. backtest, tail risk, recovery, and consistency;</li>
+<li><strong>AIO Strategy–Prop Compatibility Score:</strong> fit across
+strategy × firm × program × phase × account;</li>
+<li><strong>AIO Agile Autonomous Capital Allocation Engine:</strong>
+dynamic decisions about where, how much, and when to allocate or retain
+capital, subordinate to the other gates;</li>
+<li><strong>Signal/Provider Registry:</strong> trace of source,
+raw/normalized signal, eligibility, gate decisions, execution/rejection,
+execution mode, and observed result;</li>
+<li><strong>Reconciliation &amp; Monitoring:</strong> reconciliation of
+intended versus executed actions and continuous supervision of state,
+telemetry, and incidents.</li>
+</ul>
+<h3 id="operating-state-protection-and-autonomy">33.6 Operating state,
+protection, and autonomy</h3>
+<p>Accounts and portfolios have explicit
+<strong>ACTIVE/OPERATING</strong> and <strong>PAUSED/PROTECTED</strong>
+states with Reason Codes for material rule change, stale/unverified
+rule, violation or critical limit, incident, strategy review,
+maintenance, Kill Switch, portfolio risk, or telemetry failure.</p>
+<p>The <strong>Kill Switch</strong> blocks new entries in FAIL/RED
+state. Automation should reduce emotional decision-making without
+removing limits, governance, or responsibility. <code>FULL_AUTO</code>
+or any future automation may exist only when the mode is permitted,
+tested, and authorized; otherwise hybrid/manual mode or blocking
+prevails.</p>
+<h3 id="maturity-state-of-this-track">33.7 Maturity state of this
+track</h3>
+<p>In this issuance, the AIO Trade Core / AIO Trader / AIO Prop Trade
+Operation System architecture is <strong>APPROVED / PROJECTED</strong>,
+with private use as the operating direction. This <strong>does not
+mean</strong> the full system is implemented, validated,
+production-ready, or commercialized.</p>
+<p>No component in this section receives <code>PRODUCTION</code> through
+documentation. Each engine requires its own build, testing, telemetry,
+security, compatibility, and readback before promotion.</p>
+<h2
+id="automation-compatibility-dataset-and-the-intelligence-execution-boundary">34.
+Automation Compatibility Dataset and the Intelligence → Execution
+boundary</h2>
+<h3 id="automation-compatibility-dataset">34.1 Automation Compatibility
+Dataset</h3>
+<p>The <strong>Automation Compatibility Dataset</strong> becomes an AIO
+Prop Intelligence evidence dimension. When supported by verifiable
+sources, it should record:</p>
+<ul>
+<li>EA, bots, algorithms, and AI;</li>
+<li>copy trading and trade copiers;</li>
+<li>API and official automation;</li>
+<li>VPS, IP, device, and location/access rules;</li>
+<li>multiple accounts and replication limits;</li>
+<li>HFT, scalping, news trading, grid, martingale, and other strategy
+restrictions;</li>
+<li>differences by firm, program, phase, and account type;</li>
+<li>payout-related requirements and restrictions.</li>
+</ul>
+<p>Each field must preserve provenance, freshness, epistemic state, and
+revalidation rules. <strong><code>UNKNOWN ≠ ALLOWED</code></strong>, and
+absence of a prohibition may not be silently converted into
+permission.</p>
+<h3 id="automation-payout-safety">34.2 Automation Payout Safety</h3>
+<p>Compatibility does not end when an order opens. The system must
+consider the full lifecycle through payout: execution rules,
+consistency, copy/EA, identity, devices/IP, account count, strategy
+restrictions, eligibility, and any material condition that may
+invalidate gains or withdrawals.</p>
+<h3 id="authority-boundary">34.3 Authority boundary</h3>
+<p><strong>AIO Prop Intelligence</strong> answers: <em>what do the rules
+and evidence allow, restrict, or leave unknown?</em> <strong>AIO Trade
+Core</strong> answers: <em>given this policy contract and current risk
+state, is there operational permission to execute now?</em></p>
+<p>The Intelligence → Execution handoff is explicit and versioned.
+Intelligence never becomes an order by inference; material rule changes,
+stale evidence, or open contradictions must reduce eligibility or
+trigger protection.</p>
+<h2
+id="dis-19-external-exact-head-validation-state-on-september-11-2026">35.
+DIS-19 External Exact-Head Validation — state on September 11, 2026</h2>
+<h3 id="immutable-candidate-and-preview">35.1 Immutable candidate and
+Preview</h3>
+<p>PR #8 remains <code>OPEN / DRAFT / UNMERGED</code>, with head
+<strong><code>12c5b534a5a15780a8590a24112b840038017110</code></strong>.
+The exact-head Vercel deployment
+<strong><code>dpl_noA9TuWSoUg6Kn1rckc583RaQ3TV</code></strong> remains
+<code>READY</code> and bound to that SHA.</p>
+<p>Candidate build/source readback passed previously; however the
+GitHub/Vercel combined status may show <code>build-rate-limit</code> on
+later attempts. The existing exact-head READY deployment is preserved as
+evidence, but it does not replace external exit gates.</p>
+<h3 id="rate-limit-policy">35.2 Rate-limit policy</h3>
+<p>The <strong>DIS-19 Public API Rate-Limit Policy v1</strong> is
+approved and implemented in the shared backend:</p>
+<ul>
+<li>aggregate: <strong>60 requests / 60 seconds</strong> per
+authenticated subject;</li>
+<li>burst: <strong>12 requests / 10 seconds</strong>;</li>
+<li>maximum: <strong>4 in-flight</strong>;</li>
+<li>excess: <strong>429 + Retry-After</strong>;</li>
+<li>limiter backend unavailable before admission: <strong>503
+fail-closed</strong>;</li>
+<li><code>OPTIONS</code> excluded from quota;</li>
+<li>no per-endpoint quota multiplication.</li>
+</ul>
+<p>Shared persistence and database boundaries were validated in isolated
+and Development environments. This proves the backend/policy but
+<strong>does not replace</strong> exact-head external authenticated HTTP
+validation.</p>
+<h3 id="current-blocker">35.3 Current blocker</h3>
+<p>The first external authenticated E2E reached the Preview but failed
+before exercising <code>/v1</code>: <code>/api/auth/sign-up/email</code>
+returned <strong><code>403 INVALID_ORIGIN</code></strong>. The current
+Neon Auth allowlist contains four origins and <strong>does not
+include</strong> the exact-head hostname.</p>
+<p>Stop-rule consequences:</p>
+<ul>
+<li><code>11/11 external /v1 = NOT_RUN</code> on authenticated
+exact-head;</li>
+<li><code>external rate-limit HTTP E2E = NOT_RUN</code>;</li>
+<li><code>external PRC-W1-OPS-SLO-v1 = NOT_MEASURED</code>;</li>
+<li><code>DIS-19 = HOLD / PASS_NOT_EMITTED</code>.</li>
+</ul>
+<p>No <code>Origin</code> spoof, wildcard, or different-SHA origin was
+used to manufacture evidence. The attempt to add the exact-head origin
+temporarily through the connected tool was blocked before mutation; the
+allowlist remained at four entries.</p>
+<h3 id="preserved-gates">35.4 Preserved gates</h3>
+<p><code>DIS-20 = NOT_STARTED</code>, <code>A3 = NOT_STARTED</code>, PR
+#8 was not merged, and the Control Plane was not promoted. DIS-19
+closure still requires real auth, tenant isolation/RLS, provenance,
+version policy, Availability S0, Strict,
+<code>UNKNOWN ≠ negative</code>, no-silent-reranking, Passport
+append-only, external limiter behavior, and SLO on the same exact
+head.</p>
+<h2 id="current-state-refresh-september-11-2026">36. Current-State
+Refresh — September 11, 2026</h2>
+<h3 id="what-v1.11-changes">36.1 What v1.11 changes</h3>
+<p>v1.11 incorporates four substantive deltas without rewriting the
+historical v1.10 baseline:</p>
+<ol type="1">
+<li>official separation among <strong>AIO Money</strong>, <strong>AIO
+Prop Intelligence</strong>, and the <strong>AIO Trader / AIO Prop Trade
+Operation System</strong> execution track;</li>
+<li>formalization of <strong>AIO Trade Core</strong> and its Signal,
+Strategy, Policy, Risk, Portfolio, Eligibility, Router, Kill Switch,
+Execution, Reconciliation, and Monitoring engines;</li>
+<li>incorporation of the <strong>Automation Compatibility
+Dataset</strong> and the Intelligence → Execution boundary rule;</li>
+<li>update of the actual <strong>DIS-19</strong> state to
+<code>HOLD / PASS_NOT_EMITTED</code> on the current exact head.</li>
+</ol>
+<h3 id="what-v1.11-does-not-change">36.2 What v1.11 does not change</h3>
+<p>This issuance <strong>does not</strong>:</p>
+<ul>
+<li>promote AIO Money, AIO Trader, Prop Intelligence, Prop Web, or the
+Control Plane to <code>PRODUCTION</code>;</li>
+<li>declare the full trading system implemented or validated;</li>
+<li>alter the authority of Macro v3.4, Inventory v1.9, or RMD
+v1.24;</li>
+<li>close DIS-19, DIS-20, or A3;</li>
+<li>authorize bypass of Prop Firm rules;</li>
+<li>convert approved architecture into evidence of real operation.</li>
+</ul>
+<h3 id="later-documentary-reconciliation">36.3 Later documentary
+reconciliation</h3>
+<p>Because this issuance promotes the Detailed Product Vision from
+<strong>v1.10 to v1.11</strong>, RMD v1.24, Macro v3.4, Inventory v1.9,
+and the <code>VIS-DET-001</code> derivative continue to record the v1.10
+baseline until a later reconciliation wave. This delta must be treated
+as <strong><code>CROSS_VIEW_RECONCILIATION_PENDING</code></strong>, not
+as a technical product failure or a reason for automatic version
+cascade.</p>
+<p>The authority chain remains: officially approved decision →
+documentary architecture → RMD → canonical topic document →
+auxiliary/derived views. v1.11 does not automatically re-issue
+<code>DOCUMENT_VIEWS_SYNCED_J3</code> for the new baseline.</p>
+<h3 id="v1.11-issuance-readback">36.4 v1.11 issuance readback</h3>
+<p>Post-write physical readback confirmed all four canonical Detailed
+Product Vision v1.11 artifacts — PT-BR Markdown/HTML and Native English
+Markdown/HTML — with the new version, the 33–36 delta, and state
+separation preserved. The internal gate for this vision is
+<strong><code>PARITY_READBACK_PASS</code></strong>.</p>
+<p>This gate proves parity and persistence for this Vision; it
+<strong>does not</strong> equal <code>DOCUMENT_VIEWS_SYNCED</code> for
+the new baseline. <code>CROSS_VIEW_RECONCILIATION_PENDING</code> remains
+until RMD, Macro, Inventory, and <code>VIS-DET-001</code> are reconciled
+and reread in their own wave.</p>
+</body>
+</html>

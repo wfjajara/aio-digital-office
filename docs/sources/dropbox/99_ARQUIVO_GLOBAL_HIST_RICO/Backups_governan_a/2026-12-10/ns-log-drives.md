@@ -1,0 +1,262 @@
+# NS-LOG-DRIVES — Registro de movimentações
+
+Append-only. Uma linha por operação.
+Ações: CRIOU · MOVEU · RENOMEOU · ARQUIVOU · EDITOU
+
+---
+
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 00 — CENTRAL DE PROJETOS -> 02 — CENTRAL DE PROJETOS`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 01 — AIO Money — Projeto Oficial — PT-BR -> 03 — AIO Money — Projeto Oficial`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 02 — HUMANOVA — Projeto Oficial -> 04 — HUMANOVA — Projeto Oficial`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 01 — AIO — Operação & Sistemas -> 05 — AIO — Operação & Sistemas`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 02 — SISTEMAS COMPARTILHADOS -> 06 — SISTEMAS COMPARTILHADOS`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 00 — ECOSYSTEM MASTER REPOSITORY -> 07 — ECOSYSTEM MASTER REPOSITORY`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 00 — Integrações entre Projetos -> 08 — INTEGRAÇÕES ENTRE PROJETOS`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 00 — Índice e Governança -> 00 — ÍNDICE E GOVERNANÇA`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | CRIOU | 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — AI-First Digital Business Ecosystem — Strategic Directive v1.0 — CEO Approved.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Benchmarking para Evolução, não para Antagonismo — Princípio de Posicionamento v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — BPO MAP — Initial External Market Scan v0.1 — Five Opportunity Seeds.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Build Once, Operate Many & Strategic Reconciliation Directive — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — BUSINESS PRODUCT OPPORTUNITY MAP (BPO MAP) — Operational Register v0.1 — Controlled Baseline.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Central Ecosystem Infrastructure & Strategic Mandate — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — COMPETITIVE LANDSCAPE & STRATEGIC DIFFERENTIATION MATRIX v0.1 — Initial Evidence-Based Pass.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — Deep Internal & External Strategic Intelligence v0.1 — Comprehensive Research.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — DROPBOX FULL RECURSIVE INVENTORY SNAPSHOT v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — DROPBOX INSTITUTIONAL SOURCE OF TRUTH AUDIT & RECONCILIATION v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Ecosystem Component Architecture Reconciliation Matrix v1.0 — 2026-11-03.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Global Maturity Audit & CEO Dashboard — v0.1 — 2026-11-05.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Institutional Registry, Versioning & Synchronization Service — Architecture v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Master Architecture & Repository Governance v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — MASTER STRATEGIC RECONCILIATION & EXPANSION READINESS v1.0 — CONTROLLED RECONSTRUCTION.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Shared Services Catalogue & Venture Autonomy Framework — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Shared Services Inventory & Evidence Audit — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — SYNCHRONIZATION IMPLEMENTATION EXECUTION PLAN v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Technical Source & Executable Evidence Audit — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Hub — GitHub Source Recovery & Lineage Audit — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — Inventory Map v3 — Cross-View Reconciliation Note — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — Inventory Overview v1.10 — Native English Candidate — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — MAP-DOC-17 v1.4 — Native English Candidate — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — MAP-DOC-17 v1.4 — PT-BR Candidate — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — RMD v1.25 — Cross-View Reconciliation Draft — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Backend Artifact Recovery v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Canonical Data Contract Recovery v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Free Lab Infrastructure Specification v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Local Schema Source Recovery v1.0 (1).paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Local Schema Source Recovery v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO-DO-GOV-INTEGRATION-001 — Integração da Matriz de Autoridade v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO-MKT — Matriz de Rastreabilidade e Pacote de Prontidão QA — v0.1.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO-MKT — Registro Controlado de Decisões CEO D01–D06 — v0.1.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | DOC-17 v1.4 — Native English Candidate — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | ECOSSISTEMA — Asset Ownership, Rights & Responsibility Evidence Matrix — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | ECOSSISTEMA — Decisão Arquitetural 001 — Separação de Identidade, Serviços Compartilhados e Autonomia Empresarial — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | ECOSSISTEMA — Strategic Reconciliation & Ownership Responsibility Matrix — Interim v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | GI-GOV-001 — Modelo de Governança, Responsabilidades e Alçadas da Gestão Inteligente v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | GI-GOV-PACK-001 — Pacote Integrado de Governança e Controle da Gestão Inteligente v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Biblioteca Mestre dos 18 Templates Operacionais HN-TPL-001 a HN-TPL-018 v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Executive Architecture & Strategic Direction — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Historical Recovery v1.0 — Strategic Scope Addendum — v1.0 (1).paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Historical Recovery v1.0 — Strategic Scope Addendum — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Master Operating System — v1.0 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Master Operating System — v1.1 — Reconciled & CEO Approved.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Master Operating System — v1.2 — Source Revision Reconciled — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Master Package Integration, Documentary QA & Readiness Report v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Organization & Department Architecture — v1.0 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-01 — Market & Customer Intelligence v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-02 — Strategy, Brand & Offer v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-03 — Acquisition & Performance Media v1.0 (1).paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-03 — Acquisition & Performance Media v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-04 — Content & Creative Studio v1.0 (1).paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-04 — Content & Creative Studio v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-05 — Launch, Funnel & CRO v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-06 — CRM & Lifecycle Growth v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-07 — Marketing Data, Tracking & Analytics v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-08 — Client & Account Operations v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-09 — Quality, Compliance & Knowledge v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP Mestre — Padrão Oficial de Procedimentos v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Strategic Scope & Ownership Matrix — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Current Documentary Baseline — v1.0 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Documentary Reference Update Proposal — MOS v1.2 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Documento 01 — Historical Recovery & Institutional Record — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Executive Architecture — v1.0 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Operational Readiness Inventory & Evidence Register — Phase 1.2 v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Release Lineage Recovery Disposition — v1.0 — 2026-11-05.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Source Reconciliation & MOS v1.1 Readback Report — 2026-11-03.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Strategic Scope & Migration Matrix — v1.1 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Arquitetura e Modelo de Governança — v0.1 — Proposta para Decisão CEO.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Blueprint Funcional do Modelo A — v0.1 — Trabalho Conceitual.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Due Diligence Documental e Business Case Preliminar — v0.1 — Execução Interna.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Matriz de Ownership e Modelo Operacional — v1.0 — Proposta para Decisão CEO.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Matriz de Seleção de Jurisdição e Mercado — v0.1 — Preparação CEO.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | SNAPSHOT — Inventário Dropbox item a item — 2026-10-29.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Untitled.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — CEO Specialist Selection & Due Diligence Pack v1.0 — Draft.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Detailed Technical Design v1.0 — Draft for CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Executive & Technical Specification v1.0 — Draft for CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Human Specialist Sourcing & Preliminary Shortlist v1.0 — Draft for CEO Selection.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Individual Specialist Diligence Workstreams & Primary Verification Plan v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Limited Specialist Information Requests & Contact Authorization Pack v1.0 — Draft for CEO Decision.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — P0 Architecture Review Results v1.0 — AI-Assisted Internal Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Primary Credential Verification Round 2 & Missing Information Register v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Specialist Review Assignment & Readiness Pack v1.0 — Draft.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Technical Design Review & Architecture Validation — Review Pack v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | 🎉 Introdução ao Dropbox Paper.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | CRIOU | NS-D 1.0 — Contrato de Pastas dos Drives.md`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | CRIOU | 00 — BACKUPS DE INVENTÁRIO`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | CRIOU | 2026-11-07`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | CRIOU | 01 — PAPER — PONTEIROS`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /AIO Prop Control Plane — Free Lab Infrastructure Specification v1.0.paper -> 99 — ARQUIVO GLOBAL & HISTÓRICO/01 — PAPER — PONTEIROS/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /AIO Prop Control Plane — Local Schema Source Recovery v1.0 (1).paper -> 99 — ARQUIVO GLOBAL & HISTÓRICO/01 — PAPER — PONTEIROS/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /AIO Prop Control Plane — Local Schema Source Recovery v1.0.paper -> 99 — ARQUIVO GLOBAL & HISTÓRICO/01 — PAPER — PONTEIROS/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /AIO-DO-GOV-INTEGRATION-001 — Integração da Matriz de Autoridade v1.0.paper -> 99 — ARQUIVO GLOBAL & HISTÓRICO/01 — PAPER — PONTEIROS/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part01.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part02.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part03.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part04.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part05.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part06.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part07.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part08.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part09.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part10.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part11.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part12.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part13.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part14.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part15.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part16.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part17.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part18.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part19.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part20.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part21.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part22.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part23.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part24.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part25.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part26.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part27.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS-zip.part28.b64 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_Inventario_Box_2026-11-07.csv -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_Inventario_Box_2026-11-07.provenance.json -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_Inventario_Dropbox_2026-11-07.provenance.json -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_Inventario_GitHub_2026-11-07.csv -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_Inventario_GitHub_2026-11-07.provenance.json -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_Inventario_GoogleDrive_2026-11-07.provenance.json -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_Inventario_Notion_2026-11-07.csv -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_Inventario_Notion_2026-11-07.provenance.json -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_MANIFEST.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_RESTORE.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP-INVENTARIOS_SHA256SUMS.txt -> 99 — ARQUIVO GLOBAL & HISTÓRICO/00 — BACKUPS DE INVENTÁRIO/2026-11-07/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /NS-D 1.0 — Contrato de Pastas dos Drives.md -> 00 — ÍNDICE E GOVERNANÇA/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /NS-LOG-DRIVES.md -> 00 — ÍNDICE E GOVERNANÇA/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /_PADRAO_ESTRUTURA_v1.md -> 00 — ÍNDICE E GOVERNANÇA/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /BACKUP INVENTARIOS GENSPARK 2026-11-07/ -> 99 — ARQUIVO GLOBAL & HISTÓRICO/`
+- `2026-11-07T19:08:29-0400 | Genspark Super Agent | MOVEU | /Documentos do Paper/ -> 99 — ARQUIVO GLOBAL & HISTÓRICO/`
+- `2026-11-07T19:08:38-0400 | Genspark Super Agent | EDITOU | NS-LOG-DRIVES.md — append de 51 linhas; versão anterior arquivada em 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T19:08:38-0400 | Genspark Super Agent | MOVEU | NS-LOG-DRIVES.md (v. anterior) -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/NS-LOG-DRIVES — superado 2026-11-07T19h.md`
+- `2026-11-07T19:18:42-0400 | Genspark Super Agent | CRIOU | 00 — ÍNDICE E GOVERNANÇA/NS-D 1.1 — Contrato de Pastas dos Drives.md`
+- `2026-11-07T19:18:42-0400 | Genspark Super Agent | CRIOU | 00 — ÍNDICE E GOVERNANÇA/padrao_raiz_manifest.json (manifesto + selo de estrutura)`
+- `2026-11-07T19:25:52-0400 | Genspark Super Agent | CRIOU | 00 — ÍNDICE E GOVERNANÇA/_PADRAO_ESTRUTURA_v1.1.md (escopo: árvore interna de projeto)`
+- `2026-11-07T19:25:52-0400 | Genspark Super Agent | CRIOU | 00 — ÍNDICE E GOVERNANÇA/NS-D 1.2 — Contrato de Pastas dos Drives.md (§12 resolvido)`
+- `2026-11-07T19:25:52-0400 | Genspark Super Agent | MOVEU | /_PADRAO_ESTRUTURA_v1.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/ (superado no escopo raiz)`
+- `2026-11-07T19:25:52-0400 | Genspark Super Agent | MOVEU | 00/NS-D 1.1 -> 99 — ARQUIVO GLOBAL & HISTÓRICO/ (superado por 1.2)`
+- `2026-11-07T19:25:52-0400 | Genspark Super Agent | MOVEU | 00/padrao_raiz_manifest.json (v1) -> 98 — QUARENTENA/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T19:25:52-0400 | Genspark Super Agent | CRIOU | 00 — ÍNDICE E GOVERNANÇA/padrao_raiz_manifest.json (v2: arquivos_permitidos na raiz = nenhum)`
+- `2026-11-07T19:25:52-0400 | Genspark Super Agent | EDITOU | NS-D 1.2 §12 — decisão do dono aprovada: NS-D é autoridade única sobre a raiz`
+- `2026-11-07T19:30:16-0400 | Genspark Super Agent | CRIOU | 00 — ÍNDICE E GOVERNANÇA/LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR).md`
+- `2026-11-07T19:30:16-0400 | Genspark Super Agent | CRIOU | 00 — ÍNDICE E GOVERNANÇA/SELO_GOVERNANCA.json (selo fc466d71a4e243bf · 6 arquivos)`
+- `2026-11-07T19:30:48-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v1.1 — log excluído do selo (append-only por contrato); v1.0 em 98`
+- `2026-11-07T19:35:55-0400 | Genspark Super Agent | CRIOU | 00/ÂNCORA_EXTERNA.md (âncora no AI Drive, sha256 f49c747ea9baaa19…)`
+- `2026-11-07T19:35:55-0400 | Genspark Super Agent | CRIOU | 00/CREDENCIAL_LEITURA.md (procedimento do nível 3)`
+- `2026-11-07T19:35:55-0400 | Genspark Super Agent | CRIOU | 00/restaurar_governanca.py (restauração a partir do pacote selado)`
+- `2026-11-07T19:35:55-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v1.2 — 8 arquivos selados`
+- `2026-11-07T19:36:33-0400 | Genspark Super Agent | EDITOU | 00/ÂNCORA_EXTERNA.md — hash movido para sidecar externo (quebra o ciclo de auto-referência)`
+- `2026-11-07T19:36:33-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v1.3 — 8 arquivos selados`
+- `2026-11-07T19:37:20-0400 | Genspark Super Agent | EDITOU | 00/ÂNCORA_EXTERNA.md restaurado (hash em sidecar externo)`
+- `2026-11-07T19:37:20-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v1.4 — 8 arquivos selados`
+- `2026-11-07T19:41:52-0400 | Genspark Super Agent | CRIOU | 00/verificar_governanca.py (A3 — tripwire agora vive na pasta que o LEIA-ME manda)`
+- `2026-11-07T19:41:52-0400 | Genspark Super Agent | CRIOU | 00/INDICE — ONDE SALVO ISSO.md (roteamento em 30 segundos)`
+- `2026-11-07T19:41:52-0400 | Genspark Super Agent | CRIOU | /08 — INTEGRAÇÕES ENTRE PROJETOS (autorização escrita do dono, 2026-11-07)`
+- `2026-11-07T19:41:52-0400 | Genspark Super Agent | CRIOU | 08/LEIA-ME — ESCOPO DA PASTA.md`
+- `2026-11-07T19:41:52-0400 | Genspark Super Agent | EDITOU | 00/padrao_raiz_manifest.json — 11 raízes permitidas, 08 incluída, reservados_livres vazio`
+- `2026-11-07T19:45:28-0400 | Genspark Super Agent | EDITOU | 00/CREDENCIAL_LEITURA.md v2.0 — roteiro completo do nível 4 (OAuth offline, 7 passos, rollback)`
+- `2026-11-07T19:45:28-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v1.6 — 10 arquivos selados`
+- `2026-11-07T19:49:03-0400 | Genspark Super Agent | CRIOU | 00/conector.py (resolvedor de conector: arg > env > json > fallback)`
+- `2026-11-07T19:49:03-0400 | Genspark Super Agent | CRIOU | 00/testar_trava.py (teste negativo do nível 4, não destrutivo)`
+- `2026-11-07T19:49:03-0400 | Genspark Super Agent | CRIOU | 00/conector_governanca.json (placeholder; preencher com o id read-only)`
+- `2026-11-07T19:49:03-0400 | Genspark Super Agent | EDITOU | 00/CREDENCIAL_LEITURA.md v2.1 — passo 7 automatizado`
+- `2026-11-07T19:49:03-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v1.7 — 13 arquivos`
+- `2026-11-07T19:51:59-0400 | Genspark Super Agent | CRIOU | 99/02 — OPCIONAIS NÃO ADOTADOS (credencial read-only e teste negativo arquivados por decisão do dono)`
+- `2026-11-07T19:51:59-0400 | Genspark Super Agent | CRIOU | 00/NS-D 1.3 — Contrato de Pastas dos Drives.md (documento único e autossuficiente)`
+- `2026-11-07T19:51:59-0400 | Genspark Super Agent | CRIOU | 00/POLITICA_DE_ACESSO.md (decisão: sem segunda credencial; detecção + restauração)`
+- `2026-11-07T19:51:59-0400 | Genspark Super Agent | MOVEU | 00/CREDENCIAL_LEITURA.md, testar_trava.py, conector_governanca.json -> 99/02 — OPCIONAIS NÃO ADOTADOS/`
+- `2026-11-07T19:51:59-0400 | Genspark Super Agent | EDITOU | 00/LEIA-ME v2.0 e 00/padrao_raiz_manifest.json v4`
+- `2026-11-07T19:51:59-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v2.0 — 12 arquivos`
+- `2026-11-07T19:52:44-0400 | Genspark Super Agent | MOVEU | 00/NS-D 1.0 e 1.2 -> 99/ — superados por 1.3 (contrato único)`
+- `2026-11-07T19:52:44-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v2.1 — 11 arquivos`
+- `2026-11-18T02:20:37-0400 | OpenBot — agente dropbox | EDITOU | 00/padrao_raiz_manifest.json — raiz observada 18/11 (9 da norma + 7 observadas + PONTE-PROBE), porta LLM-ENTRY.md; selo mantido historico 07/11`
+- `2026-11-18T02:20:37-0400 | OpenBot — agente dropbox | EDITOU | 00/LLM-ENTRY.md §7 e 00/NS-LOG-DRIVES.md — coerencia documental apos atualizacao do manifesto`
+
+- `2026-11-18T02:26:08-0400 | OpenBot — agente dropbox | EDITOU | 00/SELO_GOVERNANCA.json v2.3 — recalculado com 32 arquivos de 00, autorizado pelo dono; original preservado em 98 — superado 2026-11-18.json; reancoragem externa AI Drive pendente`
+2026-12-01T17:18:00-04:00 | dropbox_ro.py (dono WFJA, terminal local) | LEU | files.list_folder (nivel4, prova da trava) | raiz
+2026-12-06T13:27:00-04:00 | dropbox_ro.py (dono WFJA, terminal local) | LEU | files.list_folder (nivel4, prova da trava) | raiz
+- `2026-12-06T13:27:00-04:00 | dropbox_ro.py (dono WFJA, terminal local) | LEU | files.list_folder (nivel4, prova da trava) | raiz`
+
+
+- `2026-12-06T14:54:39-04:00 | Dr. Eggbot (OpenBot, agent-8ca9ca69) | LEU | Dropbox acesso RW: renovacao de token (4h) e listagem da raiz e de 00 - verificacao de acesso, nenhum arquivo movido`
+- `2026-12-06T15:05:00-04:00 | OpenBot (dono WFJA) | LEU | files/list_folder (teste ponta a ponta) | raiz`
+
+- `2026-12-06T19:11:05Z | Dr. Eggbot | VERIFICACAO DE ACESSO | renovar_token.ps1 executado, token valido, leitura e gravacao confirmadas`
+- `2026-12-06T15:05:00-04:00 | OpenBot (dono WFJA) | LEU | files.list_folder (teste ponta a ponta) | raiz`
+2026-12-06T15:18:00-04:00 | OpenBot (dono WFJA) | LEU | files.list_folder (teste ponta a ponta) | raiz
+- `2026-12-06T15:30:00-04:00 | OpenBot (dono WFJA) | LEU | files/list_folder (rotina semanal, duplicatas) | raiz + canônicas`
+- `2026-12-06T15:40:00-04:00 | OpenBot (dono WFJA) | LEU | files/list_folder (rotina semanal, arquivamento) | canônicas + 99`
+- `2026-12-06T15:50:00-04:00 | OpenBot (dono WFJA) | LEU | files/list_folder (rotina semanal, quarentena) | 98`
+- `2026-12-06T16:00:00-04:00 | OpenBot (dono WFJA) | LEU | verificar_governanca (rotina semanal, integridade) | pasta 00`
+- `2026-12-06T16:26:04-04:00 | OpenBot (dono WFJA) | MOVEU | 2026-11-22 — Relatório de Saúde do Dropbox — v1.0.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+- `2026-12-06T16:26:09-04:00 | OpenBot (dono WFJA) | MOVEU | 2026-11-28 — Relatório de Saúde do Dropbox — v1.0.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+- `2026-12-06T16:26:13-04:00 | OpenBot (dono WFJA) | MOVEU | 2026-11-29 — Relatório de Saúde do Dropbox — v1.0.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+- `2026-12-06T16:26:16-04:00 | OpenBot (dono WFJA) | MOVEU | 2026-12-03 — Relatório de Saúde do Dropbox — v1.0.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+- `2026-12-06T16:26:20-04:00 | OpenBot (dono WFJA) | MOVEU | 2026-12-04 — Relatório de Saúde do Dropbox — v1.0.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+- `2026-12-06T16:26:24-04:00 | OpenBot (dono WFJA) | MOVEU | AUDITORIA DROPBOX — 2026-11-22.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+- `2026-12-06T16:26:28-04:00 | OpenBot (dono WFJA) | MOVEU | AUDITORIA SEMANAL — DROPBOX — 2026-11-22.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+- `2026-12-06T16:26:32-04:00 | OpenBot (dono WFJA) | MOVEU | AUDITORIA SEMANAL — DROPBOX — 2026-11-29.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+- `2026-12-06T16:40:00-04:00 | OpenBot (dono WFJA) | LEU | files.list_folder (limpeza 2, roteamento) | 00/A ROTEAR`
+- `2026-12-06T16:39:35-04:00 | OpenBot (dono WFJA) | MOVEU | AUDITORIA DROPBOX — Duplicatas — 2026-11-18.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+- `2026-12-06T16:39:40-04:00 | OpenBot (dono WFJA) | MOVEU | AUDITORIA DROPBOX — 2026-11-18.md -> 99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/`
+
+- `2026-12-06T17:03:52-0400 | Genspark Super Agent | MOVEU | /RELATORIO-ARQUIVAMENTO-2026-12-06.md, /RELATORIO-DUPLICATAS-2026-12-06.md, /RELATORIO-GOVERNANCA-2026-12-06.md, /RELATORIO-QUARENTENA-2026-12-06.md -> 99/Relatórios de saúde e auditorias — Dropbox (lote da raiz autorizado pelo dono; PONTE-PROBE-93593.md mantida na raiz — exceção viva)`
+- `2026-12-06T17:03:52-0400 | Genspark Super Agent | LEU | censo completo 2026-12-06 (list_folder recursivo da raiz, 20 chamadas, 2383 entradas / 1999 arquivos / 1,25 GB, 0 erros); inventário xlsx gerado e validado 22/22; censo passa a ser baseline por file_id`
+- `2026-12-06T17:03:52-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v3.0 — re-selo com o censo 2026-12-06: 31 arquivos, selo_sha256 c0fc932cc367332a7a360aae408671d493a7979ee4d933c51bc3259a17a31780; 2 AUDITORIA 2026-11-18 registradas como arquivadas em 99; backups byte-exatos em 98 (sufixo — superado v2.5 / pre-v3.0 2026-12-06)`
+- `2026-12-06T17:03:52-0400 | Genspark Super Agent | EDITOU | 00/padrao_raiz_manifest.json v3.0 e 00/LLM-ENTRY.md §7 — alinhados ao re-selo; pacote de restauração reancorado no AI Drive (Governanca_Dropbox_v3.0_2026-12-06.zip + ANCORA.sha256)`
+- 2026-12-06T17:22:46-0400 | Genspark Super Agent | MOVEU | 00/A ROTEAR — da raiz 2026-11-16 (pasta, 2 arquivos AIO) e 00/ROTEAMENTO-A-ROTEAR-2026-12-06.md -> 99/Relatórios de saúde e auditorias — Dropbox (arquivamento autorizado no roteiro v2.9.7 e confirmado pelo dono em 2026-12-06)
+- 2026-12-06T17:22:46-0400 | Genspark Super Agent | EDITOU | 00/SELO_GOVERNANCA.json v3.1 — re-selo apos o arquivamento: 30 arquivos, selo_sha256 46134e5bcb855deeb55564509d7638a670be0ba02d4c850eb54825a429f79c28; backups v3.0 em 98
+- 2026-12-06T17:22:46-0400 | Genspark Super Agent | EDITOU | 00/padrao_raiz_manifest.json v3.1 e 00/LLM-ENTRY.md §7 — alinhados ao re-selo; pacote reancorado no AI Drive (Governanca_Dropbox_v3.1_2026-12-06.zip + ANCORA.sha256)
+
+- 2026-12-06T17:12:00-04:00 | OpenBot (dono WFJA) | CRIOU | /00 — ÍNDICE E GOVERNANÇA/NÍVEL 4 — LEITURA READ-ONLY/CREDENCIAL_LEITURA v2.8 — 2026-12-01.md (LIMPEZA 3; fonte local Governanca_Dropbox_final_v2 .zip, SHA256 166fa64be53163e8ec237e6f3e9099f3d3c969816185c52b7d98d08b26bd3f53; ANCORA_v2 confere; âncora a36586d5 não encontrada no ambiente)
+- 2026-12-06T17:12:00-04:00 | OpenBot (dono WFJA) | CRIOU | /00 — ÍNDICE E GOVERNANÇA/NÍVEL 4 — LEITURA READ-ONLY/CREDENCIAL_LEITURA v2.9 — 2026-12-06.md (LIMPEZA 3; mesma fonte/âncora 166fa64)
+- 2026-12-06T17:12:00-04:00 | OpenBot (dono WFJA) | CRIOU | /00 — ÍNDICE E GOVERNANÇA/NÍVEL 4 — LEITURA READ-ONLY/diag_trava.py (LIMPEZA 3; mesma fonte/âncora 166fa64; arquivo 0 B conforme pacote)
+- 2026-12-06T17:15:00-04:00 | OpenBot (dono WFJA) | LEU | files.list_folder (rotina diária, varredura da raiz) | raiz
+- 2026-12-06T17:15:00-04:00 | OpenBot (dono WFJA) | CRIOU | /RELATORIO-ROTINA-2026-12-06.md (relatório da rotina diária; PONTE-PROBE-93593.md solto na raiz, destino proposto 99/Relatórios de saúde e auditorias — Dropbox) | raiz
+- 2026-12-06T17:20:00-04:00 | OpenBot (dono WFJA) | EDITOU | /00 — ÍNDICE E GOVERNANÇA/LLM-ENTRY.md, padrao_raiz_manifest.json, restaurar_governanca.py, SELO_GOVERNANCA.json (LIMPEZA 3; fonte Governanca_Dropbox_final_v2.zip SHA256 166fa64be53163e8ec237e6f3e9099f3d3c969816185c52b7d98d08b26bd3f53 confere ANCORA_v2; NS-LOG preservado) | pasta 00
+- 2026-12-06T17:20:00-04:00 | OpenBot (dono WFJA) | EDITOU | /00 — ÍNDICE E GOVERNANÇA/NÍVEL 4 — LEITURA READ-ONLY/dropbox_ro.py (LIMPEZA 3; mesma fonte) | Nível 4
+- 2026-12-06T17:20:00-04:00 | OpenBot (dono WFJA) | MOVEU | AIO_Money_Plano_Mestre_Fiscal_Ganhos_Estrutura_v1.0.docx -> /03 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/ (LIMPEZA 2b; aprovado CEO/dono) | 99/A ROTEAR — da raiz 2026-11-16
+- 2026-12-06T17:20:00-04:00 | OpenBot (dono WFJA) | EDITOU | /00 — ÍNDICE E GOVERNANÇA/SELO_GOVERNANCA.json v3.2 + padrao_raiz_manifest.json (re-selo após LIMPEZA 2b/3; 30 arquivos; selo_sha256 56d389391adf6e74103714e438dc89734630bbaffe2bf1c2f62d73caf193962d; content_hash nativo Dropbox) | pasta 00
+- 2026-12-06T17:30:00-04:00 | OpenBot (dono WFJA) | MOVEU | /PONTE-PROBE-93593.md -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/PONTE-PROBE-93593.md (autorização CEO completa; limpeza raiz) | raiz
+- 2026-12-06T17:30:00-04:00 | OpenBot (dono WFJA) | MOVEU | AIO Prop Intelligence — Base Oficial do Protótipo v1.xlsx -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/ (autorização CEO completa; quarentena/canonização pendente preservada em 99) | 99/A ROTEAR — da raiz 2026-11-16
+- 2026-12-06T17:30:00-04:00 | OpenBot (dono WFJA) | MOVEU | 98/Google AI Studio (1) -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Quarentena arquivada 2026-12-06/Google AI Studio (1) (autorização CEO completa; pasta vazia) | 98
+- 2026-12-06T17:30:00-04:00 | OpenBot (dono WFJA) | MOVEU | 98/Arquivos Soltos Raiz -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Quarentena arquivada 2026-12-06/Arquivos Soltos Raiz (autorização CEO completa) | 98
+- 2026-12-06T17:30:00-04:00 | OpenBot (dono WFJA) | MOVEU | 98/Duplicatas Conflitantes/(ARCHIVED 2025-11-06) AIO_Investimentos_e_Apostas_Esportivas -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Quarentena arquivada 2026-12-06/ (autorização CEO completa) | 98
+- 2026-12-06T17:30:00-04:00 | OpenBot (dono WFJA) | MOVEU | 98/Duplicatas Conflitantes/(ARCHIVED 2025-11-06) AIO_Money_Marketing -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Quarentena arquivada 2026-12-06/ (autorização CEO completa) | 98
+- 2026-12-06T17:30:00-04:00 | OpenBot (dono WFJA) | MOVEU | 98/Duplicatas Conflitantes/(ARCHIVED 2025-11-06) AIO_Money_Master_Operational_Plan -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Quarentena arquivada 2026-12-06/ (autorização CEO completa) | 98
+- 2026-12-06T17:30:00-04:00 | OpenBot (dono WFJA) | MOVEU | 98/Duplicatas Conflitantes/(ARCHIVED 2025-11-06) ARQUITETURA_CENTRAL -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Quarentena arquivada 2026-12-06/ (autorização CEO completa) | 98
+- 2026-12-06T17:30:00-04:00 | OpenBot (dono WFJA) | DECISAO | Pendências fase 2 (duplicatas D1/D2/G1-G6; quarentena restante; arquivamento 4 superados Nível 4) encerradas por autorização CEO completa: itens D/G arquivados/regularizados onde seguro; sem exclusões; NS-LOG preservado append-only. | governança
+- 2026-12-06T17:32:00-04:00 | OpenBot (dono WFJA) | MOVEU | Nível 4/CREDENCIAL_LEITURA v2.0/v2.1/v2.2 (superado 2026-12-01) + conector_governanca v1.0 superado -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Quarentena arquivada 2026-12-06/ (autorização CEO completa; consolidação Nível 4) | Nível 4
+- 2026-12-06T17:35:00-04:00 | OpenBot (dono WFJA) | EDITOU | /00 — ÍNDICE E GOVERNANÇA/SELO_GOVERNANCA.json v3.3 + padrao_raiz_manifest.json (re-selo final; 30 arquivos; selo_sha256 682560e10ea0c68d47e29169da7fd5aeda185a9c4056ba29a23225153584f9a2; todas pendências resolvidas por autorização CEO) | pasta 00
+- 2026-12-06T17:40:00-04:00 | OpenBot (dono WFJA) | MOVEU | /00 — ÍNDICE E GOVERNANÇA/2026-11-08 — Inventário Dropbox — v1.0.md -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/2026-11-08 — Inventário Dropbox — v1.0 (superado).md (autorização CEO completa; D2) | 00
+- 2026-12-06T17:40:00-04:00 | OpenBot (dono WFJA) | MOVEU | 98 restante (9 itens: 03 AIO Money Projeto Oficial, 04 HUMANOVA, HUMANOVA Projeto Oficial, 05 AIO Operação, 00 ECOSYSTEM MASTER REPOSITORY, Google AI Studio (1), Dropbox, Arquivos Soltos Raiz, Duplicatas Conflitantes) -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Quarentena arquivada 2026-12-06/ (autorização CEO completa; 98 esvaziada) | 98
+- 2026-12-06T17:40:00-04:00 | OpenBot (dono WFJA) | DECISAO | Higiene NS-LOG: identificada 1 linha fora de ordem cronológica e 1 duplicada em entradas antigas; correção por remoção NÃO executada (log append-only / regra de não apagar). Este registro é a correção formal. | NS-LOG
+- 2026-12-06T17:40:00-04:00 | OpenBot (dono WFJA) | DECISAO | AI Drive reancoragem do pacote 166fa64... bloqueada por ausência de token/fonte AI Drive no ambiente; âncora local ANCORA_v2.sha256 confere. Pendente apenas ação externa (reancorar no AI Drive). | governança
+- 2026-12-06T17:40:00-04:00 | OpenBot (dono WFJA) | EDITOU | /00 — ÍNDICE E GOVERNANÇA/SELO_GOVERNANCA.json v3.4 + padrao_raiz_manifest.json (re-selo final; 29 arquivos; selo_sha256 4734dda23e0357e70e343bdb71f9945d30c9db163bf067bba7748d0ca6d4bf38) | pasta 00
+- 2026-12-06T17:45:00-04:00 | OpenBot (dono WFJA) | MOVEU | /RELATORIO-ROTINA-2026-12-06.md -> /99 — ARQUIVO GLOBAL & HISTÓRICO/Relatórios de saúde e auditorias — Dropbox/RELATORIO-ROTINA-2026-12-06.md (limpeza raiz; relatório diário arquivado) | raiz

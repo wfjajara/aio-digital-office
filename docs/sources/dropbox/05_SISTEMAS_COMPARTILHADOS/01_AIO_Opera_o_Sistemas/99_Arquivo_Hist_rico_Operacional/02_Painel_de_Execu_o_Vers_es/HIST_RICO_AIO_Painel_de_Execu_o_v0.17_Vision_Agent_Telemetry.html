@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AIO — Painel de Execução v0.17 — Vision Agent Telemetry</title>
+<style>
+:root{--bg:#0b0f14;--panel:#121923;--panel2:#0f151e;--text:#eef3f8;--muted:#9aa9ba;--line:#273343;--ok:#39c27f;--warn:#f0b35a;--bad:#ef6b73;--accent:#62a7ff}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}header{padding:24px 28px;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:center;justify-content:space-between;position:sticky;top:0;background:rgba(11,15,20,.94);backdrop-filter:blur(10px)}h1{font-size:20px;margin:0}small{color:var(--muted)}.badge{padding:7px 10px;border:1px solid var(--line);border-radius:999px;font-size:12px}.ok{color:var(--ok)}.warn{color:var(--warn)}main{padding:26px;max-width:1500px;margin:auto}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}.k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.v{font-size:22px;font-weight:700;margin-top:8px}.section{margin-top:22px}.section h2{font-size:16px;margin:0 0 12px}table{width:100%;border-collapse:collapse;background:var(--panel2);border:1px solid var(--line);border-radius:12px;overflow:hidden}th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:13px}th{color:var(--muted);font-weight:600;background:#121923}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.timeline{display:grid;gap:10px}.event{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}.event strong{display:block;margin-bottom:4px}.meta{font-size:12px;color:var(--muted)}.note{padding:14px;border-left:3px solid var(--warn);background:#19160f;border-radius:8px;color:#e9ddc9}.foot{margin-top:24px;color:var(--muted);font-size:12px}@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.grid{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>AIO — Painel de Execução v0.17</h1><small>Vision Agent Telemetry · extensão sobre a cabeça canônica v0.16</small></div>
+  <div class="badge warn">SNAPSHOT VERIFIED · LIVE BRIDGE PENDING</div>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><div class="k">Vision Agent</div><div class="v ok">INSTRUMENTED</div></div>
+    <div class="card"><div class="k">Execution Trace Write</div><div class="v ok">PASS</div></div>
+    <div class="card"><div class="k">Readback</div><div class="v ok">PASS</div></div>
+    <div class="card"><div class="k">Live HTML Bridge</div><div class="v warn">PENDING</div></div>
+  </div>
+
+  <section class="section">
+    <h2>Vision Agent Telemetry — último teste E2E</h2>
+    <table>
+      <tr><th>Campo</th><th>Valor</th></tr>
+      <tr><td>event_id</td><td class="mono">EVT-20260907-VISIONTELEM-000001</td></tr>
+      <tr><td>run_id</td><td class="mono">VISION-TELEM-E2E-20260907-001</td></tr>
+      <tr><td>timestamp</td><td>2026-09-07T08:34:39-04:00</td></tr>
+      <tr><td>engine</td><td class="mono">AIO_VISION_AGENT</td></tr>
+      <tr><td>event_code</td><td class="mono">TELEMETRY_WRITE_TEST</td></tr>
+      <tr><td>status</td><td class="mono">WRITE_OK_DISPLAY_PENDING</td></tr>
+      <tr><td>decision</td><td class="mono">EXECUTED</td></tr>
+      <tr><td>evidence_state</td><td class="mono">PERSISTED</td></tr>
+      <tr><td>correlation_id</td><td class="mono">VISION-TELEM-E2E-20260907-001</td></tr>
+    </table>
+  </section>
+
+  <section class="section">
+    <h2>Trilha da integração</h2>
+    <div class="timeline">
+      <div class="event"><strong>1. Schema canônico confirmado</strong><div class="meta">Execution_Trace_Log · 33 campos · append-only</div></div>
+      <div class="event"><strong>2. Write real executado</strong><div class="meta">Evento Vision Agent persistido na Base Oficial</div></div>
+      <div class="event"><strong>3. Readback exato aprovado</strong><div class="meta">A mesma linha foi relida e os valores conferem</div></div>
+      <div class="event"><strong>4. Exibição HTML materializada</strong><div class="meta">Este painel mostra o evento confirmado por readback</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="note"><strong>Gate de produção:</strong> este HTML não declara <span class="mono">VISION_TELEMETRY_LIVE</span> enquanto a leitura autenticada automática do Execution_Trace_Log pelo navegador não estiver comprovada. O estado correto é <span class="mono">SNAPSHOT_VERIFIED</span>.</div>
+  </section>
+
+  <div class="foot">Fonte: AIO Prop Intelligence — Base Oficial do Protótipo v1 → Execution_Trace_Log. Gerado para validação de telemetria do AIO Vision Agent.</div>
+</main>
+</body>
+</html>

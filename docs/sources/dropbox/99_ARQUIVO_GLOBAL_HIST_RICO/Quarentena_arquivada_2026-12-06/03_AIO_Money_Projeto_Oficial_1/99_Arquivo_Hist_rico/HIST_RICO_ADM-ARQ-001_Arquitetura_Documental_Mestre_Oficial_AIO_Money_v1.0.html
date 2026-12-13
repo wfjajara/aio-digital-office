@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>ADM ARQ 001 v1.0</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">ADM ARQ 001 v1.0</h1>
+</header>
+<h1 id="arquitetura-documental-mestre-oficial-aio-money">Arquitetura
+Documental Mestre Oficial — AIO Money</h1>
+<h2 id="controle-do-documento">Controle do documento</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Campo</th>
+<th>Registro</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Projeto</td>
+<td>AIO Money</td>
+</tr>
+<tr class="even">
+<td>Código permanente</td>
+<td><code>ADM-ARQ-001</code></td>
+</tr>
+<tr class="odd">
+<td>Família</td>
+<td>Administração e Governança Documental</td>
+</tr>
+<tr class="even">
+<td>Tipo</td>
+<td>Arquitetura documental mestre</td>
+</tr>
+<tr class="odd">
+<td>Versão</td>
+<td>1.0</td>
+</tr>
+<tr class="even">
+<td>Data-base</td>
+<td>06/09/2026</td>
+</tr>
+<tr class="odd">
+<td>Status documental</td>
+<td><strong>Aprovado e vigente</strong></td>
+</tr>
+<tr class="even">
+<td>Autoridade documental</td>
+<td><strong>Máxima autoridade documental estrutural</strong></td>
+</tr>
+<tr class="odd">
+<td>Documento superior direto</td>
+<td>Não se aplica</td>
+</tr>
+<tr class="even">
+<td>Registro canônico relacionado</td>
+<td><code>ADM-REG-001</code> — Registro Mestre Documental Oficial</td>
+</tr>
+<tr class="odd">
+<td>Idioma canônico</td>
+<td>PT-BR</td>
+</tr>
+<tr class="even">
+<td>Paridade EN</td>
+<td><strong>PENDENTE — obrigação explícita de sincronização em até
+24h</strong></td>
+</tr>
+<tr class="odd">
+<td>Implementação</td>
+<td>Aplicação documental imediata</td>
+</tr>
+<tr class="even">
+<td>Escopo</td>
+<td>Todo o acervo oficial AIO Money / Ecossistema AIO</td>
+</tr>
+</tbody>
+</table>
+<h2 id="finalidade">1. Finalidade</h2>
+<p>Esta arquitetura define a estrutura de autoridade, identidade,
+dependência, versionamento, materialização, sincronização e preservação
+histórica do acervo oficial do AIO Money.</p>
+<p>Ela não substitui o conteúdo dos documentos específicos. Sua função é
+determinar <strong>quem tem autoridade sobre o quê</strong>, como os
+documentos se relacionam e qual registro deve prevalecer quando houver
+conflito de localização, título, versão ou representação.</p>
+<h2 id="ordem-de-autoridade">2. Ordem de autoridade</h2>
+<p>Em caso de conflito documental, prevalece a seguinte ordem:</p>
+<ol type="1">
+<li>decisão expressamente aprovada e registrada em instrumento oficial
+de governança;</li>
+<li><code>ADM-ARQ-001</code> — Arquitetura Documental Mestre
+Oficial;</li>
+<li><code>ADM-REG-001</code> — Registro Mestre Documental Oficial;</li>
+<li>documento canônico específico do tema;</li>
+<li><code>DOC-00</code> — Índice Mestre e as Visões Oficiais;</li>
+<li>guias, mapas e artefatos auxiliares;</li>
+<li>pesquisas, rascunhos e históricos sem vigência.</li>
+</ol>
+<h2 id="regra-de-identidade-permanente">3. Regra de identidade
+permanente</h2>
+<p>Cada unidade documental deve possuir identidade estável. Código
+permanente não deve ser reutilizado para outro objeto.</p>
+<p>Título, pasta, formato e versão podem evoluir sem alterar a
+identidade do documento.</p>
+<h2 id="regra-de-superior-direto">4. Regra de superior direto</h2>
+<p>Cada documento canônico possui no máximo <strong>um superior
+direto</strong>.</p>
+<p>Relações adicionais devem ser registradas separadamente como:</p>
+<ul>
+<li>dependência;</li>
+<li>documento relacionado;</li>
+<li>derivado;</li>
+<li>representação;</li>
+<li>substituto;</li>
+<li>histórico.</li>
+</ul>
+<p>As três Visões Oficiais — Macro, Detalhada e Inventário — possuem
+<code>ADM-ARQ-001</code> como superior direto e <code>ADM-REG-001</code>
+como fonte canônica de controle.</p>
+<h2 id="registro-mestre">5. Registro Mestre</h2>
+<p><code>ADM-REG-001</code> controla oficialmente existência, versão,
+status, localização, dependências, sincronização e materialização do
+acervo.</p>
+<p>O RMD não substitui documentos específicos; ele declara qual unidade
+é vigente e qual estado documental deve ser considerado oficial.</p>
+<h2 id="índice-mestre">6. Índice Mestre</h2>
+<p><code>DOC-00</code> é instrumento de navegação e síntese. Ele
+<strong>não é a raiz da autoridade documental</strong> e não pode
+contradizer <code>ADM-ARQ-001</code> nem <code>ADM-REG-001</code>.</p>
+<p>Sua função é orientar leitura, localização e compreensão do acervo
+oficial.</p>
+<h2 id="sequência-principal-0016">7. Sequência principal 00–16</h2>
+<p>A sequência principal oficial permanece <code>00–16</code>. Ela
+organiza leitura e navegação, não redefine a hierarquia de
+autoridade.</p>
+<p>O Documento 16 — Decisões — integra oficialmente a sequência
+principal e permanece sujeito ao RMD e à governança de decisões.</p>
+<h2 id="visões-oficiais">8. Visões Oficiais</h2>
+<p>A família de Visões Oficiais utiliza códigos permanentes:</p>
+<ul>
+<li><code>AIO-VIS-MAC-001</code> — Visão Macro;</li>
+<li><code>AIO-VIS-DET-002</code> — Visão Detalhada;</li>
+<li><code>AIO-VIS-INV-003</code> — Visão de Inventário.</li>
+</ul>
+<p>As visões representam e sintetizam o acervo; não substituem fontes
+canônicas específicas.</p>
+<h2 id="representações-e-formatos">9. Representações e formatos</h2>
+<p>Markdown é a fonte editável padrão quando aplicável. HTML, PDF, mapas
+e outras representações não criam automaticamente um novo documento.</p>
+<p>Uma representação derivada não pode superar a autoridade da fonte
+canônica que representa.</p>
+<h2 id="versionamento-e-histórico">10. Versionamento e histórico</h2>
+<p>Toda alteração relevante deve:</p>
+<ol type="1">
+<li>incrementar versão;</li>
+<li>registrar data e natureza da alteração;</li>
+<li>preservar a versão substituída;</li>
+<li>atualizar referências cruzadas aplicáveis;</li>
+<li>realizar readback do artefato publicado.</li>
+</ol>
+<p>Versões substituídas devem ser preservadas no histórico e nunca
+confundidas com a fonte vigente.</p>
+<h2 id="paridade-pt-br-en">11. Paridade PT-BR ↔︎ EN</h2>
+<p>PT-BR é a fonte de autoridade para preparação e atualização da versão
+inglesa.</p>
+<p>Toda criação ou alteração canônica em PT-BR gera obrigação de
+paridade EN em até 24 horas.</p>
+<p>Paridade significa equivalência semântica, não tradução literal.
+Enquanto a versão EN não tiver sido materializada e auditada, o estado
+deve ser declarado explicitamente como <strong>PENDENTE</strong>.</p>
+<h2 id="gates-documentais">12. Gates documentais</h2>
+<p>Uma unidade documental só pode ser considerada fechada quando:</p>
+<ul>
+<li>identidade e código estiverem confirmados;</li>
+<li>superior direto estiver correto;</li>
+<li>versão e status estiverem coerentes no RMD;</li>
+<li>referências cruzadas não apresentarem conflito;</li>
+<li>materialização estiver comprovada;</li>
+<li>paridade EN estiver sincronizada ou explicitamente classificada como
+pendente;</li>
+<li>readback confirmar integridade da publicação.</li>
+</ul>
+<h2 id="separação-entre-dívida-documental-e-dívida-técnica">13.
+Separação entre dívida documental e dívida técnica</h2>
+<p>Dívida documental trata de autoridade, identidade, versão, status,
+dependência, paridade, materialização e rastreabilidade.</p>
+<p>Dívida técnica trata de implementação de software, infraestrutura,
+testes, performance, segurança de produto e produção.</p>
+<p>Uma dívida técnica não deve ser usada para falsamente manter aberto
+um gate exclusivamente documental, e uma dívida documental não deve ser
+ocultada por implementação técnica bem-sucedida.</p>
+<h2 id="regra-mãe">14. Regra-Mãe</h2>
+<blockquote>
+<p>Não avançamos porque a próxima etapa é tecnicamente possível.
+Avançamos porque a etapa anterior foi construída, testada, documentada
+e, quando aplicável, validada.</p>
+</blockquote>
+<h2 id="registro-desta-materialização">15. Registro desta
+materialização</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Versão</th>
+<th>Data</th>
+<th>Alteração</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.0</td>
+<td>06/09/2026</td>
+<td>Materialização autônoma da Arquitetura Documental Mestre a partir
+das regras de autoridade, identidade, superior direto, versionamento,
+histórico, paridade e gates já aprovadas</td>
+<td>Aprovado e vigente</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="black">
+<text x="80" y="90" font-size="42" font-weight="700">AIO — Final Documentation Closure Reconciliation</text>
+<text x="80" y="135" font-size="24">RMD PT-BR v1.23 · 06/09/2026 · No False Synced Guard</text>
+<line x1="80" y1="165" x2="1520" y2="165" stroke="black" stroke-width="2"/>
+
+<rect x="80" y="210" width="330" height="150" fill="none" stroke="black" stroke-width="2"/>
+<text x="105" y="255" font-size="22" font-weight="700">Closure Wave</text>
+<text x="105" y="295" font-size="20">ADM-ARQ v1.1: materializado</text>
+<text x="105" y="327" font-size="20">ADM-HIS v1.0: materializado</text>
+<text x="105" y="359" font-size="20">MAP-DOC-16/17: materializados</text>
+
+<rect x="455" y="210" width="330" height="150" fill="none" stroke="black" stroke-width="2"/>
+<text x="480" y="255" font-size="22" font-weight="700">Bilingual State</text>
+<text x="480" y="295" font-size="20">RMD EN v1.22: disponível</text>
+<text x="480" y="327" font-size="20">ARQ/HIS EN: pendentes</text>
+<text x="480" y="359" font-size="20">MAP 16/17 EN: pendentes</text>
+
+<rect x="830" y="210" width="330" height="150" fill="none" stroke="black" stroke-width="2"/>
+<text x="855" y="255" font-size="22" font-weight="700">Residual Classification</text>
+<text x="855" y="295" font-size="20">BLOCKER_REAL: 63</text>
+<text x="855" y="327" font-size="20">PLANNED_FUTURE: 6</text>
+<text x="855" y="359" font-size="20">OPEN_BY_NATURE: 8</text>
+
+<rect x="1205" y="210" width="315" height="150" fill="none" stroke="black" stroke-width="2"/>
+<text x="1230" y="255" font-size="22" font-weight="700">Historical State</text>
+<text x="1230" y="300" font-size="20">SUPERSEDED: 7</text>
+<text x="1230" y="340" font-size="20">Preservado, não blocker</text>
+
+<text x="80" y="435" font-size="28" font-weight="700">Principais blockers residuais</text>
+<text x="105" y="485" font-size="21">• DOC-00–15: updates/conferências ainda não fechadas no RMD</text>
+<text x="105" y="525" font-size="21">• DOC-16: RMD declara v1.2, mas fonte física localizada está em v1.3</text>
+<text x="105" y="565" font-size="21">• DOC-17: Native English não localizado/auditado</text>
+<text x="105" y="605" font-size="21">• INCs com materialização/incorporação aplicável ainda pendente</text>
+<text x="105" y="645" font-size="21">• RMD v1.23 + ADM-ARQ/HIS + MAP-DOC-16/17: paridade EN ainda pendente</text>
+
+<line x1="80" y1="705" x2="1520" y2="705" stroke="black" stroke-width="2"/>
+<text x="80" y="770" font-size="30" font-weight="700">Gate final</text>
+<text x="80" y="830" font-size="42" font-weight="700">DOCUMENTATION_CORE_CLOSED = NOT_EMITTED</text>
+<text x="80" y="880" font-size="22">Critério: somente emitir quando zero CLOSURE_BLOCKER_REAL permanecer.</text>
+<text x="80" y="960" font-size="18">Artefato executivo derivado do RMD v1.23; não substitui o registro canônico.</text>
+</g>
+</svg>

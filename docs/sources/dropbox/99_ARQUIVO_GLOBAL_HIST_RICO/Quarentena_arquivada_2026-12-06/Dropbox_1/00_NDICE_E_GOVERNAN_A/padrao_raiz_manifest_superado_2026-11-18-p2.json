@@ -1,0 +1,102 @@
+{
+  "norma": "NS-D 1.3",
+  "contrato": "00 — ÍNDICE E GOVERNANÇA/NS-D 1.2 — Contrato de Pastas dos Drives.md",
+  "documentos_de_governanca": [
+    "NS-D 1.3 — Contrato de Pastas dos Drives.md",
+    "LLM-ENTRY.md",
+    "INDICE — ONDE SALVO ISSO.md",
+    "POLITICA_DE_ACESSO.md",
+    "LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR).md",
+    "padrao_raiz_manifest.json",
+    "SELO_GOVERNANCA.json",
+    "NS-LOG-DRIVES.md",
+    "_PADRAO_ESTRUTURA_v1.1.md"
+  ],
+  "gerado_em": "2026-11-18",
+  "autoridade": "WFJA (dono) — agente lê, audita e roteia; não altera estrutura",
+  "decisao_2026-11-07": "NS-D é autoridade única sobre a raiz; _PADRAO_ESTRUTURA v1.1 restrito à árvore interna de projeto | 08 criada por autorização escrita do dono em 2026-11-07 19:41 -04:00",
+  "raiz": {
+    "pastas_permitidas": [
+      "00 — ÍNDICE E GOVERNANÇA",
+      "01 — PROJETOS ATIVOS",
+      "04 — AIO — Operação & Sistemas",
+      "05 — SISTEMAS COMPARTILHADOS",
+      "06 — CENTRAL DE PROJETOS",
+      "07 — ECOSYSTEM MASTER REPOSITORY",
+      "08 — INTEGRAÇÕES ENTRE PROJETOS",
+      "98 — QUARENTENA DE RECONCILIAÇÃO",
+      "99 — ARQUIVO GLOBAL & HISTÓRICO"
+    ],
+    "tipos": {
+      "00 — TESTE OPERACIONAL ChatGPT 2026-11-17": "folder",
+      "00 — ÍNDICE E GOVERNANÇA": "folder",
+      "01 — AIO Money — Projeto Oficial — PT-BR": "folder",
+      "01 — PROJETOS ATIVOS": "folder",
+      "02 — AIO Money — Official Project — EN": "folder",
+      "04 — AIO — Operação & Sistemas": "folder",
+      "05 — SISTEMAS COMPARTILHADOS": "folder",
+      "06 — CENTRAL DE PROJETOS": "folder",
+      "07 — ECOSYSTEM MASTER REPOSITORY": "folder",
+      "08 — INTEGRAÇÕES ENTRE PROJETOS": "folder",
+      "98 — QUARENTENA DE RECONCILIAÇÃO": "folder",
+      "99 — ARQUIVO GLOBAL & HISTÓRICO": "folder",
+      "ChatGPT Library Archive — 2026-11-13": "folder",
+      "Documentos do Paper": "folder",
+      "Google AI Studio": "folder",
+      "Memoria LLM": "folder"
+    },
+    "arquivos_permitidos": [],
+    "proibido": [
+      "qualquer arquivo na raiz",
+      "prefixo duplicado",
+      "pasta sem dois dígitos",
+      "criar pasta de topo sem confirmação do dono",
+      "renomear/mover/apagar pasta sem confirmação"
+    ],
+    "observada_em": "2026-11-18",
+    "pastas_fora_da_norma_observadas": {
+      "lista": [
+        "00 — TESTE OPERACIONAL ChatGPT 2026-11-17",
+        "01 — AIO Money — Projeto Oficial — PT-BR",
+        "02 — AIO Money — Official Project — EN",
+        "ChatGPT Library Archive — 2026-11-13",
+        "Documentos do Paper",
+        "Google AI Studio",
+        "Memoria LLM"
+      ],
+      "nota": "Presentes na raiz em 2026-11-18. Não reclassificadas como permitidas: permanecem como observadas, sem decisão do dono sobre manutenção ou realocação (NS-D §8). Nenhuma foi movida."
+    },
+    "excecao_viva": "PONTE-PROBE-93593.md permanece na raiz por decisão do dono (LLM-ENTRY.md §3). Não mover nem apagar."
+  },
+  "numeracao": {
+    "faixas": {
+      "98": "quarentena",
+      "99": "arquivo permanente",
+      "00-09": "áreas vivas",
+      "90-97": "reservado"
+    },
+    "reservados_livres": [],
+    "formato": "NN — Nome (dois dígitos, espaço, travessão, espaço)"
+  },
+  "selo": {
+    "nos": 886,
+    "arquivos": 780,
+    "bytes": 454411642,
+    "raiz_listing_sha256": "321c9d8d2596b50f535cfdd914ba4c1783ddc3030c26e365c5b601fc0686c0dd",
+    "nota": "Snapshot histórico da raiz completa em 2026-11-07, mantido para registro. Não é o selo da pasta 00 — ÍNDICE E GOVERNANÇA (ver selo_status)."
+  },
+  "aplicacao_do_contrato": {
+    "dropbox": "executável",
+    "google_drive": "não (conector sem move)",
+    "box": "não (conector sem move)"
+  },
+  "verificacao": [
+    "scripts/audit_dropbox.py",
+    "scripts/diff_review.py"
+  ],
+  "protecao_adotada": "detecção (selo + tripwire) + restauração (pacote ancorado no AI Drive); sem credencial separada — decisão do dono 2026-11-07",
+  "ponto_de_entrada": "00 — ÍNDICE E GOVERNANÇA/LLM-ENTRY.md",
+  "atualizado_por": "OpenBot — agente dropbox",
+  "decisao_2026_11_18": "Atualização autorizada pelo dono (opção A, 2026-11-18): o manifesto descreve a raiz observada e aponta LLM-ENTRY.md como porta única de entrada. Na mesma data o selo da pasta 00 foi recalculado para v2.4 e o pacote de restauração reancorado no AI Drive.",
+  "selo_status": "Selo v2.4 recalculado em 2026-11-18: 32 arquivos em 00 — ÍNDICE E GOVERNANÇA. Pacote de restauração reancorado no AI Drive com SHA-256 conferido por round-trip."
+}

@@ -1,0 +1,85 @@
+{
+  "padrao": "INV-PROV-1.0",
+  "tipo_de_inventario": "box",
+  "gerado_por_agente": "Genspark Super Agent (Genspark AI)",
+  "plataforma": "Genspark AI — orquestração de múltiplos modelos de IA",
+  "identificador_do_agente": "Genspark Super Agent (Genspark AI)",
+  "gerado_em": "2026-11-07T14:20:17-0400",
+  "gerado_em_legivel": "2026-11-07 14:20:17 -04 (UTC-0400)",
+  "fuso_horario": "America/Campo_Grande (UTC-04:00)",
+  "fonte": "Box — API via `gsk box` (conector OAuth)",
+  "metodo_de_coleta": "BFS por pasta com `gsk box list_folder <id> --all_pages` a partir da raiz (id 0); 37 pastas varridas; caminho completo como chave",
+  "coletado_em": "2026-11-07T14:20:17-0400",
+  "metricas": [
+    [
+      "Entradas totais",
+      195
+    ],
+    [
+      "Arquivos",
+      159
+    ],
+    [
+      "Pastas",
+      36
+    ],
+    [
+      "Outros tipos (web_link etc.)",
+      0
+    ],
+    [
+      "Pastas de nível raiz",
+      3
+    ],
+    [
+      "Profundidade máxima (níveis)",
+      5
+    ],
+    [
+      "Pastas varridas",
+      37
+    ],
+    [
+      "Bytes contabilizados",
+      6700246
+    ],
+    [
+      "Tamanho contabilizado",
+      "6.4 MB"
+    ],
+    [
+      "Arquivos com tamanho informado",
+      159
+    ],
+    [
+      "Arquivos sem tamanho informado",
+      0
+    ],
+    [
+      "Nomes duplicados",
+      0
+    ],
+    [
+      "Arquivos de 0 byte",
+      0
+    ],
+    [
+      "Data mais antiga (modificação)",
+      "2026-11-07"
+    ],
+    [
+      "Data mais recente (modificação)",
+      "2026-11-07"
+    ]
+  ],
+  "impressao_digital_fonte": {
+    "box_tree.json": "500a5995360db266cb41c7d3bd5fad55d6514131461122327e0c149327bcfa2c"
+  },
+  "limites": [
+    "Escopo: tudo que a conta autenticada enxerga a partir da raiz (folder id 0) — pastas de outros donos só aparecem se compartilhadas.",
+    "A lixeira do Box não é varrida por list_folder; itens lá não entram na contagem.",
+    "Conteúdo dos arquivos não é lido — apenas metadados da listagem (tamanho, datas, etag, sha1).",
+    "Permissões/colaborações não são inventariadas por este script (exigiria uma chamada por item)."
+  ],
+  "sha256_do_arquivo_gerado": "9faa629925b3646ba0681a981b13ace978f62e39efd6dd1ab8d5443c68d069d8"
+}

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>ADM-ARQ-001 ��� Official Master Documentation Architecture ��� AIO Money ��� v1.1 ��� Native English</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">ADM-ARQ-001 ��� Official Master Documentation
+Architecture ��� AIO Money ��� v1.1 ��� Native English</h1>
+</header>
+<h1
+id="adm-arq-001-official-master-documentation-architecture-aio-money">ADM-ARQ-001
+— Official Master Documentation Architecture — AIO Money</h1>
+<h2 id="document-control">Document Control</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Record</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Project</td>
+<td>AIO Money</td>
+</tr>
+<tr class="even">
+<td>Permanent code</td>
+<td><code>ADM-ARQ-001</code></td>
+</tr>
+<tr class="odd">
+<td>Family</td>
+<td>Documentary Administration and Governance</td>
+</tr>
+<tr class="even">
+<td>Type</td>
+<td>Master documentation architecture</td>
+</tr>
+<tr class="odd">
+<td>Version</td>
+<td>1.1</td>
+</tr>
+<tr class="even">
+<td>Baseline date</td>
+<td>September 6, 2026</td>
+</tr>
+<tr class="odd">
+<td>Documentary status</td>
+<td><strong>Approved and current</strong></td>
+</tr>
+<tr class="even">
+<td>Authority</td>
+<td><strong>Maximum documentary authority</strong></td>
+</tr>
+<tr class="odd">
+<td>Subordinate control document</td>
+<td><code>ADM-REG-001</code> — Official Master Document Register</td>
+</tr>
+<tr class="even">
+<td>Subordinate historical document</td>
+<td><code>ADM-HIS-001</code> — Master History of Suggestions, Approvals
+and Decisions</td>
+</tr>
+<tr class="odd">
+<td>Canonical format</td>
+<td>Markdown</td>
+</tr>
+<tr class="even">
+<td>Materialization source</td>
+<td>Rules already approved and recorded in the current
+<code>ADM-REG-001</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="purpose">1. Purpose</h2>
+<p>This Architecture defines the structure, hierarchy, permanent
+identity, states, dependencies, and governance rules of AIO Money’s
+official documentary repository. It does not replace the content of
+topic-specific documents; it establishes how the repository must be
+controlled and how authority conflicts must be resolved.</p>
+<h2 id="documentary-authority-hierarchy">2. Documentary Authority
+Hierarchy</h2>
+<p>In case of conflict, apply the approved order:</p>
+<ol type="1">
+<li>an expressly approved decision recorded in an official governance
+instrument;</li>
+<li><code>ADM-ARQ-001</code> — Official Master Documentation
+Architecture;</li>
+<li><code>ADM-REG-001</code> — Official Master Document Register;</li>
+<li>the canonical document specific to the topic;</li>
+<li>the Master Index and documentary views;</li>
+<li>operational guides, maps, and auxiliary artifacts;</li>
+<li>research, drafts, and historical records without current force.</li>
+</ol>
+<p>An approved decision must not remain indefinitely only in
+conversational history: it must be recorded in the Master History and
+incorporated into the corresponding canonical document.</p>
+<h2 id="permanent-identity">3. Permanent Identity</h2>
+<p>Permanent codes are stable. Title, folder, format, and version may
+change; a permanent code must never be reused for another object.</p>
+<p>Controlled patterns: <code>ADM-XXX-NNN</code>, <code>DOC-00</code>
+through <code>DOC-17</code>, <code>GP-00</code> through
+<code>GP-99</code>, <code>VIS-TYPE-NNN</code>, <code>MAP-DOC-NN</code>,
+<code>GOV-MIN-YYYYMMDD-TOPIC</code>, and transversal identifiers
+<code>M23</code> through <code>M54</code>.</p>
+<h2 id="official-documentary-families">4. Official Documentary
+Families</h2>
+<p>The repository uses the official families <code>ADM</code>,
+<code>FND</code>, <code>PLN</code>, <code>OPE</code>, <code>TEC</code>,
+<code>DSG</code>, <code>DEF</code>, <code>FIS</code>, <code>NEG</code>,
+<code>INT</code>, <code>GOV</code>, <code>VAL</code>, <code>VIS</code>,
+<code>PES</code>, <code>ENT</code>, and <code>HIS</code>, with the
+purposes defined in the current Master Register.</p>
+<h2 id="controlled-states">5. Controlled States</h2>
+<h3 id="documentary-status">5.1 Documentary status</h3>
+<p><code>Proposed</code> · <code>Under review</code> ·
+<code>Prepared for approval</code> · <code>Approved and current</code> ·
+<code>Partially synchronized</code> · <code>Superseded</code> ·
+<code>Revoked</code> · <code>Archived</code>.</p>
+<h3 id="implementation-status">5.2 Implementation status</h3>
+<p><code>Not applicable</code> · <code>Designed</code> ·
+<code>Planned</code> · <code>In implementation</code> ·
+<code>Implemented</code> · <code>Validated</code>.</p>
+<h3 id="synchronization-status">5.3 Synchronization status</h3>
+<p><code>Synchronized</code> · <code>Review required</code> ·
+<code>Update pending</code> · <code>Materialization pending</code> ·
+<code>EN parity pending</code> · <code>Correctly archived</code>.</p>
+<h2 id="canonical-repository-structure">6. Canonical Repository
+Structure</h2>
+<p>The current main sequence is <code>DOC-00</code> through
+<code>DOC-17</code>. It includes foundation, planning, operations,
+technology, design, definitions, tax/patrimonial matters, monetization,
+decisions, and the Official Catalog of Components, Functions &amp;
+Intelligence.</p>
+<p>The official views use codes <code>AIO-VIS-MAC-001</code>,
+<code>AIO-VIS-DET-002</code>, and <code>AIO-VIS-INV-003</code>. Maps are
+auxiliary derivatives and do not replace source documents.</p>
+<h2 id="versioning-and-history-rule">7. Versioning and History Rule</h2>
+<p>Superseded versions must be preserved as history. A historical
+version must not be confused with a current source. Version increments
+must correspond to real documentary change; artificial promotions
+without a delta must be avoided.</p>
+<h2 id="synchronization-and-readback-rule">8. Synchronization and
+Readback Rule</h2>
+<p>No official write is considered complete merely because a write was
+intended. After a canonical change, the persisted state must be reread
+and compared with the expected state. <code>SYNCED</code>,
+<code>CLOSED</code>, <code>PASS</code>, or equivalent gates may be
+emitted only after readback evidence consistent with the scope.</p>
+<h2 id="pt-br-native-english-rule">9. PT-BR ↔︎ Native English Rule</h2>
+<p>PT-BR remains the authority source for preparing and updating the
+English mirror. The EN version must preserve meaning, code, version,
+status, hierarchy, decisions, dependencies, and official terminology,
+using natural technical English rather than literal translation that
+changes the concept.</p>
+<h2 id="formats-and-representations">10. Formats and
+Representations</h2>
+<p>Markdown is the standard documentary format. HTML/PDF and other
+representations are derivatives when needed. Maps, diagrams, and views
+are auxiliary and must remain traceable to the source document and
+source version.</p>
+<h2 id="documentary-completion-gates">11. Documentary Completion
+Gates</h2>
+<p>The documentary core must not be declared closed while a relevant
+canonical blocker remains, a mandatory materialization is missing, a
+historical source is confused with a current source, or a critical
+divergence remains unclassified. Pending items explicitly outside a
+gate’s scope must remain visible and must never be erased or inferred as
+complete.</p>
+<h2 id="master-rule">12. Master Rule</h2>
+<blockquote>
+<p><strong>We do not move forward because the next step is technically
+possible. We move forward because the previous step was built, tested,
+documented, and, when applicable, validated.</strong></p>
+</blockquote>
+<h2 id="version-history">13. Version History</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Version</th>
+<th>Date</th>
+<th>Change</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.0</td>
+<td>September 6, 2026</td>
+<td>Initial materialization of the Master Documentation Architecture
+from approved rules</td>
+<td>Superseded</td>
+</tr>
+<tr class="even">
+<td>1.1</td>
+<td>September 6, 2026</td>
+<td>Controlled reconciliation with the current RMD: main sequence
+updated to <code>DOC-00</code>–<code>DOC-17</code>, preserving
+authority, identity, versioning, parity, and gates</td>
+<td><strong>Approved and current</strong></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

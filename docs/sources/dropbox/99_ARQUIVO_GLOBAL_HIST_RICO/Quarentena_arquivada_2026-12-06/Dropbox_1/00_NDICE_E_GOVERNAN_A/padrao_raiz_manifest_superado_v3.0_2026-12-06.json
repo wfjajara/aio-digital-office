@@ -1,0 +1,122 @@
+{
+  "norma": "NS-D 1.4",
+  "contrato": "00 — ÍNDICE E GOVERNANÇA/NS-D 1.4 — Contrato de Pastas dos Drives (Mapa Harmonia GPT) — 2026-11-17.md",
+  "documentos_de_governanca": [
+    "NS-D 1.4 — Contrato de Pastas dos Drives (Mapa Harmonia GPT) — 2026-11-17.md",
+    "NS-D 1.3 — Contrato de Pastas dos Drives.md (superado — histórico; prevalece a 1.4)",
+    "LLM-ENTRY.md",
+    "INDICE — ONDE SALVO ISSO.md",
+    "POLITICA_DE_ACESSO.md",
+    "LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR).md",
+    "padrao_raiz_manifest.json",
+    "SELO_GOVERNANCA.json",
+    "NS-LOG-DRIVES.md",
+    "_PADRAO_ESTRUTURA_v1.1.md"
+  ],
+  "gerado_em": "2026-11-18",
+  "autoridade": "WFJA (dono) — agente lê, audita e roteia; não altera estrutura",
+  "decisao_2026-11-07": "NS-D é autoridade única sobre a raiz; _PADRAO_ESTRUTURA v1.1 restrito à árvore interna de projeto | 08 criada por autorização escrita do dono em 2026-11-07 19:41 -04:00",
+  "raiz": {
+    "pastas_permitidas": [
+      "00 — ÍNDICE E GOVERNANÇA",
+      "01 — PROJETOS ATIVOS",
+      "02 — AIO Money — Official Project — EN",
+      "03 — AIO Money — Projeto Oficial — PT-BR",
+      "04 — AIO — Operação & Sistemas",
+      "05 — SISTEMAS COMPARTILHADOS",
+      "06 — CENTRAL DE PROJETOS",
+      "07 — ECOSYSTEM MASTER REPOSITORY",
+      "08 — INTEGRAÇÕES ENTRE PROJETOS",
+      "09 — TESTE OPERACIONAL ChatGPT 2026-11-17",
+      "10 — ChatGPT Library Archive — 2026-11-13",
+      "11 — Documentos do Paper",
+      "12 — Google AI Studio",
+      "13 — Memoria LLM",
+      "98 — QUARENTENA DE RECONCILIAÇÃO",
+      "99 — ARQUIVO GLOBAL & HISTÓRICO"
+    ],
+    "tipos": {
+      "09 — TESTE OPERACIONAL ChatGPT 2026-11-17": "folder",
+      "00 — ÍNDICE E GOVERNANÇA": "folder",
+      "03 — AIO Money — Projeto Oficial — PT-BR": "folder",
+      "01 — PROJETOS ATIVOS": "folder",
+      "02 — AIO Money — Official Project — EN": "folder",
+      "04 — AIO — Operação & Sistemas": "folder",
+      "05 — SISTEMAS COMPARTILHADOS": "folder",
+      "06 — CENTRAL DE PROJETOS": "folder",
+      "07 — ECOSYSTEM MASTER REPOSITORY": "folder",
+      "08 — INTEGRAÇÕES ENTRE PROJETOS": "folder",
+      "98 — QUARENTENA DE RECONCILIAÇÃO": "folder",
+      "99 — ARQUIVO GLOBAL & HISTÓRICO": "folder",
+      "10 — ChatGPT Library Archive — 2026-11-13": "folder",
+      "11 — Documentos do Paper": "folder",
+      "12 — Google AI Studio": "folder",
+      "13 — Memoria LLM": "folder"
+    },
+    "arquivos_permitidos": [],
+    "proibido": [
+      "qualquer arquivo na raiz",
+      "prefixo duplicado",
+      "pasta sem dois dígitos",
+      "criar pasta de topo sem confirmação do dono",
+      "renomear/mover/apagar pasta sem confirmação"
+    ],
+    "observada_em": "2026-12-06",
+    "pastas_fora_da_norma_observadas": {
+      "lista": [],
+      "nota": "Nenhuma. Em 2026-11-19, por autorização do dono (P4), as 6 pastas fora da norma foram renomeadas para o padrão NN — Nome; a 7ª (02 — AIO Money — Official Project — EN) já estava conforme. Nenhuma pasta foi apagada.",
+      "renomeacoes_2026_11_19": {
+        "00 — TESTE OPERACIONAL ChatGPT 2026-11-17": "09 — TESTE OPERACIONAL ChatGPT 2026-11-17",
+        "01 — AIO Money — Projeto Oficial — PT-BR": "03 — AIO Money — Projeto Oficial — PT-BR",
+        "ChatGPT Library Archive — 2026-11-13": "10 — ChatGPT Library Archive — 2026-11-13",
+        "Documentos do Paper": "11 — Documentos do Paper",
+        "Google AI Studio": "12 — Google AI Studio",
+        "Memoria LLM": "13 — Memoria LLM"
+      }
+    },
+    "excecao_viva": "PONTE-PROBE-93593.md permanece na raiz por decisão do dono (LLM-ENTRY.md §3). Não mover nem apagar."
+  },
+  "numeracao": {
+    "faixas": {
+      "98": "quarentena",
+      "99": "arquivo permanente",
+      "00-09": "áreas vivas",
+      "90-97": "reservado"
+    },
+    "reservados_livres": [],
+    "formato": "NN — Nome (dois dígitos, espaço, travessão, espaço)"
+  },
+  "selo": {
+    "nos": 886,
+    "arquivos": 780,
+    "bytes": 454411642,
+    "raiz_listing_sha256": "321c9d8d2596b50f535cfdd914ba4c1783ddc3030c26e365c5b601fc0686c0dd",
+    "nota": "Snapshot histórico da raiz completa em 2026-11-07, mantido para registro. Não é o selo da pasta 00 — ÍNDICE E GOVERNANÇA (ver selo_status)."
+  },
+  "aplicacao_do_contrato": {
+    "dropbox": "executável",
+    "google_drive": "não (conector sem move)",
+    "box": "não (conector sem move)"
+  },
+  "verificacao": [
+    "scripts/audit_dropbox.py",
+    "scripts/diff_review.py"
+  ],
+  "protecao_adotada": "detecção (selo + tripwire) + restauração (pacote ancorado no AI Drive); sem credencial separada — decisão do dono 2026-11-07",
+  "ponto_de_entrada": "00 — ÍNDICE E GOVERNANÇA/LLM-ENTRY.md",
+  "atualizado_por": "OpenBot — agente dropbox (Atualizar log de governança)",
+  "decisao_2026_11_18": "Atualização autorizada pelo dono (opção A, 2026-11-18): o manifesto descreve a raiz observada e aponta LLM-ENTRY.md como porta única de entrada. Na mesma data o selo da pasta 00 foi recalculado para v2.4 e o pacote de restauração reancorado no AI Drive.",
+  "decisao_2026_11_18_p2": "Autorizado por WFJA em 2026-11-18: prevalece a NS-D 1.4 (2026-11-17), que substitui a NS-D 1.3; a 1.3 permanece como histórico. Nenhuma pasta foi movida ou apagada.",
+  "selo_status": "Selo v3.0 recalculado em 2026-12-06 (autorizado por WFJA): 31 arquivos de topo da 00, selo_sha256 9f1836623c8b1b50f31ea900edaaff1074410d65b69e70a47e85060322b307b8. Censo 2026-12-06 passa a ser baseline por file_id. Backups byte-exatos em 98 (sufixo — superado v2.5 / pre-v3.0 2026-12-06). Pacote reancorado no AI Drive em /Governanca_Dropbox_v3.0_2026-12-06.zip + /ANCORA.sha256 (round-trip a conferir após a gravação).",
+  "decisao_2026_11_19_p4": "Autorizado por WFJA em 2026-11-19: renomear 6 pastas da raiz para NN — Nome. Exceção viva PONTE-PROBE-93593.md mantida. Nenhuma exclusão nem mudança de permissão.",
+  "decisao_2026_11_19_p3": "Autorizado por WFJA em 2026-11-19: MAP de restaurar_governanca.py corrigido (NS-D 1.4 e LEIA-ME). Script e selo recriados; pacote reancorado no AI Drive, SHA-256 be5777c6c589725046b187bcb60782d57b516d3931aec0caaa72358edb79c572, round-trip conferido.",
+  "censo_2026_12_06": {
+    "nos": 2383,
+    "arquivos": 1999,
+    "bytes": 1250904955,
+    "chamadas": 20,
+    "erros": 0,
+    "metodo": "list_folder recursivo da raiz, mounts achatados (totais globais íntegros); baseline por file_id"
+  },
+  "decisao_2026_12_06": "Autorizado por WFJA em 2026-12-06: lote dos 4 RELATORIO-*-2026-12-06.md da raiz movidos a 99/Relatórios de saúde e auditorias — Dropbox; PONTE-PROBE-93593.md mantida na raiz (exceção viva, LLM-ENTRY §3); re-selo v3.0 sobre o censo de 2026-12-06; nada foi apagado."
+}
