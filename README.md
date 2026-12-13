@@ -54,6 +54,15 @@ The default branch is the institutional baseline. Architecture work may be devel
 
 Never commit credentials, tokens, private keys, personal data, or live operational datasets. Apply least privilege and fail closed when identity, ownership, authorization, provenance, or evidence is uncertain. See also [`SECURITY.md`](SECURITY.md).
 
+## Local verification (Windows, canonical)
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+powershell -ExecutionPolicy Bypass -File scripts/verify.ps1
+```
+
+`verify.ps1` runs the unit tests, the 4 skill-copy parity checks, UTF-8/mojibake guards on living docs, a high-confidence secret-pattern guard, and required-file checks. The same guards also run in CI (`.github/workflows/test-sync.yml`) and as unit tests (`tests/test_repo_hygiene.py`). To re-sync the skill copies after editing a canonical file, run `scripts/sync_skill_copies.ps1`.
+
 ## Architecture documentation
 
 - [Ecosystem architecture overview](docs/architecture/README.md)
@@ -67,17 +76,17 @@ Never commit credentials, tokens, private keys, personal data, or live operation
 - [Documentation and status index](docs/governance/documentation-status.md)
 - [Evidence intake template](docs/governance/evidence-intake-template.md)
 - [Repository inventory](docs/governance/repository-inventory.md)
-- [Architecture repository review (2026-12-07)](docs/governance/architecture-repository-review-2026-12-07.md)
+- Architecture repository review (2026-12-07) — internal record moved to the private AIO vault on 2026-12-13 (see [governance notice](docs/governance/README.md))
 - [Architecture checklist execution (2026-12-07)](docs/governance/architecture-checklist-execution-2026-12-07.md)
 - [Remediation plan (2026-12-07)](docs/governance/remediation-plan-2026-12-07.md)
 - [Contract catalog](docs/contracts/README.md)
 - [Contract record template](docs/contracts/contract-record-template.md)
 - [Traceability matrix](docs/governance/traceability-matrix.md)
 - [Data ownership register](docs/governance/data-ownership.md)
-- [Security and privacy review template](docs/governance/security-privacy-review.md)
+- Security and privacy review — internal record moved to the private AIO vault on 2026-12-13 (see [governance notice](docs/governance/README.md))
 - [Documentation validation report](docs/governance/documentation-validation.md)
 - [Architecture approval record](docs/governance/architecture-approval.md)
-- [Implementation backlog](docs/governance/implementation-backlog.md)
+- [Operations backlog (living source)](docs/operations/backlog.md)
 - [Review preparation](docs/governance/review-preparation.md)
 - [Review checklist](docs/governance/review-checklist.md)
 - [Change summary](docs/governance/change-summary.md)

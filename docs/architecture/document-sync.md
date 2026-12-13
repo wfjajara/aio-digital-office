@@ -67,7 +67,16 @@ Synchronization is pull-only for the initial implementation. External platforms 
 - Configuration validation tests for missing source locations.
 - Workflow validation for scheduled and manual execution.
 
-## Incremental sync, candidates, and promotion (2026-12-11)
+## Publication gate (current behavior, 2026-12-13)
+
+The flow above is gated by `publication.mode: sha256_allowlist` in `config/document-sync.yaml` (see `docs/operations/publication-security-gate.md`):
+
+- A snapshot is written to its canonical path **only** when its exact path + SHA-256 is listed in `publication.approved_sha256`. Anything else is denied (`blocked_unapproved`) and only path/hash/size metadata is recorded in the manifest.
+- With an empty allowlist (current state), the runner contacts **no** provider (`blocked_no_approved_paths` in the manifest) — sync is a deliberate no-op until a path+hash is approved via PR.
+- At library level, `write_file`/`promote_candidates` also deny by default when no policy is configured (`ALLOW_UNGATED_WRITES` opt-in exists only for tests of the legacy candidate flow).
+- Provider approval checks accept both `google_drive/` and `google-drive/` path prefixes (config key vs destination path spelling).
+
+## Incremental sync, candidates, and promotion (2026-12-11; legacy candidate flow)
 
 Implemented per ADR 0005 (`docs/adr/0005-candidate-promotion-and-incremental-sync.md`):
 
@@ -75,5 +84,6 @@ Implemented per ADR 0005 (`docs/adr/0005-candidate-promotion-and-incremental-syn
 - **Promotion:** `python scripts/sync_documents.py --promote-candidates` (hash-verified), also exposed as a `workflow_dispatch` input on the scheduled workflow.
 - **Incremental cache:** the previous `manifest.json` records per-page (`last_edited_time`, sha256) and per-file (size, `server_modified`, sha256) state; unchanged Notion subtrees and Dropbox files are skipped without re-download/re-render.
 - **Partial progress:** provider failures are isolated per source; the workflow commits whatever was produced (manifest included) and fails afterwards, preserving evidence instead of discarding the run.
-- **Single source:** the skill copy under `.agents/skills/notion-document-sync/` is canonical; installed copies (`scripts/`, `config/`, `requirements-*.txt`) must be byte-identical — enforced by a step in the test workflow. The committed `dist/*.zip` snapshot was removed (package on demand).
+- **Single source:** the repo-root files (`scripts/sync_documents.py`, `config/document-sync.yaml`, `requirements-document-sync.txt`, `.github/workflows/document-sync.yml`) are canonical; the skill copies under `.agents/skills/notion-document-sync/` must be byte-identical. Re-sync with `scripts/sync_skill_copies.ps1`; parity is enforced by `scripts/verify.ps1` and a step in the test workflow. The committed `dist/*.zip` snapshot was removed (package on demand).
+- **Under the gate:** strict mode never creates candidates — unapproved content is denied before writing. The candidate/promotion flow above remains only as the legacy library path (reachable in tests via explicit opt-in) until the allowlist policy admits approved paths.
 - **Tests:** `tests/test_sync_documents.py` runs in `.github/workflows/test-sync.yml` without secrets.
