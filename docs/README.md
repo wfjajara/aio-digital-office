@@ -27,6 +27,11 @@
 - [Traceability matrix](governance/traceability-matrix.md)
 - [Data ownership](governance/data-ownership.md)
 
+## Segurança e evidência histórica
+- [SECURITY (reporte de vulnerabilidade)](../SECURITY.md)
+- [Publication security gate](operations/publication-security-gate.md)
+- Evidência datada: `audit/` e `audits/` — ver exceção declarada em [reports/README.md](reports/README.md). O backlog vivo é `operations/backlog.md`; `governance/implementation-backlog.md` é registro histórico, não o backlog vivo.
+
 ## Contratos / ADR / QA / Auditorias / Stories / Sources
 - [Contracts](contracts/README.md)
 - [ADRs](adr/README.md)
