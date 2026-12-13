@@ -1,11 +1,11 @@
 # Environment baseline ? aio-digital-office
 
-## Vari?veis usadas pelo sync (`scripts/sync_documents.py` / `config/document-sync.yaml`)
+## Variáveis usadas pelo sync (`scripts/sync_documents.py` / `config/document-sync.yaml`)
 
-| Vari?vel | Obrigat?ria | Uso |
+| Variável | Obrigatória | Uso |
 |---|---:|---|
 | `NOTION_TOKEN` | quando notion enabled | Token de integra??o Notion |
-| `NOTION_ROOT_PAGE_ID` | n?o (override) | Override do root page (default no config) |
+| `NOTION_ROOT_PAGE_ID` | não (override) | Override do root page (default no config) |
 | `DROPBOX_APP_KEY` | quando dropbox enabled | OAuth app key |
 | `DROPBOX_APP_SECRET` | quando dropbox enabled | OAuth app secret |
 | `DROPBOX_REFRESH_TOKEN` | quando dropbox enabled | OAuth refresh token |
@@ -20,6 +20,6 @@
 - `AIOX_VERSION=5.4.1` (fonte real: `.aiox-core/version.json`)
 
 ## Regras
-- `.env` ? local, gitignored, nunca commitar. N?o imprimir valores.
-- `.env.example` cont?m apenas chaves reais do projeto + AIOX local.
-- Segredos de CI ficam em GitHub Secrets (n?o no repo).
+- `.env` ? local, gitignored, nunca commitar. Não imprimir valores.
+- `.env.example` contém apenas chaves reais do projeto + AIOX local.
+- Segredos de CI ficam em GitHub Secrets (não no repo).

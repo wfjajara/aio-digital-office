@@ -19,7 +19,7 @@ Repositorio institucional de arquitetura/governanca do AIO Digital Office + auto
 - `tests/` - testes unittest.
 - `.agents/skills/notion-document-sync/` - copia da skill/sync (manter em paridade com config/requirements/script).
 
-## Comandos (Windows, can?nico)
+## Comandos (Windows, canônico)
 ```powershell
 # testes (usar venv)
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
