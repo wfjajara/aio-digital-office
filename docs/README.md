@@ -6,6 +6,8 @@
 - [Environment baseline](operations/env-baseline.md)
 - [AIOX runtime policy](operations/aiox-runtime.md)
 - [Rotina de manutenção diária (repo-maintainer)](operations/maintenance-routine.md)
+- [Publication security gate (SHA-256 allowlist)](operations/publication-security-gate.md)
+- [Index addendum — source reconciliation](README-ADDENDUM-SOURCE-RECONCILIATION-v1.0.md)
 - [CEO N4 execution handoff](operations/CEO-N4-EXECUTION-HANDOFF-2026-12-13.md)
 - [N4 execution report 2026-12-13](operations/n4-execution-report-2026-12-13.md)
 - [Module mapping M01–M14 (2026-12-13)](architecture/module-mapping-2026-12-13.md)
@@ -28,6 +30,7 @@
 ## Contratos / ADR / QA / Auditorias / Stories / Sources
 - [Contracts](contracts/README.md)
 - [ADRs](adr/README.md)
-- `audits/`, `qa/`, `stories/`, `sources/` (snapshots sincronizados; ver rotina de manutenção).
+- `audit/` = pacotes de revisão/auditoria v1.0 pontuais; `audits/` = auditoria estruturada em pastas datadas (ex.: `audits/aiox-core-2026-12-07/`). Os dois nomes coexistem por histórico — ver nota no fim. Migração para uma taxonomia única (`reports/`) é a pendência DO-6 do backlog e exige varredura de links aprovada.
+- `qa/`, `stories/`, `sources/` (snapshots sincronizados; ver rotina de manutenção).
 
 > Convenção: `operations/` = docs vivas de operação; `sources/` = snapshots externos sincronizados (não editar manualmente como fonte de verdade).

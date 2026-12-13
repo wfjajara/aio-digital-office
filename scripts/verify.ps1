@@ -25,13 +25,21 @@ $pairs = @(
   @('.github\workflows\document-sync.yml', '.agents\skills\notion-document-sync\references\document-sync.yml')
 )
 foreach ($p in $pairs) {
-  $a = (Get-FileHash (Join-Path $root $p[0])).Hash
-  $b = (Get-FileHash (Join-Path $root $p[1])).Hash
+  $srcPath = Join-Path $root $p[0]
+  $dstPath = Join-Path $root $p[1]
+  if ((-not (Test-Path $srcPath)) -or (-not (Test-Path $dstPath))) {
+    Ok "parity $($p[0])" $false 'missing file'
+    continue
+  }
+  $a = (Get-FileHash $srcPath).Hash
+  $b = (Get-FileHash $dstPath).Hash
   Ok "parity $($p[0])" ($a -eq $b)
 }
 
-# mojibake guard: strict UTF-8 + no '?' where an accented letter was lost
-$livingDocs = @('README.md','AGENTS.md','docs/README.md','docs/operations/backlog.md','docs/operations/verification.md','docs/operations/env-baseline.md','docs/operations/maintenance-routine.md','docs/operations/aiox-runtime.md')
+# mojibake guard: strict UTF-8 + no '?' where an accented letter was lost.
+# Pattern also catches '??' and '?' at word edges (the old [A-Za-z]\?[A-Za-z]
+# missed both, e.g. 'manuten??o'). Keep this list in sync with tests/test_repo_hygiene.py.
+$livingDocs = @('README.md','AGENTS.md','SECURITY.md','CONTRIBUTING.md','CHANGELOG.md','docs/README.md','docs/README-ADDENDUM-SOURCE-RECONCILIATION-v1.0.md','docs/governance/documentation-status.md','docs/operations/backlog.md','docs/operations/verification.md','docs/operations/env-baseline.md','docs/operations/maintenance-routine.md','docs/operations/aiox-runtime.md','docs/operations/publication-security-gate.md','.agents/skills/repo-maintainer/SKILL.md','.agents/skills/repo-maintainer/references/mandato.md','.agents/skills/repo-maintainer/references/checklist.md')
 $utf8Strict = New-Object System.Text.UTF8Encoding($false, $true)
 foreach ($d in $livingDocs) {
   $p = Join-Path $root $d
@@ -39,7 +47,7 @@ foreach ($d in $livingDocs) {
   try { $txt = $utf8Strict.GetString([System.IO.File]::ReadAllBytes($p)) } catch { Ok "utf8 $d" $false 'decode error'; continue }
   Ok "utf8 $d" $true
   $clean = $txt -replace 'https?://\S+', ''
-  Ok "mojibake $d" ($clean -notmatch '[A-Za-z]\?[A-Za-z]')
+  Ok "mojibake $d" ($clean -notmatch '(\?\?|[A-Za-z]\?|\?[A-Za-z]|�)')
 }
 
 # secret-pattern guard (public repo): high-confidence credential shapes in tracked files.

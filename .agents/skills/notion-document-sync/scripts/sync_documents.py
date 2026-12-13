@@ -31,6 +31,10 @@ class SyncError(RuntimeError):
 # SHA-256 is explicitly approved in config/document-sync.yaml.
 PUBLICATION_POLICY: dict | None = None
 BLOCKED_PUBLICATIONS: list[dict] = []
+# Fail-closed at library level: without a configured publication policy,
+# write_file/promote_candidates deny by default. Only tests of the legacy
+# candidate flow may opt in explicitly by setting this to True.
+ALLOW_UNGATED_WRITES = False
 
 
 def configure_publication_policy(config: dict) -> None:
@@ -44,7 +48,7 @@ def configure_publication_policy(config: dict) -> None:
     for path, digest in approved.items():
         if not isinstance(path, str) or not path or Path(path).is_absolute() or ".." in Path(path).parts:
             raise SyncError(f"Invalid publication path: {path!r}")
-        if digest != "REVIEW" and (not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest)):
+        if not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest):
             raise SyncError(f"Invalid SHA-256 approval for {path!r}")
     PUBLICATION_POLICY = policy
 
@@ -52,8 +56,16 @@ def configure_publication_policy(config: dict) -> None:
 def provider_has_approved_paths(provider_name: str) -> bool:
     if PUBLICATION_POLICY is None:
         return False
+    # Provider config keys use underscores (google_drive) while destination
+    # paths use hyphens (google-drive/...). Accept both spellings or the
+    # Google provider would never be recognized as partly approved.
+    prefixes = {
+        f"{provider_name}/",
+        f"{provider_name.replace('_', '-')}/",
+        f"{provider_name.replace('-', '_')}/",
+    }
     return any(
-        isinstance(path, str) and path.startswith(f"{provider_name}/")
+        isinstance(path, str) and path.startswith(tuple(prefixes))
         for path in PUBLICATION_POLICY.get("approved_sha256", {})
     )
 
@@ -104,6 +116,15 @@ def write_file(output_root: Path, relative_path: str, content: bytes, dry_run: b
         existed = destination.exists()
         destination.write_bytes(content)
         return "updated_approved" if existed else "created"
+
+    if not ALLOW_UNGATED_WRITES:
+        # No publication policy configured: deny by default (library-level
+        # fail-closed). The CLI always configures a policy in main(); this
+        # branch only matters for direct library callers.
+        record = {"path": relative.as_posix(), "sha256": digest, "size": len(content)}
+        if record not in BLOCKED_PUBLICATIONS:
+            BLOCKED_PUBLICATIONS.append(record)
+        return "blocked_unapproved"
 
     if dry_run:
         return "dry_run"
@@ -248,6 +269,11 @@ def promote_candidates(output_root: Path, dry_run: bool) -> dict:
             skipped.append(rel_str)
             continue
         canonical_rel = candidate.relative_to(candidates_root).with_name(candidate.name[: match.start()])
+        if PUBLICATION_POLICY is None and not ALLOW_UNGATED_WRITES:
+            # Library-level fail-closed (see write_file): never promote
+            # without an explicit publication policy.
+            skipped.append(rel_str)
+            continue
         if PUBLICATION_POLICY is not None:
             approved = PUBLICATION_POLICY.get("approved_sha256", {})
             if approved.get(canonical_rel.as_posix()) != digest:
