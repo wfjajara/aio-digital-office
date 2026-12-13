@@ -213,5 +213,143 @@ class SyncDocumentsTests(unittest.TestCase):
                     self.assertGreaterEqual(second["skipped_documents"], 1)
 
 
+    def test_cache_hit_requires_size_modified_and_hash(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            dest = root / "box/report.md"
+            dest.parent.mkdir(parents=True)
+            dest.write_bytes(b"content")
+            digest = hashlib.sha256(b"content").hexdigest()
+            cached = {"size": 7, "modified": "2026-12-01T00:00:00Z", "sha256": digest}
+            self.assertTrue(module.cache_hit(root, "box/report.md", cached, 7, "2026-12-01T00:00:00Z"))
+            self.assertFalse(module.cache_hit(root, "box/report.md", cached, 8, "2026-12-01T00:00:00Z"))
+            self.assertFalse(module.cache_hit(root, "box/report.md", cached, 7, "2026-12-02T00:00:00Z"))
+            self.assertFalse(module.cache_hit(root, "box/report.md", cached, 7, None))
+            self.assertFalse(module.cache_hit(root, "box/report.md", None, 7, "2026-12-01T00:00:00Z"))
+            self.assertFalse(module.cache_hit(root, "box/missing.md", cached, 7, "2026-12-01T00:00:00Z"))
+            dest.write_bytes(b"tampered")
+            self.assertFalse(module.cache_hit(root, "box/report.md", cached, 7, "2026-12-01T00:00:00Z"))
+
+    def test_detect_stale_files_is_report_only_and_skips_failed_providers(self):
+        previous = {
+            "notion": {"pages": {"id1": {"path": "notion/Gone.md"}, "id2": {"path": "notion/Kept.md"}}},
+            "dropbox": {"files": {"dropbox/a.md": {}, "dropbox/b.md": {}}},
+            "box": {"files": {"box/old.md": {}}},
+        }
+        current = {
+            "notion": {"status": "synced", "pages": {"id2": {"path": "notion/Kept.md"}}},
+            "dropbox": {"status": "synced", "files": {"dropbox/a.md": {}}},
+            "box": {"status": "failed", "error": "boom"},
+        }
+        stale = module.detect_stale_files(previous, current)
+        self.assertEqual(stale["notion"], ["notion/Gone.md"])
+        self.assertEqual(stale["dropbox"], ["dropbox/b.md"])
+        self.assertNotIn("box", stale)
+
+    def test_inventory_candidates_reports_pending_candidates_with_age(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            module.write_file(root, "notion/page.md", b"old", False)
+            module.write_file(root, "notion/page.md", b"new", False)
+            inventory = module.inventory_candidates(root)
+            self.assertEqual(len(inventory), 1)
+            self.assertTrue(inventory[0]["path"].endswith(".candidate"))
+            self.assertGreaterEqual(inventory[0]["age_days"], 0)
+
+    def test_inventory_candidates_empty_without_candidates_dir(self):
+        with tempfile.TemporaryDirectory() as temp:
+            self.assertEqual(module.inventory_candidates(Path(temp)), [])
+
+    def test_config_loader_rejects_invalid_shapes(self):
+        cases = [
+            "sources: []\n",
+            "sources:\n  notion: not-a-mapping\n",
+            "sync: not-a-mapping\nsources:\n  notion:\n    enabled: true\n",
+            "just_a_string\n",
+        ]
+        for text in cases:
+            with self.subTest(text=text):
+                with tempfile.TemporaryDirectory() as temp:
+                    path = Path(temp) / "sync.yaml"
+                    path.write_text(text, encoding="utf-8")
+                    with self.assertRaises(module.SyncError):
+                        module.load_config(path)
+
+    def test_google_drive_incremental_skips_unchanged_file(self):
+        import sys
+        import types
+
+        export_calls = []
+
+        class FakeCredentials:
+            @staticmethod
+            def from_service_account_info(info, scopes=None):
+                return object()
+
+        class FakeExecute:
+            def __init__(self, payload):
+                self._payload = payload
+
+            def execute(self):
+                return self._payload
+
+        class FakeFiles:
+            def list(self, q=None, pageSize=None, pageToken=None, fields=None):
+                self._fields = fields
+                return FakeExecute({
+                    "files": [{
+                        "id": "file1", "name": "Report",
+                        "mimeType": "application/vnd.google-apps.document",
+                        "modifiedTime": "2026-12-01T00:00:00Z",
+                    }],
+                })
+
+            def export_media(self, fileId=None, mimeType=None):
+                export_calls.append(fileId)
+                return FakeExecute(b"# Report\n")
+
+        class FakeDrive:
+            def files(self):
+                return FakeFiles()
+
+        google_mod = types.ModuleType("google")
+        oauth2_mod = types.ModuleType("google.oauth2")
+        sa_mod = types.ModuleType("google.oauth2.service_account")
+        sa_mod.Credentials = FakeCredentials
+        discovery_mod = types.ModuleType("googleapiclient.discovery")
+        discovery_mod.build = lambda *a, **k: FakeDrive()
+        http_mod = types.ModuleType("googleapiclient.http")
+        http_mod.MediaIoBaseDownload = object
+        gapi_mod = types.ModuleType("googleapiclient")
+
+        fake_modules = {
+            "google": google_mod,
+            "google.oauth2": oauth2_mod,
+            "google.oauth2.service_account": sa_mod,
+            "googleapiclient": gapi_mod,
+            "googleapiclient.discovery": discovery_mod,
+            "googleapiclient.http": http_mod,
+        }
+        provider = {
+            "service_account_json_env": "GOOGLE_SERVICE_ACCOUNT_JSON",
+            "root_folder_id_env": "GOOGLE_DRIVE_ROOT_FOLDER_ID",
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            env = {
+                "GOOGLE_SERVICE_ACCOUNT_JSON": "{}",
+                "GOOGLE_DRIVE_ROOT_FOLDER_ID": "root1",
+            }
+            with mock.patch.dict(os.environ, env):
+                with mock.patch.dict(sys.modules, fake_modules):
+                    first = module.sync_google_drive(root, provider, False, cache=None)
+                    self.assertEqual(len(export_calls), 1)
+                    self.assertIn("google-drive/Report.md", first["files"])
+                    second = module.sync_google_drive(root, provider, False, cache={"files": first["files"]})
+                    self.assertEqual(len(export_calls), 1)
+                    self.assertGreaterEqual(second["skipped_documents"], 1)
+                    self.assertIn("google-drive/Report.md", second["files"])
+
+
 if __name__ == "__main__":
     unittest.main()

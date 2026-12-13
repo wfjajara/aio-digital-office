@@ -15,11 +15,6 @@ import requests
 import yaml
 
 
-TEXT_SUFFIXES = {
-    ".md", ".markdown", ".txt", ".csv", ".json", ".xml", ".html",
-    ".htm", ".yaml", ".yml", ".py", ".js", ".ts", ".sh", ".css",
-}
-
 # GitHub rejects any file over 100 MiB (GH001). Keep a safety margin so one
 # oversized Dropbox/Box/Drive binary can never reject the whole sync push.
 MAX_SYNC_FILE_BYTES = 90 * 1024 * 1024
@@ -115,6 +110,65 @@ def write_manifest(output_root: Path, manifest_bytes: bytes) -> None:
     """
     output_root.mkdir(parents=True, exist_ok=True)
     (output_root / "manifest.json").write_bytes(manifest_bytes)
+
+
+def cache_hit(output_root: Path, dest_rel: str, cached: dict | None, size: object, modified: str | None) -> bool:
+    """True only when size+modified match the cache AND the local file hash matches.
+
+    Fail-safe incremental check shared by the file providers: any doubt
+    (missing cache entry, missing modified stamp, missing file, hash drift)
+    means "download again", never "skip on a guess".
+    """
+    if not isinstance(cached, dict) or modified is None:
+        return False
+    if cached.get("size") != size or cached.get("modified") != modified:
+        return False
+    dest = output_root / dest_rel
+    if not dest.exists():
+        return False
+    return hashlib.sha256(dest.read_bytes()).hexdigest() == cached.get("sha256")
+
+
+def detect_stale_files(previous_sources: dict, current_sources: dict) -> dict:
+    """Report-only stale detection (DO-5 step 1): canonical paths present in
+    the previous manifest but absent from a successfully completed current
+    provider run. Providers that failed or were disabled are omitted --
+    their absence proves nothing. This never deletes anything; pruning
+    remains a separate, explicitly approved operation.
+    """
+    stale: dict[str, list[str]] = {}
+    for name, previous in previous_sources.items():
+        current = current_sources.get(name)
+        if not isinstance(previous, dict) or not isinstance(current, dict):
+            continue
+        if current.get("status") in {None, "failed", "disabled"}:
+            continue
+        if name == "notion":
+            before = {v.get("path") for v in (previous.get("pages") or {}).values() if isinstance(v, dict)}
+            after = {v.get("path") for v in (current.get("pages") or {}).values() if isinstance(v, dict)}
+        elif name in {"dropbox", "box", "google_drive"}:
+            before = set((previous.get("files") or {}).keys())
+            after = set((current.get("files") or {}).keys())
+        else:
+            continue
+        stale[name] = sorted(p for p in (before - after) if p)
+    return stale
+
+
+def inventory_candidates(output_root: Path) -> list[dict]:
+    """Report-only inventory of pending .candidates snapshots with age (DO-5)."""
+    candidates_root = output_root / ".candidates"
+    if not candidates_root.exists():
+        return []
+    now = time.time()
+    inventory = []
+    for candidate in sorted(candidates_root.rglob("*.candidate")):
+        age_days = round(max(0.0, now - candidate.stat().st_mtime) / 86400, 2)
+        inventory.append({
+            "path": str(candidate.relative_to(output_root)),
+            "age_days": age_days,
+        })
+    return inventory
 
 
 def promote_candidates(output_root: Path, dry_run: bool) -> dict:
@@ -497,7 +551,7 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
     }
 
 
-def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
+def sync_box(output_root: Path, provider: dict, dry_run: bool, cache: dict | None = None) -> dict:
     import json as json_module
     import requests as http
     from boxsdk import JWTAuth, Client
@@ -511,10 +565,13 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
     count = 0
     candidate_count = 0
     skipped_oversized = 0
+    skipped_incremental = 0
     oversized_files: list[dict] = []
+    cached_files = cache.get("files") if isinstance(cache, dict) and isinstance(cache.get("files"), dict) else {}
+    files_cache: dict = {}
 
     def walk(current_folder, relative_prefix: str) -> None:
-        nonlocal count, candidate_count, skipped_oversized
+        nonlocal count, candidate_count, skipped_oversized, skipped_incremental
         offset = 0
         while True:
             items = current_folder.get_items(limit=100, offset=offset)
@@ -526,10 +583,19 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
                         safe_name(part)
                         for part in f"{relative_prefix}/{item.name}".strip("/").split("/")
                     )
+                    dest_rel = f"box/{relative}"
                     item_size = getattr(item, "size", None)
+                    modified_value = getattr(item, "modified_at", None)
+                    modified = modified_value.isoformat() if hasattr(modified_value, "isoformat") else (str(modified_value) if modified_value else None)
+                    cached = cached_files.get(dest_rel)
+                    if cache_hit(output_root, dest_rel, cached, item_size, modified):
+                        skipped_incremental += 1
+                        files_cache[dest_rel] = cached
+                        count += 1
+                        continue
                     if is_oversized(item_size):
                         skipped_oversized += 1
-                        oversized_files.append({"path": f"box/{relative}", "size": item_size})
+                        oversized_files.append({"path": dest_rel, "size": item_size})
                         print(
                             f"Box skipped oversized entry (>{MAX_SYNC_FILE_BYTES} bytes; GitHub limit) name={item.name!r}",
                             file=sys.stderr,
@@ -543,10 +609,20 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
                     )
                     response.raise_for_status()
                     write_result = write_file(
-                        output_root, f"box/{relative}", response.content, dry_run
+                        output_root, dest_rel, response.content, dry_run
                     )
                     if write_result in {"candidate_created", "candidate_exists"}:
                         candidate_count += 1
+                    if write_result in {"created", "unchanged"}:
+                        dest = output_root / dest_rel
+                        if dest.exists():
+                            files_cache[dest_rel] = {
+                                "size": item_size,
+                                "modified": modified,
+                                "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
+                            }
+                    elif dest_rel in cached_files:
+                        files_cache[dest_rel] = cached_files[dest_rel]
                     count += 1
                 elif item.type == "folder":
                     nested = client.folder(folder_id=item.id)
@@ -564,22 +640,14 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
         "root": root_id,
         "documents": count,
         "candidate_documents": candidate_count,
+        "skipped_documents": skipped_incremental,
         "skipped_oversized": skipped_oversized,
         "oversized_files": oversized_files,
+        "files": files_cache,
     }
 
 
-def google_export_mime(suffix: str) -> tuple[str, str]:
-    if suffix in {".doc", ".docx"}:
-        return "application/vnd.google-apps.document", ".md"
-    if suffix in {".xls", ".xlsx"}:
-        return "application/vnd.google-apps.spreadsheet", ".csv"
-    if suffix in {".ppt", ".pptx"}:
-        return "application/vnd.google-apps.presentation", ".txt"
-    return "", suffix
-
-
-def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
+def sync_google_drive(output_root: Path, provider: dict, dry_run: bool, cache: dict | None = None) -> dict:
     import base64
     from google.oauth2 import service_account
     from googleapiclient.discovery import build
@@ -602,10 +670,13 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
     count = 0
     candidate_count = 0
     skipped_oversized = 0
+    skipped_incremental = 0
     oversized_files: list[dict] = []
+    cached_files = cache.get("files") if isinstance(cache, dict) and isinstance(cache.get("files"), dict) else {}
+    files_cache: dict = {}
 
     def walk(folder_id: str, relative_prefix: str) -> None:
-        nonlocal count, candidate_count, skipped_oversized
+        nonlocal count, candidate_count, skipped_oversized, skipped_incremental
         page_token = None
         while True:
             query = f"'{folder_id}' in parents and trashed=false"
@@ -613,7 +684,7 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
                 q=query,
                 pageSize=100,
                 pageToken=page_token,
-                fields="nextPageToken,files(id,name,mimeType,size)",
+                fields="nextPageToken,files(id,name,mimeType,size,modifiedTime)",
             ).execute()
             for file in response.get("files", []):
                 name = safe_name(file["name"])
@@ -623,26 +694,48 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
                         f"{relative_prefix}/{name}".strip("/"),
                     )
                     continue
+                # Destination is derived from the MIME type before any download
+                # so the incremental cache can skip unchanged files (DO-3).
+                if file["mimeType"] == "application/vnd.google-apps.document":
+                    relative = str(Path(name).with_suffix(".md"))
+                elif file["mimeType"] == "application/vnd.google-apps.spreadsheet":
+                    relative = str(Path(name).with_suffix(".csv"))
+                elif file["mimeType"] == "application/vnd.google-apps.presentation":
+                    relative = str(Path(name).with_suffix(".txt"))
+                else:
+                    relative = name
+                relative = "/".join(
+                    safe_name(part)
+                    for part in f"{relative_prefix}/{relative}".strip("/").split("/")
+                )
+                dest_rel = f"google-drive/{relative}"
+                raw_size = file.get("size")
+                # Drive API reports size as a string; normalize so the
+                # oversized guard and cache compare real integers.
+                file_size = int(raw_size) if isinstance(raw_size, str) and raw_size.isdigit() else raw_size
+                modified = file.get("modifiedTime")
+                cached = cached_files.get(dest_rel)
+                if file["mimeType"] != "application/vnd.google-apps.folder" and cache_hit(output_root, dest_rel, cached, file_size, modified):
+                    skipped_incremental += 1
+                    files_cache[dest_rel] = cached
+                    count += 1
+                    continue
                 if file["mimeType"] == "application/vnd.google-apps.document":
                     content = drive.files().export_media(
                         fileId=file["id"], mimeType="text/markdown"
                     ).execute()
-                    relative = str(Path(name).with_suffix(".md"))
                 elif file["mimeType"] == "application/vnd.google-apps.spreadsheet":
                     content = drive.files().export_media(
                         fileId=file["id"], mimeType="text/csv"
                     ).execute()
-                    relative = str(Path(name).with_suffix(".csv"))
                 elif file["mimeType"] == "application/vnd.google-apps.presentation":
                     content = drive.files().export_media(
                         fileId=file["id"], mimeType="text/plain"
                     ).execute()
-                    relative = str(Path(name).with_suffix(".txt"))
                 else:
-                    file_size = file.get("size")
                     if is_oversized(file_size):
                         skipped_oversized += 1
-                        oversized_files.append({"path": name, "size": file_size})
+                        oversized_files.append({"path": dest_rel, "size": file_size})
                         print(
                             f"Google Drive skipped oversized entry (>{MAX_SYNC_FILE_BYTES} bytes; GitHub limit) name={file['name']!r}",
                             file=sys.stderr,
@@ -655,16 +748,21 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
                     while not done:
                         _, done = downloader.next_chunk()
                     content = buffer.getvalue()
-                    relative = name
-                relative = "/".join(
-                    safe_name(part)
-                    for part in f"{relative_prefix}/{relative}".strip("/").split("/")
-                )
                 write_result = write_file(
-                    output_root, f"google-drive/{relative}", content, dry_run
+                    output_root, dest_rel, content, dry_run
                 )
                 if write_result in {"candidate_created", "candidate_exists"}:
                     candidate_count += 1
+                if write_result in {"created", "unchanged"}:
+                    dest = output_root / dest_rel
+                    if dest.exists():
+                        files_cache[dest_rel] = {
+                            "size": file_size,
+                            "modified": modified,
+                            "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
+                        }
+                elif dest_rel in cached_files:
+                    files_cache[dest_rel] = cached_files[dest_rel]
                 count += 1
             page_token = response.get("nextPageToken")
             if not page_token:
@@ -678,16 +776,27 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
         "root": root_id,
         "documents": count,
         "candidate_documents": candidate_count,
+        "skipped_documents": skipped_incremental,
         "skipped_oversized": skipped_oversized,
         "oversized_files": oversized_files,
+        "files": files_cache,
     }
 
 
 def load_config(path: Path) -> dict:
     with path.open("r", encoding="utf-8") as handle:
         config = yaml.safe_load(handle)
-    if not isinstance(config, dict) or "sources" not in config:
-        raise SyncError("Invalid sync configuration")
+    if not isinstance(config, dict):
+        raise SyncError("Invalid sync configuration: top level must be a mapping")
+    sources = config.get("sources")
+    if not isinstance(sources, dict) or not sources:
+        raise SyncError("Invalid sync configuration: 'sources' must be a non-empty mapping")
+    for name, provider in sources.items():
+        if not isinstance(provider, dict):
+            raise SyncError(f"Invalid sync configuration: source {name!r} must be a mapping")
+    sync_section = config.get("sync", {})
+    if not isinstance(sync_section, dict):
+        raise SyncError("Invalid sync configuration: 'sync' must be a mapping")
     return config
 
 
@@ -733,14 +842,20 @@ def main() -> int:
             manifest["sources"][name] = {"status": "disabled"}
             continue
         try:
-            if name in ("notion", "dropbox"):
-                manifest["sources"][name] = runner(output_root, provider, args.dry_run, existing_sources.get(name))
-            else:
-                manifest["sources"][name] = runner(output_root, provider, args.dry_run)
+            # All four providers accept the previous manifest entry as an
+            # incremental cache (DO-3); runners that cannot prove a hit
+            # fall back to a full download (fail-safe).
+            manifest["sources"][name] = runner(output_root, provider, args.dry_run, existing_sources.get(name))
         except Exception as exc:
             failures.append(name)
             manifest["sources"][name] = {"status": "failed", "error": str(exc)}
             print(f"{name}: failed: {exc}", file=sys.stderr)
+
+    # Report-only lifecycle visibility (DO-5 step 1): stale paths and pending
+    # candidates are recorded in the manifest, never deleted automatically.
+    # `prune_stale_files` stays unwired on purpose until pruning is approved.
+    manifest["stale_files"] = detect_stale_files(existing_sources, manifest["sources"])
+    manifest["candidate_files"] = inventory_candidates(output_root)
 
     if not args.dry_run:
         manifest_bytes = json.dumps(manifest, indent=2, sort_keys=True).encode("utf-8")
