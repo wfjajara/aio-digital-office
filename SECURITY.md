@@ -39,3 +39,7 @@ Report suspected:
 - If a credential may be exposed, revoke/rotate it with the issuing provider immediately and then notify the maintainer.
 - Do not access, modify, delete, or exfiltrate data beyond what is necessary to demonstrate the issue.
 - Preserve minimal evidence with secrets and personal data redacted.
+
+## Additional security guidance
+
+See [Public Repository Security Baseline](docs/security/PUBLIC-REPOSITORY-SECURITY-BASELINE.md) for secret handling, GitHub Actions controls, credential metadata, incident response, and the staged security implementation plan.
