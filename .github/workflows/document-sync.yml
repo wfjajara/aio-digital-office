@@ -1,8 +1,7 @@
 name: Synchronize documentation sources
 
 on:
-  schedule:
-    - cron: "0 6 * * *"
+  # Manual-only operation: external synchronization is not scheduled.
   workflow_dispatch:
     inputs:
       promote_candidates:
