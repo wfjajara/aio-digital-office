@@ -351,5 +351,60 @@ class SyncDocumentsTests(unittest.TestCase):
                     self.assertIn("google-drive/Report.md", second["files"])
 
 
+
+    def test_publication_gate_denies_unapproved_content_without_writing_candidate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            content = b"private source material"
+            with mock.patch.object(module, "PUBLICATION_POLICY", {"mode": "sha256_allowlist", "approved_sha256": {}}):
+                module.BLOCKED_PUBLICATIONS.clear()
+                result = module.write_file(root, "dropbox/private.md", content, False)
+            self.assertEqual(result, "blocked_unapproved")
+            self.assertFalse((root / "dropbox/private.md").exists())
+            self.assertFalse((root / ".candidates").exists())
+            self.assertEqual(module.BLOCKED_PUBLICATIONS[0]["path"], "dropbox/private.md")
+            self.assertEqual(module.BLOCKED_PUBLICATIONS[0]["sha256"], hashlib.sha256(content).hexdigest())
+
+    def test_publication_gate_requires_exact_path_and_sha256(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            content = b"approved public snapshot"
+            digest = hashlib.sha256(content).hexdigest()
+            policy = {"mode": "sha256_allowlist", "approved_sha256": {"dropbox/approved.md": digest}}
+            with mock.patch.object(module, "PUBLICATION_POLICY", policy):
+                module.BLOCKED_PUBLICATIONS.clear()
+                result = module.write_file(root, "dropbox/approved.md", content, False)
+                denied = module.write_file(root, "dropbox/other.md", content, False)
+            self.assertEqual(result, "created")
+            self.assertEqual(denied, "blocked_unapproved")
+            self.assertEqual((root / "dropbox/approved.md").read_bytes(), content)
+            self.assertFalse((root / "dropbox/other.md").exists())
+
+    def test_publication_gate_rejects_changed_hash_without_overwriting_canonical(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            original = b"approved version"
+            changed = b"unapproved changed version"
+            (root / "dropbox").mkdir()
+            (root / "dropbox/report.md").write_bytes(original)
+            policy = {"mode": "sha256_allowlist", "approved_sha256": {"dropbox/report.md": hashlib.sha256(original).hexdigest()}}
+            with mock.patch.object(module, "PUBLICATION_POLICY", policy):
+                module.BLOCKED_PUBLICATIONS.clear()
+                result = module.write_file(root, "dropbox/report.md", changed, False)
+            self.assertEqual(result, "blocked_unapproved")
+            self.assertEqual((root / "dropbox/report.md").read_bytes(), original)
+
+    def test_promote_candidates_requires_exact_hash_approval(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            module.write_file(root, "notion/page.md", b"old", False)
+            module.write_file(root, "notion/page.md", b"new", False)
+            policy = {"mode": "sha256_allowlist", "approved_sha256": {}}
+            with mock.patch.object(module, "PUBLICATION_POLICY", policy):
+                summary = module.promote_candidates(root, False)
+            self.assertEqual(summary["promoted"], 0)
+            self.assertEqual(summary["skipped"], 1)
+            self.assertEqual((root / "notion/page.md").read_bytes(), b"old")
+
 if __name__ == "__main__":
     unittest.main()
