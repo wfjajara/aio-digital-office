@@ -4,10 +4,19 @@ __pycache__/
 
 # Environment & Secrets (AIOX)
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
 *.key
 *.pem
+*.p12
+*.pfx
+*.p8
+*.jks
+*.keystore
+.secrets/
+secrets.local/
+credentials.local/
+*.log
 
 # Dependencies (AIOX)
 node_modules/
@@ -16,7 +25,6 @@ node_modules
 # Build & Logs (AIOX)
 dist/
 build/
-*.log
 logs/
 
 # IDE & OS (AIOX)
