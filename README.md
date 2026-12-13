@@ -2,7 +2,7 @@
 
 Institutional repository for the global architecture, governance, module boundaries, shared-platform ownership, contracts, and engineering standards of the AIO Digital Office ecosystem.
 
-> **Visibility divergence (2026-12-13):** GitHub currently reports this repository as public, while earlier records described it as private. This classification divergence is registered in the N4 execution report and awaits explicit CEO confirmation; no visibility change is made by engineering action alone.
+> **Visibility (confirmed by the CEO, 2026-12-13):** this repository is intentionally public so the project can use free GitHub Actions resources. Because everything committed is permanently public, credentials must never enter the repository — see [`SECURITY.md`](SECURITY.md) for the never-expose list and active defenses (Secret Scanning + Push Protection enabled).
 
 ## Product identity
 
