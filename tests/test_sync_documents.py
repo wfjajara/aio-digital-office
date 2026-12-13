@@ -67,6 +67,12 @@ class SyncDocumentsTests(unittest.TestCase):
             self.assertEqual((root / "manifest.json").read_bytes(), b"new manifest")
             self.assertFalse((root / ".candidates").exists())
 
+    def test_is_oversized_uses_github_safe_margin(self):
+        self.assertFalse(module.is_oversized(None))
+        self.assertFalse(module.is_oversized(module.MAX_SYNC_FILE_BYTES))
+        self.assertTrue(module.is_oversized(module.MAX_SYNC_FILE_BYTES + 1))
+        self.assertLess(module.MAX_SYNC_FILE_BYTES, 100 * 1024 * 1024)
+
     def test_write_file_does_not_overwrite_existing_candidate(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

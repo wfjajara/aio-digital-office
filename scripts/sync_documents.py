@@ -20,6 +20,14 @@ TEXT_SUFFIXES = {
     ".htm", ".yaml", ".yml", ".py", ".js", ".ts", ".sh", ".css",
 }
 
+# GitHub rejects any file over 100 MiB (GH001). Keep a safety margin so one
+# oversized Dropbox/Box/Drive binary can never reject the whole sync push.
+MAX_SYNC_FILE_BYTES = 90 * 1024 * 1024
+
+
+def is_oversized(size: object) -> bool:
+    return isinstance(size, (int, float)) and size > MAX_SYNC_FILE_BYTES
+
 
 class SyncError(RuntimeError):
     pass
@@ -384,11 +392,13 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
     skipped_unsupported = 0
     skipped_missing = 0
     skipped_incremental = 0
+    skipped_oversized = 0
+    oversized_files: list[dict] = []
     cached_files = cache.get("files") if isinstance(cache, dict) and isinstance(cache.get("files"), dict) else {}
     files_cache: dict = {}
 
     def walk(folder_path: str, relative_prefix: str) -> None:
-        nonlocal count, candidate_count, skipped_unsupported, skipped_missing, skipped_incremental
+        nonlocal count, candidate_count, skipped_unsupported, skipped_missing, skipped_incremental, skipped_oversized
         entries = client.files_list_folder(folder_path)
         while True:
             for entry in entries.entries:
@@ -408,6 +418,15 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
                             files_cache[dest_rel] = cached
                             count += 1
                             continue
+                    entry_size = getattr(entry, "size", None)
+                    if is_oversized(entry_size):
+                        skipped_oversized += 1
+                        oversized_files.append({"path": dest_rel, "size": entry_size})
+                        print(
+                            f"Dropbox skipped oversized entry (>{MAX_SYNC_FILE_BYTES} bytes; GitHub limit) ({dropbox_entry_context(entry)})",
+                            file=sys.stderr,
+                        )
+                        continue
                     try:
                         _, response = client.files_download(entry.path_lower)
                     except dropbox.exceptions.ApiError as exc:
@@ -463,7 +482,7 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
 
     walk(root_folder, "")
 
-    status = sync_status(candidate_count, skipped_unsupported + skipped_missing)
+    status = sync_status(candidate_count, skipped_unsupported + skipped_missing + skipped_oversized)
     return {
         "status": status,
         "root": root_folder,
@@ -472,6 +491,8 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
         "skipped_unsupported": skipped_unsupported,
         "skipped_missing": skipped_missing,
         "skipped_documents": skipped_incremental,
+        "skipped_oversized": skipped_oversized,
+        "oversized_files": oversized_files,
         "files": files_cache,
     }
 
@@ -489,9 +510,11 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     count = 0
     candidate_count = 0
+    skipped_oversized = 0
+    oversized_files: list[dict] = []
 
     def walk(current_folder, relative_prefix: str) -> None:
-        nonlocal count, candidate_count
+        nonlocal count, candidate_count, skipped_oversized
         offset = 0
         while True:
             items = current_folder.get_items(limit=100, offset=offset)
@@ -503,6 +526,15 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
                         safe_name(part)
                         for part in f"{relative_prefix}/{item.name}".strip("/").split("/")
                     )
+                    item_size = getattr(item, "size", None)
+                    if is_oversized(item_size):
+                        skipped_oversized += 1
+                        oversized_files.append({"path": f"box/{relative}", "size": item_size})
+                        print(
+                            f"Box skipped oversized entry (>{MAX_SYNC_FILE_BYTES} bytes; GitHub limit) name={item.name!r}",
+                            file=sys.stderr,
+                        )
+                        continue
                     download_url = client.file(file_id=item.id).get_download_url()
                     response = http.get(
                         download_url,
@@ -526,12 +558,14 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(folder, "")
 
-    status = sync_status(candidate_count)
+    status = sync_status(candidate_count, skipped_oversized)
     return {
         "status": status,
         "root": root_id,
         "documents": count,
         "candidate_documents": candidate_count,
+        "skipped_oversized": skipped_oversized,
+        "oversized_files": oversized_files,
     }
 
 
@@ -567,9 +601,11 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     count = 0
     candidate_count = 0
+    skipped_oversized = 0
+    oversized_files: list[dict] = []
 
     def walk(folder_id: str, relative_prefix: str) -> None:
-        nonlocal count, candidate_count
+        nonlocal count, candidate_count, skipped_oversized
         page_token = None
         while True:
             query = f"'{folder_id}' in parents and trashed=false"
@@ -577,7 +613,7 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
                 q=query,
                 pageSize=100,
                 pageToken=page_token,
-                fields="nextPageToken,files(id,name,mimeType)",
+                fields="nextPageToken,files(id,name,mimeType,size)",
             ).execute()
             for file in response.get("files", []):
                 name = safe_name(file["name"])
@@ -603,6 +639,15 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
                     ).execute()
                     relative = str(Path(name).with_suffix(".txt"))
                 else:
+                    file_size = file.get("size")
+                    if is_oversized(file_size):
+                        skipped_oversized += 1
+                        oversized_files.append({"path": name, "size": file_size})
+                        print(
+                            f"Google Drive skipped oversized entry (>{MAX_SYNC_FILE_BYTES} bytes; GitHub limit) name={file['name']!r}",
+                            file=sys.stderr,
+                        )
+                        continue
                     request = drive.files().get_media(fileId=file["id"])
                     buffer = io.BytesIO()
                     downloader = MediaIoBaseDownload(buffer, request)
@@ -627,12 +672,14 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool) -> dict:
 
     walk(root_id, "")
 
-    status = sync_status(candidate_count)
+    status = sync_status(candidate_count, skipped_oversized)
     return {
         "status": status,
         "root": root_id,
         "documents": count,
         "candidate_documents": candidate_count,
+        "skipped_oversized": skipped_oversized,
+        "oversized_files": oversized_files,
     }
 
 
