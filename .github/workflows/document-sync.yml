@@ -11,21 +11,20 @@ on:
         default: false
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: document-sync
   cancel-in-progress: false
 
-# Least privilege by default; the sync job alone elevates to contents: write
-# (needed to push synchronized snapshots as github-actions[bot]).
-permissions:
-  contents: read
+# Least privilege by default; only the sync job can write synchronized snapshots.
 
 jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout
