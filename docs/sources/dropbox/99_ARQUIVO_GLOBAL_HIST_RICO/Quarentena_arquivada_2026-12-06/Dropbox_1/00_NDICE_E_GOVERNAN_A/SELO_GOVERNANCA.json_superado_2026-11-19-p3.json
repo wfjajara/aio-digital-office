@@ -1,0 +1,265 @@
+{
+  "norma": "SELO DE GOVERNANÇA",
+  "versao": "2.4",
+  "gerado_em": "2026-11-18T03:16:00-0400",
+  "pasta": "00 — ÍNDICE E GOVERNANÇA",
+  "authority": "WFJA",
+  "excluidos": [
+    "NS-LOG-DRIVES.md",
+    "SELO_GOVERNANCA.json"
+  ],
+  "nota_exclusao": "NS-LOG-DRIVES.md é append-only; o selo não se auto-inclui.",
+  "ancora_externa": {
+    "pacote": "AI Drive /Governanca_Dropbox_final.zip",
+    "hash": "AI Drive /ANCORA.sha256"
+  },
+  "protecao": "detecção + restauração (sem credencial separada, decisão do dono 2026-11-07)",
+  "instrucao": "python3 verificar_governanca.py",
+  "recalculado_em": "2026-11-18T19:00:00-0400",
+  "motivo_recalc": "Autorizado pelo dono (opcao A, 2026-11-18): LLM-ENTRY.md (secao 7) e padrao_raiz_manifest.json (blocos selo/selo_status/decisao_2026_11_18) atualizados para refletir a reancoragem e o selo v2.4. Ambos regravados no Dropbox com backup byte-exato; file_id/content_hash/bytes/server_modified atualizados. Pacote de restauracao reancorado no AI Drive apos a gravacao. Correcao P2 (2026-11-18, autorizada por WFJA): NS-D 1.4 confirmada como norma prevalecente; NS-D 1.3 marcada superada; LLM-ENTRY, padrao_raiz_manifest e LEIA-ME alinhados. Backups byte-exatos em 98 — QUARENTENA DE RECONCILIAÇÃO/Dropbox/00 — ÍNDICE E GOVERNANÇA (sufixo -p2).",
+  "selo_sha256_metodo": "SHA-256 do JSON canonico de 'arquivos' (chaves ordenadas, sem espacos, UTF-8): sha256(json.dumps(selo['arquivos'], sort_keys=True, separators=(',',':'), ensure_ascii=False).encode('utf-8')). Recalculado na v2.4 sobre o dicionario final; o tripwire usa o campo apenas como rotulo, nao o valida.",
+  "arquivos": {
+    "2026-11-08 — Inventário Dropbox — v1.0.md": {
+      "content_hash": "a3953f6da09769c7416d03a0d0630492da01f453fbcf5014a7adf0c85d267ac5",
+      "bytes": 5166,
+      "server_modified": "2026-11-08T17:05:13Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFXA"
+    },
+    "2026-11-08 — Inventário Dropbox — v1.1.md": {
+      "content_hash": "6af20938c1512aea42c278ca5c19b494c72f2bf832e6bf9698945afd8b3330b9",
+      "bytes": 6038,
+      "server_modified": "2026-11-08T17:09:49Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFXQ"
+    },
+    "2026-11-08 — Pendências de registro DRIVES — v1.0.md": {
+      "content_hash": "d66df56dd754c4d7904cf56797945052daadc41acd7ef2d81e1deab3c84c4b42",
+      "bytes": 2564,
+      "server_modified": "2026-11-08T17:16:31Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFXg"
+    },
+    "AUDITORIA DROPBOX — 2026-11-18.md": {
+      "content_hash": "367e72ceabd961a83420515fd2b58e4f2931fde644ce7f834e82edee76c084fc",
+      "bytes": 3525,
+      "server_modified": "2026-11-18T05:11:55Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAOvA"
+    },
+    "AUDITORIA DROPBOX — Duplicatas — 2026-11-18.md": {
+      "content_hash": "8c4fbb1e2cdc87d60ea147a0bea37e051df1d49094c24328325ac34e7923e0ab",
+      "bytes": 2521,
+      "server_modified": "2026-11-18T06:10:20Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO4A"
+    },
+    "INDICE — ONDE SALVO ISSO.md": {
+      "content_hash": "ec298e2113f895b11e66c2da0ad3fddbef0121dfafd9770f9605ed1d66ff4e11",
+      "bytes": 2118,
+      "server_modified": "2026-11-07T23:41:34Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFQQ"
+    },
+    "LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR).md": {
+      "content_hash": "68f95e4a97c78ca95516eafdec04b7be404b305767d160f40f83117981feda8c",
+      "bytes": 1764,
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO9w",
+      "server_modified": "2026-11-18T23:00:02Z"
+    },
+    "LLM-ENTRY.md": {
+      "content_hash": "79308fdffd1a15ea3c9a8a79b8c7f1c0ccf0ff38962eee05fb60a11d94dd4e08",
+      "bytes": 5879,
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO9Q",
+      "server_modified": "2026-11-18T23:00:00Z"
+    },
+    "METADADOS — 00 INDICE GOVERNANCA — 2026-11-18.md": {
+      "content_hash": "31aa8185746e0d379f23503291f1fdbbcc7b6a3c45e43e4e3a85fcafbf56019d",
+      "bytes": 155347,
+      "server_modified": "2026-11-18T05:40:33Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO2w"
+    },
+    "METADADOS — 01 AIO MONEY PTBR — 2026-11-18.md": {
+      "content_hash": "ab11cefebf25fc880be2d42940cf98681a60e6cfea4306ff97f7949e018bf737",
+      "bytes": 38539,
+      "server_modified": "2026-11-18T05:41:26Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO3g"
+    },
+    "METADADOS — 01 PROJETOS ATIVOS — 2026-11-18.md": {
+      "content_hash": "16aeda2698f650b2595d4f00cb008d43c99ff74826cfc6691a56844a39c02aaf",
+      "bytes": 1391,
+      "server_modified": "2026-11-18T05:38:31Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO1Q"
+    },
+    "METADADOS — 02 AIO MONEY EN — 2026-11-18.md": {
+      "content_hash": "72984d7087a1155fa8004f92f9c8f44bd6a433f46cf4e4edd64cf4cdaaa4ade5",
+      "bytes": 39427,
+      "server_modified": "2026-11-18T05:41:11Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO3Q"
+    },
+    "METADADOS — 04 AIO OPERACAO — 2026-11-18.md": {
+      "content_hash": "a711f36f652aebf44ef59c2a6bc5a1c0d55992eff22ea45f9157eb169ecaa82c",
+      "bytes": 6119,
+      "server_modified": "2026-11-18T05:40:52Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO3A"
+    },
+    "METADADOS — 05 SISTEMAS COMPARTILHADOS — 2026-11-18.md": {
+      "content_hash": "286354bb961db974683c7078a29358aec48994dac224268b15f7698ee3b7b329",
+      "bytes": 28769,
+      "server_modified": "2026-11-18T05:39:48Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO2A"
+    },
+    "METADADOS — 06 CENTRAL DE PROJETOS — 2026-11-18.md": {
+      "content_hash": "92ad1f5714ca2b0e7c0411c2b30e9c482a863cce18fea82678ca6631d8ca0426",
+      "bytes": 192,
+      "server_modified": "2026-11-18T05:38:49Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO1w"
+    },
+    "METADADOS — 07 ECOSYSTEM — 2026-11-18.md": {
+      "content_hash": "c76661d93c35ad53f472329e2f420d1b275dae969b39323c1f6cf6ce2af32257",
+      "bytes": 41657,
+      "server_modified": "2026-11-18T05:38:30Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO1A"
+    },
+    "METADADOS — 98 QUARENTENA — 2026-11-18.md": {
+      "content_hash": "d21708309043ea8f340bd29fbf43f841f026ee6bd65fb483872608ee0b80ac27",
+      "bytes": 114714,
+      "server_modified": "2026-11-18T05:38:32Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO1g"
+    },
+    "METADADOS — 99 ARQUIVO GLOBAL — 2026-11-18.md": {
+      "content_hash": "9e50ebe3b4b7875bca3ec70b1f645048a433b838761ff3ffc59bbad4208244a7",
+      "bytes": 122260,
+      "server_modified": "2026-11-18T05:40:03Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO2Q"
+    },
+    "METADADOS — Memoria LLM — 2026-11-18.md": {
+      "content_hash": "32f259919a17a27242d6bfa2b8f8e7afaa0a180f6aff73e60b15eb73683bf81f",
+      "bytes": 217290,
+      "server_modified": "2026-11-18T05:40:17Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO2g"
+    },
+    "METADADOS — outros — 2026-11-18.md": {
+      "content_hash": "984e66da5b2a1e2811687921f44b58f5fe130312c2324fe79d543b584b0e5c64",
+      "bytes": 234866,
+      "server_modified": "2026-11-18T05:38:30Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO0w"
+    },
+    "NS-D 1.0 — Contrato de Pastas dos Drives.md": {
+      "content_hash": "571daf845ee6bef8197a593403abd4668e3b73ef841dbc321f463ff44c651fea",
+      "bytes": 5475,
+      "server_modified": "2026-11-17T00:56:09Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFig"
+    },
+    "NS-D 1.3 — Contrato de Pastas dos Drives.md": {
+      "content_hash": "4a31610e6e893fb23decd6ee528236346abecda0d1535c2cfe50e3d5c651c59b",
+      "bytes": 5784,
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO9A",
+      "server_modified": "2026-11-18T22:59:59Z"
+    },
+    "NS-D 1.4 — Contrato de Pastas dos Drives (Mapa Harmonia GPT) — 2026-11-17.md": {
+      "content_hash": "af456c8f63f0481dd504fd1fca32b6558436a57527582ef04e939714eaabfff2",
+      "bytes": 3598,
+      "server_modified": "2026-11-17T20:14:04Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAK-w"
+    },
+    "POLITICA_DE_ACESSO.md": {
+      "content_hash": "cfc9a81a7a8ae9ea5626761628ee3826e168c10768b243f3b5b31ef3cc4618d6",
+      "bytes": 1457,
+      "server_modified": "2026-11-07T23:51:36Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFUw"
+    },
+    "_PADRAO_ESTRUTURA_v1.1.md": {
+      "content_hash": "4bcf33d18bcc87220361381d0cda2c2650b234de70aa5a684516664c34ee8f03",
+      "bytes": 9292,
+      "server_modified": "2026-11-07T23:25:42Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFKg"
+    },
+    "_PADRAO_ESTRUTURA_v1.md": {
+      "content_hash": "dc6b8a8ec2501cd3d92263c81235084c17653fe1b8a90ad9ae2aaa2e36d127e7",
+      "bytes": 7346,
+      "server_modified": "2026-11-17T00:56:10Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFkg"
+    },
+    "conector.py": {
+      "content_hash": "33ac1a2769963867586f632b104164ce3b30ca00f044504411dc91d158cbd33d",
+      "bytes": 1255,
+      "server_modified": "2026-11-07T23:48:41Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFSw"
+    },
+    "padrao_raiz_manifest.json": {
+      "content_hash": "d1cab65950baeca3bbcf33efb039d2c0add933e4c8c452764e5c92415eb72cc3",
+      "bytes": 4989,
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO9g",
+      "server_modified": "2026-11-18T23:00:01Z"
+    },
+    "restaurar_governanca.py": {
+      "content_hash": "651f4a7d05cc3a19779957c23ec91463497654d4da8efade026df3697247258a",
+      "bytes": 2530,
+      "server_modified": "2026-11-07T23:35:46Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFNQ"
+    },
+    "verificar_governanca.py": {
+      "content_hash": "d1facb8eb8c854a6d873060bc7fda74f4e4c6c01fb636199e8878b0e29b62e01",
+      "bytes": 3354,
+      "server_modified": "2026-11-07T23:41:31Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFQA"
+    },
+    "ÂNCORA_EXTERNA.md": {
+      "content_hash": "f033dcc6fbc1894cbc725dcaeb127e066ea6bfe432a9fbe045ea62667e1d00d0",
+      "bytes": 1521,
+      "server_modified": "2026-11-07T23:37:07Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFOw"
+    },
+    "ÍNDICE MESTRE — Dropbox — 2026-11-18.md": {
+      "content_hash": "c22bcb2ca4ccb4ea258e080fac8be19e88565e1d7f2314175de8680c8f61c1cb",
+      "bytes": 4933,
+      "server_modified": "2026-11-18T05:34:04Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAO0g"
+    }
+  },
+  "selo_sha256": "bcfd95ba426721637740188da3f7aca32653d7537426a63cb0ab4a89eb86fc41",
+  "correcao_p1": {
+    "em": "2026-11-18T17:06:41-0400",
+    "autorizado_por": "WFJA",
+    "arquivo": "LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR).md",
+    "motivo": "Correcao P1: manifesto de 11 para 9 pastas permitidas; original preservado em 98 — QUARENTENA DE RECONCILIAÇÃO/Dropbox/00 — ÍNDICE E GOVERNANÇA/LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR) — superado 2026-11-18.md",
+    "anterior": {
+      "content_hash": "91b2eee198b3ef5d3e243c88fa5cd5d03255fe787e393e94f0c34a23aef00c62",
+      "bytes": 1614,
+      "server_modified": "2026-11-07T23:51:41Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFVA"
+    }
+  },
+  "correcao_p2": {
+    "em": "2026-11-18T19:00:00-0400",
+    "autorizado_por": "WFJA",
+    "decisao": "Prevalece NS-D 1.4 (2026-11-17); NS-D 1.3 passa a superada/historico. Nada foi apagado nem movido.",
+    "arquivos": [
+      "NS-D 1.3 — Contrato de Pastas dos Drives.md",
+      "LLM-ENTRY.md",
+      "padrao_raiz_manifest.json",
+      "LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR).md"
+    ],
+    "anterior": {
+      "NS-D 1.3 — Contrato de Pastas dos Drives.md": {
+        "content_hash": "4b6c37baa9ba5eac839d71c70bcb9164ac167b3f3dafcc38aa8f1866d6834728",
+        "bytes": 5656,
+        "server_modified": "2026-11-07T23:51:33Z",
+        "file_id": "id:R0dSpLSZfuUAAAAAAAAFUg"
+      },
+      "LLM-ENTRY.md": {
+        "content_hash": "7e8c3d3d5f8b5532ccdc3bc35b907dab61a551ed97128fa3b325e3e60b12910e",
+        "bytes": 5571,
+        "server_modified": "2026-11-18T07:16:30Z",
+        "file_id": "id:R0dSpLSZfuUAAAAAAAAO5w"
+      },
+      "padrao_raiz_manifest.json": {
+        "content_hash": "bffac920668534184cb59a1c60c507e2bced4fcb5cc0bf50849f2459b9bb9a1e",
+        "bytes": 4627,
+        "server_modified": "2026-11-18T07:16:57Z",
+        "file_id": "id:R0dSpLSZfuUAAAAAAAAO6A"
+      },
+      "LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR).md": {
+        "content_hash": "cc541bf9917a2794c8a1123e1920072d6d85989804432ffdefe3db0e0e8c53d3",
+        "bytes": 1613,
+        "server_modified": "2026-11-18T21:06:14Z",
+        "file_id": "id:R0dSpLSZfuUAAAAAAAAO7Q"
+      }
+    }
+  }
+}

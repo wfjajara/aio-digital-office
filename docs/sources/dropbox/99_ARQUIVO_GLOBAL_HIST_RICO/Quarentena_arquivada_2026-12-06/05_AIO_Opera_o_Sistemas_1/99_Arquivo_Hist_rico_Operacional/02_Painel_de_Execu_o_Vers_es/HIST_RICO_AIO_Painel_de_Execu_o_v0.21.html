@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>AIO — Painel de Execução v0.21 — Operational Execution</title>
+<style>
+:root{--bg:#0b0f14;--panel:#121923;--panel2:#0f151e;--text:#eef3f8;--muted:#9aa9ba;--line:#273343;--ok:#39c27f;--warn:#f0b35a;--bad:#ef6b73;--accent:#62a7ff;--violet:#b895ff}*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}header{padding:22px 28px;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:center;justify-content:space-between;position:sticky;top:0;background:rgba(11,15,20,.95);backdrop-filter:blur(10px);z-index:5}h1{font-size:20px;margin:0}small{color:var(--muted)}.badge{padding:7px 10px;border:1px solid var(--line);border-radius:999px;font-size:12px}.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.accent{color:var(--accent)}main{padding:26px;max-width:1600px;margin:auto}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px}.k{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.v{font-size:18px;font-weight:700;margin-top:7px}.section{margin-top:22px}.section h2{font-size:16px;margin:0 0 12px}.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}.toolbar input,.toolbar select{background:var(--panel2);border:1px solid var(--line);border-radius:9px;color:var(--text);padding:9px 10px}table{width:100%;border-collapse:collapse;background:var(--panel2);border:1px solid var(--line);border-radius:12px;overflow:hidden}th,td{padding:10px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:12px}th{color:var(--muted);font-weight:600;background:#121923;position:sticky;top:74px}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.timeline{display:grid;gap:10px}.event{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}.event strong{display:block;margin-bottom:4px}.meta{font-size:12px;color:var(--muted)}.note{padding:14px;border-left:3px solid var(--warn);background:#19160f;border-radius:8px;color:#e9ddc9}.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.node{border:1px solid var(--line);background:var(--panel);padding:12px;border-radius:12px}.node b{display:block;margin-bottom:4px}.foot{margin-top:24px;color:var(--muted);font-size:12px}.status{font-weight:700}.pill{display:inline-block;padding:3px 7px;border:1px solid var(--line);border-radius:999px;font-size:11px}.hidden{display:none}@media(max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.chain{grid-template-columns:1fr 1fr}}@media(max-width:650px){.grid,.chain{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}th{top:112px}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>AIO — Painel de Execução v0.21</h1><small>SAME_LINEAGE: v0.14 → v0.15.1 → v0.15.2 → v0.16 → v0.17 → v0.18 → v0.19 → v0.20 → v0.21 · Agent Observatory integrado como módulo</small></div>
+  <div class="badge warn" id="bridgeBadge">AOA-v1 · SNAPSHOT VERIFIED · LIVE AUTH OPTIONAL</div>
+</header>
+<main>
+  <section class="section">
+    <h2>Painel Operacional — estado atual</h2>
+    <div class="grid">
+      <div class="card"><div class="k">Wave P0</div><div class="v ok">CLOSED</div></div>
+      <div class="card"><div class="k">Governance Inbox</div><div class="v warn">2 OPEN</div></div>
+      <div class="card"><div class="k">NBA Selecionada</div><div class="v warn">NBA-CP-001</div></div>
+      <div class="card"><div class="k">Contradições live</div><div class="v warn">2 REMEDIATION</div></div>
+      <div class="card"><div class="k">Base Oficial</div><div class="v ok">156 ABAS</div></div>
+      <div class="card"><div class="k">Readback</div><div class="v ok">ENFORCED</div></div>
+    </div>
+  </section>
+
+  <div class="grid">
+    <div class="card"><div class="k">Jarvis</div><div class="v accent">OBSERVABLE</div></div>
+    <div class="card"><div class="k">Master Orchestrator</div><div class="v accent">OBSERVABLE</div></div>
+    <div class="card"><div class="k">Hermes</div><div class="v accent">OBSERVABLE</div></div>
+    <div class="card"><div class="k">Nexus</div><div class="v">DERIVED / NOT_INVOKED</div></div>
+    <div class="card"><div class="k">Specialist Agents</div><div class="v">DERIVED / NOT_INVOKED</div></div>
+    <div class="card"><div class="k">Trace Contract</div><div class="v ok">AOA-v1 PASS</div></div>
+  </div>
+
+  <section class="section">
+    <h2>Contrato único de observabilidade</h2>
+    <div class="chain">
+      <div class="node"><b>run → task</b><span class="meta">run_id + routine/event mapping</span></div>
+      <div class="node"><b>agent → action</b><span class="meta">engine + event_code + action</span></div>
+      <div class="node"><b>evidence → write</b><span class="meta">source/evidence + target/result</span></div>
+      <div class="node"><b>validation → handoff</b><span class="meta">readback + parent_event_id</span></div>
+      <div class="node"><b>result → next</b><span class="meta">status/decision + next_action</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Run observado — prova E2E</h2>
+    <div class="toolbar">
+      <input id="runFilter" value="AIO-AGENT-OBS-20260907-001" aria-label="Filtrar run" />
+      <select id="agentFilter" aria-label="Filtrar agente"><option value="">Todos os agentes</option><option>JARVIS</option><option>AIO_MASTER_ORCHESTRATOR</option><option>HERMES</option><option>NEXUS</option><option>SPECIALIST_AGENT</option></select>
+      <select id="statusFilter" aria-label="Filtrar status"><option value="">Todos os status</option><option>PASS</option><option>READBACK_PASS</option><option>NO_CHANGE</option><option>BLOCKED_CANONICAL_SURFACE_NOT_FOUND</option></select>
+    </div>
+    <table>
+      <thead><tr><th>#</th><th>Agent</th><th>Task / Event</th><th>Ação</th><th>Evidência / Write</th><th>Validação</th><th>Handoff</th><th>Resultado</th><th>Próxima ação</th></tr></thead>
+      <tbody id="traceBody"></tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <h2>Mapa da execução</h2>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+
+  <section class="section">
+    <h2>Validation Wave v1 — cobertura por run real</h2>
+    <table>
+      <thead><tr><th>Run</th><th>Natureza</th><th>Jarvis</th><th>Master Orchestrator</th><th>Hermes</th><th>Nexus</th><th>Specialist Agents</th><th>Conclusão</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">AIO-AGENT-OBS-20260907-001</td><td>Arquitetura / prova E2E</td><td>OBSERVABLE</td><td>OBSERVABLE</td><td>OBSERVABLE</td><td>NOT_INVOKED</td><td>NOT_INVOKED</td><td>Reconstrução ponta a ponta PASS</td></tr>
+        <tr><td class="mono">ADM-HIS-UNIFIED-20260907-001</td><td>Documentação / governança</td><td>PARTIAL</td><td>PARTIAL</td><td>PARTIAL</td><td>NOT_INVOKED</td><td>NOT_INVOKED</td><td>Engine composto impede atribuição individual exata</td></tr>
+        <tr><td class="mono">FULL-RESEARCH-CLOSURE-20260907-UPDATE-001</td><td>Pesquisa</td><td>NOT_INSTRUMENTED</td><td>NOT_INSTRUMENTED</td><td>NOT_INSTRUMENTED</td><td>NOT_INSTRUMENTED</td><td>PARTIAL</td><td>Run observável no subsistema, porém sem identidade de agentes individuais</td></tr>
+        <tr><td class="mono">VISION-TELEM-E2E-20260907-001</td><td>Vision Agent</td><td>NOT_INVOKED</td><td>NOT_INVOKED</td><td>NOT_INVOKED</td><td>NOT_INVOKED</td><td>OBSERVABLE</td><td>AIO_VISION_AGENT explicitamente instrumentado</td></tr>
+        <tr><td class="mono">HERMES-MISSION-003</td><td>Execução multiagente</td><td>NOT_INVOKED</td><td>PARTIAL</td><td>OBSERVABLE</td><td>PARTIAL</td><td>OBSERVABLE</td><td>Handoffs e Sentinel reconstruíveis; evento NEXUS/HERMES é atribuição composta</td></tr>
+      </tbody>
+    </table>
+    <div class="note" style="margin-top:12px"><strong>Correção determinística v0.20:</strong> engines compostos (por exemplo <span class="mono">NEXUS/HERMES</span> ou <span class="mono">JARVIS_HERMES_ORCHESTRATOR_GOVERNANCE</span>) são classificados como <span class="mono">PARTIAL</span> para atribuição individual. Engines de subsistema sem agente explícito são <span class="mono">NOT_INSTRUMENTED</span> no nível de agente. O Observatory não divide trabalho por inferência.</div>
+  </section>
+
+  <section class="section">
+    <div class="note"><strong>Regra de atribuição:</strong> nenhum componente recebe crédito por uma ação se não houver evento observável que prove sua participação. Ausência de evento no run = <span class="mono">NOT_INVOKED</span>. Histórico legado incompleto permanece <span class="mono">LEGACY_UNINSTRUMENTED</span>; nunca é preenchido por inferência.</div>
+  </section>
+
+  
+  <section class="section">
+    <h2>Governance Inbox & Blockers</h2>
+    <table><thead><tr><th>Item</th><th>Prioridade</th><th>Estado</th><th>Blocker</th><th>Ação requerida</th></tr></thead><tbody>
+      <tr><td class="mono">NBA-CP-001</td><td>P0</td><td class="warn">OPEN_WAITING_EXTERNAL_DEPENDENCY</td><td>Managed Auth + authenticated E2E</td><td>Resolver Auth e rodar E2E; cutover permanece gate separado.</td></tr>
+      <tr><td class="mono">NBA-MONEY-001</td><td>P1</td><td class="warn">OPEN_BLOCKED</td><td>B-03 live evidence</td><td>Obter evidência live e rerodar Gate Mínimo somente após pré-condição comprovada.</td></tr>
+    </tbody></table>
+  </section>
+
+  <section class="section">
+    <h2>Central de Aprovações & Fila de Alterações</h2>
+    <table><thead><tr><th>Tipo</th><th>ID</th><th>Estado</th><th>Write</th><th>Readback</th></tr></thead><tbody>
+      <tr><td>Fila</td><td class="mono">CHG-P0-OTR-20260907-001</td><td class="mono">LEGACY_UNINSTRUMENTED</td><td>NO_RETROACTIVE_WRITE_RECONSTRUCTION</td><td class="ok">VERIFIED_BY_DIRECT_READBACK</td></tr>
+      <tr><td>Aprovação</td><td class="mono">APR-20260902-JARVIS-ARCH-FINAL-001</td><td>APROVADO INTEGRALMENTE E OFICIAL</td><td>SIM</td><td class="warn">LEGACY_UNINSTRUMENTED</td></tr>
+    </tbody></table>
+    <div class="note" style="margin-top:12px"><strong>Regra P0:</strong> provenance legado ausente não é reconstruído por inferência. Novos writes exigem change → approval → write → readback.</div>
+  </section>
+
+  <section class="section">
+    <h2>Next Best Action</h2>
+    <table><thead><tr><th>Rank</th><th>NBA</th><th>Score</th><th>Estado</th><th>Closure criterion</th></tr></thead><tbody>
+      <tr><td>1</td><td class="mono">NBA-CP-001</td><td>76</td><td class="warn">SELECTED_AWAITING_USER_AUTHORIZATION</td><td>Managed Auth funcional + E2E PASS + readback; promoção separada.</td></tr>
+      <tr><td>2</td><td class="mono">NBA-MONEY-001</td><td>75</td><td>RANK_2_NOT_EXECUTED</td><td>B-03 live + Gate Mínimo rerun + readback.</td></tr>
+      <tr><td>3</td><td class="mono">NBA-DI-001</td><td>74</td><td>RANK_3_NOT_EXECUTED</td><td>A3 Historical Outcomes + readback + reavaliação explícita.</td></tr>
+      <tr><td>4</td><td class="mono">NBA-JARVIS-001</td><td>72.8</td><td>RANK_4_NOT_EXECUTED</td><td>Production Validation Gate + readback; promoção separada.</td></tr>
+    </tbody></table>
+  </section>
+
+  <section class="section">
+    <h2>Motor de Inconsistências & Reconciliation Queue</h2>
+    <table><thead><tr><th>Contradição</th><th>Tipo</th><th>Status</th><th>Reconciliation</th><th>Estado</th></tr></thead><tbody>
+      <tr><td class="mono">CTR-003</td><td>DECISION_VS_IMPLEMENTATION</td><td class="warn">REMEDIATION_REQUIRED</td><td class="mono">REC-003</td><td>PROPOSED_NOT_EXECUTED</td></tr>
+      <tr><td class="mono">CTR-004</td><td>IMPLEMENTATION_VS_VALIDATION</td><td class="ok">RESOLVED</td><td class="mono">REC-004</td><td class="ok">CLOSED_VERIFIED</td></tr>
+      <tr><td class="mono">CTR-011</td><td>PLAN_VS_REALITY</td><td class="warn">REMEDIATION_REQUIRED</td><td class="mono">REC-011</td><td>PROPOSED_NOT_EXECUTED</td></tr>
+    </tbody></table>
+  </section>
+
+  <section class="section">
+    <h2>Execution Exceptions</h2>
+    <table><thead><tr><th>Exception</th><th>Estado</th><th>Origem</th><th>Tratamento</th></tr></thead><tbody>
+      <tr><td>Managed Auth unavailable</td><td class="warn">OPEN_EXTERNAL</td><td>CTR-011 / REC-011 / NBA-CP-001</td><td>Não mascarar como falha interna; aguardar dependência real.</td></tr>
+      <tr><td>B-03 live evidence absent</td><td class="warn">OPEN_EVIDENCE_GAP</td><td>CTR-003 / REC-003 / NBA-MONEY-001</td><td>Não rerodar Gate Mínimo antes da evidência live.</td></tr>
+      <tr><td>Legacy provenance gap</td><td>ACCEPTED_LEGACY_GAP</td><td>Fila_Alteracoes / Aprovacoes</td><td>LEGACY_UNINSTRUMENTED; sem reconstrução retroativa.</td></tr>
+    </tbody></table>
+    <div class="note" style="margin-top:12px"><strong>Maturidade:</strong> Execution Exceptions continua uma capacidade distribuída derivada de blockers + contradictions + reconciliation; este painel não inventa um engine canônico isolado.</div>
+  </section>
+
+  <section class="section">
+    <h2>Time Machine & Provenance</h2>
+    <div class="timeline">
+      <div class="event"><strong>P0 Operational Truth Reconciliation</strong><div class="meta">LEGACY_UNINSTRUMENTED registrado; Governance Inbox reconciliada; inventário físico = 156 abas.</div></div>
+      <div class="event"><strong>DIS post-closure reconciliation</strong><div class="meta">CTR-004 RESOLVED / REC-004 CLOSED_VERIFIED; E2E histórico preservado sem substituir estado atual.</div></div>
+      <div class="event"><strong>Write → Readback policy</strong><div class="meta">Novas alterações exigem persistência e verificação; ausência histórica permanece explicitamente não instrumentada.</div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Vision Agent Telemetry — módulo interno</h2>
+    <table><tbody>
+      <tr><th>run_id</th><td class="mono">VISION-TELEM-E2E-20260907-001</td></tr>
+      <tr><th>event_id</th><td class="mono">EVT-20260907-VISIONTELEM-000001</td></tr>
+      <tr><th>engine</th><td class="mono">AIO_VISION_AGENT</td></tr>
+      <tr><th>event_code</th><td class="mono">TELEMETRY_WRITE_TEST</td></tr>
+      <tr><th>status</th><td class="mono">WRITE_OK_DISPLAY_PENDING</td></tr>
+      <tr><th>evidence_state</th><td class="mono ok">PERSISTED</td></tr>
+    </tbody></table>
+    <div class="note" style="margin-top:12px">O Vision Agent Telemetry é um módulo do Painel de Execução. O snapshot separado continua existindo como artefato de validação e não substitui este painel.</div>
+  </section>
+
+<div class="foot">Fontes canônicas: AIO — Registro Mestre / Planilha Viva v0.2 + AIO Prop Intelligence — Base Oficial do Protótipo v1 → Execution_Trace_Log + Agent_Observability_Contract_v1. A superfície é read-only e deriva do histórico; não cria uma segunda fonte de verdade.</div>
+</main>
+<script>
+const SNAPSHOT = [
+{seq:'000001',run:'AIO-AGENT-OBS-20260907-001',agent:'JARVIS',event:'COMMAND_INTERPRETATION',action:'Interpretar a aprovação do usuário e fixar o objetivo de observabilidade',evidence:'USER_COMMAND',validation:'SUFFICIENT',handoff:'→ AIO_MASTER_ORCHESTRATOR',result:'EXECUTED',next:'Decompor em inventário, contrato e prova E2E'},
+{seq:'000002',run:'AIO-AGENT-OBS-20260907-001',agent:'AIO_MASTER_ORCHESTRATOR',event:'TASK_DECOMPOSITION',action:'Decompor o run e selecionar superfícies canônicas de telemetria',evidence:'Execution_Trace_Log + governance history',validation:'READBACK_GROUNDED',handoff:'→ HERMES',result:'EXECUTED',next:'Materializar o contrato e provar o trace'},
+{seq:'000003',run:'AIO-AGENT-OBS-20260907-001',agent:'HERMES',event:'CONTRACT_MATERIALIZATION',action:'Criar Agent_Observability_Contract_v1 com regras de atribuição e trace',evidence:'Base Oficial · Agent_Observability_Contract_v1',validation:'PERSISTED',handoff:'→ HERMES / READBACK',result:'PASS',next:'Reler A1:J17'},
+{seq:'000004',run:'AIO-AGENT-OBS-20260907-001',agent:'HERMES',event:'CONTRACT_READBACK',action:'Reler e validar o contrato materializado',evidence:'Agent_Observability_Contract_v1!A1:J17',validation:'PERSISTED_AND_READBACK',handoff:'→ JARVIS',result:'READBACK_PASS',next:'Fechar prova E2E'},
+{seq:'000005',run:'AIO-AGENT-OBS-20260907-001',agent:'JARVIS',event:'RUN_CLOSE',action:'Fechar a prova de arquitetura e emitir o próximo passo',evidence:'parent_event_id + correlation_id',validation:'SUFFICIENT',handoff:'END',result:'PASS',next:'Evoluir a visualização existente do Execution OS'},
+{seq:'N/A',run:'AIO-AGENT-OBS-20260907-001',agent:'NEXUS',event:'NOT_INVOKED',action:'Nenhuma ação atribuída',evidence:'Ausência de eventos do engine no run',validation:'DERIVED',handoff:'—',result:'NOT_INVOKED',next:'—'},
+{seq:'N/A',run:'AIO-AGENT-OBS-20260907-001',agent:'SPECIALIST_AGENT',event:'NOT_INVOKED',action:'Nenhuma ação atribuída',evidence:'Ausência de eventos de specialist agents no run',validation:'DERIVED',handoff:'—',result:'NOT_INVOKED',next:'—'}
+];
+function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
+function render(rows){const tb=document.getElementById('traceBody');tb.innerHTML=rows.map(r=>`<tr><td class="mono">${esc(r.seq)}</td><td><span class="pill">${esc(r.agent)}</span></td><td class="mono">${esc(r.event)}</td><td>${esc(r.action)}</td><td>${esc(r.evidence)}</td><td>${esc(r.validation)}</td><td>${esc(r.handoff)}</td><td class="status">${esc(r.result)}</td><td>${esc(r.next)}</td></tr>`).join('');document.getElementById('timeline').innerHTML=rows.filter(r=>r.seq!=='N/A').map(r=>`<div class="event"><strong>${esc(r.seq)} · ${esc(r.agent)} · ${esc(r.event)}</strong><div>${esc(r.action)}</div><div class="meta">${esc(r.validation)} · ${esc(r.result)} · ${esc(r.handoff)}</div></div>`).join('')}
+function apply(){const rf=document.getElementById('runFilter').value.trim();const af=document.getElementById('agentFilter').value;const sf=document.getElementById('statusFilter').value;render(SNAPSHOT.filter(r=>(!rf||r.run.includes(rf))&&(!af||r.agent===af)&&(!sf||r.result===sf)))}
+['runFilter','agentFilter','statusFilter'].forEach(id=>document.getElementById(id).addEventListener('input',apply));apply();
+function classifyAgentAttribution(engine, agent){
+  const e=String(engine||'').toUpperCase();
+  const a=String(agent||'').toUpperCase();
+  if(!e) return 'NOT_INSTRUMENTED';
+  const composite=/[\/→]|_AND_|JARVIS_HERMES_ORCHESTRATOR|NEXUS_HERMES/.test(e);
+  if(composite && e.includes(a)) return 'PARTIAL';
+  if(e===a || e.startsWith(a+'_') || e.endsWith('_'+a)) return 'OBSERVABLE';
+  return 'NOT_INVOKED';
+}
+window.AIOAttributionClassifier={classifyAgentAttribution};
+window.AIOAgentObservabilityBridge={
+ spreadsheetId:'1Ctfbr9Rk4apHUwcr7DdAUO4RCSCTLS-yZFZLUKsmVCU',
+ ranges:['Execution_Trace_Log!A:AG','Agent_Observability_Contract_v1!A:J'],
+ scope:'https://www.googleapis.com/auth/spreadsheets.readonly',oauthClientId:null,state:'OAUTH_CONFIG_REQUIRED',
+ async fetchRange(range,accessToken){if(!accessToken)throw new Error('OAuth access token required');const url=`https://sheets.googleapis.com/v4/spreadsheets/${this.spreadsheetId}/values/${encodeURIComponent(range)}`;const r=await fetch(url,{headers:{Authorization:`Bearer ${accessToken}`}});if(!r.ok)throw new Error(`Sheets API ${r.status}`);return (await r.json()).values||[]},
+ async refreshRun(runId,accessToken){const rows=await this.fetchRange(this.ranges[0],accessToken);return rows.filter((r,i)=>i>0&&(r[3]||'')===runId)}
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120">
+<rect width="1800" height="1120" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#111">
+<text x="80" y="78" font-size="42" font-weight="700">AIO — Documentation Integrity Baseline Freeze v1</text>
+<text x="80" y="120" font-size="22">Post-close baseline · cut after concurrent DOC-13/14 consolidation · 07/09/2026</text>
+<line x1="80" y1="150" x2="1720" y2="150" stroke="#111" stroke-width="2"/>
+
+<rect x="80" y="205" width="500" height="190" rx="16" fill="#fafafa" stroke="#111" stroke-width="2"/>
+<text x="115" y="255" font-size="24" font-weight="700">Physical scope</text>
+<text x="115" y="320" font-size="52" font-weight="700">26 / 26</text>
+<text x="315" y="320" font-size="21">logical authorities found</text>
+<text x="115" y="360" font-size="24">52 / 52 PT-BR + Native English representations</text>
+
+<rect x="650" y="205" width="500" height="190" rx="16" fill="#fafafa" stroke="#111" stroke-width="2"/>
+<text x="685" y="255" font-size="24" font-weight="700">Integrity readback</text>
+<text x="685" y="320" font-size="52" font-weight="700">13</text>
+<text x="755" y="320" font-size="21">pairs explicitly PASS-confirmed</text>
+<text x="685" y="360" font-size="20">12 require bounded EN parity revalidation</text>
+
+<rect x="1220" y="205" width="500" height="190" rx="16" fill="#fafafa" stroke="#111" stroke-width="2"/>
+<text x="1255" y="255" font-size="24" font-weight="700">Blocking drift</text>
+<text x="1255" y="320" font-size="52" font-weight="700">1</text>
+<text x="1300" y="320" font-size="21">confirmed semantic parity drift</text>
+<text x="1255" y="360" font-size="22">DOC-03 PT-BR ≠ Native English</text>
+
+<rect x="80" y="455" width="1640" height="300" rx="16" fill="#fff" stroke="#111" stroke-width="2"/>
+<text x="115" y="510" font-size="28" font-weight="700">Why the freeze gate is HOLD</text>
+<text x="115" y="565" font-size="21">PT-BR DOC-03 contains the 07/09 Closure Remediation Addendum and INC-001/002/003/004/010/013/018/020.</text>
+<text x="115" y="605" font-size="21">The current Native English DOC-03 does not contain that addendum. This changes canonical meaning/content.</text>
+<text x="115" y="655" font-size="21">Classification: SEMANTIC_CHANGE / PARITY_DRIFT_CONFIRMED — not ADMINISTRATIVE_HOTFIX.</text>
+<text x="115" y="705" font-size="21">Concurrent DOC-13/14 consolidation was absorbed into the cut only after RMD readback returned residual 0 + PARITY_PASS.</text>
+
+<line x1="80" y1="815" x2="1720" y2="815" stroke="#111" stroke-width="2"/>
+<text x="80" y="875" font-size="30" font-weight="700">Gate result</text>
+<text x="80" y="940" font-size="40" font-weight="700">DOCUMENTATION_INTEGRITY_BASELINE_FROZEN = NOT_EMITTED</text>
+<text x="80" y="990" font-size="28">HOLD_PARITY_DRIFT · canonical writes by freeze = 0</text>
+<text x="80" y="1035" font-size="18">Candidate manifest SHA-256: 2a7c3b2d9a3689c8e0126acf2a636c575d53aed3d6bb4935cef5ab3935072a12</text>
+<text x="80" y="1072" font-size="18">Candidate baseline may be used for drift inventory only, not as final bilingual integrity authority.</text>
+</g>
+</svg>

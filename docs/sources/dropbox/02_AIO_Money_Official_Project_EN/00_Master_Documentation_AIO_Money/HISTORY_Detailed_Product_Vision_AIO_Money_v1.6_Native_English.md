@@ -1,0 +1,847 @@
+# Detailed Product Vision — AIO Money
+
+## Document Control
+
+| Field | Information |
+|---|---|
+| Project | AIO Money |
+| Document | Detailed Product Vision |
+| Permanent code | `AIO-VIS-DET-002` |
+| Document family | Official Vision Documents |
+| Version | 1.6 |
+| Status | Approved and Current |
+| Base date | September 3, 2026 |
+| Last update | September 3, 2026 |
+| Scope | Global, multimarket, multi-currency and multi-jurisdictional |
+| Horizon | MVP, expansion and complete ecosystem |
+| Parent document | Updated Macro Vision — `AIO-VIS-MAC-001`, v2.9 |
+| Related document | Updated Inventory View — `AIO-VIS-INV-003`, v1.6 |
+| Central control | Official Master Document Register — `ADM-REG-001` |
+| Implementation | Planned and phased across four stages |
+| Authoritative source language | Brazilian Portuguese — PT-BR |
+| Language parity | PT-BR → EN mandatory within 24 hours |
+| Document owner | Founder and owner of AIO Money |
+| Authority | Official AIO Money Master Documentation |
+
+### Version History
+
+| Version | Date | Change | Status |
+|---|---|---|---|
+| 1.1 | Aug 26, 2026 | Initial consolidation of the Detailed Product Vision | Superseded |
+| 1.2 | Aug 27, 2026 | Added 00–16 governance, Document 16 and PT-BR → EN parity | Superseded |
+| 1.3 | Aug 30, 2026 | Incorporated the DEC-026 through DEC-031 operational foundation, AIO Prop Intelligence, multimarket learning and bilingual terminology | Superseded |
+| 1.4 | Aug 30, 2026 | Incorporated DEC-032 and formalized the AIO Native English Standard | Superseded |
+| 1.5 | Sep 1, 2026 | Incorporated the AIO Intelligence Orchestrator, canonical execution, O38, portfolio and completeness controls, primary-authority governance, and evidence-driven decision standards | Superseded |
+| 1.6 | Sep 3, 2026 | Incorporated Decision Readiness, the professional prototype architecture, canonical dossiers, the Enforcement Composite, CM-RVS, the Availability Gate, AGRC, telemetry, canonical synchronization, WFS, CDM, EVL, and Jarvis | Approved and Current |
+
+---
+
+## 1. Strategic Definition
+
+> **AIO Money is a global, multimarket financial intelligence platform that brings together capital, transactions, performance, and net worth; turns data into useful information and insights; and maintains the traceability needed to support each user's financial, tax, and asset management needs based on their circumstances and jurisdiction.**
+
+AIO Money will be more than a performance dashboard. It will serve as a personal financial intelligence infrastructure that evolves with the user while preserving the origin, movement, outcome, and destination of funds.
+
+The platform does not execute financial transactions autonomously, does not guarantee returns, does not promise easy money and does not replace user responsibility or accountants, lawyers, consultants or other qualified professionals.
+
+## 2. Problem Statement
+
+Multimarket users keep data fragmented across banks, brokers, exchanges, betting platforms, digital wallets, Prop Firms, spreadsheets and isolated platforms. This fragmentation makes it difficult to:
+
+- see their actual capital position and net worth;
+- separate own capital, operating capital and third-party resources;
+- measure net results accurately;
+- identify fees, costs and currency conversions;
+- track pending amounts, receivables and amounts actually received;
+- compare markets, strategies, institutions and currencies;
+- preserve documents and evidence;
+- understand the origin and destination of money;
+- organize tax, asset, and net worth information;
+- maintain historical continuity when tax residence changes;
+- produce reliable data for specialists.
+
+AIO Money turns this fragmentation into a unified, organized, historical, traceable and progressively intelligent view.
+
+## 3. Value Proposition
+
+AIO Money should allow users to:
+
+1. centralize accounts, institutions, markets, currencies and financial activities;
+2. record financial facts and multimarket transactions;
+3. track capital, cash flows, results, costs and balances;
+4. understand performance by period, market, strategy and institution;
+5. distinguish personal net worth, operating capital, and third-party funds;
+6. preserve the traceability of facts and evidence;
+7. generate universal financial reports;
+8. organize information for specialists and future tax interpretations;
+9. receive progressively intelligent analysis and insights;
+10. understand the origin, formula and confidence level of displayed numbers;
+11. import data through a controlled flow that does not change balances before confirmation;
+12. progress from basic recordkeeping to a structured, global approach to financial management.
+
+## 4. Structural Principles
+
+### 4.1 Invisible Complexity
+
+The architecture may be sophisticated, but the user experience must remain simple, progressive and understandable.
+
+### 4.2 Universal Financial Fact versus Tax Interpretation
+
+Each financial event will be recorded in a universal format, independently of its tax treatment. Deposits, withdrawals, purchases, sales, profits, losses, fees, transfers, conversions, payouts, and asset acquisitions will remain preserved as originally recorded.
+
+The Multi-Jurisdictional Tax Engine will interpret those facts according to tax residence, jurisdiction, period, transaction nature, asset, institution, currency and applicable legislation, without rewriting the original history.
+
+### 4.3 Historical and Temporal Continuity
+
+Financial history follows the person. Tax interpretation follows the tax residence and rules applicable to each period.
+
+### 4.4 Continuous Traceability
+
+Every relevant financial event must be traceable from the moment it is recorded, remain preserved in the historical record, and be linkable to an account, institution, owner, beneficiary, transaction, strategy, market, document, currency, asset, tax obligation, and the origin and destination of the funds.
+
+### 4.5 Wealth Separation
+
+Personal net worth, operating capital, business capital, third-party funds, nominal Prop Firm capital, restricted balances, pending amounts, receivables, funds actually received, obligations, and liabilities may not be combined and presented as a single available balance.
+
+### 4.6 Currency Neutrality
+
+The original currency and amount, conversion rate, conversion date, exchange-rate source, and converted amount must remain traceable. Brazilian tax calculations may require a final conversion into BRL, but that conversion must not erase the original currency or the path the funds followed.
+
+### 4.7 Numeric Trust
+
+Every material figure must be explainable, traceable, and classified by status: confirmed, estimated, simulated, or incomplete. The calculation formula, currency, fees, exchange rate, source, and last-updated time must be preserved when applicable.
+
+### 4.8 Controlled Data Ingestion
+
+External data will not change official balances before preview, mapping, validation, duplicate detection and confirmation.
+
+### 4.9 Security Before the Pilot
+
+Per-user isolation, object-level authorization, import protection, resource limits, change audit trails, credential protection, data integrity and cross-user access testing are mandatory gates before real users are admitted.
+
+### 4.10 Responsible Positioning
+
+The product provides control, organization, intelligence, and decision support. It does not promise profits, financial success, or guaranteed results, and it does not replace human judgment.
+
+### 4.11 Progressive Implementation
+
+> Complete detail protects product direction, but does not automatically expand the scope of Phase 1.
+
+Advanced capabilities enter according to priority, dependencies, testing, evidence and validation.
+
+## 5. Product Architecture
+
+### 5.1 Multimarket Financial Core
+
+Responsible for recording and consolidating inflows, outflows, deposits, withdrawals, transfers, balances, costs, fees, profits, losses, internal cash movements, transfers between institutions, multiple currencies, and currency conversions.
+
+### 5.2 Accounts and Institutions
+
+Users will be able to organize banks, brokers, exchanges, digital wallets, betting platforms, Prop Firms, investment platforms, payment institutions and domestic and international accounts.
+
+Each account must have a distinct identity, owner, institution, purpose, jurisdiction, base currency, balance, status, data source, and history.
+
+### 5.3 Multimarket Transactions
+
+The architecture must progressively support trading, spot markets, futures, options, Forex, stocks, ETFs, funds, fixed income, cryptoassets, betting, Prop Firms and other markets compatible with product evolution.
+
+### 5.4 Performance Center
+
+The platform must analyze gross and net results, percentage returns, ROI, capital evolution, costs, fees, drawdown, consistency and performance by period, market, strategy, institution, account, currency and transaction.
+
+### 5.5 Risk Management
+
+It must track exposure, concentration, accumulated losses, drawdown, user-defined limits, risk by market, account and strategy, currency risk, behavioral alerts and deviations from plan.
+
+### 5.6 Goals, Alerts and Monitoring
+
+It may provide financial goals, loss limits, savings and net-worth growth targets, operating limits, and alerts related to risk, inconsistencies, documentation, and obligations.
+
+## 6. First Value Action and MVP Core
+
+The First Value Action, approved through `DEC-026`, must make the central benefit observable within five minutes:
+
+> **The user enters initial capital, records a transaction and views balance, net result, costs and ROI by market and in the consolidated view.**
+
+This flow serves as the operational contract for Phase 1. The MVP must include user access, essential records, accounts, markets, cash flows, transactions, results, a central view, empty states, error and success messages, PWA installation, testing, and real-world validation.
+
+## 7. AIO Multimarket Golden Dataset
+
+The AIO Golden Dataset, approved through `DEC-027`, will be the official, permanent and versioned base of fictional scenarios used for construction, testing, demonstration and validation.
+
+It must cover:
+
+- the seven initial markets;
+- BRL, USD, EUR, GBP, USDT and other relevant currencies;
+- deposits, withdrawals, fees and transfers;
+- positive, negative and neutral transactions;
+- Prop Firms, challenges and payouts;
+- currency conversions;
+- duplicates;
+- missing or incomplete data;
+- extreme and inconsistent situations;
+- different numeric-confidence states.
+
+The dataset still needs to be materialized and must not contain real personal data.
+
+## 8. Data Import and Quarantine
+
+`DEC-028` establishes the official flow:
+
+**Import → Preview → Map → Validate → Detect duplicates → Confirm**
+
+Imported data may not affect official balances, performance, or net worth until it has been confirmed. The system must preserve the source, original file, field mapping, transformations, errors, warnings, duplicates, and the identity of the person who confirmed the import.
+
+## 9. AIO Numeric Trust Standard
+
+`DEC-029` requires relevant indicators to preserve:
+
+- original value and currency;
+- calculation formula;
+- costs and fees considered;
+- exchange rate and source;
+- update date and time;
+- data origin;
+- confirmation state;
+- quality and completeness.
+
+Gains and losses will not depend exclusively on color; text, symbols and context must ensure understanding and accessibility.
+
+## 10. Financial Security Baseline
+
+`DEC-030` defines the following pre-pilot gates:
+
+- per-user data isolation;
+- authentication and object-level authorization;
+- protection against cross-user access;
+- import validation;
+- resource and abuse limits;
+- audit trail for relevant changes;
+- protection of credentials and secrets;
+- data integrity, recovery and consistency;
+- security testing appropriate to the product stage.
+
+## 11. Prop Firms and Proprietary Trading Accounts
+
+AIO Money must track the complete lifecycle of a Prop Firm account:
+
+1. company and associated legal entity;
+2. challenge purchase;
+3. currency, payment method and beneficiary;
+4. fees and costs;
+5. evaluation stages;
+6. result of each stage;
+7. approval or failure;
+8. funded account;
+9. nominal capital provided;
+10. transactions executed;
+11. payout requested;
+12. payout approved;
+13. amount receivable;
+14. funds received;
+15. currency received;
+16. currency conversion;
+17. addition to the user's personal net worth.
+
+Key indicators include total investment, average cost per attempt, approval and stage-completion rates, payouts received, time to first payout, ROI and performance by company and account model.
+
+Nominal challenge or funded-account capital is not part of the user's personal net worth.
+
+## 12. AIO Prop Intelligence
+
+**AIO Prop Intelligence** is an official part of the ecosystem and serves as a specialized intelligence vertical for Prop Firms. Its purpose is to discover, verify, classify, and monitor companies, rules, legal entities, platforms, payment methods, risks, changes, and evidence.
+
+### 12.1 Master Pipeline
+
+**Discovery → Entity Resolution → Corporate Registry Verification → Regulatory Verification/Relevance → Corporate Identity Graph → Risk & Evidence Assessment → Seed/Staging → Master Company Directory**
+
+### 12.2 State Rule
+
+> **DISCOVERED ≠ VERIFIED ≠ APPROVED**
+
+A discovered company will not be presented as verified; a verified entity will not automatically be approved, recommended or considered low-risk.
+
+### 12.3 Entity Resolution and Institutional Classification
+
+Before final classification, the system must distinguish Prop Firm, Broker, Exchange, Fund, Asset Manager, Platform and hybrid models. Brands, domains, legal entities and payment beneficiaries will not automatically be treated as equivalent.
+
+### 12.4 Claim Verification and Discrepancies
+
+Public claims must be compared with official or independent sources. Discrepancies follow:
+
+**Investigate → Explain → Classify**
+
+Planned classifications: `RESOLVED`, `MINOR`, `MATERIAL`, `UNRESOLVED` and `CRITICAL`.
+
+Private, restricted or confidential evidence will be classified as not publicly verifiable, without automatically generating a red flag.
+
+### 12.5 Payment Identity Verification
+
+The system must compare checkout, processor and actual payment beneficiary with the brand, legal entity, Terms and Corporate Identity Graph.
+
+### 12.6 Corporate Identity Graph
+
+The graph may connect:
+
+**Brand → Domain → Legal Entity → Registration Number → Directors/Officers → Parent/Group → Broker → Trading Platform → Payment Processor → Related Prop Firms**
+
+Changes in legal name, holding company, acquisition, rebranding, domain and payment structure must remain historically traceable.
+
+### 12.7 Independent Scores
+
+- **AIO Entity Trust Score:** corporate identity, transparency and evidence consistency.
+- **AIO Prop Overall Score:** overall assessment of product, risk, rules, experience and other dimensions, incorporating but not limited to the Trust Score.
+
+Methodology, weights, sources, uncertainties and history must be governed and versioned.
+
+### 12.8 Discovery, Audit and Revalidation
+
+- **Daily Discovery:** identity, availability, lightweight fields, new developments and changes.
+- **Rotating Audit:** deep rules and fields, distributed according to priority and risk.
+- **Revalidation:** updates to old or divergent data and data affected by events.
+- **Legacy Backfill:** retrospective audit of 100% of the legacy register until completion.
+
+The daily report must highlight New Today, Automated Actions Completed, and the Review Queue.
+
+### 12.9 Master Field Taxonomy
+
+All useful fields found in the initial base of 221 companies and in other reliable sources must be assessed and incorporated into a **proprietary, normalized, extensible and versioned Master Field Taxonomy**.
+
+The taxonomy will not copy an external source. It will consolidate synonyms, definitions, types, required status, source, confidence, validity, history and purpose for each field.
+
+### 12.10 Prototype Operational Base
+
+The Google Sheet **“AIO Prop Intelligence — Official Prototype Database v1”** is the prototype's live operational source of truth. `.xlsx` files serve a secondary role as snapshots, backups, and periodic exports.
+
+### 12.11 Global Corporate Registry Resolver
+
+The **AIO Global Corporate Registry Resolver** must identify the jurisdiction and, whenever possible, query the corresponding official registers. Coverage will evolve through tiers:
+
+1. Tier 1 — Prop Core;
+2. Tier 2 — Related Ecosystem;
+3. Tier 3 — Long Tail.
+
+The future **AIO Global Company Registry API** will follow a Prop-First approach and expand according to jurisdiction and evidence.
+
+### 12.12 AIO Prop News and Distribution
+
+The editorial flow may follow:
+
+**Discovery Watch → Evidence and validation → Classification → AIO Prop News → Multiformat content → Human review when required → Distribution**
+
+Future distribution may include the portal, YouTube, Shorts/Reels, newsletter, Telegram and X. Routing will combine the **Content Opportunity Score** and **Editorial Risk Score**.
+
+### 12.13 Native-First Multilingual Research
+
+> **Research locally → Validate globally → Distribute natively.**
+
+Agents by jurisdiction and language may research local sources, preserve evidence in its original language and produce natural content for each audience. The Discovery Feedback Loop must continuously adjust queries, sources and weights.
+
+### 12.14 Independence and Integrity
+
+Advertising, subscriptions, partnerships or payments may not influence evidence, methodology, scores, rankings or editorial conclusions.
+
+> **Money buys advertising exposure, not evidence, trust or scores.**
+
+> **A company may buy audience reach, not opinions, evidence or methodology.**
+
+The system will adopt Anti-Pay-to-Rank and Anti-Pay-to-Influence safeguards, advertising transparency, a technical firewall between commercial operations and intelligence, integrity incident records, and the `COMPANY_RESPONSE` and `CORRECTION_STATUS` fields.
+
+### 12.15 AIO Intelligence Orchestrator
+
+The **AIO Intelligence Orchestrator** is the central coordination layer for the ecosystem's routines, agents, research, and decisions. Its role is to determine **what should be investigated, why it matters, how deep the research should go, what order it should follow, and when it should stop**.
+
+Official operating method:
+
+**Observe → Detect → Score → Prioritize → Route → Select Depth → Research → Validate Evidence → Decide → Persist → Measure Outcome → Learn → Recalibrate**
+
+The Orchestrator must:
+
+- coordinate daily and weekly routines, deep audits, revalidation, and backfills;
+- apply Stop Rules and Evidence Sufficiency while prioritizing risk, uncertainty, impact, and information value;
+- select the right agents, sources, jurisdictions, and research depth for each case;
+- track contradictions, prevented merges, incidents, false positives, and false negatives;
+- measure cost, elapsed time, coverage, source quality, and investigation outcomes;
+- learn from decisions, errors, human review, and later outcomes;
+- recalibrate weights, thresholds, routes, sources, and criteria when the evidence supports a clear improvement;
+- improve the existing methodology before creating parallel routines.
+
+> **Legacy Backfill = Data + Orchestrator Training.**
+
+Each legacy-record audit must improve both the database and the method. Missing fields, effective sources, difficult jurisdictions, recurring corporate patterns, common discrepancies, and investigation effort must feed the Orchestrator's periodic self-audits.
+
+### 12.16 Orchestrator Authority and the Agent Mesh
+
+The ecosystem will operate with **one Orchestrator as the primary authority and a subordinate Agent Mesh** distributed across domains, jurisdictions, languages, and functions.
+
+> **Parallelize work, not authority.**
+
+Agents may discover, collect, compare, validate, and propose. Consolidation of canonical state, final routing, and execution closeout remain governed by the Orchestrator and the official records. No individual agent may promote evidence, change the methodology, or declare completion outside the approved gates.
+
+The first operational stage of the mesh prioritizes four capabilities:
+
+1. primary authority and official registries;
+2. entity resolution and jurisdiction;
+3. rules and change intelligence;
+4. evidence validation.
+
+### 12.17 Canonical Execution and the Execution Trace
+
+Every governed run will follow this sequence:
+
+**Command → Orchestrator → Execution Trace → Research, routines, and decisions → Readback → Validation → Run Close → Post-execution report**
+
+A run may be declared complete only after:
+
+**Write → Readback → Validation → Run Close → Final Report**
+
+The **Execution Trace** must preserve the command, scope, agents and sources used, intermediate decisions, evidence, blockers, persisted changes, validation, closeout, and final report. Human feedback recorded in the Trace is informative. It does not automatically change a score, gate, ranking, item of evidence, methodology, or canonical state. Any such change must pass through the official analysis, decision, and persistence flow.
+
+### 12.18 O38 Strict Resolution Engine
+
+The **O38 Strict Resolution Engine** is part of the Orchestrator and provides rigorous corporate-identity resolution. A record may reach **Strict Resolved** only after satisfying the evidence gate in full; the criteria may not be relaxed to accelerate promotion.
+
+Operational distance states:
+
+- **Near Strict — 1 blocker**;
+- **2 blockers remaining**;
+- **3+ blockers remaining**;
+- **Primary Authority available**;
+- **Primary Authority missing**;
+- **Material contradiction open**.
+
+Full operating flow:
+
+**Observe → Identify Strict Blocker → Calculate Distance → Estimate Information Gain → Select Source → Resolve Blocker → Re-evaluate Gate → Promote or Route Next Blocker**
+
+Short operational loop:
+
+**Detect Blocker → Calculate Distance → Rank Quick Wins → Resolve → Re-test Strict Gate**
+
+Execution will be organized into:
+
+- **Wave B — Identity Resolution**;
+- **Wave C — Multi-Entity Graph**;
+- **Wave D — Hard Cases**.
+
+### 12.19 Primary Authorities and Known Routes
+
+When a known primary route exists, the following rule applies:
+
+**Known Primary Route → Query Official Registry → Capture Primary Authority → Re-test Strict Gate**
+
+The **Permanent Jurisdiction and Primary Authority Reference** must record, for each jurisdiction, the competent authority, query route, search requirements, limitations, coverage, and evidence required by the Strict Gate.
+
+The **Sunbiz — Florida Division of Corporations** is a formal source for the AIO Global Corporate Registry Resolver when an entity is routed to Florida. A matching name alone does not resolve identity: the legal name, document number, status, and the entity's role must be reconciled. Conditional or insufficient results will be preserved as limited negative evidence, never as automatic proof that an entity does not exist.
+
+### 12.20 AIO Portfolio System and Profile Completeness Meter
+
+The **AIO Portfolio System** will organize and monitor registered companies as a consolidated portfolio. Its **Profile Completeness Meter** will classify each field and profile as:
+
+- complete;
+- partial;
+- pending;
+- invalid;
+- missing.
+
+The mere presence of a value is not enough to establish completeness. The calculation must account for validity, sufficiency, consistency, freshness, and evidence quality so that blockers, quick wins, revalidation work, and high-impact investigations can be prioritized.
+
+### 12.21 Stop Rules, Reopening, and Saturation
+
+The Orchestrator will apply the following controls together:
+
+- **Evidence Sufficiency:** continue only when the next research step could materially change the decision;
+- **Stop Rule:** stop repetitive searches when the evidence already supports the permitted state or no additional high-value route remains;
+- **Event-Triggered Reopen:** reopen a closed case only when a relevant event, new source, corporate change, material contradiction, or previously unavailable primary evidence emerges;
+- **Negative Discovery Evidence:** record unsuccessful searches as limited methodological evidence without treating lack of discovery as proof of nonexistence;
+- **Native-First Discovery:** search within the local language, jurisdiction, and ecosystem before global validation;
+- **Discovery Saturation:** measure coverage, marginal novelty, source repetition, yield per query, and regions or languages that remain underrepresented.
+
+Sources observed in real registration, checkout, payment, and transaction flows may reveal beneficiaries, processors, contracting entities, and corporate relationships. Every such finding remains subject to evidence verification and classification.
+
+### 12.22 AIO Evidence-Driven Decision Standard
+
+AIO Prop Intelligence must turn data into useful comparative decisions without hiding uncertainty. Where applicable, every decision response must:
+
+- distinguish **confirmed fact**, **insight**, and **hypothesis**;
+- avoid treating missing information as negative evidence;
+- state evidence confidence, profile completeness, and data freshness;
+- identify blockers, contradictions, gaps, and pending or stale information;
+- explain why each company was included in or excluded from a comparison;
+- identify what still needs to be verified before a final decision;
+- preserve neutrality, commercial independence, and source-level traceability.
+
+The product's question library must progress from **data → evidence → insight → comparison → responsible decision**. Rankings and shortlists will be contextual, explainable, and conditional on evidence sufficiency; they will never be presented as a guarantee of outcomes.
+
+### 12.23 Progression Toward Comparative Intelligence
+
+The official intelligence-maturity flow is:
+
+**Discover → Identify → Verify → Complete → Monitor → Compare → Decide**
+
+After passing the Strict Gate, each record will proceed through:
+
+**Complete Decision-Critical Data → Decision Readiness → Comparative Intelligence**
+
+The following dimensions must remain independent and visible:
+
+- **Strict Resolution:** corporate identity resolved through the evidence gate;
+- **Completeness:** the share of the required profile populated to the applicable quality standard;
+- **Evidence Confidence:** the authority, strength, freshness, and consistency of the evidence;
+- **Decision Readiness:** whether the available data is sufficient for a specific contextual decision;
+- **Availability:** whether a new purchase can actually be made for the country, market, program, and point in time under review;
+- **Firm Quality:** assessment of the firm's product, operations, rules, risk, and customer experience.
+
+High completeness does not automatically establish strict identity, strong evidence, decision readiness, availability, or firm quality. None of these dimensions may stand in for another.
+
+### 12.24 Professional Prototype Architecture
+
+AIO Prop Intelligence formally separates three roles:
+
+1. **Official Prototype Database v1:** the live canonical operational data source;
+2. **Prop Web/Central Dashboard:** the navigable interface and functional validation lab;
+3. **Future production environment:** dedicated frontend, backend, API, and database components that consume the canonical model without redefining it.
+
+> **Prototype UI ≠ Database ≠ Production Backend.**
+
+The prototype must evolve through semantic, accessible HTML; the CSS-based AIO Design System; modular JavaScript; a formal versioned Data Schema; validation before persistence; a Data Access Layer; autosave, snapshots, and recoverable history; structured error handling; critical-flow tests; PWA preparation; and explicit `Local`, `Pending Sync`, `Synced`, and `Conflict` states.
+
+The architecture may prepare for TypeScript, React/Next.js, APIs, Supabase, Vercel, and other future dependencies without presenting that preparation as a completed migration or production deployment.
+
+### 12.25 Canonical Dossier, Universal Search, and Operational Centers
+
+Each firm will have one canonical dossier that can be opened by:
+
+- PF-ID;
+- brand or trading name;
+- legal entity;
+- registration number;
+- recognized aliases;
+- natural-language commands such as “open the firm's complete dossier.”
+
+All identifiers must converge on the same record without duplicating firms, incidents, or case files. The dossier will bring together identity, jurisdiction, primary authority, rules, programs, platforms, payments, instruments, the Corporate Identity Graph, evidence, completeness, confidence, risks, incidents, changes, history, and comparative intelligence.
+
+The interface will progressively include a universal Command Bar, Strict Resolution Center, Evidence Center, Conflict Center, Change & Diff Center, Sync & Reconciliation Center, Research Mission Center, Next Best Action, timeline, field-level provenance, freshness, comparison, workspaces, and exports that preserve facts, insights, hypotheses, open items, conflicts, and evidence levels.
+
+### 12.26 AIO Enforcement Composite Model
+
+The **AIO Enforcement Composite Model** will present independent axes:
+
+- **ECS — Enforcement Case Strength:** the strength and composition of the evidence in observed cases;
+- **EFS — Enforcement Fairness Score:** the consistency, transparency, and fairness of the firm's enforcement process;
+- **Enforcement Risk:** the structural risk created by rules, discretion, execution, and user exposure.
+
+The axes will not be prematurely collapsed into a single score. The model may classify profiles such as strong evidence with a fair process, weak evidence with a weak process, a reasonable process with high structural discretion, or `insufficient enforcement visibility`.
+
+The dossier must display ECS and Evidence Mix, EFS, Enforcement Risk, the Composite Profile, the primary caution, evidence coverage, and drill-down access to case files. Isolated cases, missing information, or uncertainty must not produce an automatic adverse conclusion.
+
+### 12.27 CM-RVS, Eligibility, and Combined Eligibility Quick Wins
+
+The **CM-RVS — Cross-Metric Research Value Score** will rank research that can remove blockers across multiple dimensions. It measures priority and expected research value, not the probability of success.
+
+**Combined Eligibility Quick Wins** will focus on short-distance missions capable of unlocking comparison or eligibility. Each mission must record its prediction, elapsed time, realized outcome, resulting unlock, and the reason for any variance.
+
+Versioned metrics may include:
+
+**CM Information Gain = Resolution Units Removed × Authority Closure Factor**
+
+**Research Efficiency = Research Minutes × CM Information Gain × Eligibility Unlock**
+
+The Orchestrator must compare predicted and realized gains before recalibrating weights. No small sample or isolated outcome may automatically change the methodology.
+
+### 12.28 Availability Gate and Decision Readiness
+
+The **Availability Gate** must remain separate from identity, completeness, evidence, quality, eligibility, and recommendation. A program may be presented as currently purchasable only after availability has been validated for the applicable country, market, program, cohort/version, and date.
+
+Official states:
+
+- `AVAILABLE_NEW_PURCHASE`;
+- `AVAILABLE_CONDITIONAL_LIFECYCLE`;
+- `EXISTING_ONLY_NO_NEW_PURCHASE`;
+- `TEMPORARILY_UNAVAILABLE`;
+- `DISCONTINUED`;
+- `REGION_RESTRICTED`;
+- `CONFLICTING_OFFICIAL_EVIDENCE`;
+- `CONFLICTING_VERSION_SCOPE`;
+- `UNKNOWN`.
+
+Programs in `HOLD`, `FAIL`, `UNKNOWN`, or `CONFLICT` states may not be presented as `BUYABLE_NOW`.
+
+The gate's minimum contract must require consistent identity, contextual availability, sufficient evidence, valid freshness, explicit conflicts, confirmed readback, and a complete **data → evidence → decision → display** trail. The Availability Gate may become operational only after the corresponding canonical integration has been validated; architectural approval does not constitute production activation.
+
+Eligibility responses will use four states: **Eligible**, **Potential Match**, **Not Eligible**, and **Insufficient Evidence**.
+
+### 12.29 AGRC Profile Compression and Research Lanes
+
+**AGRC Profile Compression** is the permanent method for reducing profile debt while weighting work by expected gain:
+
+`PROFILE_DEPTH_FIRST + EVIDENCE_CONVERSION + HYBRID_STRICT_PROFILE`
+
+Only fields directly supported by an **Authority-A** source may be promoted. Insufficiently supported data must remain `GAP` or `PARTIAL`. Primary Registry resolution will remain a dedicated **Primary Registry Hard Lane** and will not be artificially blended into ordinary profile completion.
+
+Before each wave, the Orchestrator will rerank the remaining debt by source feasibility, expected gain, and realized AGRC per minute. A new wave will proceed only while expected marginal gain remains high; otherwise, work will shift to selective **Strict Quick Wins** or the **Primary Registry Hard Lane**.
+
+### 12.30 Telemetry and Canonical Synchronization
+
+Every comparable run must measure:
+
+- total elapsed time and time per case;
+- source calls, authority, and quality;
+- native units of information gain;
+- closures, unlocks, and blockers removed;
+- evidence reuse;
+- direct gain per minute;
+- predicted versus realized outcomes.
+
+Unmeasured runs may not be compared as though they carried equivalent telemetry.
+
+The integration contract is:
+
+**Official Database → Orchestrator → Canonical Prop Web → PAER/Execution Trace → Readback → Validation → Run Close → Final Report**
+
+For canonical artifacts:
+
+**Rebuild → Publish → Read the Same File Back → Validate Snapshot → Finalize Metrics → Close Run**
+
+Synchronization is complete only after readback and 100% validation of the canonical artifact. The **PAER — Primary Authentic Evidence Register** and **Io Execution Trace Log** will preserve sources, primary evidence, decisions, mutations, states, exceptions, validations, and closeout.
+
+### 12.31 WFS, CDM, and EVL
+
+The specialized indicators remain independent:
+
+- **WFS — AIO Withdrawal Freedom Score:** practical withdrawal freedom, frequency, limits, buffers, consistency rules, minimum payout, and restrictions;
+- **CDM — Confidence Deterioration Monitor:** changes in confidence across `Stable → Watch → Deteriorating → Confidence Event`, accompanied by Coverage Confidence;
+- **EVL — Enforcement Verifiability Level:** the extent to which an enforcement action or payout denial can be verified through deterministic rules, observable evidence, or black-box/discretionary mechanisms.
+
+WFS must be interpreted alongside **Time-to-First-Cash**, **Expected Value**, **Survival Probability**, and account cost. CDM does not measure absolute quality; it tracks deterioration over time. EVL does not independently decide whether a violation occurred; it expresses how auditable the conclusion is.
+
+The `Incident_Log` must preserve `EVL Level`, `Required Evidence`, `Adjudication State`, `Firm Assertion`, `Independent Reconstruction`, `False-Positive Risk`, and `Final Enforcement Confidence`.
+
+The equity-exposure taxonomy will distinguish `STOCK_NATIVE`, `MULTI_ASSET_STOCK_CONFIRMED`, and `EQUITY_ADJACENT_NOT_STOCK_CONFIRMED`.
+
+### 12.32 Fast-Answer Architecture and Jarvis
+
+To reduce latency without sacrificing quality, the prototype must incorporate:
+
+- `Answer_Index`;
+- `Materialized_Rankings`;
+- `Query_Router`;
+- `Answer_Cache`;
+- `Answer_Latency_Metrics`.
+
+Queries fully answered by current canonical data will follow the **Known-Data Zero-Research** route. Material changes to the Official Database will invalidate affected caches and rankings. Missing, stale, or conflicting evidence will continue to require research or an explicit insufficient-evidence classification.
+
+**Jarvis/Pre-Jarvis** is the official operational-continuity layer. At the end of an analysis, it will present the next recommended question or action based on the current blocker, information gain, and priority. Jarvis does not replace the Orchestrator, change canonical state, or schedule work independently; it translates the next methodological step into a direct command the user can execute.
+
+## 13. Betting Module
+
+The betting area must track platforms, deposits, withdrawals, bonuses, bets, odds, markets, strategies, results, fees, balances, exposure, profit and loss, and performance by sport, competition, strategy and period.
+
+## 14. Cryptoassets and Multiple Currencies
+
+The platform must support fiat currencies, cryptocurrencies, stablecoins, tokens, networks, network fees, conversions, transfers, payments made in one currency and received in another, original and converted amounts, exchange rates, dates, and exchange-rate sources.
+
+A transaction may be paid in BRL, executed in USD and received in USDT. The system must preserve every step of that movement.
+
+## 15. Wealth Management
+
+The asset and net worth module must progressively consolidate available cash, bank balances, investments, cryptoassets, property, ownership interests, receivables, obligations, debts, liabilities, total net worth, and net worth by country, currency, and institution.
+
+The platform must distinguish an operating balance, available funds, and assets that have actually been incorporated into the user's net worth.
+
+## 16. Universal Financial Report
+
+The **Universal Financial Report — UFR** will provide a jurisdiction-neutral layer that consolidates capital, accounts, institutions, transactions, cash flows, gains, losses, fees, balances, currencies, conversions, received and pending amounts, net worth, and related documents.
+
+The UFR may be used even when no specific Tax Engine exists for the user's jurisdiction.
+
+## 17. Multi-Jurisdictional Tax Engine and Master Tax Matrix
+
+The Tax Engine will interpret facts according to country, tax residence, period, income category, market, asset, currency, origin, destination and applicable rules.
+
+The Master Tax Matrix will organize jurisdictions, rules, effective periods, income and asset types, obligations, rates, thresholds, exceptions, documents, regulatory sources and the need for professional validation.
+
+Temporal control will prevent legislative changes from rewriting historical interpretations. Implementation will occur after the initial core and must not be presented as definitive professional advice without appropriate validation.
+
+## 18. Regulatory Horizon
+
+`DEC-031` establishes a versioned radar of jurisdictions, rules, sources, effective periods, affected events and fields that must be preserved.
+
+This architecture prepares for the future without implementing the Tax Engine or expanding the functional scope of the MVP.
+
+## 19. Tax Snapshot
+
+The Tax Snapshot captures the user's circumstances at a specific point in time or over a defined period: nationalities, immigration status and tax residence, business jurisdictions, income sources, markets, institutions, accounts, currencies, assets and net worth, companies, obligations, filings, outstanding matters, and available documentation.
+
+## 20. Performance Intelligence Assistant
+
+The **Performance Intelligence Assistant — PIA** will analyze user data and surface useful information even when the user does not know what to ask. It may identify efficient markets, consistent strategies, recurring sources of loss, concentration, costs, risk patterns, behavioral changes, inconsistencies, missing documents, and unclassified cash flows.
+
+The assistant must explain the basis of its conclusions and will not execute financial decisions on the user's behalf.
+
+Within AIO Prop Intelligence, Jarvis/Pre-Jarvis will complement that experience by proposing the next useful question after each analysis without replacing human judgment, Orchestrator governance, or evidence gates.
+
+## 21. Documents, Evidence and Reports
+
+The platform must link receipts, statements, notes, contracts, invoices, reports, payout records, and tax and corporate documents to financial facts. Each item of evidence must have metadata, origin, date, category, links, language, confidence, validity and history.
+
+The Global Reporting Center must evolve to provide financial, operational, performance, risk, asset and net worth, Prop Firm, betting, foreign-exchange, tax, and document reports, as well as information packages for specialists.
+
+## 22. Intelligence, Learning and Product Transformation
+
+The ecosystem adopts the **AIO Continuous Multimarket Learning Principle**: continuous learning guided by multimarket evolution.
+
+Discoveries must pass through the **AIO Knowledge-to-Product Pipeline**:
+
+**Discovery → Evidence → Knowledge → Application → Validation → Methodology → Content → Education → Product**
+
+A discovery does not automatically become a capability, recommendation or official content. Each transition requires the appropriate level of evidence, validation and governance.
+
+The following remain architecturally approved:
+
+- **AIO Multimarket Maturity Model:** Learn → Operate → Organize → Integrate → Analyze → Manage → Evolve;
+- **AIO Contextual Learning Layer:** future contextual education integrated into the product;
+- **AIO Market Knowledge Graph:** knowledge graph for the multimarket ecosystem;
+- **AIO Intelligence Network:** agent network by domain, jurisdiction and function;
+- **AIO Portfolio Governance:** coordinated governance of initiatives and verticals;
+- **Intelligence-to-Audience Flywheel:** Intelligence → Trust → Content → Distribution → Audience → Product → Retention → Data.
+
+Official daily and weekly routines must run under Orchestrator control, be recorded in the Execution Trace, and close only after readback, validation, Run Close, and a final report. Operational learning may produce recommendations, but no recommendation may automatically alter a canonical source or an approved methodology.
+
+## 23. AIO Academy and AIO Specialist Network
+
+AIO Academy will be a future educational initiative covering financial organization, multimarket control, capital and risk management, performance, traceability, tax organization, and asset management—without promising profits.
+
+The AIO Specialist Network may eventually connect users with accountants, lawyers, tax consultants, financial planners and wealth specialists. The platform organizes the data; professionals validate, advise and execute when necessary.
+
+## 24. User Maturity Journey
+
+1. financial disorganization;
+2. basic recordkeeping;
+3. centralization;
+4. understanding capital and results;
+5. risk management;
+6. operating consistency;
+7. multimarket expansion;
+8. asset and net worth organization;
+9. tax organization;
+10. structured international activity.
+
+Onboarding, interface, alerts, reports, PIA, contextual learning and Academy must respect the user's maturity stage.
+
+## 25. Implementation Roadmap
+
+| Phase | Objective | Main scope |
+|---|---|---|
+| Phase 1 — PWA | Make it work | First Value Action, financial core, essential records, numeric trust, architectural quarantine, security, testing and validation |
+| Phase 2 — Web App | Expand | Advanced reports, integrations, imports, reconciliation, AI, automation, asset and net worth management, and initial tax layers |
+| Phase 3 — Website | Present and acquire | Institutional presence, content, SEO, commercial pages and acquisition |
+| Phase 4 — Platform | Form the ecosystem | Product and service unification, AI, universal reports, Tax Engine, Academy, specialists and global expansion |
+
+AIO Prop Intelligence and the other specialized verticals will follow their own coordinated prototyping and validation tracks, without diverting the execution priority from the Phase 1 financial core.
+
+## 26. Current Delivery Priorities
+
+The official priority as of September 3, 2026 remains:
+
+1. define the initial MVP indicators — `DEC-P02`;
+2. materialize the AIO Golden Dataset;
+3. implement the First Value Action;
+4. prepare the numeric-trust, import and security gates;
+5. validate the financial core before expanding advanced capabilities.
+
+Decisions `DEC-026` through `DEC-031` are approved and documented, but their technical implementation remains progressive. Conceptual or architectural approval must not be confused with completed implementation.
+
+The AIO Intelligence Orchestrator, O38 Strict Resolution Engine, AIO Portfolio System, Profile Completeness Meter, and governed routines have architectural and operational approval as established in the applicable official records. This expansion does not change or inflate the Phase 1 financial MVP.
+
+Within the AIO Prop Intelligence vertical, the architectural priority is to complete the **Official Database → Orchestrator → Prop Web → PAER → readback and validation** integration before making the Availability Gate operational. AGRC waves should continue only while measured marginal gain remains high; otherwise, the Orchestrator must redirect capacity to Strict Quick Wins or the Primary Registry Hard Lane.
+
+## 27. Documentation Governance
+
+Official documentation covers sequence `00–16`. `AIO-DEC-016` — Document 16 — Decisions — preserves decisions, rationale, impact, ownership, implementation status, superseded decisions, and open items. `DEC-032 — AIO Native English Standard` is now formally included in this decision record.
+
+Document 16 does not replace the Official Master Document Register: the Master Document Register governs the document collection, while Document 16 governs the decisions that shape the product and its documentation.
+
+Rules:
+
+- each document has a permanent code and universal header;
+- each document has one direct parent document;
+- dependencies, related documents and derivatives are recorded separately;
+- `ADM-REG-001` is the canonical source for the collection;
+- superseded versions are preserved in history;
+- relevant decisions must be materialized in affected documents;
+- full synchronization may not be declared without the corresponding audit;
+- document approval does not mean technical implementation;
+- this view alone does not authorize permanent deletion or premature advancement.
+
+## 28. Bilingual Governance and the AIO Native English Standard
+
+PT-BR documentation is the authoritative source for preparing and updating the English version.
+
+Every document created or updated in Portuguese must achieve English parity within 24 hours, preserving permanent code, version, status, structure, meaning, decisions, dependencies, dates, history, authority and hierarchy.
+
+Strategic, technical, financial, tax, asset, net worth, and operational terms must follow the controlled bilingual terminology standard. The English version must use natural technical English and avoid literal wording that changes the underlying concept.
+
+Images containing text must be effectively regenerated in English. Translating only the title or creating a file without full semantic equivalence does not constitute complete synchronization.
+
+### 28.1 AIO Native English Standard — DEC-032
+
+All official content produced in PT-BR must have a semantically equivalent English version written in **International Native English**, using **EN-US** as its editorial baseline, as though the content had originally been written in English.
+
+The English version:
+
+- will not be a literal translation;
+- will use natural, internationally accessible technical English;
+- will avoid artificial phrasing and obvious signs of translation;
+- will fully preserve meaning, decisions, scope, figures, priorities, constraints, and hierarchy;
+- will avoid regional language that could hinder international readers;
+- will remain consistent with the AIO ecosystem's official terminology;
+- may not add, remove, or alter decisions from the source document.
+
+The standard must be clear and professional for teams in the United States, United Kingdom, Europe, Africa, Asia, and other regions where English serves as a shared working language.
+
+### 28.2 Required English Production Process
+
+**PT-BR source → Native adaptation → Controlled terminology → Semantic audit → Natural-language review → EN publication**
+
+The adaptation may restructure sentences and choose more natural phrasing, but it may not change the documentary truth approved in Portuguese.
+
+### 28.3 Review Statuses
+
+- `EN Translation Complete`;
+- `EN Semantic Parity Verified`;
+- `Native English Review Pending`;
+- `Native English Approved`.
+
+No document may be labeled `Native English Approved` without a specific review for naturalness and semantic equivalence. Critical public, commercial, legal, or tax materials may later receive additional validation from a qualified native-language specialist.
+
+### 28.4 Core Rule
+
+> **Parity does not mean literal translation. Parity means expressing the same documentary truth naturally in each language.**
+
+## 29. Project Rule and Advancement Criteria
+
+> **We do not move forward because the next stage is technically possible. We move forward because the previous stage has been built, tested, documented and, where applicable, validated.**
+
+Official flow:
+
+**Build → Test → Document → Validate**
+
+Guidelines:
+
+- build less and stay focused;
+- test more;
+- validate before expanding;
+- develop one capability at a time;
+- record decisions and evidence;
+- preserve traceability;
+- control scope growth;
+- clearly separate design, approval, implementation and validation.
+
+## 30. Executive Summary
+
+AIO Money must operate as a personal, global, multimarket financial intelligence infrastructure that can support users from their first recorded transaction through structured financial, operational, asset, net worth, and tax management.
+
+The platform will combine ease of use, numeric trust, security, analytical depth, continuous traceability, governed learning and progressive expansion. AIO Prop Intelligence expands the ecosystem with specialized Prop Firm intelligence without replacing or inflating the MVP core.
+
+**Document status:** Detailed Product Vision version 1.6, aligned with Updated Macro Vision v2.9, Updated Inventory View v1.6, the Official Master Document Register, Document 16, decisions `DEC-026` through `DEC-032`, and ecosystem approvals recorded through September 3, 2026. This version preserves every layer introduced in v1.5 and adds Decision Readiness, the professional prototype architecture, canonical dossiers and Universal Search, the Enforcement Composite, CM-RVS, Combined Eligibility Quick Wins, the Availability Gate, AGRC Profile Compression, comparable telemetry, canonical synchronization with PAER and readback, WFS, CDM, EVL, and the fast-answer architecture with Jarvis.

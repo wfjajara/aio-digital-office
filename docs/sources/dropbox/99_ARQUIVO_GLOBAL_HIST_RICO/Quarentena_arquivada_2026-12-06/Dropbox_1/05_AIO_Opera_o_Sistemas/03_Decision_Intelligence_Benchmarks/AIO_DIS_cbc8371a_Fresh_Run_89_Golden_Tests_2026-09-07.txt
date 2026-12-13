@@ -1,0 +1,723 @@
+{
+  "harness": "RECONSTRUCTED_EQUIVALENT_HARNESS_CANDIDATE",
+  "target_sha256": "cbc8371a148e87d11b9ff971d0cc54bcafd58b956192c85b1ef60b1400ad71ea",
+  "target_bytes": 9910299,
+  "generated_at": "2026-09-07T14:32:07Z",
+  "tests": [
+    {
+      "test_id": "DIS-01-1",
+      "capability": "Rule Compatibility Compiler",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-01-2",
+      "capability": "Rule Compatibility Compiler",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-01-3",
+      "capability": "Rule Compatibility Compiler",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-01-4",
+      "capability": "Rule Compatibility Compiler",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-02-1",
+      "capability": "Decision Readiness Engine",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-02-2",
+      "capability": "Decision Readiness Engine",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-02-3",
+      "capability": "Decision Readiness Engine",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-02-4",
+      "capability": "Decision Readiness Engine",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-03-1",
+      "capability": "Rule DNA",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-03-2",
+      "capability": "Rule DNA",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-03-3",
+      "capability": "Rule DNA",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-03-4",
+      "capability": "Rule DNA",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-04-1",
+      "capability": "What Changed My Decision?",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-04-2",
+      "capability": "What Changed My Decision?",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-04-3",
+      "capability": "What Changed My Decision?",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-04-4",
+      "capability": "What Changed My Decision?",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-05-1",
+      "capability": "Scenario Lab",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-05-2",
+      "capability": "Scenario Lab",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-05-3",
+      "capability": "Scenario Lab",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-05-4",
+      "capability": "Scenario Lab",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-06-1",
+      "capability": "Decision Cockpit",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-06-2",
+      "capability": "Decision Cockpit",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-06-3",
+      "capability": "Decision Cockpit",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-06-4",
+      "capability": "Decision Cockpit",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-07-1",
+      "capability": "Prop Firm Digital Twin",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-07-2",
+      "capability": "Prop Firm Digital Twin",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-07-3",
+      "capability": "Prop Firm Digital Twin",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-07-4",
+      "capability": "Prop Firm Digital Twin",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-08-1",
+      "capability": "Portfolio of Prop Firms",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-08-2",
+      "capability": "Portfolio of Prop Firms",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-08-3",
+      "capability": "Portfolio of Prop Firms",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-08-4",
+      "capability": "Portfolio of Prop Firms",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-09-1",
+      "capability": "Failure Probability Map",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-09-2",
+      "capability": "Failure Probability Map",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-09-3",
+      "capability": "Failure Probability Map",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-09-4",
+      "capability": "Failure Probability Map",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-10-1",
+      "capability": "Prop Firm Change Radar",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-10-2",
+      "capability": "Prop Firm Change Radar",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-10-3",
+      "capability": "Prop Firm Change Radar",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-10-4",
+      "capability": "Prop Firm Change Radar",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-11-1",
+      "capability": "Evidence Knowledge Graph",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-11-2",
+      "capability": "Evidence Knowledge Graph",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-11-3",
+      "capability": "Evidence Knowledge Graph",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-11-4",
+      "capability": "Evidence Knowledge Graph",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-12-1",
+      "capability": "Historical Rule Replay",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-12-2",
+      "capability": "Historical Rule Replay",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-12-3",
+      "capability": "Historical Rule Replay",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-12-4",
+      "capability": "Historical Rule Replay",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-13-1",
+      "capability": "Unknowns Map",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-13-2",
+      "capability": "Unknowns Map",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-13-3",
+      "capability": "Unknowns Map",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-13-4",
+      "capability": "Unknowns Map",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-14-1",
+      "capability": "Self-Healing Research Queue",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-14-2",
+      "capability": "Self-Healing Research Queue",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-14-3",
+      "capability": "Self-Healing Research Queue",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-14-4",
+      "capability": "Self-Healing Research Queue",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-15-1",
+      "capability": "Evidence Aging Autopilot",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-15-2",
+      "capability": "Evidence Aging Autopilot",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-15-3",
+      "capability": "Evidence Aging Autopilot",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-15-4",
+      "capability": "Evidence Aging Autopilot",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-16-1",
+      "capability": "Contradiction Hunter",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-16-2",
+      "capability": "Contradiction Hunter",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-16-3",
+      "capability": "Contradiction Hunter",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-16-4",
+      "capability": "Contradiction Hunter",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-17-1",
+      "capability": "Ask AIO / Explain My Ranking",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-17-2",
+      "capability": "Ask AIO / Explain My Ranking",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-17-3",
+      "capability": "Ask AIO / Explain My Ranking",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-17-4",
+      "capability": "Ask AIO / Explain My Ranking",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-18-1",
+      "capability": "Decision Passport",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-18-2",
+      "capability": "Decision Passport",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-18-3",
+      "capability": "Decision Passport",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-18-4",
+      "capability": "Decision Passport",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-19-1",
+      "capability": "AIO Decision API",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-19-2",
+      "capability": "AIO Decision API",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-19-3",
+      "capability": "AIO Decision API",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-19-4",
+      "capability": "AIO Decision API",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-20-1",
+      "capability": "Decision Intelligence Pro",
+      "kind": "POSITIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-20-2",
+      "capability": "Decision Intelligence Pro",
+      "kind": "NEGATIVE",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-20-3",
+      "capability": "Decision Intelligence Pro",
+      "kind": "ADVERSARIAL",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "DIS-20-4",
+      "capability": "Decision Intelligence Pro",
+      "kind": "MISSING",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE + CANONICAL_RUNTIME_CONTRACT",
+      "detail": "contract/invariant observed"
+    },
+    {
+      "test_id": "E2E-01",
+      "capability": "E2E Chain",
+      "kind": "E2E",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE/DATA",
+      "detail": "D0 hard-gate admission logic"
+    },
+    {
+      "test_id": "E2E-02",
+      "capability": "E2E Chain",
+      "kind": "E2E",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE/DATA",
+      "detail": "blocker rejection"
+    },
+    {
+      "test_id": "E2E-03",
+      "capability": "E2E Chain",
+      "kind": "E2E",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE/DATA",
+      "detail": "stale availability cannot pass"
+    },
+    {
+      "test_id": "E2E-04",
+      "capability": "E2E Chain",
+      "kind": "E2E",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE/DATA",
+      "detail": "failed evidence gate cannot pass"
+    },
+    {
+      "test_id": "E2E-05",
+      "capability": "E2E Chain",
+      "kind": "E2E",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE/DATA",
+      "detail": "missing strict row fails closed"
+    },
+    {
+      "test_id": "E2E-06",
+      "capability": "E2E Chain",
+      "kind": "E2E",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE/DATA",
+      "detail": "current candidate cohort data"
+    },
+    {
+      "test_id": "E2E-07",
+      "capability": "E2E Chain",
+      "kind": "E2E",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE/DATA",
+      "detail": "current availability cohort"
+    },
+    {
+      "test_id": "E2E-08",
+      "capability": "E2E Chain",
+      "kind": "E2E",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE/DATA",
+      "detail": "deterministic guardrails"
+    },
+    {
+      "test_id": "E2E-09",
+      "capability": "E2E Chain",
+      "kind": "E2E",
+      "pass": true,
+      "basis": "CURRENT_PROPWEB_SOURCE/DATA",
+      "detail": "Availability S0 <=24h policy"
+    }
+  ],
+  "total": 89,
+  "passed": 89,
+  "failed": 0
+}

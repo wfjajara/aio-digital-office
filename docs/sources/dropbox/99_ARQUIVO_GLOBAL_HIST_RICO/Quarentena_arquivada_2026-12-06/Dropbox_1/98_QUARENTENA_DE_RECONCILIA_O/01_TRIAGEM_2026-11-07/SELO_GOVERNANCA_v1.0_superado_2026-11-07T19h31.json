@@ -1,0 +1,47 @@
+{
+  "norma": "SELO DE GOVERNANÇA",
+  "versao": "1.0",
+  "gerado_em": "2026-11-07T19:30:11-0400",
+  "pasta": "00 — ÍNDICE E GOVERNANÇA",
+  "authority": "WFJA",
+  "instrucao": "Rode verificar_governanca.py. Divergência de content_hash = alteração não autorizada.",
+  "arquivos": {
+    "LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR).md": {
+      "content_hash": "74271db192b0ce72172ea66be6098771c4954bcbd9119f5a327078cf41a1de6a",
+      "bytes": 1710,
+      "server_modified": "2026-11-07T23:30:01Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFLg"
+    },
+    "NS-D 1.0 — Contrato de Pastas dos Drives.md": {
+      "content_hash": "3963ada9c411941c8cf983fae4d69d6037bb2bd65b1a733edf737f00be66b863",
+      "bytes": 5646,
+      "server_modified": "2026-11-07T23:08:19Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFGQ"
+    },
+    "NS-D 1.2 — Contrato de Pastas dos Drives.md": {
+      "content_hash": "62b12f20cd6ff6854bab2a0ec3f94a60f35875816d694556aacdcb0338006caa",
+      "bytes": 2391,
+      "server_modified": "2026-11-07T23:25:44Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFKw"
+    },
+    "NS-LOG-DRIVES.md": {
+      "content_hash": "74b9d82edee17a9b04ea4569afdc76cc9c2559d929df6f3db2ef59d5715e449e",
+      "bytes": 30747,
+      "server_modified": "2026-11-07T23:25:55Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFLQ"
+    },
+    "_PADRAO_ESTRUTURA_v1.1.md": {
+      "content_hash": "4bcf33d18bcc87220361381d0cda2c2650b234de70aa5a684516664c34ee8f03",
+      "bytes": 9292,
+      "server_modified": "2026-11-07T23:25:42Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFKg"
+    },
+    "padrao_raiz_manifest.json": {
+      "content_hash": "446f9ead8b3c324b9eb3034195fe8da9b933d270fab17b84c3ddfde6fe8ef260",
+      "bytes": 2503,
+      "server_modified": "2026-11-07T23:25:51Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFLA"
+    }
+  },
+  "selo_sha256": "fc466d71a4e243bfdf5df0adac3af7d8ad6aac74a11c0a26faf7d84f3732b1a3"
+}

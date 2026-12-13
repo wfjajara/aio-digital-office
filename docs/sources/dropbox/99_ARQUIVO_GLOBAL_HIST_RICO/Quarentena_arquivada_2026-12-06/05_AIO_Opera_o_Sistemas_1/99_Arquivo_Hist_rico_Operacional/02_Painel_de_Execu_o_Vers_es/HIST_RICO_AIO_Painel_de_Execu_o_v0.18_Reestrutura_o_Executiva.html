@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIO — Painel de Execução v0.18</title>
+<style>
+:root{
+  --bg:#0b0d10;--surface:#12161b;--surface2:#171c22;--surface3:#0f1317;
+  --line:#252c35;--text:#f2f5f7;--muted:#9ba6b2;--soft:#cbd3db;
+  --accent:#77a7ff;--ok:#54ce92;--warn:#f1bd66;--bad:#ef7b82;
+  --radius:16px;--shadow:0 16px 40px rgba(0,0,0,.20)
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+button{font:inherit}
+.app{display:grid;grid-template-columns:248px 1fr;min-height:100vh}
+aside{position:sticky;top:0;height:100vh;border-right:1px solid var(--line);padding:24px 18px;background:#0d1014}
+.brand{padding:0 10px 22px}.brand b{font-size:18px}.brand small{display:block;color:var(--muted);margin-top:4px}
+.nav{display:grid;gap:6px}.nav a{color:var(--soft);text-decoration:none;padding:11px 12px;border-radius:10px}
+.nav a:hover,.nav a.active{background:var(--surface2);color:white}.nav span{width:22px;display:inline-block}
+.side-status{position:absolute;bottom:20px;left:18px;right:18px;border:1px solid var(--line);background:var(--surface);padding:12px;border-radius:12px}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:7px;background:var(--warn)}
+main{padding:28px 32px 60px;max-width:1480px;width:100%;margin:auto}
+.topbar{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:26px}
+.eyebrow{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+h1{font-size:28px;margin:3px 0 6px}h2{font-size:18px;margin:0 0 14px}h3{font-size:15px;margin:0 0 8px}
+.sub{color:var(--muted);max-width:760px}
+.sync{border:1px solid #5c4b2d;background:#19160f;color:#f2d59b;padding:9px 12px;border-radius:999px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;margin-bottom:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.focus{padding:22px}.focus .tag{display:inline-flex;padding:6px 9px;border-radius:999px;background:#1c2430;color:#b9d0ff;font-size:12px}
+.focus h2{font-size:23px;margin-top:13px}.focus p{color:var(--soft);max-width:820px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{border:1px solid var(--line);background:var(--surface2);color:white;padding:9px 12px;border-radius:10px}
+.btn.primary{background:#1f4f98;border-color:#2b66bb}.btn.ghost{color:var(--soft)}
+.health{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.metric{padding:13px;border-radius:12px;background:var(--surface3);border:1px solid var(--line)}
+.metric .v{font-size:20px;font-weight:750;margin-top:3px}.metric .k{color:var(--muted);font-size:11px;text-transform:uppercase}
+.section{margin-top:24px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:12px}
+.section-head p{margin:0;color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.action-card{position:relative}.rank{font-size:12px;color:var(--muted);margin-bottom:9px}
+.score{position:absolute;right:16px;top:16px;font-weight:800;font-size:17px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.pill{font-size:11px;padding:4px 7px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
+.pill.bad{color:#ffabb0;border-color:#5f3538;background:#231416}.pill.warn{color:#f5cf91;border-color:#5f4e2f;background:#211a10}.pill.ok{color:#91e3b7;border-color:#315944;background:#102018}
+.action-card p{color:var(--muted);margin:7px 0}.next{margin-top:12px;padding:11px;border-radius:10px;background:var(--surface3);border:1px solid var(--line)}
+.list{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:110px minmax(160px,1.2fr) 1.8fr 150px;gap:14px;align-items:center;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.row .desc{color:var(--muted)}.status{font-size:12px;font-weight:700}
+.bad-t{color:var(--bad)}.warn-t{color:var(--warn)}.ok-t{color:var(--ok)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 15px}
+summary{cursor:pointer;padding:14px 0;font-weight:700}.details-body{border-top:1px solid var(--line);padding:14px 0;color:var(--muted)}
+.notice{border-left:3px solid var(--warn);background:#17140e;padding:14px 16px;border-radius:10px;color:#e8d8b9}
+footer{margin-top:32px;color:var(--muted);font-size:12px}
+.mobile-nav{display:none}
+@media(max-width:1050px){.app{grid-template-columns:1fr}aside{display:none}main{padding:20px}.mobile-nav{display:flex;overflow:auto;gap:8px;margin-bottom:18px}.mobile-nav a{white-space:nowrap;text-decoration:none;color:var(--soft);background:var(--surface);border:1px solid var(--line);padding:8px 10px;border-radius:999px}.hero,.grid3{grid-template-columns:1fr}.row{grid-template-columns:1fr}.sync{white-space:normal}.topbar{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div class="brand"><b>AIO Painel</b><small>Execução clara, sem ruído</small></div>
+    <nav class="nav">
+      <a class="active" href="#hoje"><span>⌂</span>Hoje</a>
+      <a href="#acoes"><span>→</span>Próximas ações</a>
+      <a href="#bloqueios"><span>!</span>Bloqueios</a>
+      <a href="#aprovacoes"><span>✓</span>Aprovações</a>
+      <a href="#historico"><span>↺</span>Histórico</a>
+      <a href="#sistema"><span>⚙</span>Sistema & auditoria</a>
+    </nav>
+    <div class="side-status">
+      <div><span class="dot"></span><b>Snapshot verificado</b></div>
+      <small style="color:var(--muted)">Live bridge ainda pendente</small>
+    </div>
+  </aside>
+
+  <main>
+    <div class="mobile-nav">
+      <a href="#hoje">Hoje</a><a href="#acoes">Ações</a><a href="#bloqueios">Bloqueios</a>
+      <a href="#aprovacoes">Aprovações</a><a href="#sistema">Sistema</a>
+    </div>
+
+    <header class="topbar" id="hoje">
+      <div>
+        <div class="eyebrow">AIO • Painel de Execução v0.18</div>
+        <h1>O que precisa acontecer agora?</h1>
+        <div class="sub">Uma visão executiva do trabalho: prioridade, bloqueios e decisões. Detalhes técnicos ficam disponíveis, mas não competem com a operação diária.</div>
+      </div>
+      <div class="sync">● Snapshot verificado · Live sync pendente</div>
+    </header>
+
+    <section class="hero">
+      <article class="card focus">
+        <span class="tag">PRIORIDADE Nº 1</span>
+        <h2>Resolver Managed Auth e executar o E2E do Control Plane</h2>
+        <p>O Preview está pronto, mas o fluxo autenticado continua bloqueando a validação real. Fechar este ponto destrava o próximo gate sem promover produção automaticamente.</p>
+        <div class="meta">
+          <span class="pill bad">PILOT / BLOCKED</span>
+          <span class="pill warn">depende de autorização</span>
+          <span class="pill">NBA score 76</span>
+        </div>
+        <div class="next"><b>Próxima ação:</b> provisionar/validar Managed Auth → rodar E2E governado → fazer readback.</div>
+        <div class="actions"><button class="btn primary">Ver ação completa</button><button class="btn ghost">Ver dependências</button></div>
+      </article>
+
+      <article class="card">
+        <h2>Resumo executivo</h2>
+        <div class="health">
+          <div class="metric"><div class="k">Ações prioritárias</div><div class="v">4</div></div>
+          <div class="metric"><div class="k">Blockers materiais</div><div class="v">2</div></div>
+          <div class="metric"><div class="k">Contradições abertas</div><div class="v">2</div></div>
+          <div class="metric"><div class="k">Live bridge</div><div class="v warn-t">Pendente</div></div>
+        </div>
+        <div class="notice" style="margin-top:14px"><b>Regra:</b> nenhum estado “Synced” é exibido sem leitura live autenticada + verificação.</div>
+      </article>
+    </section>
+
+    <section class="section" id="acoes">
+      <div class="section-head"><div><h2>Próximas ações</h2><p>Ordenadas por impacto e capacidade de destravar o sistema.</p></div></div>
+      <div class="grid3">
+        <article class="card action-card">
+          <div class="rank">#2 · AIO Money</div><div class="score">75</div>
+          <h3>Fechar B-03 live</h3>
+          <p>Reabrir o Gate Mínimo somente com evidência real do baseline de segurança.</p>
+          <div class="meta"><span class="pill bad">BLOCKED</span><span class="pill">high confidence</span></div>
+          <div class="next">B-03 live → Gate Mínimo → readback.</div>
+        </article>
+        <article class="card action-card">
+          <div class="rank">#3 · Decision Intelligence</div><div class="score">74</div>
+          <h3>Historical Outcomes Calibration</h3>
+          <p>Executar a missão A3 para os capabilities ainda sem histórico suficiente.</p>
+          <div class="meta"><span class="pill warn">2 M1 blocked</span><span class="pill">A3 not started</span></div>
+          <div class="next">Executar A3 → outcomes → reavaliação explícita.</div>
+        </article>
+        <article class="card action-card">
+          <div class="rank">#4 · Jarvis</div><div class="score">72.8</div>
+          <h3>Production Validation Gate</h3>
+          <p>Produzir evidência objetiva para decisão futura, sem promoção automática.</p>
+          <div class="meta"><span class="pill warn">PILOT / STAGING</span><span class="pill">gate separado</span></div>
+          <div class="next">Executar gate → readback → decisão separada.</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="bloqueios">
+      <div class="section-head"><div><h2>Bloqueios que merecem atenção</h2><p>Só aparecem aqui os que impedem avanço real.</p></div></div>
+      <div class="list">
+        <div class="row"><div class="status bad-t">P0 / BLOQUEIO</div><div><b>Control Plane</b></div><div class="desc">Managed Auth impede E2E autenticado e avaliação do cutover.</div><div>Responsável: execução</div></div>
+        <div class="row"><div class="status bad-t">P0 / BLOQUEIO</div><div><b>AIO Money</b></div><div class="desc">B-03 live pendente mantém o Gate Mínimo em HOLD_BLOCKER_OPEN.</div><div>Responsável: execução</div></div>
+        <div class="row"><div class="status warn-t">P1 / SISTEMA</div><div><b>Live Data Bridge</b></div><div class="desc">Painel continua em snapshot; leitura autenticada automática ainda não está comprovada.</div><div>Responsável: integração</div></div>
+      </div>
+    </section>
+
+    <section class="section" id="aprovacoes">
+      <div class="section-head"><div><h2>Aprovações</h2><p>Mostra apenas o que realmente exige decisão humana.</p></div></div>
+      <div class="card">
+        <div class="row" style="border:0;padding:4px 0;background:transparent">
+          <div class="status warn-t">PENDÊNCIA</div>
+          <div><b>Jarvis Architecture Final</b></div>
+          <div class="desc">Write executado, mas há registro histórico com Post_Write_Verificado = PENDING.</div>
+          <div><button class="btn">Abrir</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="historico">
+      <div class="section-head"><div><h2>Histórico</h2><p>Mudanças relevantes, não um log infinito.</p></div></div>
+      <details><summary>07 set · Prop Web revalidado no fingerprint atual</summary><div class="details-body">A contradição de validação stale foi encerrada após novo run no fingerprint atual, sem promoção automática.</div></details>
+      <details style="margin-top:8px"><summary>07 set · Vision Agent telemetry E2E passou</summary><div class="details-body">Write real e readback foram comprovados. A exibição continua em snapshot porque o browser live bridge permanece pendente.</div></details>
+    </section>
+
+    <section class="section" id="sistema">
+      <div class="section-head"><div><h2>Sistema & auditoria</h2><p>Área técnica. Fica fora da frente operacional.</p></div></div>
+      <details open><summary>Estado de sincronização</summary><div class="details-body">
+        <b>SNAPSHOT_VERIFIED / PARTIAL_E2E_READBACK / LIVE_BRIDGE_PENDING</b><br>
+        Execution Trace write: PASS · Readback do teste Vision Agent: PASS · Live HTML bridge: PENDING.
+      </div></details>
+      <details style="margin-top:8px"><summary>Contradições e reconciliação</summary><div class="details-body">
+        O motor mantém divergências explícitas sem harmonização silenciosa. Casos materiais atuais incluem AIO Money/B-03, Jarvis PILOT vs readiness e Control Plane/Managed Auth.
+      </div></details>
+      <details style="margin-top:8px"><summary>Provenance, gates e telemetria</summary><div class="details-body">
+        Evidência, authority, closure criterion, correlation e readback continuam preservados na camada técnica. Eles não são removidos; apenas deixam de competir com a visão executiva.
+      </div></details>
+    </section>
+
+    <footer>Fonte operacional: AIO — Registro Mestre / Planilha Viva v0.2 + J3 NBA / Contradictions + Execution Trace. Interface reorganizada para clareza executiva.</footer>
+  </main>
+</div>
+</body>
+</html>

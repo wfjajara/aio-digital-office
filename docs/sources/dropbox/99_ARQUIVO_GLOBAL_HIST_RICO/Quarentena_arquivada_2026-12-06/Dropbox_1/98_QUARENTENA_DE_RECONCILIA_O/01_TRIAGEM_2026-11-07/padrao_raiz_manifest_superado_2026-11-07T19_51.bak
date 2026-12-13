@@ -1,0 +1,73 @@
+{
+  "norma": "NS-D 1.2",
+  "contrato": "00 — ÍNDICE E GOVERNANÇA/NS-D 1.2 — Contrato de Pastas dos Drives.md",
+  "documentos_de_governanca": [
+    "NS-D 1.2 — Contrato de Pastas dos Drives.md",
+    "_PADRAO_ESTRUTURA_v1.1.md",
+    "padrao_raiz_manifest.json",
+    "NS-LOG-DRIVES.md"
+  ],
+  "gerado_em": "2026-11-07T19:41:38-0400",
+  "autoridade": "WFJA (dono) — agente lê, audita e roteia; não altera estrutura",
+  "decisao_2026-11-07": "NS-D é autoridade única sobre a raiz; _PADRAO_ESTRUTURA v1.1 restrito à árvore interna de projeto | 08 criada por autorização escrita do dono em 2026-11-07 19:41 -04:00",
+  "raiz": {
+    "pastas_permitidas": [
+      "00 — ÍNDICE E GOVERNANÇA",
+      "01 — PROJETOS ATIVOS",
+      "02 — CENTRAL DE PROJETOS",
+      "03 — AIO Money — Projeto Oficial",
+      "04 — HUMANOVA — Projeto Oficial",
+      "05 — AIO — Operação & Sistemas",
+      "06 — SISTEMAS COMPARTILHADOS",
+      "07 — ECOSYSTEM MASTER REPOSITORY",
+      "08 — INTEGRAÇÕES ENTRE PROJETOS",
+      "98 — QUARENTENA DE RECONCILIAÇÃO",
+      "99 — ARQUIVO GLOBAL & HISTÓRICO"
+    ],
+    "tipos": {
+      "07 — ECOSYSTEM MASTER REPOSITORY": "folder",
+      "01 — PROJETOS ATIVOS": "mount",
+      "06 — SISTEMAS COMPARTILHADOS": "mount",
+      "05 — AIO — Operação & Sistemas": "folder",
+      "03 — AIO Money — Projeto Oficial": "folder",
+      "98 — QUARENTENA DE RECONCILIAÇÃO": "mount",
+      "99 — ARQUIVO GLOBAL & HISTÓRICO": "mount",
+      "02 — CENTRAL DE PROJETOS": "mount",
+      "00 — ÍNDICE E GOVERNANÇA": "folder",
+      "04 — HUMANOVA — Projeto Oficial": "folder"
+    },
+    "arquivos_permitidos": [],
+    "proibido": [
+      "qualquer arquivo na raiz",
+      "prefixo duplicado",
+      "pasta sem dois dígitos",
+      "criar pasta de topo sem confirmação do dono",
+      "renomear/mover/apagar pasta sem confirmação"
+    ]
+  },
+  "numeracao": {
+    "faixas": {
+      "00-09": "áreas vivas",
+      "90-97": "reservado",
+      "98": "quarentena",
+      "99": "arquivo permanente"
+    },
+    "reservados_livres": [],
+    "formato": "NN — Nome (dois dígitos, espaço, travessão, espaço)"
+  },
+  "selo": {
+    "nos": 886,
+    "arquivos": 780,
+    "bytes": 454411642,
+    "raiz_listing_sha256": "321c9d8d2596b50f535cfdd914ba4c1783ddc3030c26e365c5b601fc0686c0dd"
+  },
+  "aplicacao_do_contrato": {
+    "dropbox": "executável",
+    "google_drive": "não (conector sem move)",
+    "box": "não (conector sem move)"
+  },
+  "verificacao": [
+    "scripts/audit_dropbox.py",
+    "scripts/diff_review.py"
+  ]
+}

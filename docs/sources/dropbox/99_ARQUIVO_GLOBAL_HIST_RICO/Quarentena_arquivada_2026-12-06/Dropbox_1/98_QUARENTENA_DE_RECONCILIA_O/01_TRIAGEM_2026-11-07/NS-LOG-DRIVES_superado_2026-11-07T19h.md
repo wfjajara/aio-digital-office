@@ -1,0 +1,104 @@
+# NS-LOG-DRIVES — Registro de movimentações
+
+Append-only. Uma linha por operação.
+Ações: CRIOU · MOVEU · RENOMEOU · ARQUIVOU · EDITOU
+
+---
+
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 00 — CENTRAL DE PROJETOS -> 02 — CENTRAL DE PROJETOS`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 01 — AIO Money — Projeto Oficial — PT-BR -> 03 — AIO Money — Projeto Oficial`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 02 — HUMANOVA — Projeto Oficial -> 04 — HUMANOVA — Projeto Oficial`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 01 — AIO — Operação & Sistemas -> 05 — AIO — Operação & Sistemas`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 02 — SISTEMAS COMPARTILHADOS -> 06 — SISTEMAS COMPARTILHADOS`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 00 — ECOSYSTEM MASTER REPOSITORY -> 07 — ECOSYSTEM MASTER REPOSITORY`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 00 — Integrações entre Projetos -> 08 — INTEGRAÇÕES ENTRE PROJETOS`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | RENOMEOU | 00 — Índice e Governança -> 00 — ÍNDICE E GOVERNANÇA`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | CRIOU | 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — AI-First Digital Business Ecosystem — Strategic Directive v1.0 — CEO Approved.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Benchmarking para Evolução, não para Antagonismo — Princípio de Posicionamento v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — BPO MAP — Initial External Market Scan v0.1 — Five Opportunity Seeds.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Build Once, Operate Many & Strategic Reconciliation Directive — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — BUSINESS PRODUCT OPPORTUNITY MAP (BPO MAP) — Operational Register v0.1 — Controlled Baseline.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Central Ecosystem Infrastructure & Strategic Mandate — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — COMPETITIVE LANDSCAPE & STRATEGIC DIFFERENTIATION MATRIX v0.1 — Initial Evidence-Based Pass.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — Deep Internal & External Strategic Intelligence v0.1 — Comprehensive Research.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — DROPBOX FULL RECURSIVE INVENTORY SNAPSHOT v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — DROPBOX INSTITUTIONAL SOURCE OF TRUTH AUDIT & RECONCILIATION v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Ecosystem Component Architecture Reconciliation Matrix v1.0 — 2026-11-03.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Global Maturity Audit & CEO Dashboard — v0.1 — 2026-11-05.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Institutional Registry, Versioning & Synchronization Service — Architecture v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Master Architecture & Repository Governance v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — MASTER STRATEGIC RECONCILIATION & EXPANSION READINESS v1.0 — CONTROLLED RECONSTRUCTION.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Shared Services Catalogue & Venture Autonomy Framework — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Shared Services Inventory & Evidence Audit — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO DIGITAL OFFICE — SYNCHRONIZATION IMPLEMENTATION EXECUTION PLAN v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Digital Office — Technical Source & Executable Evidence Audit — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Hub — GitHub Source Recovery & Lineage Audit — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — Inventory Map v3 — Cross-View Reconciliation Note — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — Inventory Overview v1.10 — Native English Candidate — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — MAP-DOC-17 v1.4 — Native English Candidate — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — MAP-DOC-17 v1.4 — PT-BR Candidate — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Money — RMD v1.25 — Cross-View Reconciliation Draft — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Backend Artifact Recovery v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Canonical Data Contract Recovery v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Free Lab Infrastructure Specification v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Local Schema Source Recovery v1.0 (1).paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO Prop Control Plane — Local Schema Source Recovery v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO-DO-GOV-INTEGRATION-001 — Integração da Matriz de Autoridade v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO-MKT — Matriz de Rastreabilidade e Pacote de Prontidão QA — v0.1.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | AIO-MKT — Registro Controlado de Decisões CEO D01–D06 — v0.1.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | DOC-17 v1.4 — Native English Candidate — NOT APPROVED.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | ECOSSISTEMA — Asset Ownership, Rights & Responsibility Evidence Matrix — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | ECOSSISTEMA — Decisão Arquitetural 001 — Separação de Identidade, Serviços Compartilhados e Autonomia Empresarial — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | ECOSSISTEMA — Strategic Reconciliation & Ownership Responsibility Matrix — Interim v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | GI-GOV-001 — Modelo de Governança, Responsabilidades e Alçadas da Gestão Inteligente v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | GI-GOV-PACK-001 — Pacote Integrado de Governança e Controle da Gestão Inteligente v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Biblioteca Mestre dos 18 Templates Operacionais HN-TPL-001 a HN-TPL-018 v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Executive Architecture & Strategic Direction — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Historical Recovery v1.0 — Strategic Scope Addendum — v1.0 (1).paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Historical Recovery v1.0 — Strategic Scope Addendum — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Master Operating System — v1.0 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Master Operating System — v1.1 — Reconciled & CEO Approved.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Master Operating System — v1.2 — Source Revision Reconciled — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Master Package Integration, Documentary QA & Readiness Report v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Organization & Department Architecture — v1.0 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-01 — Market & Customer Intelligence v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-02 — Strategy, Brand & Offer v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-03 — Acquisition & Performance Media v1.0 (1).paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-03 — Acquisition & Performance Media v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-04 — Content & Creative Studio v1.0 (1).paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-04 — Content & Creative Studio v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-05 — Launch, Funnel & CRO v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-06 — CRM & Lifecycle Growth v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-07 — Marketing Data, Tracking & Analytics v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-08 — Client & Account Operations v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP HN-09 — Quality, Compliance & Knowledge v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — SOP Mestre — Padrão Oficial de Procedimentos v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANANOVA — Strategic Scope & Ownership Matrix — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Current Documentary Baseline — v1.0 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Documentary Reference Update Proposal — MOS v1.2 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Documento 01 — Historical Recovery & Institutional Record — v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Executive Architecture — v1.0 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Operational Readiness Inventory & Evidence Register — Phase 1.2 v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Release Lineage Recovery Disposition — v1.0 — 2026-11-05.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Source Reconciliation & MOS v1.1 Readback Report — 2026-11-03.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | HUMANOVA — Strategic Scope & Migration Matrix — v1.1 — CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Arquitetura e Modelo de Governança — v0.1 — Proposta para Decisão CEO.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Blueprint Funcional do Modelo A — v0.1 — Trabalho Conceitual.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Due Diligence Documental e Business Case Preliminar — v0.1 — Execução Interna.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Matriz de Ownership e Modelo Operacional — v1.0 — Proposta para Decisão CEO.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Marketplace Compartilhado — Matriz de Seleção de Jurisdição e Mercado — v0.1 — Preparação CEO.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | SNAPSHOT — Inventário Dropbox item a item — 2026-10-29.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | Untitled.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — CEO Specialist Selection & Due Diligence Pack v1.0 — Draft.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Detailed Technical Design v1.0 — Draft for CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Executive & Technical Specification v1.0 — Draft for CEO Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Human Specialist Sourcing & Preliminary Shortlist v1.0 — Draft for CEO Selection.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Individual Specialist Diligence Workstreams & Primary Verification Plan v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Limited Specialist Information Requests & Contact Authorization Pack v1.0 — Draft for CEO Decision.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — P0 Architecture Review Results v1.0 — AI-Assisted Internal Review.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Primary Credential Verification Round 2 & Missing Information Register v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Specialist Review Assignment & Readiness Pack v1.0 — Draft.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | UPRDF — Technical Design Review & Architecture Validation — Review Pack v1.0.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | MOVEU | 🎉 Introdução ao Dropbox Paper.paper -> 98 — QUARENTENA DE RECONCILIAÇÃO/01 — TRIAGEM 2026-11-07/`
+- `2026-11-07T18:11:23-04:00 | Genspark Super Agent | CRIOU | NS-D 1.0 — Contrato de Pastas dos Drives.md`

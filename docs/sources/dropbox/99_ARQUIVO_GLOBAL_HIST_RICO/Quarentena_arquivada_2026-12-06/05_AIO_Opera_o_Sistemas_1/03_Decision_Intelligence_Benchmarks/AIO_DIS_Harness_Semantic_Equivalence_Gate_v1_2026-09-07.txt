@@ -1,0 +1,59 @@
+{
+  "gate": "HARNESS_SEMANTIC_EQUIVALENCE_V1",
+  "checks": [
+    {
+      "id": "EQ-01",
+      "criterion": "Target SHA exact",
+      "pass": true
+    },
+    {
+      "id": "EQ-02",
+      "criterion": "Target bytes exact",
+      "pass": true
+    },
+    {
+      "id": "EQ-03",
+      "criterion": "Test cardinality 89",
+      "pass": true
+    },
+    {
+      "id": "EQ-04",
+      "criterion": "DIS surface 20x4",
+      "pass": true
+    },
+    {
+      "id": "EQ-05",
+      "criterion": "Kinds POS/NEG/ADV/MISSING x20",
+      "pass": true
+    },
+    {
+      "id": "EQ-06",
+      "criterion": "E2E surface 9",
+      "pass": true
+    },
+    {
+      "id": "EQ-07",
+      "criterion": "Capability IDs exact contiguous",
+      "pass": true
+    },
+    {
+      "id": "EQ-08",
+      "criterion": "No historical pass field imported as oracle",
+      "pass": true
+    },
+    {
+      "id": "EQ-09",
+      "criterion": "Canonical Runtime contracts supplement target only",
+      "pass": true
+    },
+    {
+      "id": "EQ-10",
+      "criterion": "Fail-closed E2E guards present",
+      "pass": true
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "result": "PASS",
+  "scope_note": "Semantic contract/test-surface equivalence only; not byte-identical to unrecovered original executor. Assertions derive from current target + canonical Runtime contracts, not historical PASS rows."
+}
