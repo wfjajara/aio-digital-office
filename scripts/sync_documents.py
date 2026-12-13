@@ -96,6 +96,19 @@ def load_existing_manifest(output_root: Path) -> dict:
     return data if isinstance(data, dict) else {}
 
 
+def write_manifest(output_root: Path, manifest_bytes: bytes) -> None:
+    """Write the sync manifest directly to its canonical path.
+
+    The manifest is machine-generated run state (incremental cache), not a
+    curated snapshot. Routing it through write_file's candidate flow would
+    leave the canonical manifest stale forever (scheduled runs never
+    promote), forcing a full download on every run and defeating the
+    incremental cache. Content snapshots keep candidate/promote governance.
+    """
+    output_root.mkdir(parents=True, exist_ok=True)
+    (output_root / "manifest.json").write_bytes(manifest_bytes)
+
+
 def promote_candidates(output_root: Path, dry_run: bool) -> dict:
     """
     Promote hash-verified .candidates files to their canonical snapshot paths.
@@ -684,7 +697,7 @@ def main() -> int:
 
     if not args.dry_run:
         manifest_bytes = json.dumps(manifest, indent=2, sort_keys=True).encode("utf-8")
-        write_file(output_root, "manifest.json", manifest_bytes, False)
+        write_manifest(output_root, manifest_bytes)
 
     if failures:
         print(f"Synchronization completed with failures: {', '.join(failures)}", file=sys.stderr)
