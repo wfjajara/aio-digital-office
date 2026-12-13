@@ -275,6 +275,19 @@ class SyncDocumentsTests(unittest.TestCase):
                     with self.assertRaises(module.SyncError):
                         module.load_config(path)
 
+    def test_workflows_have_no_duplicate_top_level_keys(self):
+        # Regression guard (2026-12-13): a duplicated top-level `permissions:`
+        # key in document-sync.yml caused GitHub Actions startup failure
+        # ("workflow file issue") while YAML parsers silently keep the last.
+        import yaml
+
+        workflows_dir = Path(__file__).parents[1] / ".github" / "workflows"
+        for name in ("document-sync.yml", "test-sync.yml"):
+            with self.subTest(workflow=name):
+                node = yaml.compose((workflows_dir / name).read_text(encoding="utf-8"))
+                keys = [key.value for key, _value in node.value]
+                self.assertEqual(len(keys), len(set(keys)), f"duplicate top-level keys in {name}: {keys}")
+
     def test_google_drive_incremental_skips_unchanged_file(self):
         import sys
         import types
