@@ -7,6 +7,8 @@ Status: atualizado 2026-12-12 (revisao + triagem + correcoes + merges aprovados 
 - [x] Manifest do sync agora e escrito direto no caminho canonico (`write_manifest`): antes, mudancas iam para `.candidates` e o cache incremental nunca avancava (todo run baixava tudo). Snapshots de conteudo mantem o fluxo candidato/promocao. Evidencia: runs 49031037971 (cancelado no meio, commit parcial 6c8b6af com 966 arquivos, manifest intacto de 2026-12-06).
 - [x] GitHub Actions billing resolvido pelo CEO (cartao + repos publicos); runs executam. Registro Notion da frota 2026-12-13.
 - [x] Guard anti-arquivo-gigante no sync (limite 90 MiB): no run 49061748544 o download concluiu, mas o push do bot foi rejeitado pelo GitHub (GH001: zip de 260 MB > limite 100 MB). Dropbox/Box/Google Drive agora pulam arquivos oversized antes do download e registram em `oversized_files` no manifest; timeout do job 45 -> 120 min.
+- [x] Sync 49065501055 concluido (2026-12-13): Dropbox synced_with_skips (1849 docs; zip de 273 MB pulado pre-download e registrado em oversized_files), Notion synced_with_candidates (24), Box/Google failed fechado somente por secrets ausentes (CEO). Commit do bot 972f67a; verify.ps1 ALL OK.
+- [x] Dependabot do repo criado e escopado (pip + github-actions, sem vendor .aiox-core/); PRs vendor da frota inteira triados em 2026-12-13 (merge de actions/patches com teste, close de vendor/majors com evidencia).
 
 ## Resolvido (2026-12-12)
 - [x] Mojibake/encoding corrigido em README, package.json, SECURITY.md, CONTRIBUTING.md.
