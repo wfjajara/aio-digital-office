@@ -49,6 +49,9 @@ The default branch is the institutional baseline. Architecture work may be devel
 
 ## Security
 
+- Public snapshot synchronization is deny-by-default and requires an exact path + SHA-256 approval. See [publication security gate](docs/operations/publication-security-gate.md).
+- Existing snapshots already committed remain public; this gate does not remove historical content.
+
 Never commit credentials, tokens, private keys, personal data, or live operational datasets. Apply least privilege and fail closed when identity, ownership, authorization, provenance, or evidence is uncertain. See also [`SECURITY.md`](SECURITY.md).
 
 ## Architecture documentation
