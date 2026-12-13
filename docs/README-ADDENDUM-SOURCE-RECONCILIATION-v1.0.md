@@ -3,7 +3,7 @@
 This additive index preserves the original documentation index and points to the new audit artifacts.
 
 ## Audit
-- [Source Reconciliation & Decision Register](audit/SOURCE-RECONCILIATION-AND-DECISION-REGISTER-v1.0.md)
+- Source Reconciliation & Decision Register — internal record moved to the private AIO vault on 2026-12-13 (not published in this public repository; see [governance notice](governance/README.md))
 - [14-Module Boundary & Overlap Audit](audit/MODULE-BOUNDARY-AND-OVERLAP-AUDIT-v1.0.md)
 - [Shared Platform Ownership Validation](audit/SHARED-PLATFORM-OWNERSHIP-VALIDATION-v1.0.md)
 
@@ -13,6 +13,6 @@ This additive index preserves the original documentation index and points to the
 
 ## Governance
 - [Module Catalog & Ownership Matrix](governance/MODULE-CATALOG-AND-OWNERSHIP-MATRIX-v1.0.md)
-- [Repository Topology & Change Controls](governance/REPOSITORY-TOPOLOGY-AND-CHANGE-CONTROLS-v1.0.md)
+- Repository Topology & Change Controls — internal record moved to the private AIO vault on 2026-12-13 (see [governance notice](governance/README.md))
 
 All items remain working baselines pending technical review and CEO ratification.

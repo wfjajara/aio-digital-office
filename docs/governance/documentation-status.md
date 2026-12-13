@@ -27,16 +27,16 @@ This index records what the repository governs and what remains blocked by missi
 - Architecture review and approval gates
 - [Evidence intake template](evidence-intake-template.md)
 - [Repository inventory](repository-inventory.md)
-- [Architecture repository review (2026-12-07)](architecture-repository-review-2026-12-07.md)
+- Architecture repository review (2026-12-07) — moved to the private AIO vault on 2026-12-13 (see [governance notice](README.md))
 - [Architecture checklist execution (2026-12-07)](architecture-checklist-execution-2026-12-07.md)
 - [Remediation plan (2026-12-07)](remediation-plan-2026-12-07.md)
 - [Contract catalog](../contracts/README.md)
 - [Traceability matrix](traceability-matrix.md)
 - [Data ownership register](data-ownership.md)
-- [Security and privacy review template](security-privacy-review.md)
+- Security and privacy review — moved to the private AIO vault on 2026-12-13 (see [governance notice](README.md))
 - [Documentation validation report](documentation-validation.md)
 - [Architecture approval record](architecture-approval.md)
-- [Implementation backlog](implementation-backlog.md)
+- [Operations backlog (living source)](../operations/backlog.md)
 - [Review preparation](review-preparation.md)
 - [Review checklist](review-checklist.md)
 - [Change summary](change-summary.md)
@@ -56,7 +56,7 @@ This index records what the repository governs and what remains blocked by missi
 | Map canonical repositories | Some repositories identified; no complete module-to-repository mapping | Approved repository dispositions |
 | Map module contracts | Box.com integration contract scope aprovado (AIO-BOX-INTEGRATION-001); contratos de módulo ainda pendentes | Aprovação de contratos de módulo (item 6) |
 | Assign data ownership | Module domains absent | Approved data inventory |
-| Approve security and privacy controls | Box.com integration scope aprovado pelo CEO; revisão de segurança e privacidade (item 7) pendente | box-security-privacy-review.md pendente aprovação do item 7 antes do Gate G3 |
+| Approve security and privacy controls | Box.com integration scope aprovado pelo CEO; revisão de segurança e privacidade (item 7) pendente | revisão de segurança/privacidade do Box (registro interno no cofre privado desde 2026-12-13) pendente aprovação do item 7 antes do Gate G3 |
 | Approve implementation standards | Standards remain draft | Technical review and approval |
 
 ## Status meaning

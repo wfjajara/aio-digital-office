@@ -10,6 +10,11 @@ __pycache__/
 *.pem
 *.p12
 *.pfx
+*.jwt
+id_rsa*
+id_ed25519*
+.envrc
+token.json
 *credentials*.json
 *service-account*.json
 *service_account*.json
