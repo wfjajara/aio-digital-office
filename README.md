@@ -1,6 +1,8 @@
 # AIO Digital Office
 
-Private institutional repository for the global architecture, governance, module boundaries, shared-platform ownership, contracts, and engineering standards of the AIO Digital Office ecosystem.
+Public institutional repository for the global architecture, governance, module boundaries, shared-platform ownership, contracts, and engineering standards of the AIO Digital Office ecosystem.
+
+**Visibility decision (2026-12-13):** this repository is intentionally public for now so the project can use the available free GitHub Actions resources. Public visibility is a temporary cost-management choice, not permission to publish credentials, private records, customer data, or operational secrets. The CEO may reconsider private visibility when paid resources become affordable.
 
 ## Product identity
 
@@ -41,13 +43,11 @@ Project-specific code and canonical business records remain in their respective 
 - Prefer additive, reviewable changes with explicit ownership, rationale, evidence, and rollback.
 - No bulk migration, destructive change, production deployment, paid service, or external integration is authorized by repository existence or documentation alone.
 
-## Current repository status
-
-The default branch is the institutional baseline. Architecture work may be developed in dedicated branches and proposed through pull requests. A branch containing architecture material is not automatically ratified or integrated. Review each proposal against the canonical Notion decision and architecture records before merge.
-
 ## Security
 
-Never commit credentials, tokens, private keys, personal data, or live operational datasets. Apply least privilege and fail closed when identity, ownership, authorization, provenance, or evidence is uncertain. See also [`SECURITY.md`](SECURITY.md).
+This is a public repository. Never commit credentials, tokens, private keys, personal data, customer records, private exports, or live operational datasets. Keep runtime credentials in GitHub Actions Secrets or an approved secret manager; keep local .env files untracked and use .env.example only for safe variable names/placeholders. Apply least privilege, isolate secret-bearing workflows from write-capable jobs, and fail closed when identity, ownership, authorization, provenance, or evidence is uncertain.
+
+See [SECURITY.md](SECURITY.md) and the [Public Repository Security Baseline](docs/security/PUBLIC-REPOSITORY-SECURITY-BASELINE.md).
 
 ## Architecture documentation
 
