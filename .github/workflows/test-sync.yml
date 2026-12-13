@@ -1,4 +1,4 @@
-﻿name: Test sync runner
+name: Test sync runner
 
 on:
   workflow_dispatch:
@@ -36,7 +36,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Setup Python
         uses: actions/setup-python@v6
