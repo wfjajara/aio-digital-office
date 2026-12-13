@@ -16,6 +16,15 @@ spec.loader.exec_module(module)
 
 
 class SyncDocumentsTests(unittest.TestCase):
+    def setUp(self):
+        # Legacy candidate-flow tests exercise the ungated path explicitly;
+        # production default (ALLOW_UNGATED_WRITES=False) is covered by dedicated tests.
+        module.ALLOW_UNGATED_WRITES = True
+
+    def tearDown(self):
+        module.ALLOW_UNGATED_WRITES = False
+        module.BLOCKED_PUBLICATIONS.clear()
+
     def test_safe_name_removes_unsafe_characters(self):
         self.assertEqual(module.safe_name("A/B: Q&A"), "A_B_Q_A")
 
@@ -418,6 +427,127 @@ class SyncDocumentsTests(unittest.TestCase):
             self.assertEqual(summary["promoted"], 0)
             self.assertEqual(summary["skipped"], 1)
             self.assertEqual((root / "notion/page.md").read_bytes(), b"old")
+
+    def test_write_file_denies_by_default_without_policy(self):
+        # Library-level fail-closed: no policy configured and no explicit
+        # ungated opt-in must deny and record metadata, writing nothing.
+        module.ALLOW_UNGATED_WRITES = False
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            result = module.write_file(root, "dropbox/x.md", b"data", False)
+            self.assertEqual(result, "blocked_unapproved")
+            self.assertFalse((root / "dropbox/x.md").exists())
+            self.assertFalse((root / ".candidates").exists())
+            self.assertEqual(module.BLOCKED_PUBLICATIONS[0]["path"], "dropbox/x.md")
+
+    def test_promote_candidates_denies_by_default_without_policy(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            module.write_file(root, "notion/page.md", b"old", False)
+            module.write_file(root, "notion/page.md", b"new", False)
+            module.ALLOW_UNGATED_WRITES = False
+            summary = module.promote_candidates(root, False)
+            self.assertEqual(summary["promoted"], 0)
+            self.assertEqual(summary["skipped"], 1)
+            self.assertEqual((root / "notion/page.md").read_bytes(), b"old")
+
+    def test_provider_has_approved_paths_accepts_google_drive_hyphen_variant(self):
+        policy = {"mode": "sha256_allowlist", "approved_sha256": {"google-drive/Report.md": "a" * 64}}
+        with mock.patch.object(module, "PUBLICATION_POLICY", policy):
+            self.assertTrue(module.provider_has_approved_paths("google_drive"))
+            self.assertTrue(module.provider_has_approved_paths("google-drive"))
+            self.assertFalse(module.provider_has_approved_paths("box"))
+
+    def test_configure_publication_policy_rejects_review_sentinel(self):
+        config = {"publication": {"mode": "sha256_allowlist", "approved_sha256": {"google-drive/x.md": "REVIEW"}}}
+        with self.assertRaises(module.SyncError):
+            module.configure_publication_policy(config)
+
+    def test_notion_children_paginates_with_cursor(self):
+        seen_params = []
+
+        class FakeResponse:
+            def __init__(self, payload):
+                self._payload = payload
+
+            def json(self):
+                return self._payload
+
+        def fake_request(method, url, headers=None, params=None):
+            seen_params.append(dict(params or {}))
+            if (params or {}).get("start_cursor") == "cursor-2":
+                return FakeResponse({"results": [{"id": "b2"}], "has_more": False})
+            return FakeResponse({"results": [{"id": "b1"}], "has_more": True, "next_cursor": "cursor-2"})
+
+        with mock.patch.object(module, "notion_request", fake_request):
+            blocks = list(module.notion_children("page1", {"Authorization": "x"}))
+        self.assertEqual([b["id"] for b in blocks], ["b1", "b2"])
+        self.assertEqual(seen_params[1].get("start_cursor"), "cursor-2")
+
+    def test_google_drive_paginates_next_page_token(self):
+        import sys
+        import types
+
+        export_calls = []
+
+        class FakeCredentials:
+            @staticmethod
+            def from_service_account_info(info, scopes=None):
+                return object()
+
+        class FakeExecute:
+            def __init__(self, payload):
+                self._payload = payload
+
+            def execute(self):
+                return self._payload
+
+        def doc(file_id, name):
+            return {"id": file_id, "name": name, "mimeType": "application/vnd.google-apps.document", "modifiedTime": "2026-12-01T00:00:00Z"}
+
+        class FakeFiles:
+            def list(self, q=None, pageSize=None, pageToken=None, fields=None):
+                if pageToken == "tok2":
+                    return FakeExecute({"files": [doc("file2", "Second")]})
+                return FakeExecute({"files": [doc("file1", "First")], "nextPageToken": "tok2"})
+
+            def export_media(self, fileId=None, mimeType=None):
+                export_calls.append(fileId)
+                return FakeExecute(f"# {fileId}\n".encode())
+
+        class FakeDrive:
+            def files(self):
+                return FakeFiles()
+
+        sa_mod = types.ModuleType("google.oauth2.service_account")
+        sa_mod.Credentials = FakeCredentials
+        discovery_mod = types.ModuleType("googleapiclient.discovery")
+        discovery_mod.build = lambda *a, **k: FakeDrive()
+        http_mod = types.ModuleType("googleapiclient.http")
+        http_mod.MediaIoBaseDownload = object
+        fake_modules = {
+            "google": types.ModuleType("google"),
+            "google.oauth2": types.ModuleType("google.oauth2"),
+            "google.oauth2.service_account": sa_mod,
+            "googleapiclient": types.ModuleType("googleapiclient"),
+            "googleapiclient.discovery": discovery_mod,
+            "googleapiclient.http": http_mod,
+        }
+        provider = {
+            "service_account_json_env": "GOOGLE_SERVICE_ACCOUNT_JSON",
+            "root_folder_id_env": "GOOGLE_DRIVE_ROOT_FOLDER_ID",
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            env = {"GOOGLE_SERVICE_ACCOUNT_JSON": "{}", "GOOGLE_DRIVE_ROOT_FOLDER_ID": "root1"}
+            with mock.patch.dict(os.environ, env):
+                with mock.patch.dict(sys.modules, fake_modules):
+                    result = module.sync_google_drive(root, provider, False, cache=None)
+            self.assertEqual(result["documents"], 2)
+            self.assertEqual(export_calls, ["file1", "file2"])
+            self.assertIn("google-drive/First.md", result["files"])
+            self.assertIn("google-drive/Second.md", result["files"])
+
 
 if __name__ == "__main__":
     unittest.main()
