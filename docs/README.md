@@ -6,6 +6,9 @@
 - [Environment baseline](operations/env-baseline.md)
 - [AIOX runtime policy](operations/aiox-runtime.md)
 - [Rotina de manutenção diária (repo-maintainer)](operations/maintenance-routine.md)
+- [CEO N4 execution handoff](operations/CEO-N4-EXECUTION-HANDOFF-2026-12-13.md)
+- [N4 execution report 2026-12-13](operations/n4-execution-report-2026-12-13.md)
+- [Module mapping M01–M14 (2026-12-13)](architecture/module-mapping-2026-12-13.md)
 
 ## Arquitetura
 - [Architecture overview](architecture/README.md)
