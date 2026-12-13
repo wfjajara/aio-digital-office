@@ -23,7 +23,7 @@
 
 ## Checks mínimos deste repo
 - `git status` limpo / sync `0/0`
-- `.\.venv\Scripts\python.exe -m unittest discover -s tests -v` (41 testes)
+- `.\.venv\Scripts\python.exe -m unittest discover -s tests -v` (44 testes)
 - Hash igual: `config/document-sync.yaml` == `.agents/skills/notion-document-sync/references/document-sync.yaml`
 - Hash igual: `requirements-document-sync.txt` == `.agents/skills/notion-document-sync/references/requirements-document-sync.txt`
 - Hash igual: `scripts/sync_documents.py` == `.agents/skills/notion-document-sync/scripts/sync_documents.py`
