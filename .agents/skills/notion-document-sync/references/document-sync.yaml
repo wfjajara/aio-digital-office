@@ -19,11 +19,11 @@ sources:
     refresh_token_env: "DROPBOX_REFRESH_TOKEN"
 
   box:
-    enabled: false
+    enabled: true
     root_folder_id_env: "BOX_ROOT_FOLDER_ID"
     jwt_config_env: "BOX_JWT_CONFIG"
 
   google_drive:
-    enabled: false
+    enabled: true
     root_folder_id_env: "GOOGLE_DRIVE_ROOT_FOLDER_ID"
     service_account_json_env: "GOOGLE_SERVICE_ACCOUNT_JSON"

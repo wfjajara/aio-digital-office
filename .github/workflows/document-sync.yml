@@ -44,6 +44,10 @@ jobs:
           DROPBOX_APP_SECRET: ${{ secrets.DROPBOX_APP_SECRET }}
           DROPBOX_REFRESH_TOKEN: ${{ secrets.DROPBOX_REFRESH_TOKEN }}
           DROPBOX_ROOT_FOLDER: ${{ secrets.DROPBOX_ROOT_FOLDER }}
+          BOX_ROOT_FOLDER_ID: ${{ secrets.BOX_ROOT_FOLDER_ID }}
+          BOX_JWT_CONFIG: ${{ secrets.BOX_JWT_CONFIG }}
+          GOOGLE_DRIVE_ROOT_FOLDER_ID: ${{ secrets.GOOGLE_DRIVE_ROOT_FOLDER_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: python scripts/sync_documents.py --config config/document-sync.yaml
 
       - name: Promote candidates (manual dispatch)
