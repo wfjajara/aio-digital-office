@@ -549,5 +549,180 @@ class SyncDocumentsTests(unittest.TestCase):
             self.assertIn("google-drive/Second.md", result["files"])
 
 
+    def test_dropbox_paginates_with_cursor(self):
+        import sys
+        import types
+
+        class FileMetadata:
+            pass
+
+        class FolderMetadata:
+            pass
+
+        class ApiError(Exception):
+            def __init__(self, message="api error"):
+                super().__init__(message)
+                self.error = types.SimpleNamespace(is_folder=lambda: False)
+
+        def make_file(name, size):
+            entry = FileMetadata()
+            entry.name = name
+            entry.path_lower = f"/{name.lower()}"
+            entry.id = f"id-{name}"
+            entry.size = size
+            entry.server_modified = "2026-12-01T00:00:00Z"
+            return entry
+
+        class Page:
+            def __init__(self, entries, has_more, cursor=None):
+                self.entries = entries
+                self.has_more = has_more
+                self.cursor = cursor
+
+        download_calls = []
+        continue_calls = []
+        pages = {
+            "first": Page([make_file("A.md", 12)], True, "cursor-2"),
+            "second": Page([make_file("B.md", 12)], False),
+        }
+
+        class FakeClient:
+            def __init__(self, **kwargs):
+                pass
+
+            def files_list_folder(self, path):
+                return pages["first"]
+
+            def files_list_folder_continue(self, cursor):
+                continue_calls.append(cursor)
+                return pages["second"]
+
+            def files_download(self, path_lower):
+                download_calls.append(path_lower)
+                return None, types.SimpleNamespace(content=f"content:{path_lower}".encode())
+
+        fake = types.ModuleType("dropbox")
+        fake.Dropbox = FakeClient
+        fake.files = types.SimpleNamespace(FileMetadata=FileMetadata, FolderMetadata=FolderMetadata)
+        fake.exceptions = types.SimpleNamespace(ApiError=ApiError)
+
+        provider = {
+            "app_key_env": "DROPBOX_APP_KEY",
+            "app_secret_env": "DROPBOX_APP_SECRET",
+            "refresh_token_env": "DROPBOX_REFRESH_TOKEN",
+            "root_folder_env": "DROPBOX_ROOT_FOLDER",
+        }
+        env = {
+            "DROPBOX_APP_KEY": "k",
+            "DROPBOX_APP_SECRET": "s",
+            "DROPBOX_REFRESH_TOKEN": "r",
+            "DROPBOX_ROOT_FOLDER": "/",
+        }
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            with mock.patch.dict(os.environ, env):
+                with mock.patch.dict(sys.modules, {"dropbox": fake}):
+                    result = module.sync_dropbox(root, provider, False, cache=None)
+            self.assertEqual(result["documents"], 2)
+            self.assertEqual(continue_calls, ["cursor-2"])
+            self.assertEqual(download_calls, ["/a.md", "/b.md"])
+            self.assertEqual((root / "dropbox" / "A.md").read_bytes(), b"content:/a.md")
+            self.assertEqual((root / "dropbox" / "B.md").read_bytes(), b"content:/b.md")
+            self.assertIn("dropbox/B.md", result["files"])
+
+    def test_box_paginates_with_offset(self):
+        import sys
+        import types
+
+        seen_offsets = []
+
+        class FakeAuth:
+            access_token = "fake-token"
+
+            @staticmethod
+            def from_settings_dictionary(data):
+                return FakeAuth()
+
+        class FakeFileHandle:
+            def __init__(self, file_id):
+                self._id = file_id
+
+            def get_download_url(self):
+                return f"https://box.test/dl/{self._id}"
+
+        class FakeFolder:
+            def __init__(self, items):
+                self._items = items
+
+            def get_items(self, limit=None, offset=0):
+                seen_offsets.append(offset)
+                # This fake server returns at most 1 item per page.
+                return self._items[offset:offset + 1]
+
+        items = [
+            types.SimpleNamespace(type="file", name="a.txt", id="1", size=3, modified_at="2026-12-01T00:00:00Z"),
+            types.SimpleNamespace(type="file", name="b.txt", id="2", size=3, modified_at="2026-12-01T00:00:00Z"),
+        ]
+        root_folder = FakeFolder(items)
+
+        class FakeClient:
+            def __init__(self, auth):
+                self._auth = auth
+
+            def folder(self, folder_id=None):
+                return root_folder
+
+            def file(self, file_id=None):
+                return FakeFileHandle(file_id)
+
+        fake_box = types.ModuleType("boxsdk")
+        fake_box.JWTAuth = FakeAuth
+        fake_box.Client = FakeClient
+
+        def fake_get(url, headers=None, timeout=None):
+            assert headers["Authorization"] == "Bearer fake-token"
+            return types.SimpleNamespace(
+                content=f"data:{url.rsplit('/', 1)[-1]}".encode(),
+                raise_for_status=lambda: None,
+            )
+
+        provider = {"jwt_config_env": "BOX_JWT_CONFIG", "root_folder_id_env": "BOX_ROOT_FOLDER_ID"}
+        env = {"BOX_JWT_CONFIG": "{}", "BOX_ROOT_FOLDER_ID": "root1"}
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            with mock.patch.dict(os.environ, env):
+                with mock.patch.dict(sys.modules, {"boxsdk": fake_box}):
+                    with mock.patch.object(module.requests, "get", fake_get):
+                        result = module.sync_box(root, provider, False, cache=None)
+            self.assertEqual(result["documents"], 2)
+            self.assertEqual(seen_offsets, [0, 1, 2])
+            self.assertEqual((root / "box" / "a.txt").read_bytes(), b"data:1")
+            self.assertEqual((root / "box" / "b.txt").read_bytes(), b"data:2")
+            self.assertIn("box/a.txt", result["files"])
+            self.assertIn("box/b.txt", result["files"])
+
+    def test_workflows_have_no_duplicate_keys_at_any_level(self):
+        import yaml
+
+        def collect_dupes(node, path, dupes):
+            if isinstance(node, yaml.MappingNode):
+                keys = [key.value for key, _value in node.value]
+                if len(keys) != len(set(keys)):
+                    dupes.append(f"{path}: {keys}")
+                for key, value in node.value:
+                    collect_dupes(value, f"{path}.{key.value}", dupes)
+            elif isinstance(node, yaml.SequenceNode):
+                for i, item in enumerate(node.value):
+                    collect_dupes(item, f"{path}[{i}]", dupes)
+
+        workflows_dir = Path(__file__).parents[1] / ".github" / "workflows"
+        for name in ("document-sync.yml", "test-sync.yml", "upload-dropbox-report.yml"):
+            with self.subTest(workflow=name):
+                node = yaml.compose((workflows_dir / name).read_text(encoding="utf-8"))
+                dupes = []
+                collect_dupes(node, name, dupes)
+                self.assertEqual(dupes, [])
+
+
 if __name__ == "__main__":
     unittest.main()
