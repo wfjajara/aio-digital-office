@@ -1,0 +1,7 @@
+{
+  "_nota": "v1.1 (2026-12-01): fallback do conector Dropbox hospedado do Genspark (mcp_20101e25) removido — ele é read-write e furaria o nível 4. Ver CREDENCIAL_LEITURA.md v2.1, Passo 6 (NÃO APLICÁVEL) e Passo 6-alt: a leitura por agentes passa por scripts locais com DBX_RO_TOKEN, não por conector.",
+  "connector_readonly": null,
+  "fallback": null,
+  "criado_em": "2026-11-07",
+  "revisado_em": "2026-12-01"
+}

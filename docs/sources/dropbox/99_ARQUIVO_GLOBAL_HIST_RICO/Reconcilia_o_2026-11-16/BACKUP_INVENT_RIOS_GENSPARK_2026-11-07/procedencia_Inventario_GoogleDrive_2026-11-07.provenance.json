@@ -1,0 +1,81 @@
+{
+  "padrao": "INV-PROV-1.0",
+  "tipo_de_inventario": "drive",
+  "gerado_por_agente": "Genspark Super Agent (Genspark AI)",
+  "plataforma": "Genspark AI — orquestração de múltiplos modelos de IA",
+  "identificador_do_agente": "Genspark Super Agent (Genspark AI)",
+  "gerado_em": "2026-11-07T14:02:44-0400",
+  "gerado_em_legivel": "2026-11-07 14:02:44 -04 (UTC-0400)",
+  "fuso_horario": "America/Campo_Grande (UTC-04:00)",
+  "fonte": "Google Drive — API via `gsk google_drive`",
+  "metodo_de_coleta": "BFS por pasta com `gsk google_drive list --folder_id <id> --all_pages`; 67 pastas varridas; caminho completo como chave",
+  "coletado_em": "2026-11-07T14:02:44-0400",
+  "metricas": [
+    [
+      "Entradas totais",
+      943
+    ],
+    [
+      "Arquivos",
+      878
+    ],
+    [
+      "Pastas",
+      65
+    ],
+    [
+      "Pastas de nível raiz",
+      6
+    ],
+    [
+      "Profundidade máxima (níveis)",
+      7
+    ],
+    [
+      "Pastas varridas",
+      67
+    ],
+    [
+      "Bytes contabilizados",
+      1795568116
+    ],
+    [
+      "Tamanho contabilizado",
+      "1.7 GB"
+    ],
+    [
+      "Arquivos com tamanho informado",
+      878
+    ],
+    [
+      "Arquivos Google nativos (sem binário)",
+      162
+    ],
+    [
+      "Nomes duplicados",
+      7
+    ],
+    [
+      "Arquivos compartilhados",
+      516
+    ],
+    [
+      "Data mais antiga (modificação)",
+      "2026-08-19"
+    ],
+    [
+      "Data mais recente (modificação)",
+      "2026-11-07"
+    ]
+  ],
+  "impressao_digital_fonte": {
+    "drive_tree.json": "88420d00dc6a14667166a49b3a13a5574060fe2837348e441a49b1a2ddf6363c"
+  },
+  "limites": [
+    "Bytes ausentes para os arquivos Google nativos (Docs/Sheets/Slides): a API não expõe tamanho binário — estão fora do total contabilizado.",
+    "Não inclui a lixeira (list sem --trashed) nem o conteúdo dos arquivos (apenas metadados).",
+    "Atalhos (shortcuts) são listados como item, não seguidos como pasta, para evitar ciclos.",
+    "Escopo: tudo que a conta autenticada enxerga a partir de root."
+  ],
+  "sha256_do_arquivo_gerado": "c87ab0caecf2271322a15bc5134e89b527996331321012a843d0940e7927f305"
+}

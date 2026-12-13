@@ -1,0 +1,3574 @@
+{
+ "collected_at": "2026-11-07T14:12-04:00 (travessia) + 2026-11-07T13:31-04:00 (objetos retomados)",
+ "connector": "mcp_cb42d1a0",
+ "objects": {
+  "3c1fd84ad777800880aec8035f6a8732": {
+   "title": "Primeiros passos do aplicativo",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781358c6bfd0372dccc34": {
+   "title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [
+    "408fd84ad7778106bee2fae6005da2e2",
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad77781038307e25aa2d8655f",
+    "408fd84ad7778111a06add78cb5adc66",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "407fd84ad777811ca8c2e438a2b3b7b7",
+    "408fd84ad77781f481c3c8c1de92a942",
+    "407fd84ad77781718535d2919f27bd58",
+    "407fd84ad77781c5be03f59b91ff0181",
+    "409fd84ad77781ddb56dec885941cca3",
+    "408fd84ad7778170a709c5d490688f80",
+    "409fd84ad77781f7a5cbc13483137fb1",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad77781e18f8acaa1d0713cb6",
+    "409fd84ad777814bb88bef6e9231ce3c",
+    "407fd84ad77781f290f2e15fcdb5b101",
+    "408fd84ad77781ae982be6947e1d062b",
+    "409fd84ad77781cdac2dd4a2e34df763",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad777818c9b36ed1127be74c7",
+    "409fd84ad77781caa126eeb9136a72ec",
+    "409fd84ad77781a19a76dc0ade2b00e5",
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad777816ba6c1efd2dbf1ea34",
+    "409fd84ad7778113a32ed2beb6245160",
+    "409fd84ad777812ca227f7ee5c966207",
+    "409fd84ad77781c080a2d340e9546dc6",
+    "409fd84ad77781b08ea7e0968619fc99",
+    "409fd84ad77781499c02fe87ce5e8335",
+    "409fd84ad77781068a78e9f10decac9b",
+    "409fd84ad77781cc80f3d0b2cfdc4ae8",
+    "409fd84ad77781b1aa70ecd228a9c663",
+    "409fd84ad777810e8f38c97c8a43ebe4",
+    "409fd84ad77781628ee0c3bc87f0887b",
+    "40afd84ad777813781a3db5073c7a831",
+    "40afd84ad77781c09040faa5d3de77ff",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "40afd84ad777812096c3c099b965c82d",
+    "40afd84ad77781e7bf8aca5fd59054cd",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "40afd84ad7778162a821c55215c5a516",
+    "408fd84ad7778118b966d1905cef413d",
+    "40afd84ad777816395b5e0ebba5a40c3",
+    "409fd84ad7778148a2d3ee0233e7c32a",
+    "409fd84ad777811d8bfbd41042675ef8",
+    "409fd84ad7778141a2cbc315fe7bb28a",
+    "40cfd84ad777818c88e8c76d78109d20",
+    "40efd84ad7778126b8e6fc624257761f"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40ffd84ad7778104ab3ae18e7cf7d50f": {
+   "title": "Genspark Integration",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "89def97215764041a059385c3c6e353b": {
+   "title": "Documents",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad7778106bee2fae6005da2e2": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "408fd84ad7778117921bcdc4a1676934": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad77781038307e25aa2d8655f": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "408fd84ad7778111a06add78cb5adc66": {
+   "title": "GOV-ORG-GLOBAL-001 — Padrão Global de Organização Documental — v1.0",
+   "parent_id": "409fd84ad77781a19a76dc0ade2b00e5",
+   "parent_title": "01 — CENTRAL DE GOVERNANÇA",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "408fd84ad77781f481c3c8c1de92a942",
+    "408fd84ad7778106a1bbe19edc00e1d4"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad77781e5b1a9da7d69c51ba8": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "407fd84ad777811ca8c2e438a2b3b7b7": {
+   "title": "AUD-001 — Auditoria Integral e Reconciliação Documental — 2026-10-28",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad7778111a06add78cb5adc66",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "408fd84ad77781f481c3c8c1de92a942",
+    "408fd84ad7778106a1bbe19edc00e1d4"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad77781f481c3c8c1de92a942": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "407fd84ad77781718535d2919f27bd58": {
+   "title": "AIO Money — Centro do Projeto",
+   "parent_id": "409fd84ad7778103aa28e5e3501146bc",
+   "parent_title": "02 — PORTFÓLIO DE PROJETOS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "407fd84ad777815f8983da65173f55ca",
+    "407fd84ad7778129a6b4dcdfdbeea5e2",
+    "407fd84ad777819483ace4fcc60961bf",
+    "bda63b4eeccc43bb97983d134b451ea9",
+    "407fd84ad77781d09e08c7f9165e146c",
+    "407fd84ad77781058fc5f7870899fa31",
+    "408fd84ad777817ea7a9d588ac81bc88",
+    "408fd84ad7778111a06add78cb5adc66",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "408fd84ad77781f481c3c8c1de92a942",
+    "408fd84ad777817089cae6593d47faa6",
+    "409fd84ad777810e8f38c97c8a43ebe4",
+    "40afd84ad777813781a3db5073c7a831",
+    "40afd84ad77781c09040faa5d3de77ff",
+    "40efd84ad77781b4bac7cc548e9d07fd"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad77781c5be03f59b91ff0181": {
+   "title": "HUMANOVA — Centro de Comando e Governança",
+   "parent_id": "409fd84ad7778103aa28e5e3501146bc",
+   "parent_title": "02 — PORTFÓLIO DE PROJETOS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "407fd84ad77781929bbadadf9ed8c281",
+    "f8d97fbdd60f4763ba056545b4fb0d52",
+    "99a874a8cb1348db93a05ba7e9ab5549",
+    "d7d32de9f06646bcaa5fb0ea4894b547",
+    "195c1d8b883d495381d299b397dfb53f",
+    "407fd84ad77781b2b559cadf7f0cbf8e",
+    "407fd84ad77781b7af06db04db5f3d93",
+    "407fd84ad777816396ddec20633378e4",
+    "407fd84ad77781769651c9c36c1579a3",
+    "407fd84ad77781f2b56a000c3fab6cd3",
+    "407fd84ad777818b89fc000cc39c521f",
+    "407fd84ad777813c89e0000c81e8c627",
+    "407fd84ad777813b9fed000c6123d586",
+    "407fd84ad777815686afc592a6dc146d",
+    "408fd84ad7778179b44ed989f350de3c",
+    "408fd84ad77781bbbebafba50e83fa15",
+    "408fd84ad7778111a06add78cb5adc66",
+    "409fd84ad777810e8f38c97c8a43ebe4",
+    "40afd84ad777813781a3db5073c7a831",
+    "40afd84ad77781c09040faa5d3de77ff"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781ddb56dec885941cca3": {
+   "title": "Portfolio Intelligence — Especificação Funcional v0.1",
+   "parent_id": "409fd84ad77781cc92d3febda5553029",
+   "parent_title": "AIO Prop Intelligence — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad7778170a709c5d490688f80": {
+   "title": "AIO Prop Trade Operation System — Charter Técnico v0.1 (Rascunho)",
+   "parent_id": "409fd84ad7778127a8d2e74ea80ab958",
+   "parent_title": "AIO Prop Trade — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781f7a5cbc13483137fb1": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "408fd84ad77781cf8a33ed861dddfe98": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "408fd84ad77781e18f8acaa1d0713cb6": {
+   "title": "JARVIS-SPEC-001 — Jarvis Corporativo — Especificação Central v0.2",
+   "parent_id": "408fd84ad77781cf8a33ed861dddfe98",
+   "parent_title": "ARQ-001 — Arquitetura Consolidada do AIO Digital Office — v1.0",
+   "children": [
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad777816e8e86fac490e3fd0c"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777814bb88bef6e9231ce3c": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "407fd84ad77781f290f2e15fcdb5b101": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "408fd84ad77781ae982be6947e1d062b": {
+   "title": "AIO Second Brain — Master Blueprint v0.1",
+   "parent_id": "409fd84ad777816ba6c1efd2dbf1ea34",
+   "parent_title": "05 — DOCUMENTAÇÃO E KNOWLEDGE BASE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "408fd84ad7778111a06add78cb5adc66",
+    "407fd84ad777811ca8c2e438a2b3b7b7",
+    "408fd84ad7778170a709c5d490688f80",
+    "407fd84ad77781f290f2e15fcdb5b101",
+    "409fd84ad77781f7a5cbc13483137fb1",
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad777810e8f38c97c8a43ebe4",
+    "40afd84ad777813781a3db5073c7a831",
+    "40afd84ad77781c09040faa5d3de77ff",
+    "411fd84ad77781bbb6c6ca714dca4003"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781cdac2dd4a2e34df763": {
+   "title": "Portfolio Intelligence — Inventário Inicial do Portfólio v0.1",
+   "parent_id": "409fd84ad77781cc92d3febda5553029",
+   "parent_title": "AIO Prop Intelligence — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad7778117921bcdc4a1676934",
+    "408fd84ad777815bb65ded272c6e8100",
+    "408fd84ad77781ae982be6947e1d062b",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "409fd84ad77781038307e25aa2d8655f",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad777814bb88bef6e9231ce3c",
+    "409fd84ad77781f7a5cbc13483137fb1",
+    "408fd84ad7778106bee2fae6005da2e2",
+    "407fd84ad77781f290f2e15fcdb5b101",
+    "407fd84ad77781718535d2919f27bd58",
+    "407fd84ad77781c5be03f59b91ff0181",
+    "408fd84ad7778170a709c5d490688f80",
+    "408fd84ad7778118b966d1905cef413d",
+    "409fd84ad77781ddb56dec885941cca3",
+    "40afd84ad77781c09040faa5d3de77ff"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777816485acee1ec08489b2": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad77781e5b4abfe6b7f30e936": {
+   "title": "AIO-OPS-CONTRACT-001 — Contratos Operacionais Integrados v0.1 (Rascunho)",
+   "parent_id": "408fd84ad77781cf8a33ed861dddfe98",
+   "parent_title": "ARQ-001 — Arquitetura Consolidada do AIO Digital Office — v1.0",
+   "children": [
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777818c9b36ed1127be74c7": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad77781caa126eeb9136a72ec": {
+   "title": "AIO Global Document Sync — Relatório de Execução — Checkpoint 03 — 2026-10-30",
+   "parent_id": "409fd84ad777810e8f37ea3e1b16c924",
+   "parent_title": "AIO Global Document Sync — Relatório de Execução — Checkpoint 01 — 2026-10-30",
+   "children": [
+    "409fd84ad7778113a32ed2beb6245160",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778141a2cbc315fe7bb28a",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "408fd84ad7778106bee2fae6005da2e2",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "40afd84ad777813781a3db5073c7a831"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781a19a76dc0ade2b00e5": {
+   "title": "01 — CENTRAL DE GOVERNANÇA",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "408fd84ad7778111a06add78cb5adc66",
+    "40efd84ad7778126b8e6fc624257761f",
+    "40afd84ad77781f3a4f6d97c2d93f552"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778103aa28e5e3501146bc": {
+   "title": "02 — PORTFÓLIO DE PROJETOS",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "409fd84ad77781cc92d3febda5553029",
+    "409fd84ad7778127a8d2e74ea80ab958",
+    "407fd84ad77781718535d2919f27bd58",
+    "407fd84ad77781c5be03f59b91ff0181",
+    "409fd84ad77781f7a5cbc13483137fb1",
+    "40afd84ad777813781a3db5073c7a831",
+    "408fd84ad7778118b966d1905cef413d",
+    "40afd84ad77781c09040faa5d3de77ff",
+    "40afd84ad777816395b5e0ebba5a40c3",
+    "40afd84ad7778135abd2fa2d4b90599f"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778138866be3223dec2c7f": {
+   "title": "03 — AIO DIGITAL OFFICE",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "408fd84ad7778117921bcdc4a1676934",
+    "408fd84ad7778106bee2fae6005da2e2",
+    "409fd84ad77781e0a945de48cefdb548",
+    "409fd84ad77781d580d6e402063bbc59",
+    "409fd84ad77781a89d13dca46eadc410",
+    "409fd84ad77781939a3cc3bad4a4138d",
+    "409fd84ad7778182b928cf9f5c1c7999",
+    "409fd84ad77781ce8c32f897f4ee7c12",
+    "409fd84ad777813092aafd31f1d85e0b",
+    "409fd84ad7778198bee7e74f7fbe2872",
+    "409fd84ad77781fe9813fddea58b2802",
+    "409fd84ad77781e7aa96f6c9d89c026b",
+    "409fd84ad77781b2a5c0f811949db4dd",
+    "409fd84ad7778164be8ee8a4298b1176",
+    "409fd84ad7778147ac44e2210b6075e7",
+    "40afd84ad7778143b131d8b58d10b7ee",
+    "40afd84ad77781eca6a3ee6acd3b1a2d",
+    "40afd84ad77781ee9166ff2ebe587005",
+    "40afd84ad777813d9576cb1b55fba136",
+    "40afd84ad777815b80efd6bbe4368eb1",
+    "40afd84ad77781c09040faa5d3de77ff",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "40afd84ad7778162a821c55215c5a516",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "40afd84ad777812096c3c099b965c82d",
+    "40afd84ad777813781a3db5073c7a831",
+    "409fd84ad77781098440e106a5f861cf",
+    "409fd84ad77781da9b3bea70f68c4f74",
+    "409fd84ad77781f48e1edce8b83be900",
+    "409fd84ad777812ca0fdd589e8b2e8eb",
+    "409fd84ad777815cace3f56b7692e40f",
+    "409fd84ad7778157b972c4298c75cb7d",
+    "409fd84ad777816cac12d59cef0dcf23",
+    "409fd84ad7778132885eff7f1301ecaf",
+    "409fd84ad777812f8b8fe18043ec9110",
+    "409fd84ad77781589e10d76abc3ccff0",
+    "409fd84ad7778139bb05fa1c9ea2c8c9",
+    "409fd84ad777814cb830e19a2d3bb840",
+    "409fd84ad7778126ba00cf4712c8f168",
+    "409fd84ad777819bbf0afa84bbba6d4a",
+    "409fd84ad77781b8a1b5e33e69d4b5d7",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad777815ca534e4e05db9dc5d",
+    "409fd84ad7778125bc59e456601668dd",
+    "409fd84ad777817896abcde9f04f12f7",
+    "409fd84ad77781229a0ee38fae1d7761",
+    "40afd84ad7778106a805c9224132e197",
+    "40afd84ad77781b1a5f4c6be33bd46b4",
+    "40afd84ad777812fa7a5e30a3da0eaeb",
+    "40afd84ad777811daa9dd3b62f5ecee4",
+    "409fd84ad777816cba3bcaaf9baf09cb",
+    "409fd84ad7778146b4cfcd923aa4a84a",
+    "408fd84ad7778118b966d1905cef413d",
+    "40afd84ad777811aa15cfac030947a11",
+    "40afd84ad77781f7b7e3db148582c430",
+    "40afd84ad77781ddb05ad0dcf9a99010",
+    "40afd84ad77781a684ffd3eee0eea3bc",
+    "40afd84ad7778117a8dae74212086102",
+    "40bfd84ad77781139be7db5052e5fa5f",
+    "40bfd84ad77781a19039c92bd246a13f",
+    "40bfd84ad7778162b025f0d872b7af06",
+    "40bfd84ad7778132b26dc5725329617d",
+    "40bfd84ad77781809872e00c3b365685",
+    "bc6d5c0b9a044103acce04b3c1d99461",
+    "40bfd84ad77781db8790ccbd2ef4d833",
+    "40bfd84ad7778120bc94d063427396bc",
+    "83f308a70e7b421faeed20d83a32b9ff",
+    "40efd84ad77781f29563e3448e1e0894",
+    "40efd84ad777812bae93db538763c456",
+    "40efd84ad77781259000fab54d32a7ad",
+    "40efd84ad777811b8995cbd66417a8ae",
+    "40efd84ad777814dae12d00e218f7393",
+    "410fd84ad77781b18638efcf3b270ab5",
+    "410fd84ad77781f4b095d5c47432f40d",
+    "410fd84ad77781b8900ffa3f064a98b6",
+    "410fd84ad777816eab35e58001558b38",
+    "410fd84ad7778158bd99f7a177bdd298",
+    "410fd84ad77781ef8f96c72e6aaec616",
+    "410fd84ad7778141b5cefbe8c7cc8380",
+    "410fd84ad7778129a724cc7ff904e929",
+    "409fd84ad77781fda00cc6452a8c8fc4",
+    "40afd84ad77781069427e870ae4c78e7",
+    "40afd84ad777817085cdf80418c78358",
+    "40afd84ad77781e898e1fb03def08545",
+    "40afd84ad77781e7bf8aca5fd59054cd",
+    "40afd84ad7778169abb5c5bdf855bdb1",
+    "410fd84ad77781e9b20fd1dbcf7a83d4",
+    "410fd84ad777817da401e2059021e793",
+    "410fd84ad7778105817ee91ebfe915f6",
+    "410fd84ad77781569f53c95982a9f9d0",
+    "410fd84ad777819ab152e3a09a7a64ad",
+    "410fd84ad77781889b36f5d5bb661b3d",
+    "410fd84ad7778169a46ee90d9e9195e3",
+    "410fd84ad777814488d8fdd8c8ecf718",
+    "410fd84ad777817295c5da5c1fc7ab09",
+    "410fd84ad7778126b998ca238fd6375e",
+    "410fd84ad77781f9a6c1d6abe79c7e1b",
+    "40cfd84ad777816380a2df9c26daa4a5",
+    "40cfd84ad777810bb3b1c2e94e2e5338",
+    "40cfd84ad77781b48b11cbcc645d9444",
+    "40cfd84ad77781debbbced3536f55833",
+    "40cfd84ad777817f8e5fcdc53b3eb39c",
+    "410fd84ad77781d092eac17ee770cf94",
+    "410fd84ad777813d97f0ced1903fb7e0",
+    "410fd84ad777814da284c2b3d4559537",
+    "410fd84ad77781a5b9c9f5fc905ac706",
+    "410fd84ad77781bea599ed6986c3c99e",
+    "410fd84ad77781289adeeed0867781ee",
+    "410fd84ad77781458a66f03962f7e9f0",
+    "410fd84ad77781139a18f2dd7fd99bdf",
+    "410fd84ad777812195f8d6083f0bd198",
+    "410fd84ad77781e7b588c612a354ea7b",
+    "410fd84ad77781138125f74636ff2282",
+    "410fd84ad77781e2b28fce9ae800b2ce",
+    "410fd84ad77781a38088d0fa039f9e6b",
+    "410fd84ad777811d8a42fb69b7e1b246",
+    "409fd84ad777810e8f38c97c8a43ebe4"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777816ba6c1efd2dbf1ea34": {
+   "title": "05 — DOCUMENTAÇÃO E KNOWLEDGE BASE",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "408fd84ad77781ae982be6947e1d062b"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778113a32ed2beb6245160": {
+   "title": "09 — RELATÓRIOS E AUDITORIAS",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "409fd84ad7778148a2d3ee0233e7c32a",
+    "409fd84ad77781bfa162f85d0a1567c4",
+    "409fd84ad777811d8bfbd41042675ef8",
+    "409fd84ad777810e8f37ea3e1b16c924",
+    "407fd84ad777811ca8c2e438a2b3b7b7",
+    "409fd84ad77781b1aa70ecd228a9c663",
+    "40afd84ad777813781a3db5073c7a831",
+    "40afd84ad777812f80eadfd51c8218fe",
+    "40afd84ad777812fb90bd72f8ef386c5",
+    "40afd84ad77781729997dbe50969790b",
+    "40afd84ad77781ecb939e619e0a621c8",
+    "40afd84ad777818aa8cbd4509650677a",
+    "40afd84ad7778161b154e21e77503155",
+    "40afd84ad777819db1aef0d43acea05b",
+    "40afd84ad77781e8913ce991f92e2ef2",
+    "40afd84ad77781a1b8a7da069ce851f3",
+    "40afd84ad777813ca240cdd65ed48641",
+    "40afd84ad77781a99a49d83b06c5a7e9",
+    "40afd84ad7778141af50dc31a7e4639a",
+    "40afd84ad77781329f7cdc2b708501e3",
+    "40afd84ad77781409b21ccc6e98a9c1e",
+    "40afd84ad77781b49b58dcc9b5b9d913",
+    "40afd84ad777819e8767ec40801dbf45",
+    "40afd84ad7778123bb92cfc38f93af2b"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777812ca227f7ee5c966207": {
+   "title": "04 — OPERAÇÕES E PROCESSOS",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "407fd84ad77781f290f2e15fcdb5b101"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781c080a2d340e9546dc6": {
+   "title": "06 — INTELIGÊNCIA E PESQUISA",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "409fd84ad77781cc92d3febda5553029",
+    "409fd84ad77781cdac2dd4a2e34df763",
+    "409fd84ad77781ddb56dec885941cca3"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781b08ea7e0968619fc99": {
+   "title": "98 — QUARENTENA E RECONCILIAÇÃO",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "409fd84ad777811d8bfbd41042675ef8"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781499c02fe87ce5e8335": {
+   "title": "07 — FINANCEIRO E PERFORMANCE",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "407fd84ad77781718535d2919f27bd58"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781068a78e9f10decac9b": {
+   "title": "08 — TECNOLOGIA E SISTEMAS",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "408fd84ad777815bb65ded272c6e8100",
+    "408fd84ad77781e18f8acaa1d0713cb6",
+    "409fd84ad77781cc92d3febda5553029"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781cc80f3d0b2cfdc4ae8": {
+   "title": "99 — ARQUIVO E HISTÓRICO GLOBAL",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781b1aa70ecd228a9c663": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad777810e8f38c97c8a43ebe4": {
+   "title": "AIO-GOV-PENDING-001 — Global Pending Approvals & Open Items Registry v1.0",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "409fd84ad77781628ee0c3bc87f0887b",
+    "40afd84ad777813781a3db5073c7a831"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781628ee0c3bc87f0887b": {
+   "title": "AIO-GOV-PENDING-001 — Deduplicated Backlog v1.1",
+   "parent_id": "409fd84ad777810e8f38c97c8a43ebe4",
+   "parent_title": "AIO-GOV-PENDING-001 — Global Pending Approvals & Open Items Registry v1.0",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad777813781a3db5073c7a831",
+    "40afd84ad77781c09040faa5d3de77ff"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777813781a3db5073c7a831": {
+   "title": "AIO Global Document Sync — Notion Reconciliation — Checkpoint 04 — 2026-10-30",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad77781c09040faa5d3de77ff",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "40afd84ad777812096c3c099b965c82d",
+    "40afd84ad77781e7bf8aca5fd59054cd",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "40afd84ad7778162a821c55215c5a516"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781c09040faa5d3de77ff": {
+   "title": "AIO Global Full Status Report 002 — 2026-10-30",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781e0a945de48cefdb548",
+    "409fd84ad77781ce8c32f897f4ee7c12",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad777815ca534e4e05db9dc5d",
+    "409fd84ad77781fda00cc6452a8c8fc4",
+    "40afd84ad77781ee9166ff2ebe587005",
+    "40afd84ad777813d9576cb1b55fba136",
+    "40afd84ad777815b80efd6bbe4368eb1",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "40afd84ad7778162a821c55215c5a516",
+    "40afd84ad777812096c3c099b965c82d",
+    "40afd84ad77781e7bf8aca5fd59054cd",
+    "40afd84ad777813781a3db5073c7a831"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777810480d7f2c50f2ac1a9": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad777812096c3c099b965c82d": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad77781e7bf8aca5fd59054cd": {
+   "title": "AIO-HUB-GAS-BUILD-CMD-001 — AIO Hub v2.2 Google AI Studio Master Build Command v0.2",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "40afd84ad7778106a805c9224132e197",
+    "40afd84ad77781e898e1fb03def08545",
+    "409fd84ad77781c3aa10ebeb5102f6bc",
+    "409fd84ad7778147ac44e2210b6075e7",
+    "409fd84ad777814fb4e4fd5971b7ab69",
+    "409fd84ad77781168455e1de3c19a8c0",
+    "40afd84ad77781b1a5f4c6be33bd46b4",
+    "409fd84ad77781229a0ee38fae1d7761"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781f59f7acb6336d4ad29": {
+   "title": "AIO Hub — AUD9-03..08 Normative Resolution Specification 001",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778162a821c55215c5a516": {
+   "title": "AIO Hub — ADR-001 CEO Decision Brief 003 — Logical Architecture Recommendation",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad7778118b966d1905cef413d": {
+   "title": "Marketing com Agentes de IA — Charter & MVP v0.1 (Rascunho)",
+   "parent_id": "409fd84ad7778103aa28e5e3501146bc",
+   "parent_title": "02 — PORTFÓLIO DE PROJETOS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777816395b5e0ebba5a40c3": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad7778148a2d3ee0233e7c32a": {
+   "title": "NOTION-GLOBAL-INVENTORY-001 — Inventário Global do Notion — 2026-10-30",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad77781038307e25aa2d8655f",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "407fd84ad77781718535d2919f27bd58",
+    "407fd84ad77781c5be03f59b91ff0181",
+    "408fd84ad77781ae982be6947e1d062b",
+    "408fd84ad7778106bee2fae6005da2e2",
+    "409fd84ad77781cdac2dd4a2e34df763",
+    "409fd84ad77781ddb56dec885941cca3",
+    "408fd84ad7778170a709c5d490688f80",
+    "408fd84ad7778111a06add78cb5adc66",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "407fd84ad777811ca8c2e438a2b3b7b7",
+    "407fd84ad77781f290f2e15fcdb5b101",
+    "408fd84ad77781f481c3c8c1de92a942",
+    "409fd84ad77781caa126eeb9136a72ec",
+    "40afd84ad777813781a3db5073c7a831",
+    "408fd84ad7778118b966d1905cef413d",
+    "409fd84ad777816cba3bcaaf9baf09cb",
+    "409fd84ad7778146b4cfcd923aa4a84a",
+    "89def97215764041a059385c3c6e353b",
+    "410fd84ad7778106974bcde88ff124f5",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781098440e106a5f861cf",
+    "409fd84ad77781da9b3bea70f68c4f74",
+    "409fd84ad77781f48e1edce8b83be900",
+    "409fd84ad777812ca0fdd589e8b2e8eb",
+    "409fd84ad777815cace3f56b7692e40f",
+    "409fd84ad7778157b972c4298c75cb7d",
+    "409fd84ad777816cac12d59cef0dcf23",
+    "409fd84ad7778132885eff7f1301ecaf",
+    "409fd84ad777812f8b8fe18043ec9110",
+    "409fd84ad77781589e10d76abc3ccff0",
+    "409fd84ad7778139bb05fa1c9ea2c8c9",
+    "409fd84ad777814cb830e19a2d3bb840",
+    "409fd84ad7778126ba00cf4712c8f168",
+    "409fd84ad777819bbf0afa84bbba6d4a",
+    "409fd84ad77781b8a1b5e33e69d4b5d7",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad777815ca534e4e05db9dc5d",
+    "409fd84ad7778125bc59e456601668dd",
+    "409fd84ad77781fda00cc6452a8c8fc4",
+    "409fd84ad777817896abcde9f04f12f7",
+    "409fd84ad77781229a0ee38fae1d7761",
+    "40afd84ad77781069427e870ae4c78e7",
+    "40afd84ad777812096c3c099b965c82d",
+    "40afd84ad777817085cdf80418c78358",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "40afd84ad77781e898e1fb03def08545",
+    "40afd84ad7778106a805c9224132e197",
+    "40afd84ad77781e7bf8aca5fd59054cd",
+    "40afd84ad77781b1a5f4c6be33bd46b4",
+    "40afd84ad777812fa7a5e30a3da0eaeb",
+    "40afd84ad7778169abb5c5bdf855bdb1",
+    "40afd84ad777811daa9dd3b62f5ecee4",
+    "410fd84ad77781e9b20fd1dbcf7a83d4",
+    "410fd84ad777817da401e2059021e793",
+    "410fd84ad7778105817ee91ebfe915f6",
+    "410fd84ad77781569f53c95982a9f9d0",
+    "410fd84ad777819ab152e3a09a7a64ad",
+    "410fd84ad77781889b36f5d5bb661b3d",
+    "410fd84ad7778169a46ee90d9e9195e3",
+    "410fd84ad777814488d8fdd8c8ecf718",
+    "410fd84ad777817295c5da5c1fc7ab09",
+    "410fd84ad7778126b998ca238fd6375e",
+    "410fd84ad77781f9a6c1d6abe79c7e1b",
+    "40cfd84ad777816380a2df9c26daa4a5",
+    "40cfd84ad777810bb3b1c2e94e2e5338",
+    "40cfd84ad77781b48b11cbcc645d9444",
+    "40cfd84ad77781debbbced3536f55833",
+    "40cfd84ad777817f8e5fcdc53b3eb39c",
+    "40ffd84ad7778104ab3ae18e7cf7d50f"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777811d8bfbd41042675ef8": {
+   "title": "NOTION-DROPBOX-RECONCILIATION-MATRIX-001 — Matriz de Reconciliação Notion–Dropbox — 2026-10-30",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778141a2cbc315fe7bb28a": {
+   "title": "AIO Global Sync — Matriz Global de Divergências e Dependências — Checkpoint 02 — 2026-10-30",
+   "parent_id": "409fd84ad777810e8f37ea3e1b16c924",
+   "parent_title": "AIO Global Document Sync — Relatório de Execução — Checkpoint 01 — 2026-10-30",
+   "children": [
+    "409fd84ad7778113a32ed2beb6245160",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781caa126eeb9136a72ec",
+    "409fd84ad777810e8f38c97c8a43ebe4",
+    "409fd84ad77781628ee0c3bc87f0887b",
+    "40afd84ad777813781a3db5073c7a831"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad777818c88e8c76d78109d20": {
+   "title": "SMA — Global Synchronization Register v1.0 — 2026-11-02",
+   "parent_id": "409fd84ad77781358c6bfd0372dccc34",
+   "parent_title": "AIO GLOBAL WORKSPACE — Índice Executivo Global v1.0",
+   "children": [
+    "40cfd84ad77781059aa0e3a27c99685e",
+    "40cfd84ad777818182b1e95a1e4a1133",
+    "40cfd84ad77781558df1fb26009caa97",
+    "40cfd84ad77781ffaf4efe1b20244b33",
+    "40cfd84ad777818aa4c2ea2b05c8480a",
+    "40cfd84ad77781e48722fce5b8ecdbeb"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40efd84ad7778126b8e6fc624257761f": {
+   "title": "GCES-001 — Global Continuous Execution Standard v1.0",
+   "parent_id": "409fd84ad77781a19a76dc0ade2b00e5",
+   "parent_title": "01 — CENTRAL DE GOVERNANÇA",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad7778106a1bbe19edc00e1d4": {
+   "title": "PENDÊNCIAS GLOBAIS — Apenas Intervenção do Responsável — 2026-10-29",
+   "parent_id": "408fd84ad7778111a06add78cb5adc66",
+   "parent_title": "GOV-ORG-GLOBAL-001 — Padrão Global de Organização Documental — v1.0",
+   "children": [
+    "409fd84ad77781a19a76dc0ade2b00e5",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781f481c3c8c1de92a942",
+    "407fd84ad77781c5be03f59b91ff0181",
+    "407fd84ad77781f290f2e15fcdb5b101",
+    "407fd84ad777819483ace4fcc60961bf",
+    "408fd84ad7778118b966d1905cef413d"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad777815f8983da65173f55ca": {
+   "title": "DOC-07 — Prompt Mestre Completo do AIO Money — v3.1",
+   "parent_id": "407fd84ad77781718535d2919f27bd58",
+   "parent_title": "AIO Money — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad7778129a6b4dcdfdbeea5e2": {
+   "title": "ADM-HIS-001 — Registro de Decisões e Alterações — 28/10/2026",
+   "parent_id": "407fd84ad77781718535d2919f27bd58",
+   "parent_title": "AIO Money — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad777819483ace4fcc60961bf": {
+   "title": "DOC-00 — Índice Mestre de Trabalho e Fontes Canônicas — v1.5-RC",
+   "parent_id": "407fd84ad77781718535d2919f27bd58",
+   "parent_title": "AIO Money — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad7778111a06add78cb5adc66",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "408fd84ad77781f481c3c8c1de92a942"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "bda63b4eeccc43bb97983d134b451ea9": {
+   "title": "AIO Money — Documentos Oficiais",
+   "parent_id": "407fd84ad77781718535d2919f27bd58",
+   "parent_title": "AIO Money — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad77781d09e08c7f9165e146c": {
+   "title": "ADM-REG-001 — Addendum de Reconciliação — v1.25-RC",
+   "parent_id": "407fd84ad77781718535d2919f27bd58",
+   "parent_title": "AIO Money — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad77781058fc5f7870899fa31": {
+   "title": "VIS-001 — Estado Global, Inventário e Reconciliação — 28/10/2026",
+   "parent_id": "407fd84ad77781718535d2919f27bd58",
+   "parent_title": "AIO Money — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad777817ea7a9d588ac81bc88": {
+   "title": "GOV-ORG-001 — Padrão de Organização e Sincronização — AIO Money — v1.0",
+   "parent_id": "407fd84ad77781718535d2919f27bd58",
+   "parent_title": "AIO Money — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad7778111a06add78cb5adc66"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad777817089cae6593d47faa6": {
+   "title": "B-04 — Protocolo de Validação com Usuários — v1.0 (Rascunho)",
+   "parent_id": "407fd84ad77781718535d2919f27bd58",
+   "parent_title": "AIO Money — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40efd84ad77781b4bac7cc548e9d07fd": {
+   "title": "AIO Money — Founder-only Technical Continuation & Code Audit 001 — 2026-11-04",
+   "parent_id": "407fd84ad77781718535d2919f27bd58",
+   "parent_title": "AIO Money — Centro do Projeto",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad7778141af50dc31a7e4639a"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad77781929bbadadf9ed8c281": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "f8d97fbdd60f4763ba056545b4fb0d52": {
+   "title": "HUMANOVA — Plano de Execução",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "99a874a8cb1348db93a05ba7e9ab5549": {
+   "title": "HUMANOVA — Registro de Decisões",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "d7d32de9f06646bcaa5fb0ea4894b547": {
+   "title": "HUMANOVA — Inventário de Artefatos",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "195c1d8b883d495381d299b397dfb53f": {
+   "title": "HUMANOVA — Riscos, Gates e Bloqueios",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad77781b2b559cadf7f0cbf8e": {
+   "title": "Visualização de HUMANOVA — Plano de Execução",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad77781b7af06db04db5f3d93": {
+   "title": "Visualização de HUMANOVA — Inventário de Artefatos",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad777816396ddec20633378e4": {
+   "title": "Visualização de HUMANOVA — Riscos, Gates e Bloqueios",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad77781769651c9c36c1579a3": {
+   "title": "Visualização de HUMANOVA — Registro de Decisões",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad77781f2b56a000c3fab6cd3": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "407fd84ad777818b89fc000cc39c521f": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "407fd84ad777813c89e0000c81e8c627": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "407fd84ad777813b9fed000c6123d586": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "407fd84ad777815686afc592a6dc146d": {
+   "title": "HUMANOVA — Organograma provisório, diagramas e mapas mentais",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad7778179b44ed989f350de3c": {
+   "title": "HUMANOVA — Continuidade de Execução e Plano de Resolução — 2026-10-28",
+   "parent_id": "407fd84ad77781c5be03f59b91ff0181",
+   "parent_title": "HUMANOVA — Centro de Comando e Governança",
+   "children": [
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781bbbebafba50e83fa15"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad77781bbbebafba50e83fa15": {
+   "title": "PROPOSTA — Disposição administrativa para fontes históricas não recuperadas (não aprovada)",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [
+    "99a874a8cb1348db93a05ba7e9ab5549",
+    "407fd84ad77781c5be03f59b91ff0181",
+    "409fd84ad7778103aa28e5e3501146bc",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad7778179b44ed989f350de3c"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "408fd84ad777816e8e86fac490e3fd0c": {
+   "title": "JARVIS-PHASE1-001 — Plano de Execução da Fase 1 — Protótipo Controlado v0.1",
+   "parent_id": "408fd84ad77781e18f8acaa1d0713cb6",
+   "parent_title": "JARVIS-SPEC-001 — Jarvis Corporativo — Especificação Central v0.2",
+   "children": [
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "411fd84ad77781bbb6c6ca714dca4003": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "408fd84ad777815bb65ded272c6e8100": {
+   "title": "AIO-LCM-SPEC-001 — Ciclo de Vida de Projetos e Produtos v1.0",
+   "parent_id": "408fd84ad77781cf8a33ed861dddfe98",
+   "parent_title": "ARQ-001 — Arquitetura Consolidada do AIO Digital Office — v1.0",
+   "children": [
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781258005fa41a6011c28"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781d9901cd1cabddcee11": {
+   "title": "AIO-TECH-CONTRACT-001 — Reconciliação v0.2.9-draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781f3a4f6d97c2d93f552": {
+   "title": "AIO MATURITY STANDARD v1.0 — Padrão Oficial Universal de Maturidade",
+   "parent_id": "409fd84ad77781a19a76dc0ade2b00e5",
+   "parent_title": "01 — CENTRAL DE GOVERNANÇA",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781cc92d3febda5553029": {
+   "title": "AIO Prop Intelligence — Centro do Projeto",
+   "parent_id": "409fd84ad7778103aa28e5e3501146bc",
+   "parent_title": "02 — PORTFÓLIO DE PROJETOS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781cdac2dd4a2e34df763",
+    "409fd84ad77781ddb56dec885941cca3",
+    "409fd84ad777810e8f38c97c8a43ebe4",
+    "40afd84ad777813781a3db5073c7a831",
+    "40afd84ad77781c09040faa5d3de77ff"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778127a8d2e74ea80ab958": {
+   "title": "AIO Prop Trade — Centro do Projeto",
+   "parent_id": "409fd84ad7778103aa28e5e3501146bc",
+   "parent_title": "02 — PORTFÓLIO DE PROJETOS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad7778170a709c5d490688f80",
+    "409fd84ad777810e8f38c97c8a43ebe4",
+    "40afd84ad777813781a3db5073c7a831",
+    "40afd84ad77781c09040faa5d3de77ff"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778135abd2fa2d4b90599f": {
+   "title": "AIO Portfolio Maturity Assessment 001 — Execução Inicial — 2026-10-31",
+   "parent_id": "409fd84ad7778103aa28e5e3501146bc",
+   "parent_title": "02 — PORTFÓLIO DE PROJETOS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad77781f3a4f6d97c2d93f552",
+    "40afd84ad777812f80eadfd51c8218fe"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781e0a945de48cefdb548": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad77781d580d6e402063bbc59": {
+   "title": "AIO\\\\_HUB\\\\_SYSTEM\\\\_BLUEPRINT\\\\_v3.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778198920dcea07d47a999"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781a89d13dca46eadc410": {
+   "title": "AIO\\\\_HUB\\\\_DATA\\\\_ARCHITECTURE\\\\_v3.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778198920dcea07d47a999"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781939a3cc3bad4a4138d": {
+   "title": "AIO\\\\_HUB\\\\_AGENT\\\\_ORGANIZATION\\\\_v3.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778182b928cf9f5c1c7999": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad77781ce8c32f897f4ee7c12": {
+   "title": "AIO\\\\_HUB\\\\_INTEGRATION\\\\_CONTRACTS\\\\_v3.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777813092aafd31f1d85e0b": {
+   "title": "AIO\\\\_HUB\\\\_IMPLEMENTATION\\\\_ROADMAP\\\\_v3.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778198bee7e74f7fbe2872": {
+   "title": "AIO\\\\_HUB\\\\_MASTER\\\\_AUDIT\\\\_REPORT\\\\_v3.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad77781628ee0c3bc87f0887b",
+    "408fd84ad77781e5b1a9da7d69c51ba8"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781fe9813fddea58b2802": {
+   "title": "AIO HUB — Fase 2.1 — Pacote de Consolidação e Ratificação v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781e0a945de48cefdb548",
+    "409fd84ad77781d580d6e402063bbc59",
+    "409fd84ad77781a89d13dca46eadc410",
+    "409fd84ad77781939a3cc3bad4a4138d",
+    "409fd84ad7778182b928cf9f5c1c7999",
+    "409fd84ad77781ce8c32f897f4ee7c12",
+    "409fd84ad777813092aafd31f1d85e0b",
+    "409fd84ad7778198bee7e74f7fbe2872",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad777818b981ffd4cd400f20b"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781e7aa96f6c9d89c026b": {
+   "title": "AIO-TOOL-AUDIT-001 — Auditoria Inicial de Dependências Tecnológicas e Liberdade de Ferramentas v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781b2a5c0f811949db4dd": {
+   "title": "AIO-TOOL-CATALOG-001 — Tool & Integration Management Center — Especificação v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778164be8ee8a4298b1176": {
+   "title": "AIO-TOOL-ARCH-002 — Arquitetura Técnica do Tool & Integration Management Center v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777818ea579ef8718e54e69",
+    "409fd84ad77781c3aa10ebeb5102f6bc",
+    "409fd84ad77781d3856cf1101f26dd5c"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778147ac44e2210b6075e7": {
+   "title": "AIO-TOOL-CTO-REV-001 — CTO Technical Review — Parecer Preliminar v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778164be8ee8a4298b1176",
+    "409fd84ad77781b2a5c0f811949db4dd",
+    "409fd84ad7778198920dcea07d47a999"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778143b131d8b58d10b7ee": {
+   "title": "AIO-HUB-ORG-RECON-PROPOSAL-001 — Organograma Reconstituído (Proposta) v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad7778117a8dae74212086102"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781eca6a3ee6acd3b1a2d": {
+   "title": "AIO-HUB-GOV-013-RECOVERY-PACKET-001 — Pacote de Recuperação e Decisão v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781ee9166ff2ebe587005": {
+   "title": "AIO Global Pendency Resolution — Execution Report 001 — 2026-10-30",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778198bee7e74f7fbe2872",
+    "409fd84ad77781e0a945de48cefdb548",
+    "409fd84ad77781ce8c32f897f4ee7c12",
+    "409fd84ad777817896abcde9f04f12f7",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "40afd84ad77781069427e870ae4c78e7",
+    "409fd84ad77781fda00cc6452a8c8fc4",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "40afd84ad7778162a821c55215c5a516",
+    "40afd84ad7778169abb5c5bdf855bdb1"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777813d9576cb1b55fba136": {
+   "title": "AIO Hub — ADR-001 CTO Review Package v0.2 — NOT RATIFIED",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad777817896abcde9f04f12f7"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777815b80efd6bbe4368eb1": {
+   "title": "AIO Hub — Destination Contract Registry v0.1 — Initial Inventory",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781ce8c32f897f4ee7c12",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815d8877ffe1fee013f7"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781098440e106a5f861cf": {
+   "title": "AIO-TECH-CONTRACT-001 — Reconciliação v0.2.2-draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad7778146b4cfcd923aa4a84a",
+    "409fd84ad777816cba3bcaaf9baf09cb"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781da9b3bea70f68c4f74": {
+   "title": "AIO-TECH-AUDIT-002 — Auditoria Independente da Reconciliação v0.2.2",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781098440e106a5f861cf",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad7778146b4cfcd923aa4a84a",
+    "409fd84ad777816cba3bcaaf9baf09cb"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781f48e1edce8b83be900": {
+   "title": "AIO-TECH-CONTRACT-001 — Reconciliação v0.2.3-draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781098440e106a5f861cf",
+    "409fd84ad77781da9b3bea70f68c4f74",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad7778146b4cfcd923aa4a84a",
+    "409fd84ad777816cba3bcaaf9baf09cb"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777812ca0fdd589e8b2e8eb": {
+   "title": "AIO-TECH-AUDIT-003 — Auditoria Independente da v0.2.3",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781f48e1edce8b83be900",
+    "409fd84ad77781098440e106a5f861cf",
+    "409fd84ad77781da9b3bea70f68c4f74",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad7778146b4cfcd923aa4a84a",
+    "409fd84ad777816cba3bcaaf9baf09cb"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777815cace3f56b7692e40f": {
+   "title": "AIO-TECH-CONTRACT-001 — Reconciliação v0.2.4-draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781f48e1edce8b83be900",
+    "409fd84ad777812ca0fdd589e8b2e8eb",
+    "409fd84ad77781098440e106a5f861cf",
+    "409fd84ad77781da9b3bea70f68c4f74",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad7778146b4cfcd923aa4a84a",
+    "409fd84ad777816cba3bcaaf9baf09cb"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778157b972c4298c75cb7d": {
+   "title": "AIO-TECH-AUDIT-004 — Auditoria Independente da v0.2.4",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777815cace3f56b7692e40f",
+    "409fd84ad77781f48e1edce8b83be900",
+    "409fd84ad777812ca0fdd589e8b2e8eb",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad7778146b4cfcd923aa4a84a"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777816cac12d59cef0dcf23": {
+   "title": "AIO-TECH-CONTRACT-001 — Reconciliação v0.2.5-draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777815cace3f56b7692e40f",
+    "409fd84ad7778157b972c4298c75cb7d",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad7778146b4cfcd923aa4a84a"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778132885eff7f1301ecaf": {
+   "title": "AIO-TECH-AUDIT-005 — Auditoria Independente da v0.2.5",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777816cac12d59cef0dcf23",
+    "409fd84ad777815cace3f56b7692e40f",
+    "409fd84ad7778157b972c4298c75cb7d",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad7778146b4cfcd923aa4a84a"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777812f8b8fe18043ec9110": {
+   "title": "AIO-TECH-CONTRACT-001 — Reconciliação v0.2.6-draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778132885eff7f1301ecaf",
+    "409fd84ad777816cac12d59cef0dcf23",
+    "409fd84ad7778157b972c4298c75cb7d",
+    "409fd84ad777815cace3f56b7692e40f",
+    "409fd84ad777816485acee1ec08489b2",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad7778146b4cfcd923aa4a84a"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781589e10d76abc3ccff0": {
+   "title": "AIO-TECH-AUDIT-006 — Auditoria Independente da v0.2.6",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777812f8b8fe18043ec9110",
+    "409fd84ad7778132885eff7f1301ecaf",
+    "409fd84ad777816cac12d59cef0dcf23",
+    "409fd84ad7778157b972c4298c75cb7d"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778139bb05fa1c9ea2c8c9": {
+   "title": "AIO-TECH-CONTRACT-001 — Reconciliação v0.2.7-draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781589e10d76abc3ccff0",
+    "409fd84ad777812f8b8fe18043ec9110",
+    "409fd84ad7778132885eff7f1301ecaf"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777814cb830e19a2d3bb840": {
+   "title": "AIO-TECH-AUDIT-007 — Auditoria Independente da v0.2.7",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778139bb05fa1c9ea2c8c9",
+    "409fd84ad77781589e10d76abc3ccff0",
+    "409fd84ad777812f8b8fe18043ec9110",
+    "409fd84ad7778132885eff7f1301ecaf"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778126ba00cf4712c8f168": {
+   "title": "AIO-TECH-CONTRACT-001 — Reconciliação v0.2.8-draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777814cb830e19a2d3bb840",
+    "409fd84ad7778139bb05fa1c9ea2c8c9",
+    "409fd84ad77781e5b4abfe6b7f30e936"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777819bbf0afa84bbba6d4a": {
+   "title": "AIO-TECH-CONTRACT-001 — Reconciliação v0.2.8-draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781b8a1b5e33e69d4b5d7": {
+   "title": "AIO-TECH-AUDIT-008 — Auditoria Independente da v0.2.8",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777818b981ffd4cd400f20b": {
+   "title": "AIO-TECH-AUDIT-009 — Auditoria Independente da v0.2.9",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad77781b8a1b5e33e69d4b5d7",
+    "409fd84ad777819bbf0afa84bbba6d4a",
+    "409fd84ad77781e5b4abfe6b7f30e936"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777815d8877ffe1fee013f7": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad777815ca534e4e05db9dc5d": {
+   "title": "ADR-CTO-001 — Decisão de Stack e Protocolo de Coordenação v0.1 — DRAFT",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "409fd84ad77781258005fa41a6011c28",
+    "409fd84ad777815b8094efba1d163976",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad7778139abefcaa38c5ead32"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778125bc59e456601668dd": {
+   "title": "AIO-TECH-INVENTORY-001 — Inventário Técnico e Evidências da Arquitetura v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "409fd84ad77781258005fa41a6011c28",
+    "409fd84ad777815b8094efba1d163976",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815ca534e4e05db9dc5d",
+    "409fd84ad777817797f0e2acfa74a148"
+   ],
+   "truncated": true,
+   "has_body": true
+  },
+  "409fd84ad777817896abcde9f04f12f7": {
+   "title": "AIO HUB — P0 Resolution Design — AUD9-01 & AUD9-02 — Draft 0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781229a0ee38fae1d7761": {
+   "title": "AIO HUB — Fase 2.2 — Exit Criteria & Completion Gate — v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781fda00cc6452a8c8fc4",
+    "409fd84ad777817896abcde9f04f12f7"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778106a805c9224132e197": {
+   "title": "AIO-HUB-GAS-READY-REV-001 — Google AI Studio Command Readiness Review v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad77781e898e1fb03def08545",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "409fd84ad7778198bee7e74f7fbe2872",
+    "409fd84ad77781c3aa10ebeb5102f6bc",
+    "409fd84ad777818ea579ef8718e54e69",
+    "409fd84ad7778147ac44e2210b6075e7",
+    "409fd84ad777814fb4e4fd5971b7ab69",
+    "409fd84ad77781168455e1de3c19a8c0",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad777815ca534e4e05db9dc5d",
+    "409fd84ad777817896abcde9f04f12f7",
+    "40afd84ad77781e7bf8aca5fd59054cd",
+    "40afd84ad77781b1a5f4c6be33bd46b4"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781b1a5f4c6be33bd46b4": {
+   "title": "AIO-HUB-GAS-READY-GATE-002 — Google AI Studio Command v0.2 Readiness Gate v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777812fa7a5e30a3da0eaeb": {
+   "title": "AIO-HUB-BLOCKER-RES-001 — Readiness Blocker Resolution Report v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "40afd84ad77781e7bf8aca5fd59054cd",
+    "40afd84ad77781b1a5f4c6be33bd46b4",
+    "40afd84ad7778106a805c9224132e197",
+    "40afd84ad77781069427e870ae4c78e7",
+    "409fd84ad77781fda00cc6452a8c8fc4",
+    "409fd84ad7778147ac44e2210b6075e7",
+    "409fd84ad777814fb4e4fd5971b7ab69",
+    "409fd84ad777817896abcde9f04f12f7"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777811daa9dd3b62f5ecee4": {
+   "title": "AIO-HUB-INPUT-MANIFEST-001 — Input Integrity Manifest v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad7778169abb5c5bdf855bdb1",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "40afd84ad77781e7bf8aca5fd59054cd"
+   ],
+   "truncated": true,
+   "has_body": true
+  },
+  "409fd84ad777816cba3bcaaf9baf09cb": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad7778146b4cfcd923aa4a84a": {
+   "title": "AIO-IEE-P0-PACK-001 — Contratos, Evidence Graph e Deduplicação v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777811aa15cfac030947a11": {
+   "title": "Hub — ADR-001 Recovery & Architecture Decision Package v1.0 — 2026-10-31",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad77781e18450dcb954018a99"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781f7b7e3db148582c430": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad77781ddb05ad0dcf9a99010": {
+   "title": "GI-GOV-PACK-001 — Pacote Integrado de Governança e Controle da Gestão Inteligente v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781a684ffd3eee0eea3bc": {
+   "title": "GI-GOV-001 — Modelo de Governança, Responsabilidades e Alçadas da Gestão Inteligente v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778117a8dae74212086102": {
+   "title": "AIO-DO-GOV-INTEGRATION-001 — Integração da Matriz de Autoridade v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad77781139be7db5052e5fa5f": {
+   "title": "DPF — Digital Product Factory Master System & Governance v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40bfd84ad77781a19039c92bd246a13f",
+    "40bfd84ad7778162b025f0d872b7af06",
+    "40bfd84ad7778132b26dc5725329617d",
+    "537b24b3858f4885bd9ac247fb7e7769",
+    "40bfd84ad77781809872e00c3b365685"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad77781a19039c92bd246a13f": {
+   "title": "DPF — Adaptive Master Checklist & Requirement Applicability System v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40bfd84ad77781139be7db5052e5fa5f",
+    "40bfd84ad7778162b025f0d872b7af06",
+    "40bfd84ad7778132b26dc5725329617d",
+    "537b24b3858f4885bd9ac247fb7e7769",
+    "40bfd84ad77781809872e00c3b365685",
+    "bc6d5c0b9a044103acce04b3c1d99461",
+    "40bfd84ad77781db8790ccbd2ef4d833",
+    "40bfd84ad7778120bc94d063427396bc"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad7778162b025f0d872b7af06": {
+   "title": "DPF — Technical & Operational Architecture v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40bfd84ad77781139be7db5052e5fa5f",
+    "40bfd84ad77781a19039c92bd246a13f",
+    "40bfd84ad7778132b26dc5725329617d",
+    "537b24b3858f4885bd9ac247fb7e7769"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad7778132b26dc5725329617d": {
+   "title": "DPF Idea Lab Central — Official Internal Module Charter & Operational Register v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "a3334fd2ec0d45988f6db793b0474721"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad77781809872e00c3b365685": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "bc6d5c0b9a044103acce04b3c1d99461": {
+   "title": "DPF Product-Specific Checklist Register",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad77781db8790ccbd2ef4d833": {
+   "title": "DPF Adaptive Checklist Engine — Generation Specification v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "83f308a70e7b421faeed20d83a32b9ff",
+    "bc6d5c0b9a044103acce04b3c1d99461"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad7778120bc94d063427396bc": {
+   "title": "DPF Independent QA — Matrix & Adaptive Checklist System Test Plan v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40bfd84ad77781679d82ffd484d22c6c",
+    "83f308a70e7b421faeed20d83a32b9ff"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "83f308a70e7b421faeed20d83a32b9ff": {
+   "title": "DPF Product Profile & Checklist Generation Intake Register",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40efd84ad77781f29563e3448e1e0894": {
+   "title": "AIO DIGITAL OFFICE — Maturity Assessment 002 — 14 Modules — 2026-11-04",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40efd84ad777812bae93db538763c456": {
+   "title": "AIO DIGITAL OFFICE — MMI Implementation & Dashboard Standard v1.0",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40efd84ad77781259000fab54d32a7ad": {
+   "title": "AIO DIGITAL OFFICE — 14-Module Maturity Audit 002 — 2026-11-04",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40efd84ad777811b8995cbd66417a8ae": {
+   "title": "AIO DIGITAL OFFICE — Deep Audit 003 — Hub, Second Brain & DPF — 2026-11-04",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40efd84ad777814dae12d00e218f7393": {
+   "title": "AIO DIGITAL OFFICE — Full Ecosystem Maturity Assessment 003 — 14 Modules — 2026-11-04",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "410fd84ad77781889b36f5d5bb661b3d",
+    "410fd84ad77781b8900ffa3f064a98b6",
+    "410fd84ad777816eab35e58001558b38",
+    "410fd84ad77781e9b20fd1dbcf7a83d4",
+    "410fd84ad777817da401e2059021e793",
+    "40efd84ad777811b8995cbd66417a8ae"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781b18638efcf3b270ab5": {
+   "title": "AIO-LAB-CHECKPOINT-001 — Current Laboratory State & Preview QA Readiness — v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781f4b095d5c47432f40d"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781f4b095d5c47432f40d": {
+   "title": "AIO-PREVIEW-QA-MATRIX-001 — Base44 Laboratory Preview Acceptance Matrix — v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781b8900ffa3f064a98b6": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "410fd84ad777816eab35e58001558b38": {
+   "title": "AIO-BOUNDARY-DECISION-REGISTER-001 — Boundary Decision Register v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781b8900ffa3f064a98b6",
+    "410fd84ad777817da401e2059021e793",
+    "40efd84ad77781259000fab54d32a7ad",
+    "410fd84ad77781569f53c95982a9f9d0",
+    "410fd84ad77781e9b20fd1dbcf7a83d4"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad7778158bd99f7a177bdd298": {
+   "title": "AIO-BOC-01-DECISION-BRIEF-001 — M01 & Hub Runtime Boundary v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781ef8f96c72e6aaec616": {
+   "title": "AIO-BOC-02-DECISION-BRIEF-001 — Portal, M01 Catalog & Hub Enforcement v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad7778141b5cefbe8c7cc8380": {
+   "title": "AIO-BOC-DELIBERATION-PACK-001 — CEO / CTO / Security Deliberation Pack v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad7778129a724cc7ff904e929": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad77781fda00cc6452a8c8fc4": {
+   "title": "AIO HUB — FASE 2.2 — Technical Review & Decision Closure — Checkpoint 01",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815ca534e4e05db9dc5d",
+    "409fd84ad77781d9901cd1cabddcee11"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781069427e870ae4c78e7": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad777817085cdf80418c78358": {
+   "title": "AIO-HUB-RECON-EXEC-002 — Execution Log & Initial Traceability Matrix v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad7778143b131d8b58d10b7ee",
+    "40afd84ad77781eca6a3ee6acd3b1a2d",
+    "40afd84ad777810480d7f2c50f2ac1a9"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781e898e1fb03def08545": {
+   "title": "AIO-HUB-GAS-BUILD-CMD-001 — AIO Hub v2.2 Google AI Studio Master Build Command v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "409fd84ad7778198bee7e74f7fbe2872",
+    "409fd84ad77781ce8c32f897f7ee7c12",
+    "40afd84ad7778106a805c9224132e197",
+    "409fd84ad77781229a0ee38fae1d7761"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778169abb5c5bdf855bdb1": {
+   "title": "AIO-HUB-INPUT-PACKAGE-001 — Input Integrity Package v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad777810480d7f2c50f2ac1a9",
+    "40afd84ad77781e7bf8aca5fd59054cd"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781e9b20fd1dbcf7a83d4": {
+   "title": "AIO-IF-SPEC-001 — Global Module Interface Contracts AIO-IF-01–17 — v0.1 Draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "40afd84ad77781ad9dfcc5c13b638e7c",
+    "408fd84ad77781ae982be6947e1d062b",
+    "409fd84ad777814bb88bef6e9231ce3c",
+    "409fd84ad77781939a3cc3bad4a4138d",
+    "40bfd84ad7778162b025f0d872b7af06",
+    "409fd84ad77781ddb56dec885941cca3",
+    "408fd84ad777815bb65ded272c6e8100",
+    "409fd84ad77781258005fa41a6011c28"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad777817da401e2059021e793": {
+   "title": "AIO-IF-RECON-001 — Global Interface Contract Reconciliation — v0.1 Draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad77781ad9dfcc5c13b638e7c",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad777815bb65ded272c6e8100",
+    "409fd84ad77781258005fa41a6011c28",
+    "410fd84ad77781e9b20fd1dbcf7a83d4"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad7778105817ee91ebfe915f6": {
+   "title": "AIO-AUTH-MATRIX-001 — Authority Decision Matrix — v0.1 Draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad777817da401e2059021e793"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781569f53c95982a9f9d0": {
+   "title": "AIO-AUTH-REVIEW-001 — Ratification Readiness Review — v0.1 Draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad7778105817ee91ebfe915f6",
+    "410fd84ad777817da401e2059021e793"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad777819ab152e3a09a7a64ad": {
+   "title": "AIO-CEO-DECISION-PACK-001 — CEO Authority Decision Records — v0.1 Draft",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781569f53c95982a9f9d0",
+    "410fd84ad77781ec9810dadeb4430bf8"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781889b36f5d5bb661b3d": {
+   "title": "AIO-CEO-DECISION-LOG-001 — CEO-01 Ratification Record — v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad777819ab152e3a09a7a64ad",
+    "410fd84ad77781569f53c95982a9f9d0"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad7778169a46ee90d9e9195e3": {
+   "title": "AIO-CEO-DECISION-LOG-001A — CEO-01 Readback Confirmation — v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781889b36f5d5bb661b3d"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad777814488d8fdd8c8ecf718": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "410fd84ad777817295c5da5c1fc7ab09": {
+   "title": "AIO-PORTAL-SHELL-GATE-001 — Portal Shell Validation Gate Checkpoint v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad7778126b998ca238fd6375e": {
+   "title": "AIO-PORTAL-SHELL-GATE-002 — Read-only Platform Readiness Recheck v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781f9a6c1d6abe79c7e1b": {
+   "title": "AIO-PORTAL-SHELL-VALIDATION-PACK-001 — Validation Readiness Pack v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad777814488d8fdd8c8ecf718",
+    "410fd84ad7778126b998ca238fd6375e"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad777816380a2df9c26daa4a5": {
+   "title": "SMA — Hardening Resolution Blocker Inventory v1.0 — 2026-11-02",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad777810bb3b1c2e94e2e5338": {
+   "title": "SMA — Hardening Resolution Resume Readback v1.1 — 2026-11-02",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad77781b48b11cbcc645d9444": {
+   "title": "SMA — Provider Hardening Solution v1.0 — 2026-11-02",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": true,
+   "has_body": true
+  },
+  "40cfd84ad77781debbbced3536f55833": {
+   "title": "SMA — Runtime Validation Framework & Execution Readback v1.1 — 2026-11-02",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad777817f8e5fcdc53b3eb39c": {
+   "title": "SMA — Runtime Validation v1.5 — 50/50 PASS — 2026-11-02",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781d092eac17ee770cf94": {
+   "title": "AIO-TECH-RECON-002 — Proposta de Reconciliação das Variantes v0.2.8 — v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778126ba00cf4712c8f168",
+    "409fd84ad777819bbf0afa84bbba6d4a",
+    "409fd84ad77781b8a1b5e33e69d4b5d7",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815d8877ffe1fee013f7",
+    "409fd84ad777815ca534e4e05db9dc5d",
+    "409fd84ad777817896abcde9f04f12f7",
+    "409fd84ad7778125bc59e456601668dd"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad777813d97f0ced1903fb7e0": {
+   "title": "AIO-TECH-REVIEW-REC-001 — Revisão Documental REC-01..REC-09 — v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778126ba00cf4712c8f168",
+    "409fd84ad777819bbf0afa84bbba6d4a",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad77781b8a1b5e33e69d4b5d7",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad777815ca534e4e05db9dc5d",
+    "409fd84ad777815b8094efba1d163976",
+    "40afd84ad777813d9576cb1b55fba136",
+    "40afd84ad77781e18450dcb954018a99",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "40afd84ad777815b80efd6bbe4368eb1",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "409fd84ad7778125bc59e456601668dd",
+    "409fd84ad777817896abcde9f04f12f7",
+    "409fd84ad777815d8877ffe1fee013f7"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad777814da284c2b3d4559537": {
+   "title": "AIO-STAKEHOLDER-REVIEW-REQUEST-001 — Solicitações Atribuíveis de Revisão REC-01..REC-08 — v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad777813d97f0ced1903fb7e0",
+    "410fd84ad77781d092eac17ee770cf94",
+    "409fd84ad777818ea579ef8718e54e69",
+    "409fd84ad77781c3aa10ebeb5102f6bc",
+    "409fd84ad7778147ac44e2210b6075e7",
+    "409fd84ad77781939a3cc3bad4a4138d",
+    "410fd84ad77781b8900ffa3f064a98b6",
+    "40afd84ad777815b80efd6bbe4368eb1"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781a5b9c9f5fc905ac706": {
+   "title": "AIO-STAKEHOLDER-DISPATCH-GATE-001 — Gate de Prontidão para Encaminhamento REC-01..REC-08 — v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad777814da284c2b3d4559537",
+    "409fd84ad77781939a3cc3bad4a4138d"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781bea599ed6986c3c99e": {
+   "title": "AIO-DOC-BLOCKER-CONSOLIDATION-001 — Consolidação Executiva de Decisões, REC e Bloqueadores P0 — v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad777813d97f0ced1903fb7e0",
+    "410fd84ad777814da284c2b3d4559537",
+    "410fd84ad77781a5b9c9f5fc905ac706",
+    "409fd84ad777817896abcde9f04f12f7",
+    "40afd84ad777815b80efd6bbe4368eb1",
+    "409fd84ad777815b8094efba1d163976",
+    "40afd84ad777813d9576cb1b55fba136",
+    "40afd84ad77781e18450dcb954018a99",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "409fd84ad77781f59f7acb6336d4ad29",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "40afd84ad77781f59f7acb6336d4ad29"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781289adeeed0867781ee": {
+   "title": "AIO-TECH-PROVENANCE-ADDENDUM-001 — Verificação de Autoridade da Variante A v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777815b8094efba1d163976",
+    "40afd84ad777813d9576cb1b55fba136",
+    "409fd84ad7778147ac44e2210b6075e7",
+    "409fd84ad777818ea579ef8718e54e69",
+    "409fd84ad77781c3aa10ebeb5102f6bc",
+    "410fd84ad77781889b36f5d5bb661b3d",
+    "410fd84ad7778129a724cc7ff904e929"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781458a66f03962f7e9f0": {
+   "title": "AIO-DOC-BLOCKER-CONSOLIDATION-ERRATA-001 — Correção de Proveniência da Variante A v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781bea599ed6986c3c99e",
+    "410fd84ad77781289adeeed0867781ee"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781139a18f2dd7fd99bdf": {
+   "title": "AIO-ENTITY-STATE-CROSSWALK-001 — Matriz Documental de Entidades e Estados v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778126ba00cf4712c8f168",
+    "409fd84ad777819bbf0afa84bbba6d4a",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "40afd84ad777815b80efd6bbe4368eb1",
+    "410fd84ad777813d97f0ced1903fb7e0",
+    "410fd84ad77781458a66f03962f7e9f0"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad777812195f8d6083f0bd198": {
+   "title": "AIO-ENTITY-TRANSITION-MATRIX-001 — Matriz Documental de Transições v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781139a18f2dd7fd99bdf",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "409fd84ad7778126ba00cf4712c8f168",
+    "409fd84ad777819bbf0afa84bbba6d4a",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "40afd84ad777815b80efd6bbe4368eb1",
+    "410fd84ad77781458a66f03962f7e9f0"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781e7b588c612a354ea7b": {
+   "title": "AIO-TRANSITION-EVIDENCE-ORACLE-MATRIX-001 — Matriz de Evidências e Oráculos v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad777812195f8d6083f0bd198",
+    "410fd84ad77781139a18f2dd7fd99bdf",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "409fd84ad77781d9901cd1cabddcee11",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "409fd84ad77781e5b4abfe6b7f30e936",
+    "40afd84ad777815b80efd6bbe4368eb1"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781138125f74636ff2282": {
+   "title": "AIO-DESTINATION-CONTRACT-READINESS-GAP-001 — Registro de Prontidão e Lacunas v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781e7b588c612a354ea7b",
+    "40afd84ad777815b80efd6bbe4368eb1",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "410fd84ad777813d97f0ced1903fb7e0"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781e2b28fce9ae800b2ce": {
+   "title": "AIO-DESTINATION-CONTRACT-MIN-EVIDENCE-CHECKLIST-001 — Checklist de Evidências Mínimas v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781138125f74636ff2282",
+    "410fd84ad77781e7b588c612a354ea7b",
+    "40afd84ad777815b80efd6bbe4368eb1",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "410fd84ad777813d97f0ced1903fb7e0"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781a38088d0fa039f9e6b": {
+   "title": "AIO-DESTINATION-CONTRACT-MIN-EVIDENCE-REVIEW-001 — Parecer de Revisão Documental v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781e2b28fce9ae800b2ce",
+    "410fd84ad77781138125f74636ff2282",
+    "410fd84ad77781e7b588c612a354ea7b",
+    "409fd84ad777818b981ffd4cd400f20b",
+    "410fd84ad777813d97f0ced1903fb7e0"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad777811d8a42fb69b7e1b246": {
+   "title": "AIO-DESTINATION-CONTRACT-REV-DECISION-MATRIX-001 — Matriz Executiva de Deliberação v0.1",
+   "parent_id": "409fd84ad7778138866be3223dec2c7f",
+   "parent_title": "03 — AIO DIGITAL OFFICE",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "410fd84ad77781a38088d0fa039f9e6b",
+    "410fd84ad77781e2b28fce9ae800b2ce",
+    "410fd84ad77781138125f74636ff2282",
+    "410fd84ad77781e7b588c612a354ea7b",
+    "410fd84ad7778105817ee91ebfe915f6",
+    "410fd84ad777819ab152e3a09a7a64ad",
+    "410fd84ad7778129a724cc7ff904e929"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781bfa162f85d0a1567c4": {
+   "title": "NOTION-DATABASE-AUDIT-001 — Auditoria das Bases Notion — 2026-10-30",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777810e8f37ea3e1b16c924": {
+   "title": "AIO Global Document Sync — Relatório de Execução — Checkpoint 01 — 2026-10-30",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778141a2cbc315fe7bb28a",
+    "408fd84ad77781e5b1a9da7d69c51ba8",
+    "409fd84ad777817cbd32c59c190bf142",
+    "409fd84ad77781caa126eeb9136a72ec"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777812f80eadfd51c8218fe": {
+   "title": "AIO Project Readiness & Maturity Audit 001 — Baseline do Portfólio",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad77781c09040faa5d3de77ff",
+    "407fd84ad77781718535d2919f27bd58",
+    "407fd84ad77781c5be03f59b91ff0181",
+    "409fd84ad77781cc92d3febda5553029",
+    "409fd84ad77781ddb56dec885941cca3",
+    "408fd84ad7778170a709c5d490688f80",
+    "409fd84ad77781f7a5cbc13483137fb1",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad77781ae982be6947e1d062b",
+    "40afd84ad77781b1a5f4c6be33bd46b4"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777812fb90bd72f8ef386c5": {
+   "title": "APRMI Measurement Contract v1.0 — Contrato de Medição",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781729997dbe50969790b": {
+   "title": "APRMI Project Deliverables Catalog v0.1 — Catálogo Inicial do Portfólio",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "407fd84ad77781718535d2919f27bd58",
+    "407fd84ad77781c5be03f59b91ff0181",
+    "409fd84ad77781cc92d3febda5553029",
+    "409fd84ad77781ddb56dec885941cca3",
+    "408fd84ad7778170a709c5d490688f80",
+    "409fd84ad77781f7a5cbc13483137fb1",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad77781ae982be6947e1d062b"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781ecb939e619e0a621c8": {
+   "title": "APRMI Evidence & Launch Gate Register v0.1 — Fase 2C",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad777812fb90bd72f8ef386c5",
+    "40afd84ad777812f80eadfd51c8218fe",
+    "40afd84ad77781729997dbe50969790b",
+    "407fd84ad77781718535d2919f27bd58",
+    "407fd84ad77781c5be03f59b91ff0181",
+    "409fd84ad77781cc92d3febda5553029",
+    "408fd84ad7778170a709c5d490688f80",
+    "409fd84ad77781f7a5cbc13483137fb1",
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad77781ae982be6947e1d062b",
+    "409fd84ad77781ddb56dec885941cca3"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777818aa8cbd4509650677a": {
+   "title": "AIO Global Pendency Resolution — Execution Register 002 — 2026-10-31",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778161b154e21e77503155": {
+   "title": "AIO Global Completion Criteria Standard v1.0 — 2026-10-31",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777819db1aef0d43acea05b": {
+   "title": "APRMI Completion Criteria Application Register v1.0 — 56 Macrodeliverables — 2026-10-31",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781e8913ce991f92e2ef2": {
+   "title": "Hub P0 Blocker Decomposition Register v1.0 — AUD9-01 & AUD9-02 — 2026-10-31",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781a1b8a7da069ce851f3": {
+   "title": "AIO Portfolio Maturity Assessment 001 — Checkpoint 02",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777813ca240cdd65ed48641": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad77781a99a49d83b06c5a7e9": {
+   "title": "AIO Second Brain — Maturity Assessment 001 — 15 Dimensions",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778141af50dc31a7e4639a": {
+   "title": "AIO Money — Maturity Assessment 001 — 15 Dimensions",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781329f7cdc2b708501e3": {
+   "title": "HUMANOVA — Maturity Assessment 001 — 15 Dimensions",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781409b21ccc6e98a9c1e": {
+   "title": "AIO Prop Intelligence — Maturity Assessment 001 — 15 Dimensions",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781b49b58dcc9b5b9d913": {
+   "title": "AIO Prop Trade — Maturity Assessment 001 — 15 Dimensions",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777819e8767ec40801dbf45": {
+   "title": "Venture Builder — Maturity Assessment 001 — 15 Dimensions",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778123bb92cfc38f93af2b": {
+   "title": "AIO Portfolio — Global Maturity Report 001",
+   "parent_id": "409fd84ad7778113a32ed2beb6245160",
+   "parent_title": "09 — RELATÓRIOS E AUDITORIAS",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781c3aa10ebeb5102f6bc": {
+   "title": "AIO-TOOL-G1-MATRIX-001 — Matriz de Validação Formal do CTO v1.0",
+   "parent_id": "409fd84ad7778164be8ee8a4298b1176",
+   "parent_title": "AIO-TOOL-ARCH-002 — Arquitetura Técnica do Tool & Integration Management Center v0.1",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777814fb4e4fd5971b7ab69": {
+   "title": "AIO-TOOL-G2-SECURITY-PACK-001 — Pacote de Validação de Segurança & Risco v0.1",
+   "parent_id": "409fd84ad77781d3856cf1101f26dd5c",
+   "parent_title": "AIO-TOOL-ENG-DESIGN-001 — Desenho Técnico Detalhado v0.1 — Revisão de Engenharia",
+   "children": [
+    "409fd84ad7778164be8ee8a4298b1176",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781168455e1de3c19a8c0"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781168455e1de3c19a8c0": {
+   "title": "AIO-TOOL-G3-QA-PACK-001 — Plano e Matriz de Testes QA v0.1",
+   "parent_id": "409fd84ad777814fb4e4fd5971b7ab69",
+   "parent_title": "AIO-TOOL-G2-SECURITY-PACK-001 — Pacote de Validação de Segurança & Risco v0.1",
+   "children": [
+    "409fd84ad77781d3856cf1101f26dd5c",
+    "409fd84ad7778164be8ee8a4298b1176",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad7778106974bcde88ff124f5": {
+   "title": "Agent Operating Guide",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [
+    "89def97215764041a059385c3c6e353b"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad77781059aa0e3a27c99685e": {
+   "title": "SMA — Deployment Readback Addendum v1.0.1 — 2026-11-02",
+   "parent_id": "40cfd84ad777818c88e8c76d78109d20",
+   "parent_title": "SMA — Global Synchronization Register v1.0 — 2026-11-02",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad777818182b1e95a1e4a1133": {
+   "title": "SMA — Global Synchronization Closure Addendum v1.1 — 2026-11-02",
+   "parent_id": "40cfd84ad777818c88e8c76d78109d20",
+   "parent_title": "SMA — Global Synchronization Register v1.0 — 2026-11-02",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad77781558df1fb26009caa97": {
+   "title": "SMA — Canonical Package Text Readback v1.0 — 2026-11-02",
+   "parent_id": "40cfd84ad777818c88e8c76d78109d20",
+   "parent_title": "SMA — Global Synchronization Register v1.0 — 2026-11-02",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad77781ffaf4efe1b20244b33": {
+   "title": "SMA — Four-Platform Exact Content Parity v1.2 — 2026-11-02",
+   "parent_id": "40cfd84ad777818c88e8c76d78109d20",
+   "parent_title": "SMA — Global Synchronization Register v1.0 — 2026-11-02",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40cfd84ad77781558df1fb26009caa97"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad777818aa4c2ea2b05c8480a": {
+   "title": "SMA — Final Four-Platform Sync Closure v1.3 — 2026-11-02",
+   "parent_id": "40cfd84ad777818c88e8c76d78109d20",
+   "parent_title": "SMA — Global Synchronization Register v1.0 — 2026-11-02",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40cfd84ad77781e48722fce5b8ecdbeb": {
+   "title": "SMA — Final Vercel Staging Readback v1.3.1 — 2026-11-02",
+   "parent_id": "40cfd84ad777818c88e8c76d78109d20",
+   "parent_title": "SMA — Global Synchronization Register v1.0 — 2026-11-02",
+   "children": [
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781258005fa41a6011c28": {
+   "title": "AIO-LCM-DATA-001 — Contrato de Dados e Integração v1.0",
+   "parent_id": "408fd84ad777815bb65ded272c6e8100",
+   "parent_title": "AIO-LCM-SPEC-001 — Ciclo de Vida de Projetos e Produtos v1.0",
+   "children": [
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778198920dcea07d47a999": {
+   "title": "AIO-ARCH-DEC-TOOL-FREEDOM-001 — Universal Tool Freedom v1.0",
+   "parent_id": "408fd84ad77781cf8a33ed861dddfe98",
+   "parent_title": "ARQ-001 — Arquitetura Consolidada do AIO Digital Office — v1.0",
+   "children": [
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778190bf23f8f189695d7a"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777818ea579ef8718e54e69": {
+   "title": "AIO-TOOL-G1-REQUEST-001 — Ordem Autorizada para Validação Formal do CTO",
+   "parent_id": "409fd84ad7778164be8ee8a4298b1176",
+   "parent_title": "AIO-TOOL-ARCH-002 — Arquitetura Técnica do Tool & Integration Management Center v0.1",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778147ac44e2210b6075e7"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781d3856cf1101f26dd5c": {
+   "title": "AIO-TOOL-ENG-DESIGN-001 — Desenho Técnico Detalhado v0.1 — Revisão de Engenharia",
+   "parent_id": "409fd84ad7778164be8ee8a4298b1176",
+   "parent_title": "AIO-TOOL-ARCH-002 — Arquitetura Técnica do Tool & Integration Management Center v0.1",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad777814fb4e4fd5971b7ab69"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777815b8094efba1d163976": {
+   "title": "AIO-CTO-DEC-001 — Aprovação das Cinco Frentes de Evolução Tecnológica — 2026-10-30",
+   "parent_id": "408fd84ad77781cf8a33ed861dddfe98",
+   "parent_title": "ARQ-001 — Arquitetura Consolidada do AIO Digital Office — v1.0",
+   "children": [
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778139abefcaa38c5ead32": {
+   "title": "ADR-CTO-003 — Comparação de Arquitetura de Autenticação e Dados v0.1 — PROPOSTA",
+   "parent_id": "409fd84ad777815ca534e4e05db9dc5d",
+   "parent_title": "ADR-CTO-001 — Decisão de Stack e Protocolo de Coordenação v0.1 — DRAFT",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad777817797f0e2acfa74a148": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad77781e18450dcb954018a99": {
+   "title": "Hub — ADR-001 Technical Resolution & Engineering Decision Matrix v0.1 — 2026-10-31",
+   "parent_id": "40afd84ad777811aa15cfac030947a11",
+   "parent_title": "Hub — ADR-001 Recovery & Architecture Decision Package v1.0 — 2026-10-31",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad77781e3b227eca69e087386"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "537b24b3858f4885bd9ac247fb7e7769": {
+   "title": "DPF Universal Requirement Applicability Matrix — Global Requirement Register",
+   "parent_id": "40bfd84ad77781a19039c92bd246a13f",
+   "parent_title": "DPF — Adaptive Master Checklist & Requirement Applicability System v1.0",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "a3334fd2ec0d45988f6db793b0474721": {
+   "title": "DPF Idea Lab Central — Idea Intake & Lifecycle Register",
+   "parent_id": "40bfd84ad7778132b26dc5725329617d",
+   "parent_title": "DPF Idea Lab Central — Official Internal Module Charter & Operational Register v1.0",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad77781679d82ffd484d22c6c": {
+   "title": "QA ONLY — Adaptive checklist register persistence smoke test",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [
+    "bc6d5c0b9a044103acce04b3c1d99461",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781ce8c32f897f7ee7c12": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad77781ad9dfcc5c13b638e7c": {
+   "title": "Ecosystem Integration — Architecture & Contracts Master Specification v0.1",
+   "parent_id": "40afd84ad77781f7b7e3db148582c430",
+   "parent_title": "AIO Digital Office & Hub — Separation, Restructuring & Operationalization Master Plan v1.0 — 2026-10-31",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad77781fbb34fdfed6687a603"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781ec9810dadeb4430bf8": {
+   "title": "AIO-CEO-DECISION-LOG-002 — CEO-02 & Laboratory Phase Authorization — v0.1",
+   "parent_id": "410fd84ad777819ab152e3a09a7a64ad",
+   "parent_title": "AIO-CEO-DECISION-PACK-001 — CEO Authority Decision Records — v0.1 Draft",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad77781f59f7acb6336d4ad29": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "409fd84ad777817cbd32c59c190bf142": {
+   "title": "AIO Global Document Sync — Relatório de Execução — Checkpoint 02 — 2026-10-30",
+   "parent_id": "409fd84ad777810e8f37ea3e1b16c924",
+   "parent_title": "AIO Global Document Sync — Relatório de Execução — Checkpoint 01 — 2026-10-30",
+   "children": [
+    "409fd84ad7778113a32ed2beb6245160",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad7778141a2cbc315fe7bb28a",
+    "408fd84ad77781e5b1a9da7d69c51ba8"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "409fd84ad7778190bf23f8f189695d7a": {
+   "title": "AIO-HUB-DEV-PROTOCOL-001 — Addendum 01 — Tool Agnostic Development",
+   "parent_id": "409fd84ad7778198920dcea07d47a999",
+   "parent_title": "AIO-ARCH-DEC-TOOL-FREEDOM-001 — Universal Tool Freedom v1.0",
+   "children": [
+    "408fd84ad77781cf8a33ed861dddfe98",
+    "408fd84ad7778117921bcdc4a1676934",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781e3b227eca69e087386": {
+   "title": "Hub — CTO Technical Review Pack v1.0 — G1 + ADR-01..08 — 2026-10-31",
+   "parent_id": "40afd84ad77781e18450dcb954018a99",
+   "parent_title": "Hub — ADR-001 Technical Resolution & Engineering Decision Matrix v0.1 — 2026-10-31",
+   "children": [
+    "40afd84ad777811aa15cfac030947a11",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "409fd84ad77781c3aa10ebeb5102f6bc",
+    "409fd84ad777818ea579ef8718e54e69",
+    "409fd84ad7778147ac44e2210b6075e7",
+    "409fd84ad77781d3856cf1101f26dd5c",
+    "40afd84ad77781e8913ce991f92e2ef2",
+    "40afd84ad77781f59f7acb6336d4ad29",
+    "409fd84ad77781fda00cc6452a8c8fc4",
+    "40afd84ad777813e8132ee49f215cbdb"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781fbb34fdfed6687a603": {
+   "title": "AIO-WL-TRACE-001 — Four Master Reconciliation & Stage 8 Requirements Traceability v0.1",
+   "parent_id": "40afd84ad77781f7b7e3db148582c430",
+   "parent_title": "AIO Digital Office & Hub — Separation, Restructuring & Operationalization Master Plan v1.0 — 2026-10-31",
+   "children": [
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777813e8132ee49f215cbdb": {
+   "title": "Hub — Delegated Technical Review — G1-01..16 & ADR-01..08 v1.0 — 2026-10-31",
+   "parent_id": "40afd84ad77781e3b227eca69e087386",
+   "parent_title": "Hub — CTO Technical Review Pack v1.0 — G1 + ADR-01..08 — 2026-10-31",
+   "children": [
+    "40afd84ad77781e18450dcb954018a99",
+    "40afd84ad777811aa15cfac030947a11",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad777817ab9e8e1534c4d437d"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777817ab9e8e1534c4d437d": {
+   "title": "Hub — CTO Remediation Pack v1.0 — Contracts, Policy, Resolver, State Machine & Data — 2026-10-31",
+   "parent_id": "40afd84ad777813e8132ee49f215cbdb",
+   "parent_title": "Hub — Delegated Technical Review — G1-01..16 & ADR-01..08 v1.0 — 2026-10-31",
+   "children": [
+    "40afd84ad77781e3b227eca69e087386",
+    "40afd84ad77781e18450dcb954018a99",
+    "40afd84ad777811aa15cfac030947a11",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad777816e921ff78bef6eac5e",
+    "40afd84ad77781dc8e51d54d1fb1320c"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777816e921ff78bef6eac5e": {
+   "title": "Hub — G1, ADR & P0 Unified Traceability Matrix v1.0 — 2026-10-31",
+   "parent_id": "40afd84ad777817ab9e8e1534c4d437d",
+   "parent_title": "Hub — CTO Remediation Pack v1.0 — Contracts, Policy, Resolver, State Machine & Data — 2026-10-31",
+   "children": [
+    "40afd84ad777813e8132ee49f215cbdb",
+    "40afd84ad77781e3b227eca69e087386",
+    "40afd84ad77781e18450dcb954018a99",
+    "40afd84ad777811aa15cfac030947a11",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781dc8e51d54d1fb1320c": {
+   "title": "Hub — Security Threat Model v1.0 — Adapter Runtime & Credential Boundary — 2026-10-31",
+   "parent_id": "40afd84ad777817ab9e8e1534c4d437d",
+   "parent_title": "Hub — CTO Remediation Pack v1.0 — Contracts, Policy, Resolver, State Machine & Data — 2026-10-31",
+   "children": [
+    "40afd84ad777813e8132ee49f215cbdb",
+    "40afd84ad77781e3b227eca69e087386",
+    "40afd84ad77781e18450dcb954018a99",
+    "40afd84ad777811aa15cfac030947a11",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34",
+    "40afd84ad7778189b92ec2522a3591d7"
+   ],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad7778189b92ec2522a3591d7": {
+   "title": "Hub — Read-only Technical Inventory & Workload Questionnaire v1.0 — 2026-10-31",
+   "parent_id": "40afd84ad77781dc8e51d54d1fb1320c",
+   "parent_title": "Hub — Security Threat Model v1.0 — Adapter Runtime & Credential Boundary — 2026-10-31",
+   "children": [
+    "40afd84ad777817ab9e8e1534c4d437d",
+    "40afd84ad777813e8132ee49f215cbdb",
+    "40afd84ad77781e3b227eca69e087386",
+    "40afd84ad77781e18450dcb954018a99",
+    "40afd84ad777811aa15cfac030947a11",
+    "409fd84ad7778138866be3223dec2c7f",
+    "409fd84ad77781358c6bfd0372dccc34"
+   ],
+   "truncated": true,
+   "has_body": true
+  },
+  "40bfd84ad77781b6a232e774317a2c4a": {
+   "title": "AIO Money",
+   "parent_id": "",
+   "parent_title": "(busca: AIO Money)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad777812fbbaad5e8e8345654": {
+   "title": "AIO Prop Intelligence",
+   "parent_id": "",
+   "parent_title": "(busca: AIO Prop)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad7778199b0b7d786b3a49f11": {
+   "title": "AIO Prop Trade",
+   "parent_id": "",
+   "parent_title": "(busca: AIO Prop)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad77781c19cd4d4b21b5acfe0": {
+   "title": "HUMANOVA",
+   "parent_id": "",
+   "parent_title": "(busca: HUMANOVA)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40efd84ad77781c98d5afdc9f7dacf08": {
+   "title": "GITHUB-AUDIT-001 — Inventory, 14-Module Mapping & MMI Baseline v1.0",
+   "parent_id": "",
+   "parent_title": "(busca: ARQ-)",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "411fd84ad77781798ec5d8ffd4a6cb69": {
+   "title": "VB-LVR-TECH-SPEC-001 — LVR Technical Architecture & Requirements Specification v0.1 — Working Draft",
+   "parent_id": "",
+   "parent_title": "(busca: Blueprint)",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40bfd84ad7778160b91af30fd208cdfa": {
+   "title": "Definir modo manual ou degradado para indisponibilidade de fornecedor",
+   "parent_id": "",
+   "parent_title": "(busca: Manual)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "411fd84ad77781bbabcfcaa510f5c344": {
+   "title": "VB-BIA-SPEC-001 — Business Intelligence & Opportunity Assessment Product Specification v0.1",
+   "parent_id": "",
+   "parent_title": "(busca: Spec)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "411fd84ad777812baf84e6d898641fc1": {
+   "title": "VB-FLOW-KANBAN-SPEC-001 — From Idea to Business End-to-End Journey & Kanban Specification v0.1",
+   "parent_id": "",
+   "parent_title": "(busca: Spec)",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad77781d08c76e8c82ee058b1": {
+   "title": "Ecosystem Portal — Master Architecture & Foundation Specification v0.1 — Working Draft",
+   "parent_id": "40afd84ad77781f7b7e3db148582c430",
+   "parent_title": "AIO Digital Office & Hub — Separation, Restructuring & Operationalization Master Plan v1.0 — 2026-10-31",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777813287e4e8ed08d46d90": {
+   "title": "AIO-DO-HUB-ADR-002 — Ecosystem Portal, Office and Hub Domain Separation v0.1 — Draft for Technical Review",
+   "parent_id": "40afd84ad77781f7b7e3db148582c430",
+   "parent_title": "AIO Digital Office & Hub — Separation, Restructuring & Operationalization Master Plan v1.0 — 2026-10-31",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781f69511c556749145cf": {
+   "title": "CEO Global Dashboard — Detailed Functional Specification v0.1",
+   "parent_id": "",
+   "parent_title": "(busca: Dashboard)",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad77781418a7fe5bffdb94217": {
+   "title": "AIO Digital Office — Master Architecture & Product Specification v0.1 — Working Draft",
+   "parent_id": "40afd84ad77781f7b7e3db148582c430",
+   "parent_title": "AIO Digital Office & Hub — Separation, Restructuring & Operationalization Master Plan v1.0 — 2026-10-31",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777817fbac3e6369b3e26d3": {
+   "title": "AIO Digital Office & Hub — CEO Execution Authorization & Integrated Delivery Register v1.0 — 2026-10-31",
+   "parent_id": "40afd84ad77781f7b7e3db148582c430",
+   "parent_title": "AIO Digital Office & Hub — Separation, Restructuring & Operationalization Master Plan v1.0 — 2026-10-31",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "411fd84ad77781d6b8d7c8c7fa9699f1": {
+   "title": "AIO-LANG-STD-001 — English-First Engineering & Localization Standard v1.0",
+   "parent_id": "",
+   "parent_title": "(busca: v1.0)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "407fd84ad77781adb9ddd626ab3e8775": {
+   "title": "Sincronização Google Drive bloqueada",
+   "parent_id": "",
+   "parent_title": "(busca: Sincronização)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad77781ca97cfc73db77b5e86": {
+   "title": "Controlar sincronização com readback e integridade",
+   "parent_id": "",
+   "parent_title": "(busca: Sincronização)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781359b82d64f73466a6e": {
+   "title": "AIO-PMV-002 — Comparação de Segmentos e Protocolo de Descoberta v0.1",
+   "parent_id": "",
+   "parent_title": "(busca: Protocolo)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad77781759a2bfdf5427e2644": {
+   "title": "AIO-PMV-003 — Revisão Executiva de Segmentos e Gates v0.1",
+   "parent_id": "",
+   "parent_title": "(busca: Protocolo)",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "410fd84ad77781548798e518f3a6e3d7": {
+   "title": "AIO-ORG-BASE-001 — Arquitetura Organizacional AI-First — Documento-Base v0.1",
+   "parent_id": "",
+   "parent_title": "(busca: Onde)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad77781fbaad0e6b74de318c7": {
+   "title": "Definir modelo de negócio ou justificativa de valor interno",
+   "parent_id": "",
+   "parent_title": "(busca: Modelo)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "410fd84ad777811f8556d09edacf2870": {
+   "title": "AIO-PMV-001 — Avaliação Crítica de Produto, Mercado e Valor v0.1",
+   "parent_id": "",
+   "parent_title": "(busca: Diagnóstico)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40bfd84ad7778112a277f90056de8792": {
+   "title": "Implementar logs e trilhas de execução de agentes",
+   "parent_id": "",
+   "parent_title": "(busca: Diagnóstico)",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "411fd84ad77781bb9e5cc2048b5592d6": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "VB-BIA-SPEC-001 — Business Intelligence & Opportunity Assessment Product Specification v0.1",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad7778147a04ad967ba051a77": {
+   "title": "AIO Platform Productization & White Label Architecture v0.1",
+   "parent_id": "40afd84ad77781f7b7e3db148582c430",
+   "parent_title": "AIO Digital Office & Hub — Separation, Restructuring & Operationalization Master Plan v1.0 — 2026-10-31",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad77781d4929ec13a119ca670": {
+   "title": "AIO Digital Office & Hub — Phase 1–2 Inventory and Classification Baseline v0.1 — 2026-10-31",
+   "parent_id": "40afd84ad777817fbac3e6369b3e26d3",
+   "parent_title": "AIO Digital Office & Hub — CEO Execution Authorization & Integrated Delivery Register v1.0 — 2026-10-31",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "908bbc3f219a4d269d56b41e603a60ae": {
+   "title": "Visualização de DPF Idea Lab Central — Idea Intake & Lifecycle Register",
+   "parent_id": "40afd84ad77781418a7fe5bffdb94217",
+   "parent_title": "AIO Digital Office — Master Architecture & Product Specification v0.1 — Working Draft",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  },
+  "40afd84ad777819cbeb4e5f7356b22b2": {
+   "title": "",
+   "parent_id": "",
+   "parent_title": "AIO Digital Office & Hub — CEO Execution Authorization & Integrated Delivery Register v1.0 — 2026-10-31",
+   "children": [],
+   "truncated": false,
+   "has_body": false
+  },
+  "40afd84ad7778165bff1c4e7a7bdff84": {
+   "title": "AIO-DO-HUB — Change Register & Evidence Ledger 001",
+   "parent_id": "40afd84ad777817fbac3e6369b3e26d3",
+   "parent_title": "AIO Digital Office & Hub — CEO Execution Authorization & Integrated Delivery Register v1.0 — 2026-10-31",
+   "children": [],
+   "truncated": false,
+   "has_body": true
+  }
+ },
+ "search_keywords": [
+  "AIO Digital Office",
+  "Protocolo",
+  "AIO Prop",
+  "ECOSYSTEM",
+  "Sincronização",
+  "Diagnóstico",
+  "Contrato",
+  "Especificação",
+  "Governança",
+  "Roadmap",
+  "HUMANOVA",
+  "Genspark",
+  "Business Intelligence",
+  "Maturidade",
+  "Auditoria",
+  "Release",
+  "Arquitetura",
+  "Agente",
+  "HUB",
+  "Money",
+  "Decision",
+  "RFC",
+  "ADR",
+  "Spec",
+  "Plano"
+ ],
+ "found_by_search_only": 27,
+ "roots_count": 4,
+ "merged_from_previous": 29
+}

@@ -1,0 +1,40 @@
+[NSD-ID]       LEIA-ME — GOVERNANÇA PROTEGIDA
+[NSD-VERSAO]   v1.0
+[NSD-ESTADO]   vigente
+[NSD-ESCOPO]   Dropbox — pasta 00 — ÍNDICE E GOVERNANÇA
+
+# ⛔ NÃO ALTERE ESTA PASTA SEM AUTORIZAÇÃO ESCRITA DE WFJA
+
+Esta pasta contém o **contrato estrutural do Dropbox**. Ela não é documentação de apoio:
+é a norma que define o que pode existir na raiz do drive.
+
+## Regra para qualquer LLM, agente ou ferramenta
+
+| Ação nesta pasta | Permitido? |
+|---|---|
+| Ler, auditar, verificar o selo | **sim** |
+| Criar arquivo novo aqui | **não sem autorização escrita do dono** |
+| Editar, renomear, mover ou apagar qualquer arquivo aqui | **não sem autorização escrita do dono** |
+| Alterar o contrato (NS-D) ou o manifesto | **proibido — exclusivo do dono WFJA** |
+
+## O que é cada arquivo
+
+| Arquivo | Papel |
+|---|---|
+| `NS-D 1.2 — Contrato de Pastas dos Drives.md` | **norma vigente da raiz** |
+| `padrao_raiz_manifest.json` | manifesto legível por máquina: pastas permitidas + selo |
+| `SELO_GOVERNANCA.json` | impressão digital de cada arquivo desta pasta |
+| `NS-LOG-DRIVES.md` | rastro append-only de toda movimentação |
+| `_PADRAO_ESTRUTURA_v1.1.md` | árvore interna de projeto (não a raiz) |
+| `NS-D 1.0 — Contrato de Pastas dos Drives.md` | histórico |
+
+## Como provar que alguém alterou algo
+
+```bash
+python3 verificar_governanca.py            # compara o estado real com SELO_GOVERNANCA.json
+```
+
+Saída esperada: `VERIFICADO — nada foi alterado`. Qualquer outro resultado é incidente:
+significa que um arquivo desta pasta mudou depois do selo de 2026-11-07 19:30 -04:00.
+
+**Versões superadas nunca são apagadas:** vão para `99 — ARQUIVO GLOBAL & HISTÓRICO/`.

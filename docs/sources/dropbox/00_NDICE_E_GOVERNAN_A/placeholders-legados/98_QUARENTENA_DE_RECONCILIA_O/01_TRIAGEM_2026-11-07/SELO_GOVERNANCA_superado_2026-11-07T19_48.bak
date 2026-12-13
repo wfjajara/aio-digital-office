@@ -1,0 +1,80 @@
+{
+  "norma": "SELO DE GOVERNANÇA",
+  "versao": "1.6",
+  "gerado_em": "2026-11-07T19:45:23-0400",
+  "pasta": "00 — ÍNDICE E GOVERNANÇA",
+  "authority": "WFJA",
+  "excluidos": [
+    "NS-LOG-DRIVES.md",
+    "SELO_GOVERNANCA.json"
+  ],
+  "nota_exclusao": "NS-LOG-DRIVES.md é append-only e muda a cada operação autorizada; o selo não se auto-inclui.",
+  "ancora_externa": {
+    "pacote": "AI Drive /Governanca_Dropbox_final.zip",
+    "hash": "AI Drive /ANCORA.sha256"
+  },
+  "instrucao": "python3 verificar_governanca.py — divergência de content_hash = alteração não autorizada.",
+  "arquivos": {
+    "CREDENCIAL_LEITURA.md": {
+      "content_hash": "c56aa495bb7788bb269d22560583912fc50eb2c9f9fbdb2ef44f92a8c83edbe5",
+      "bytes": 7015,
+      "server_modified": "2026-11-07T23:45:19Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFRw"
+    },
+    "INDICE — ONDE SALVO ISSO.md": {
+      "content_hash": "ec298e2113f895b11e66c2da0ad3fddbef0121dfafd9770f9605ed1d66ff4e11",
+      "bytes": 2118,
+      "server_modified": "2026-11-07T23:41:34Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFQQ"
+    },
+    "LEIA-ME — GOVERNANÇA PROTEGIDA (NÃO ALTERAR).md": {
+      "content_hash": "74271db192b0ce72172ea66be6098771c4954bcbd9119f5a327078cf41a1de6a",
+      "bytes": 1710,
+      "server_modified": "2026-11-07T23:30:01Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFLg"
+    },
+    "NS-D 1.0 — Contrato de Pastas dos Drives.md": {
+      "content_hash": "3963ada9c411941c8cf983fae4d69d6037bb2bd65b1a733edf737f00be66b863",
+      "bytes": 5646,
+      "server_modified": "2026-11-07T23:08:19Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFGQ"
+    },
+    "NS-D 1.2 — Contrato de Pastas dos Drives.md": {
+      "content_hash": "62b12f20cd6ff6854bab2a0ec3f94a60f35875816d694556aacdcb0338006caa",
+      "bytes": 2391,
+      "server_modified": "2026-11-07T23:25:44Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFKw"
+    },
+    "_PADRAO_ESTRUTURA_v1.1.md": {
+      "content_hash": "4bcf33d18bcc87220361381d0cda2c2650b234de70aa5a684516664c34ee8f03",
+      "bytes": 9292,
+      "server_modified": "2026-11-07T23:25:42Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFKg"
+    },
+    "padrao_raiz_manifest.json": {
+      "content_hash": "c96e8b5542cfb51d399316d0008739d47bac51fe7e988b08d9eb95130eff724e",
+      "bytes": 2604,
+      "server_modified": "2026-11-07T23:41:43Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFRA"
+    },
+    "restaurar_governanca.py": {
+      "content_hash": "651f4a7d05cc3a19779957c23ec91463497654d4da8efade026df3697247258a",
+      "bytes": 2530,
+      "server_modified": "2026-11-07T23:35:46Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFNQ"
+    },
+    "verificar_governanca.py": {
+      "content_hash": "d1facb8eb8c854a6d873060bc7fda74f4e4c6c01fb636199e8878b0e29b62e01",
+      "bytes": 3354,
+      "server_modified": "2026-11-07T23:41:31Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFQA"
+    },
+    "ÂNCORA_EXTERNA.md": {
+      "content_hash": "f033dcc6fbc1894cbc725dcaeb127e066ea6bfe432a9fbe045ea62667e1d00d0",
+      "bytes": 1521,
+      "server_modified": "2026-11-07T23:37:07Z",
+      "file_id": "id:R0dSpLSZfuUAAAAAAAAFOw"
+    }
+  },
+  "selo_sha256": "224353841cfe511115d2b759a1d040f486aa37a3a34de9cd4c69cf6f1fdaca3b"
+}

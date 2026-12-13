@@ -1,0 +1,384 @@
+# Registro Mestre Documental Oficial — AIO Money
+
+## Controle do documento
+
+| Campo | Registro |
+|---|---|
+| Projeto | AIO Money |
+| Código permanente | `ADM-REG-001` |
+| Família | Administração e Governança Documental |
+| Tipo | Registro mestre / inventário canônico |
+| Versão | 1.0 |
+| Data-base | 26/08/2026 |
+| Status documental | **Aprovado e vigente** |
+| Status de implementação | Aplicação documental imediata e ativa |
+| Abrangência | Acervo oficial PT-BR, referências de paridade EN, artefatos visuais, governança e arquiteturas transversais |
+| Autoridade documental | Superior aos inventários auxiliares; subordinado à Arquitetura Documental Mestre Oficial |
+| Documento superior | `ADM-ARQ-001` — Arquitetura Documental Mestre Oficial |
+| Responsável atual | Fundador e responsável oficial pelo AIO Money |
+| Formato canônico desta emissão | Markdown (`.md`) |
+| Data da aprovação | 26/08/2026 |
+| Próxima revisão | Após a primeira migração/sincronização integral do acervo |
+
+## 1. Finalidade
+
+Este Registro Mestre é o inventário e o controle central do acervo oficial do AIO Money. Ele identifica cada unidade documental por código permanente, título, família, nível hierárquico, autoridade, versão, status, dependências, jurisdição, localização e situação de sincronização ou migração.
+
+O Registro Mestre não substitui o conteúdo dos documentos. Sua função é declarar:
+
+- o que existe;
+- o que é oficial;
+- onde está;
+- qual versão deve prevalecer;
+- quais documentos dependem de outros;
+- o que está aprovado apenas conceitualmente;
+- o que já foi incorporado ao arquivo canônico;
+- o que ainda precisa ser criado, atualizado, validado, traduzido ou arquivado.
+
+## 2. Regra central de autoridade
+
+Em caso de conflito, aplica-se a seguinte ordem:
+
+1. decisão expressamente aprovada e registrada em instrumento oficial de governança;
+2. Arquitetura Documental Mestre Oficial;
+3. Registro Mestre Documental Oficial;
+4. documento canônico específico do tema;
+5. Índice Mestre e visões documentais;
+6. guias operacionais, mapas e artefatos auxiliares;
+7. pesquisas, rascunhos e registros históricos sem vigência atual.
+
+Uma decisão discutida em chat não deve permanecer indefinidamente apenas no chat. Depois de aprovada, precisa ser registrada no Histórico Mestre e incorporada ao documento canônico correspondente.
+
+## 3. Estados controlados
+
+### 3.1 Status documental
+
+| Status | Significado |
+|---|---|
+| Proposto | Criado como sugestão, sem aprovação |
+| Em análise | Em discussão ou revisão |
+| Elaborado para homologação | Documento produzido, aguardando aprovação do conteúdo |
+| Aprovado e vigente | Fonte oficial atualmente válida |
+| Parcialmente sincronizado | Arquivo existente, mas com decisões aprovadas ainda não incorporadas |
+| Substituído | Há uma versão canônica posterior |
+| Revogado | Perdeu validade por decisão formal |
+| Arquivado | Preservado apenas como histórico |
+
+### 3.2 Status de implementação
+
+| Status | Significado |
+|---|---|
+| Não aplicável | Documento ou decisão sem implementação técnica direta |
+| Projetado | Aprovado conceitualmente, ainda não construído |
+| Planejado | Incluído em fase futura autorizada pelo roadmap |
+| Em implementação | Em construção |
+| Implementado | Colocado em funcionamento |
+| Validado | Implementado e comprovado pelos critérios definidos |
+
+### 3.3 Situação de sincronização
+
+| Situação | Significado |
+|---|---|
+| Sincronizado | Conteúdo canônico conferido com as decisões oficiais aplicáveis |
+| Conferência necessária | Arquivo existe, mas precisa de auditoria de conteúdo |
+| Atualização pendente | Há decisão posterior conhecida ainda não incorporada |
+| Materialização pendente | Documento aprovado ou requerido, mas arquivo autônomo ainda não existe |
+| Paridade EN pendente | Versão inglesa ausente ou não conferida |
+| Arquivado corretamente | Item histórico separado do acervo vigente |
+
+## 4. Famílias documentais oficiais
+
+| Código | Família | Finalidade |
+|---|---|---|
+| `ADM` | Administração e Governança Documental | Arquitetura, registro, histórico, índice e controle do acervo |
+| `FND` | Fundação do Produto | Hipótese, validação e contrato do produto |
+| `PLN` | Planejamento e Controle | Roadmap, escopo, tempo, orçamento e execução orientada |
+| `OPE` | Operação e Aprendizado | Guias operacionais, aprendizado e terminologia |
+| `TEC` | Tecnologia e Construção | Notas técnicas, arquitetura, dados, segurança, qualidade e implementação |
+| `DSG` | Design e Experiência | Identidade visual, interfaces, UX e referências |
+| `DEF` | Definições Canônicas | Conceitos, princípios e regras oficiais do AIO Money |
+| `FIS` | Fiscal, Patrimonial e Jurisdicional | Caso-piloto, visão global, RFU, matriz fiscal e patrimônio |
+| `NEG` | Negócio, Monetização e Ecossistema | Modelo de negócio, receita, distribuição e expansão |
+| `INT` | Inteligência e Agentes | AIP, Jarvis, modelos, agentes e apoio à decisão |
+| `GOV` | Gestão e Governança do Projeto | Atas, decisões, riscos, mudanças, responsáveis e cadência |
+| `VAL` | Testes, Evidências e Validação | Testes técnicos, métricas, entrevistas e validação real |
+| `VIS` | Visões e Mapas | Representações macro, inventário, detalhe e mapas individuais |
+| `PES` | Pesquisa e Benchmarking | Fontes, concorrentes, estudos e materiais ainda não canônicos |
+| `ENT` | Entregáveis e Exportações | Saídas externas, apresentações, PDFs, relatórios e pacotes |
+| `HIS` | Arquivo e Histórico | Versões substituídas, experimentos e materiais sem vigência |
+
+## 5. Estrutura de códigos permanentes
+
+| Padrão | Uso |
+|---|---|
+| `ADM-XXX-NNN` | Documentos de arquitetura e controle documental |
+| `DOC-00` a `DOC-15` | Documentos principais do acervo fundacional e de expansão |
+| `GP-00` a `GP-99` | Guias operacionais “LEIA-ME” das pastas |
+| `VIS-TIPO-NNN` | Visões documentais gerais |
+| `MAP-DOC-NN` | Mapa associado a um documento principal |
+| `GOV-ATA-AAAAMMDD-TEMA` | Atas e decisões datadas |
+| `M23` a `M54` | Identificadores permanentes das arquiteturas transversais já reconhecidas |
+
+Os códigos são estáveis. O título, a pasta, o formato e a versão podem mudar; o código permanente não deve ser reutilizado para outro objeto.
+
+## 6. Registro dos documentos de administração documental
+
+| Código | Documento | Nível | Autoridade | Versão/status | Localização canônica | Dependências | Sincronização |
+|---|---|---:|---|---|---|---|---|
+| `ADM-ARQ-001` | Arquitetura Documental Mestre Oficial — AIO Money | 1 | Máxima documental | Aprovada conceitualmente; arquivo 1.0 pendente | 00 — Documentação Mestre | Decisões arquiteturais aprovadas em 26/08/2026 | Materialização pendente |
+| `ADM-REG-001` | Registro Mestre Documental Oficial — AIO Money | 2 | Controle central do acervo | **1.0 — aprovado e vigente** | Arquivo Markdown oficial; destino: 00 — Documentação Mestre | `ADM-ARQ-001` | Aprovado; sincronização com o Drive pendente |
+| `ADM-HIS-001` | Histórico Mestre de Sugestões, Aprovações e Decisões | 2 | Registro histórico oficial | Estrutura aprovada; arquivo pendente | 06 — Gestão & Governança | `ADM-ARQ-001`, atas e decisões | Materialização pendente |
+| `DOC-00` | Índice Mestre da Documentação — AIO Money | 3 | Navegação e síntese do conhecimento | Versão atual no Drive; revisão necessária | 00 — Documentação Mestre | `ADM-ARQ-001`, `ADM-REG-001` | Atualização pendente após aprovação do Registro |
+| `OPS-ENT-001` | 00 — COMEÇE AQUI — AIO Money — Projeto Oficial | 3 | Porta de entrada operacional | Atualizado em 26/08/2026 | Raiz do projeto PT-BR | Guias das pastas, `DOC-00`, `ADM-REG-001` | Sincronizado estruturalmente |
+
+## 7. Registro dos documentos principais — 00 a 15
+
+| Código | Título canônico | Família | Nível | Status documental | Implementação | Dependência principal | Jurisdição | Última modificação localizada | Sincronização |
+|---|---|---|---:|---|---|---|---|---|---|
+| `DOC-00` | Índice Mestre da Documentação — AIO Money | ADM | 3 | Aprovado e vigente | Não aplicável | `ADM-ARQ-001`, `ADM-REG-001` | Global | 24/08/2026 | Atualização pendente |
+| `DOC-01` | Hipótese do Produto — AIO Money | FND | 4 | Aprovado e vigente | Em validação progressiva | `DOC-00` | Global | 20/08/2026 | Conferência necessária |
+| `DOC-02` | Roteiro de Validação — AIO Money | FND/VAL | 4 | Aprovado e vigente | Planejado/em execução conforme fase | `DOC-01` | Global | 20/08/2026 | Conferência necessária |
+| `DOC-03` | Descrição do Produto — AIO Money | FND | 4 | Aprovado e vigente | Núcleo projetado para Fase 1 | `DOC-01`, `DOC-02` | Global | 20/08/2026 | Atualização pendente: definição estratégica global e princípios aprovados |
+| `DOC-04` | Roadmap Completo — Estratégia Evolutiva | PLN | 4 | Aprovado e vigente | Fase 1 atual; demais fases condicionadas | `DOC-01` a `DOC-03` | Global | 20/08/2026 | Atualização pendente: frentes fiscais e arquiteturas posteriores |
+| `DOC-05` | Checklist Completo de MVP — Fase 1 | PLN | 4 | Aprovado e vigente | Aplicável à construção do MVP | `DOC-03`, `DOC-04` | Global | 20/08/2026 | Conferência necessária; preservar regra de não inflar o MVP |
+| `DOC-06` | Previsão de Tempo e Orçamento Médio — 4 Fases | PLN | 4 | Aprovado e vigente | Controle progressivo | `DOC-04`, `DOC-05` | Brasil/valores em BRL, visão global | 20/08/2026 | Conferência necessária |
+| `DOC-07` | Prompt Completo Final | PLN/OPE | 4 | Aprovado e vigente | Uso operacional atual | `DOC-03` a `DOC-06` | Global | 20/08/2026 | Atualização pendente: governança documental e decisões posteriores |
+| `DOC-08` | Guia de Aprendizado Completo | OPE | 4 | Aprovado e vigente | Uso progressivo | `DOC-04`, `DOC-07` | Global/PT-BR | 20/08/2026 | Conferência necessária |
+| `DOC-09` | Dicionário Técnico — Termos Usados no Projeto | OPE/DEF | 4 | Aprovado e vigente | Uso contínuo | Todos os documentos técnicos | Global | 20/08/2026 | Atualização pendente: glossário fiscal, patrimonial, IA e governança |
+| `DOC-10` | Notas Técnicas do Protótipo — Referência para Construção | TEC | 4 | Aprovado e vigente | Projetado para Fase 1 | `DOC-03` a `DOC-05` | Global | 20/08/2026 | Atualização pendente: arquiteturas técnicas M37–M54, respeitando horizonte |
+| `DOC-11` | Referências de Design — AIO Money | DSG | 4 | Aprovado e vigente | Aplicação progressiva | `DOC-03`, conceito visual aprovado | Global | 24/08/2026 | Conferência necessária |
+| `DOC-12` | Definições Oficiais — AIO Money | DEF | 4 | Aprovado e vigente | Aplicação conceitual imediata | Todos os documentos canônicos | Global | 20/08/2026 | Atualização pendente: princípios e definições aprovados após 20/08 |
+| `DOC-13` | Caso-Piloto Brasil — Estrutura Empresarial, Tributária, Patrimonial e Trader Multimercado | FIS | 4 | Aprovado e vigente; conteúdo parcialmente sincronizado | Fiscal projetado e progressivo | `DOC-12`, `DOC-14` | Brasil | 20/08/2026 | Atualização prioritária pendente |
+| `DOC-14` | Visão Global — Fiscal, Patrimonial & Rastreabilidade | FIS | 4 | Aprovado e vigente; conteúdo parcialmente sincronizado | Projetado e progressivo | `DOC-03`, `DOC-12`, `DOC-13` | Multijurisdicional | 20/08/2026 | Atualização prioritária pendente e controle documental incompleto |
+| `DOC-15` | Modelo de Negócio & Ecossistema de Monetização | NEG | 4 | Aprovado e vigente; conteúdo parcialmente sincronizado | Projetado por fases | `DOC-03`, `DOC-04`, `DOC-14` | Global/localizado por mercado | 20/08/2026 | Atualização prioritária pendente: confiança local, entidades e suporte regional |
+
+## 8. Conteúdos aprovados que exigem incorporação canônica
+
+| ID de controle | Conteúdo aprovado | Documento(s) de destino | Estado |
+|---|---|---|---|
+| `INC-001` | Definição do AIO Money como plataforma global de inteligência financeira multimercado | `DOC-03`, `DOC-12`, `DOC-14` | Atualização pendente |
+| `INC-002` | Regra da Complexidade Invisível | `DOC-03`, `DOC-11`, `DOC-12` | Atualização pendente |
+| `INC-003` | Posicionamento sem promessa de dinheiro fácil ou lucro | `DOC-03`, `DOC-12`, `DOC-15` | Atualização pendente |
+| `INC-004` | História de Origem do AIO Money | `DOC-03`, `DOC-15` | Atualização pendente |
+| `INC-005` | Regra da Rastreabilidade Contínua | `DOC-12`, `DOC-13`, `DOC-14` | Atualização pendente |
+| `INC-006` | Fato Financeiro Universal versus Interpretação Fiscal | `DOC-12`, `DOC-13`, `DOC-14` | Atualização pendente |
+| `INC-007` | Histórico financeiro acompanha a pessoa; interpretação acompanha a residência fiscal por período | `DOC-12`, `DOC-13`, `DOC-14` | Atualização pendente |
+| `INC-008` | Relatório Financeiro Universal — RFU | `DOC-09`, `DOC-12`, `DOC-14` | Atualização pendente |
+| `INC-009` | Motor Fiscal Multijurisdicional e Matriz Tributária Mestre | `DOC-12`, `DOC-14` | Atualização pendente |
+| `INC-010` | Centro Global de Relatórios e Rastreabilidade Fiscal & Patrimonial | `DOC-03`, `DOC-14` | Atualização pendente |
+| `INC-011` | Fotografia Fiscal | `DOC-09`, `DOC-12`, `DOC-13`, `DOC-14` | Atualização pendente |
+| `INC-012` | Dicionário Fiscal, Tributário & Patrimonial | `DOC-09`, `DOC-12`, `DOC-14` | Atualização pendente |
+| `INC-013` | Jornada de Maturidade do Trader Multimercado | `DOC-03`, `DOC-08`, `DOC-12` | Atualização pendente |
+| `INC-014` | Plano Mestre Fiscal & Patrimonial Internacional | `DOC-12`, `DOC-14` | Atualização pendente |
+| `INC-015` | Separação entre nacionalidade, residência migratória, residência fiscal e jurisdição empresarial | `DOC-09`, `DOC-12`, `DOC-14` | Atualização pendente |
+| `INC-016` | Plano Mestre AIO Academy | `DOC-04`, `DOC-08`, `DOC-15` | Atualização pendente; implementação futura |
+| `INC-017` | Rede AIO de Especialistas | `DOC-14`, `DOC-15` | Atualização pendente; implementação futura |
+| `INC-018` | AIP/Jarvis como camada proativa de inteligência de performance | `DOC-03`, `DOC-10`, `DOC-12` | Atualização pendente; implementação progressiva |
+| `INC-019` | Regra da Separação Patrimonial Prop | `DOC-12`, `DOC-13`, `DOC-14` | Atualização pendente |
+| `INC-020` | Prop Firms: challenges, fases, custos, aprovação, payouts recebidos e ROI | `DOC-03`, `DOC-12`, `DOC-13` | Atualização pendente |
+| `INC-021` | Operações e pagamentos em BRL, USD, GBP, USDT e outras moedas/cripto, com conversão fiscal por período | `DOC-09`, `DOC-12`, `DOC-13`, `DOC-14` | Atualização prioritária pendente |
+| `INC-022` | Confiança local por mercado, entidades regionais, suporte e pós-venda localizado | `DOC-15` | Atualização prioritária pendente |
+| `INC-023` | Frente fiscal documentada agora, mas implementada somente após estabilização do núcleo | `DOC-04`, `DOC-05`, `DOC-13`, `DOC-14` | Regra de fase a incorporar |
+| `INC-024` | Controle documental universal obrigatório no cabeçalho dos documentos | Todos os documentos canônicos | Migração global pendente |
+| `INC-025` | Markdown como formato padrão de arquivo; HTML/PDF somente por pedido explícito | `DOC-00`, `DOC-07`, `ADM-ARQ-001` | Incorporação e aplicação imediata |
+
+## 9. Registro dos guias operacionais das pastas
+
+| Código | Título visível oficial | Pasta | Nível | Autoridade | Status | Sincronização |
+|---|---|---|---:|---|---|---|
+| `GP-00` | LEIA-ME — Guia da Pasta — Documentação Mestre — AIO Money | 00 — Documentação Mestre | 5 | Operacional | Atualizado em 26/08/2026 | Sincronizado estruturalmente |
+| `GP-01` | LEIA-ME — Guia da Pasta — Mapas Mentais — AIO Money | 01 — Mapas Mentais | 5 | Operacional | Atualizado em 26/08/2026 | Sincronizado estruturalmente |
+| `GP-02` | LEIA-ME — Guia da Pasta — Pesquisa & Benchmarking | 02 — Pesquisa & Benchmarking | 5 | Operacional | Atualizado em 26/08/2026 | Sincronizado estruturalmente |
+| `GP-03` | LEIA-ME — Guia da Pasta — Construção — Fase 1 | 03 — Construção — Fase 1 | 5 | Operacional | Atualizado em 26/08/2026 | Sincronizado estruturalmente |
+| `GP-04` | LEIA-ME — Guia da Pasta — Testes & Validação | 04 — Testes & Validação | 5 | Operacional | Atualizado em 26/08/2026 | Sincronizado estruturalmente |
+| `GP-05` | LEIA-ME — Guia da Pasta — Entregáveis & Exportações | 05 — Entregáveis & Exportações | 5 | Operacional | Atualizado em 26/08/2026 | Sincronizado estruturalmente |
+| `GP-06` | LEIA-ME — Guia da Pasta — Gestão & Governança | 06 — Gestão & Governança | 5 | Operacional | Atualizado em 26/08/2026 | Sincronizado estruturalmente |
+| `GP-99` | LEIA-ME — Guia da Pasta — Arquivo & Histórico | 99 — Arquivo & Histórico | 5 | Operacional | Atualizado em 26/08/2026 | Sincronizado estruturalmente |
+
+O prefixo visível **LEIA-ME** resolve a colisão de leitura com `DOC-00`. Os códigos `GP-xx` são controles permanentes internos e não exigem nova renomeação dos arquivos.
+
+## 10. Registro das visões documentais gerais
+
+| Código | Documento | Versão | Nível | Status | Dependência | Sincronização |
+|---|---|---|---:|---|---|---|
+| `VIS-MAC-001` | Mapa Mental — Visão Macro — Arquitetura Documental | v3 | 5 | Vigente como representação auxiliar | `ADM-ARQ-001`, `DOC-00` | Atualização necessária após Registro 1.0 |
+| `VIS-INV-001` | Mapa Mental — Visão de Inventário — Lista Mestre | v3 | 5 | Vigente como representação auxiliar | `ADM-REG-001`, `DOC-00` | Atualização necessária após Registro 1.0 |
+| `VIS-DET-001` | Mapa Mental — Visão Detalhada — Conteúdo Documental | v3 | 5 | Vigente como representação auxiliar | Todos os documentos canônicos | Atualização necessária após migração documental |
+| `VIS-GRD-001` | Mapas Mentais Individuais — Grade de Referência 00–15 | 1.0 identificada pelo acervo | 6 | Artefato visual auxiliar | `MAP-DOC-00` a `MAP-DOC-15` | Preservar; conferência necessária |
+
+## 11. Registro dos mapas individuais — documentos 00 a 15
+
+| Código | Mapa associado | Status físico | Última modificação localizada | Sincronização semântica |
+|---|---|---|---|---|
+| `MAP-DOC-00` | Mapa Mental — Documento 00 — Índice Mestre da Documentação | Presente | 20/08/2026 | Atualização pendente |
+| `MAP-DOC-01` | Mapa Mental — Documento 01 — Hipótese do Produto | Presente | 20/08/2026 | Conferência necessária |
+| `MAP-DOC-02` | Mapa Mental — Documento 02 — Roteiro de Validação | Presente | 20/08/2026 | Conferência necessária |
+| `MAP-DOC-03` | Mapa Mental — Documento 03 — Descrição do Produto | Presente | 20/08/2026 | Atualização pendente |
+| `MAP-DOC-04` | Mapa Mental — Documento 04 — Roadmap Completo | Presente | 20/08/2026 | Atualização pendente |
+| `MAP-DOC-05` | Mapa Mental — Documento 05 — Checklist do MVP | Presente | 20/08/2026 | Conferência necessária |
+| `MAP-DOC-06` | Mapa Mental — Documento 06 — Tempo e Orçamento | Presente | 20/08/2026 | Conferência necessária |
+| `MAP-DOC-07` | Mapa Mental — Documento 07 — Prompt Completo Final | Presente | 20/08/2026 | Atualização pendente |
+| `MAP-DOC-08` | Mapa Mental — Documento 08 — Guia de Aprendizado | Presente | 20/08/2026 | Conferência necessária |
+| `MAP-DOC-09` | Mapa Mental — Documento 09 — Dicionário Técnico | Presente | 20/08/2026 | Atualização pendente |
+| `MAP-DOC-10` | Mapa Mental — Documento 10 — Notas Técnicas | Presente | 20/08/2026 | Atualização pendente |
+| `MAP-DOC-11` | Mapa Mental — Documento 11 — Referências de Design | Presente | 20/08/2026 | Conferência necessária |
+| `MAP-DOC-12` | Mapa Mental — Documento 12 — Definições Oficiais | Presente | 20/08/2026 | Atualização pendente |
+| `MAP-DOC-13` | Mapa Mental — Documento 13 — Caso-Piloto Brasil | Presente | 20/08/2026 | Atualização prioritária pendente |
+| `MAP-DOC-14` | Mapa Mental — Documento 14 — Visão Global Fiscal e Patrimonial | Presente | 20/08/2026 | Atualização prioritária pendente |
+| `MAP-DOC-15` | Mapa Mental — Documento 15 — Modelo de Negócio e Monetização | Presente | 20/08/2026 | Atualização prioritária pendente |
+
+## 12. Registro de governança materializado
+
+| Código | Documento | Família | Status | Localização | Dependências |
+|---|---|---|---|---|---|
+| `GOV-ATA-20260821-M29` | Ata de Decisão — Auditoria M29 Executada — 21/08/2026 | GOV/TEC | Presente e preservada | 06 — Gestão & Governança | `M29`, documentos técnicos relacionados |
+
+## 13. Registro das arquiteturas transversais — M23 a M54
+
+As unidades M23–M54 são registros transversais permanentes. Elas podem estar incorporadas em um ou mais documentos canônicos sem necessariamente se tornarem arquivos principais independentes.
+
+| ID | Unidade transversal | Família | Horizonte dominante | Implementação | Documento(s) canônico(s) de destino | Estado de consolidação |
+|---|---|---|---|---|---|---|
+| `M23` | Caminho Crítico do Projeto | PLN/GOV | Agora | Aplicação documental | `DOC-00`, `DOC-04`, `DOC-05` | Conferência necessária |
+| `M24` | Saúde Documental da Visão de Inventário | ADM | Agora | Aplicação documental | `ADM-REG-001`, `VIS-INV-001` | Incorporado neste Registro; atualizar visão |
+| `M25` | Template Universal / Anatomia Interna Padrão | ADM | Agora | Migração documental | Todos os documentos canônicos | Pendente |
+| `M26` | Critério de Refutação das Hipóteses | FND/VAL | Agora | Validação | `DOC-01`, `DOC-02` | Conferência necessária |
+| `M27` | Escada de Compromisso Comercial | NEG/VAL | Próximo | Projetado | `DOC-02`, `DOC-15` | Conferência necessária |
+| `M28` | Product Contract AIO Money | FND | Agora | Aplicação documental | `DOC-03` | Atualização pendente |
+| `M29` | Auditoria de Complexidade dos Sete Mercados | TEC/VAL | Agora | Auditoria executada; ações decorrentes abertas | `DOC-03`, `DOC-05`, `DOC-10` | Ata materializada |
+| `M30` | Especificação Matemática de Performance Multimercado | TEC | Agora | Pré-requisito de construção | `DOC-10`, futura especificação executável | Materialização detalhada pendente |
+| `M31` | Benchmark Database + AIO Strategic Fit Score | PES/NEG | Agora–Próximo | Pesquisa contínua | `DOC-11`, Pesquisa & Benchmarking | Parcialmente consolidado |
+| `M32` | Estudo de Ontologia do RFU | FIS/TEC | Próximo | Projetado | `DOC-12`, `DOC-14`, futura especificação | Materialização detalhada pendente |
+| `M33` | Programa de Pesquisa Fiscal Brasil por Fonte de Renda | FIS/PES | Próximo | Pesquisa e validação profissional | `DOC-13` | Aberto por natureza |
+| `M34` | Gates Jurídico, Operacional e Econômico | GOV/NEG | Próximo | Projetado | `DOC-04`, `DOC-15` | Materialização detalhada pendente |
+| `M35` | Unit Economics + Dependência da Monetização | NEG | Próximo | Projetado | `DOC-06`, `DOC-15` | Materialização detalhada pendente |
+| `M36` | AIO Jarvis / Personal Financial Intelligence Agent | INT | Próximo–Futuro | Projetado e progressivo | `DOC-03`, `DOC-10`, `DOC-12` | Arquitetura conceitual aprovada |
+| `M37` | Universal Data Ingestion & Connectivity | TEC | Próximo | Projetado | `DOC-10` | Blueprint pendente |
+| `M38` | Scalability, Reliability & Production Operations | TEC | Próximo | Projetado | `DOC-10` | Blueprint pendente |
+| `M39` | Revenue, Profitability & Scale Economics | NEG | Próximo | Projetado | `DOC-06`, `DOC-15` | Modelo detalhado pendente |
+| `M40` | Data Governance, Quality & Lineage | TEC/GOV | Agora–Próximo | Princípios aplicáveis; arquitetura projetada | `DOC-10`, `DOC-12`, `DOC-14` | Blueprint pendente |
+| `M41` | Security, Privacy & Trust | TEC/GOV | Agora–Próximo | Requisitos mínimos no núcleo; expansão progressiva | `DOC-05`, `DOC-10`, `DOC-12` | Blueprint pendente |
+| `M42` | Customer Lifecycle & Retention | NEG/VAL | Próximo | Projetado | `DOC-02`, `DOC-15` | Blueprint pendente |
+| `M43` | Support & Service Operations | OPE/NEG | Próximo | Projetado | `DOC-08`, `DOC-15` | Blueprint pendente |
+| `M44` | Experimentation & Product Analytics | TEC/VAL | Agora–Próximo | Métricas mínimas na validação; expansão projetada | `DOC-02`, `DOC-05`, `DOC-10` | Blueprint pendente |
+| `M45` | Release, Change & Quality Engineering | TEC/GOV | Agora–Próximo | Qualidade mínima obrigatória; expansão projetada | `DOC-05`, `DOC-07`, `DOC-10` | Blueprint pendente |
+| `M46` | Vendor, Dependency & Third-Party Risk | GOV/TEC | Próximo | Projetado | `DOC-10`, `DOC-15` | Blueprint pendente |
+| `M47` | Legal, Regulatory & Market Expansion Readiness | GOV/FIS | Próximo–Futuro | Projetado | `DOC-13`, `DOC-14`, `DOC-15` | Blueprint pendente |
+| `M48` | Business Continuity & Critical Dependency Resilience | GOV/TEC | Próximo | Projetado | `DOC-10` | Blueprint pendente |
+| `M49` | Billing, Subscription & Revenue Operations | NEG/TEC | Próximo | Projetado | `DOC-10`, `DOC-15` | Blueprint pendente |
+| `M50` | Internal Governance, Decision Rights & Operating Cadence | GOV | Agora–Próximo | Aplicação documental progressiva | `ADM-HIS-001`, `DOC-07` | Estrutura detalhada pendente |
+| `M51` | AI, Agent Governance & Model Risk | INT/GOV | Agora–Próximo | Regras conceituais agora; implementação futura | `DOC-10`, `DOC-12` | Blueprint pendente |
+| `M52` | Fraud, Abuse & Account Integrity | TEC/GOV | Próximo | Projetado | `DOC-10`, `DOC-12` | Blueprint pendente |
+| `M53` | Internationalization, Localization & Accessibility | DSG/NEG/TEC | Próximo–Futuro | Projetado | `DOC-03`, `DOC-11`, `DOC-15` | Blueprint pendente |
+| `M54` | Platform, Developer API & Ecosystem | TEC/NEG | Futuro | Projetado e condicionado à maturidade | `DOC-10`, `DOC-15` | Blueprint futuro |
+
+### 13.1 Desdobramentos permanentes de M36
+
+| ID | Desdobramento | Estado |
+|---|---|---|
+| `M36.1` | Camada conversacional | Projetada |
+| `M36.2` | Inteligência proativa | Projetada |
+| `M36.3` | Camada operacional assistida | Futura e controlada |
+| `M36.4` | Orquestração | Futura |
+| `M36.5` | Memória e inteligência coletiva | Futura; sujeita a privacidade e governança |
+| `M36.6` | Inteligência de produto e melhoria contínua | Projetada |
+| `M36.7` | Conhecimento contextual e assistência ao usuário | Projetada |
+| `M36.8` | Apoio à decisão e cenários | Projetada |
+| `M36.9` | Metas pessoais e sistema operacional financeiro | Projetada |
+| `M36.10` | Anomalias, risco e padrões comportamentais | Projetada |
+| `M36.11` | Explicabilidade e confiança | Requisito arquitetural aprovado |
+| `M36.12` | Arquitetura multiagente especialista | Futura |
+| `M36.13` | Eventos de vida e consciência contextual | Futura |
+
+## 14. Controle jurisdicional
+
+| Escopo | Documentos/unidades principais | Regra |
+|---|---|---|
+| Global/universal | `DOC-01` a `DOC-12`, `DOC-14`, `DOC-15`, RFU | Registrar fatos financeiros sem reescrever o histórico |
+| Brasil | `DOC-13`, `M33` | Aplicar pesquisa e interpretação fiscal brasileira com validação profissional quando necessária |
+| Multijurisdicional | `DOC-14`, `M47`, `M53` | Interpretar conforme residência fiscal e período aplicável |
+| Localização comercial | `DOC-15`, `M53` | Adaptar entidade, suporte, comunicação, moeda e confiança ao mercado local |
+| Paridade PT-BR ↔ EN | Todo o acervo oficial aplicável | Sincronizar semanticamente; não traduzir apenas de forma literal |
+
+## 15. Controle de localização física
+
+| Pasta | Autoridade e conteúdo permitido | Estado atual |
+|---|---|---|
+| Raiz — Projeto Oficial PT-BR | Porta de entrada e pastas estruturais | Ativa |
+| 00 — Documentação Mestre | Fontes canônicas, arquitetura e registros mestres | Ativa; receber `ADM-ARQ-001` e `ADM-REG-001` |
+| 01 — Mapas Mentais | Visões e mapas auxiliares | Ativa; atualização posterior necessária |
+| 02 — Pesquisa & Benchmarking | Materiais ainda não canônicos | Ativa; atualmente apenas guia localizado na raiz da pasta |
+| 03 — Construção — Fase 1 | Especificações executáveis e artefatos autorizados | Ativa; atualmente apenas guia localizado na raiz da pasta |
+| 04 — Testes & Validação | Planos, evidências, bugs, entrevistas e métricas | Ativa; atualmente apenas guia localizado na raiz da pasta |
+| 05 — Entregáveis & Exportações | Saídas externas sem autoridade canônica | Ativa; atualmente apenas guia localizado na raiz da pasta |
+| 06 — Gestão & Governança | Atas, decisões, riscos, mudanças e Histórico Mestre | Ativa; ata M29 localizada |
+| 99 — Arquivo & Histórico | Versões substituídas e materiais sem vigência | Ativa; preservar sem exclusão automática |
+
+## 16. Saúde documental inicial
+
+| Dimensão | Estado | Diagnóstico |
+|---|---|---|
+| Existência do núcleo 00–15 | Verde | Todos os 16 documentos foram localizados |
+| Estrutura de pastas | Verde | Pastas ativas e guias LEIA-ME presentes |
+| Colisão de numeração dos guias | Verde | Resolvida visualmente por “LEIA-ME”; códigos internos `GP-xx` formalizados |
+| Arquitetura Documental Mestre | Amarelo | Aprovada, mas arquivo autônomo ainda não localizado |
+| Registro Mestre | Verde | Versão 1.0 aprovada e vigente; sincronização com a Documentação Mestre pendente |
+| Histórico Mestre de Decisões | Vermelho | Arquivo autônomo ainda não localizado |
+| Incorporação das decisões recentes | Vermelho | Documentos 03, 04, 07, 09, 10 e 12–15 exigem atualização; 13–15 são prioritários |
+| Controle documental padronizado | Vermelho | Migração global ainda não concluída |
+| Mapas e visões | Amarelo | Presentes, mas precisam refletir o Registro e as atualizações posteriores |
+| Paridade PT-BR ↔ EN | Amarelo | Existe estrutura em inglês, mas a paridade integral não foi auditada nesta emissão |
+| Implementação do MVP | Separado | Não é determinada pela saúde documental; segue roadmap, checklist, testes e validação |
+
+## 17. Plano oficial de regularização do acervo
+
+### Prioridade 1 — Governança documental
+
+1. **Concluído:** Registro Mestre versão 1.0 homologado como aprovado e vigente em 26/08/2026;
+2. materializar `ADM-ARQ-001` como documento autônomo;
+3. materializar `ADM-HIS-001` e registrar as decisões já aprovadas;
+4. atualizar `DOC-00` para apontar para os três controles centrais;
+5. aplicar o cabeçalho universal de controle em todos os documentos canônicos.
+
+### Prioridade 2 — Sincronização de conteúdo
+
+1. atualizar `DOC-13` com as definições mais recentes do Caso-Piloto Brasil;
+2. atualizar `DOC-14` com o controle documental completo e a arquitetura fiscal/patrimonial global;
+3. atualizar `DOC-15` com a estratégia de confiança, entidade e suporte local por mercado;
+4. atualizar `DOC-12` com todos os princípios e definições oficiais aprovados;
+5. propagar as decisões aos documentos 03, 04, 07, 09 e 10 conforme a matriz de incorporação.
+
+### Prioridade 3 — Representações e paridade
+
+1. atualizar Visão Macro, Visão de Inventário e Visão Detalhada;
+2. atualizar mapas individuais somente depois dos documentos canônicos;
+3. auditar e sincronizar semanticamente a versão em inglês;
+4. preservar versões antigas em `99 — Arquivo & Histórico` quando substituídas.
+
+## 18. Gates de conclusão
+
+O Registro Mestre somente poderá ser marcado como plenamente operacional quando:
+
+- **concluído:** homologado pelo responsável oficial em 26/08/2026;
+- tiver sido salvo na Documentação Mestre;
+- `ADM-ARQ-001` e `ADM-HIS-001` estiverem materializados;
+- todos os documentos principais tiverem código permanente e cabeçalho universal;
+- as decisões `INC-001` a `INC-025` tiverem destino e estado confirmados;
+- os documentos prioritários 12–15 estiverem sincronizados;
+- as visões documentais tiverem sido atualizadas;
+- a paridade PT-BR ↔ EN tiver sido auditada ou marcada explicitamente como pendente;
+- nenhuma versão histórica estiver sendo confundida com fonte vigente.
+
+## 19. Registro de revisão desta versão
+
+| Versão | Data | Alteração | Autoridade |
+|---|---|---|---|
+| 1.0 | 26/08/2026 | Emissão inicial completa: códigos permanentes, famílias, inventário 00–15, guias, mapas, M23–M54, matriz de incorporação, saúde documental e plano de regularização | **Aprovado e vigente por decisão expressa do responsável oficial pelo AIO Money** |
+
+## 20. Declaração final
+
+Este Registro formaliza a passagem de uma documentação organizada principalmente por nomes e pastas para um acervo governado por identidade permanente, autoridade, dependências, jurisdição, versionamento, sincronização e rastreabilidade de decisões.
+
+A aprovação conceitual de uma funcionalidade, arquitetura ou frente futura não significa autorização automática de construção. A prioridade executável permanece a Fase 1 — PWA, com núcleo funcional controlado, matemática correta, dados confiáveis, testes e validação com usuários reais.
+
+> **Regra-Mãe:** não avançamos porque a próxima etapa é tecnicamente possível. Avançamos porque a etapa anterior foi construída, testada, documentada e, quando aplicável, validada.

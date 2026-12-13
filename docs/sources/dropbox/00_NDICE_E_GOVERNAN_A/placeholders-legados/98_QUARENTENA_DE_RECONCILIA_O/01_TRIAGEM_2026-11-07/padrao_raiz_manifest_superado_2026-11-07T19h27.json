@@ -1,0 +1,68 @@
+{
+  "norma": "NS-D 1.1",
+  "contrato": "00 — ÍNDICE E GOVERNANÇA/NS-D 1.1 — Contrato de Pastas dos Drives.md",
+  "gerado_em": "2026-11-07T19:18:32-04:00",
+  "autoridade": "WFJA (dono) — agente apenas lê, audita e roteia",
+  "raiz": {
+    "pastas_permitidas": [
+      "07 — ECOSYSTEM MASTER REPOSITORY",
+      "01 — PROJETOS ATIVOS",
+      "06 — SISTEMAS COMPARTILHADOS",
+      "05 — AIO — Operação & Sistemas",
+      "03 — AIO Money — Projeto Oficial",
+      "98 — QUARENTENA DE RECONCILIAÇÃO",
+      "99 — ARQUIVO GLOBAL & HISTÓRICO",
+      "02 — CENTRAL DE PROJETOS",
+      "00 — ÍNDICE E GOVERNANÇA",
+      "04 — HUMANOVA — Projeto Oficial"
+    ],
+    "tipos": {
+      "07 — ECOSYSTEM MASTER REPOSITORY": "folder",
+      "01 — PROJETOS ATIVOS": "mount",
+      "06 — SISTEMAS COMPARTILHADOS": "mount",
+      "05 — AIO — Operação & Sistemas": "folder",
+      "03 — AIO Money — Projeto Oficial": "folder",
+      "98 — QUARENTENA DE RECONCILIAÇÃO": "mount",
+      "99 — ARQUIVO GLOBAL & HISTÓRICO": "mount",
+      "02 — CENTRAL DE PROJETOS": "mount",
+      "00 — ÍNDICE E GOVERNANÇA": "folder",
+      "04 — HUMANOVA — Projeto Oficial": "folder"
+    },
+    "arquivos_permitidos": [
+      "_PADRAO_ESTRUTURA_v1.md"
+    ],
+    "proibido": [
+      "arquivo solto na raiz",
+      "prefixo duplicado",
+      "pasta sem dois dígitos",
+      "criar pasta de topo sem confirmação"
+    ]
+  },
+  "numeracao": {
+    "faixas": {
+      "00-09": "áreas vivas",
+      "90-97": "reservado",
+      "98": "quarentena",
+      "99": "arquivo permanente"
+    },
+    "reservados_livres": [
+      "08"
+    ],
+    "formato": "NN — Nome (dois dígitos, espaço, travessão, espaço)"
+  },
+  "selo": {
+    "nos": 886,
+    "arquivos": 780,
+    "bytes": 454411642,
+    "raiz_listing_sha256": "321c9d8d2596b50f535cfdd914ba4c1783ddc3030c26e365c5b601fc0686c0dd"
+  },
+  "aplicacao_do_contrato": {
+    "dropbox": "executável",
+    "google_drive": "não (conector sem move)",
+    "box": "não (conector sem move)"
+  },
+  "verificacao": [
+    "scripts/audit_dropbox.py — compara estado real com este manifesto",
+    "scripts/diff_review.py — diff por file_id entre censos"
+  ]
+}

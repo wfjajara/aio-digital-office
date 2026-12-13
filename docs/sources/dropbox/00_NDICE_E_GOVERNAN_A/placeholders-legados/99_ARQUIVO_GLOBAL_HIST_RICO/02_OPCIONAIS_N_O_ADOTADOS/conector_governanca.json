@@ -1,0 +1,6 @@
+{
+  "_nota": "Preencha connector_readonly com o id do conector read-only (veja 'gsk connector list'); null = usa o conector de escrita.",
+  "connector_readonly": null,
+  "fallback": "mcp_20101e25",
+  "criado_em": "2026-11-07"
+}
