@@ -2,6 +2,14 @@
 
 Status: atualizado 2026-12-12 (revisao + triagem + correcoes + merges aprovados pelo CEO).
 
+## Resolvido (2026-12-13) — execucao N4 em branch feat/n4-evolucao-2026-12-13
+- [x] Placeholders de arquitetura corrigidos (docs/architecture/README.md: 14 modulos nomeados do catalogo oficial; M01 com mandato CEO-ratificado) - N4-BASE-03. Evidencia: docs/operations/n4-execution-report-2026-12-13.md.
+- [x] Divergencia de visibilidade registrada (GitHub reporta public; README nao afirma mais private; nenhuma mudanca de visibilidade feita) - N4-BASE-07 aguarda confirmacao do CEO.
+- [x] Handoff CEO-N4 criado (arquivo nao existia no repo) + mapa M01-M14 com estados NAO MAPEADO/NAO VERIFICADO preservados (docs/architecture/module-mapping-2026-12-13.md). Portal/Base44: codigo-fonte NAO localizado em GitHub nem nos clones locais (bloqueio registrado, nao resolvido).
+- [x] DO-8 (parcial): dead code TEXT_SUFFIXES/google_export_mime removido; load_config valida schema (sources nao-vazio, providers e sync como mappings). Testes: 18 -> 24, verify.ps1 ALL OK.
+- [x] DO-5 passo 1 (report-only): manifest ganha stale_files (detect_stale_files, omite provider failed/disabled) e candidate_files com idade (inventory_candidates). Nada deletado; prune segue desligado aguardando aprovacao.
+- [x] DO-3 (parcial, codigo): cache incremental Box (modified_at) e Google (modifiedTime + size string normalizado p/ int, senao o guard oversized nunca disparava) via cache_hit fail-safe (size+modified+sha256 local); main passa cache aos 4 providers. Google TESTADO com fakes; Box NAO VERIFICADO ao vivo (sem secrets). Pendente: stream p/ disco + rodada real com secrets.
+
 ## Resolvido (2026-12-13)
 - [x] Box + Google Drive habilitados no sync documental (config/document-sync.yaml, env do workflow, paridade da skill, env-baseline) - autorizacao CEO. Secrets `BOX_ROOT_FOLDER_ID`/`BOX_JWT_CONFIG`/`GOOGLE_DRIVE_ROOT_FOLDER_ID`/`GOOGLE_SERVICE_ACCOUNT_JSON` pendentes no GitHub Secrets (CEO); ate la os providers falham fechado e o desfecho e registrado no manifest.
 - [x] Manifest do sync agora e escrito direto no caminho canonico (`write_manifest`): antes, mudancas iam para `.candidates` e o cache incremental nunca avancava (todo run baixava tudo). Snapshots de conteudo mantem o fluxo candidato/promocao. Evidencia: runs 49031037971 (cancelado no meio, commit parcial 6c8b6af com 966 arquivos, manifest intacto de 2026-12-06).
@@ -34,10 +42,10 @@ Status: atualizado 2026-12-12 (revisao + triagem + correcoes + merges aprovados 
 
 ## Pendente (codigo, registrado 2026-12-13 - revisao de arquitetura)
 - [ ] **DO-1 (medio) Single-source das copias da skill**: PRs pip do Dependabot bumpam so a copia raiz e quebram a parity ate alguem re-copiar (foi o caso dos PRs #28-#31). Avaliar skill copiar da canonica no install ou parity por conjunto de pins (nao byte-a-byte) para requirements.
-- [ ] **DO-3 (alta, esforco M-L) Sync incremental completo**: Box/Google nao recebem cache (`sync_box`/`sync_google_drive` sem parametro `cache`) e baixam tudo a cada run; Dropbox/Notion ainda leem+hasheiam tudo. Unificar assinatura, campos de cache Box (`modified_at`) e Google (`modifiedTime`, hoje nem pedido), stream para disco.
-- [ ] **DO-5 (media) Lifecycle de stale/candidates**: `prune_stale_files` no config nunca e lido; renomeados/deletados na fonte acumulam; candidates so promovem via dispatch manual. Passo 1 report-only: campos `stale_files`/idade de candidate no manifest.
+- [ ] **DO-3 (alta, esforco M-L) Sync incremental completo**: contrato de cache implementado em 2026-12-13 (branch N4; ver Resolvido acima). Resta: stream para disco, teste ao vivo Box/Google com secrets, e hashing incremental Dropbox/Notion.
+- [ ] **DO-5 (media) Lifecycle de stale/candidates**: passo 1 report-only implementado em 2026-12-13 (branch N4). Resta passo 2: prune de stale e promcao recorrente de candidates — ambos exigem aprovacao explicita.
 - [ ] **DO-6 (media) Taxonomia docs**: `docs/audit/` vs `docs/audits/` (nomes quase iguais, fora do padrao `reports/`); `README-ADDENDUM-SOURCE-RECONCILIATION-v1.0.md` orfao; dois backlogs (`operations/backlog.md` vs `governance/implementation-backlog.md`). Documentar distincao + linkar addendum ja; migracao com sweep de links depois.
-- [ ] **DO-8 (baixa/media) Dead code e cobertura**: `TEXT_SUFFIXES` e `google_export_mime` definidos sem uso; chaves de config nao lidas; `load_config` valida so a existencia de `sources`; sem testes de paginacao Box/Google/Dropbox. Limpar + schema-check + testes junto do DO-3.
+- [ ] **DO-8 (baixa/media) Dead code e cobertura**: dead code e schema-check resolvidos em 2026-12-13 (branch N4). Resta: testes de paginacao Box/Google/Dropbox e auditoria de chaves de config nao lidas.
 - [ ] **boxsdk v10 (media)**: migrar `sync_box` para o SDK gerado `box_sdk_gen` (Box, `Authorizations`/JWT novo) em ciclo dedicado com testes; ate la o pin `<10` protege. PR #32 fechado com essa justificativa.
 
 ## Baseline

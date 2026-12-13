@@ -1,6 +1,8 @@
 # AIO Digital Office
 
-Private institutional repository for the global architecture, governance, module boundaries, shared-platform ownership, contracts, and engineering standards of the AIO Digital Office ecosystem.
+Institutional repository for the global architecture, governance, module boundaries, shared-platform ownership, contracts, and engineering standards of the AIO Digital Office ecosystem.
+
+> **Visibility divergence (2026-12-13):** GitHub currently reports this repository as public, while earlier records described it as private. This classification divergence is registered in the N4 execution report and awaits explicit CEO confirmation; no visibility change is made by engineering action alone.
 
 ## Product identity
 
