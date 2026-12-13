@@ -10,9 +10,9 @@
 | `DROPBOX_APP_SECRET` | quando dropbox enabled | OAuth app secret |
 | `DROPBOX_REFRESH_TOKEN` | quando dropbox enabled | OAuth refresh token |
 | `DROPBOX_ROOT_FOLDER` | quando dropbox enabled | Pasta raiz Dropbox |
-| `BOX_ROOT_FOLDER_ID` | quando box enabled | Pasta raiz Box (desabilitado por padr?o) |
+| `BOX_ROOT_FOLDER_ID` | quando box enabled | Pasta raiz Box (habilitado 2026-12-13; secret pendente no GitHub) |
 | `BOX_JWT_CONFIG` | quando box enabled | Config JWT Box |
-| `GOOGLE_DRIVE_ROOT_FOLDER_ID` | quando gdrive enabled | Pasta raiz Drive (desabilitado por padr?o) |
+| `GOOGLE_DRIVE_ROOT_FOLDER_ID` | quando gdrive enabled | Pasta raiz Drive (habilitado 2026-12-13; secret pendente no GitHub) |
 | `GOOGLE_SERVICE_ACCOUNT_JSON` | quando gdrive enabled | Service account JSON |
 
 ## AIOX local

@@ -2,6 +2,10 @@
 
 Status: atualizado 2026-12-12 (revisao + triagem + correcoes + merges aprovados pelo CEO).
 
+## Resolvido (2026-12-13)
+- [x] Box + Google Drive habilitados no sync documental (config/document-sync.yaml, env do workflow, paridade da skill, env-baseline) - autorizacao CEO. Secrets `BOX_ROOT_FOLDER_ID`/`BOX_JWT_CONFIG`/`GOOGLE_DRIVE_ROOT_FOLDER_ID`/`GOOGLE_SERVICE_ACCOUNT_JSON` pendentes no GitHub Secrets (CEO); ate la os providers falham fechado e o desfecho e registrado no manifest.
+- [x] GitHub Actions billing resolvido pelo CEO (cartao + repos publicos); runs executam. Registro Notion da frota 2026-12-13.
+
 ## Resolvido (2026-12-12)
 - [x] Mojibake/encoding corrigido em README, package.json, SECURITY.md, CONTRIBUTING.md.
 - [x] `.env.example` alinhado as variaveis reais do sync + `AIOX_VERSION=5.4.1`.
@@ -19,7 +23,7 @@ Status: atualizado 2026-12-12 (revisao + triagem + correcoes + merges aprovados 
 
 ## Pendente (externo / nao resolvivel por codigo local)
 - [ ] **GitHub Dependabot alerts (64 open no momento do push; 1 critical, 40 high, 20 moderate, 3 low)**: maioria em `.aiox-core/scripts/diagnostics/health-dashboard/package-lock.json`. Fix parcial aplicado; restante depende de rescan do GitHub e/ou upgrade breaking (react-router-dom) com teste. Acompanhar em https://github.com/wfjajara/aio-digital-office/security/dependabot
-- [ ] **GitHub Actions billing**: confirmar estado real no GitHub (CEO). Nao resolvivel via codigo local.
+- [ ] **Secrets Box/Google no GitHub** (CEO): adicionar `BOX_JWT_CONFIG`, `BOX_ROOT_FOLDER_ID`, `GOOGLE_SERVICE_ACCOUNT_JSON`, `GOOGLE_DRIVE_ROOT_FOLDER_ID` em Settings > Secrets and variables > Actions. Sem eles, so Notion+Dropbox sincronizam.
 
 ## Baseline
 - 2026-12-12: 16/16 testes OK no .venv; verify.ps1 ALL OK (exit 0). Main sincronizado com origin.
