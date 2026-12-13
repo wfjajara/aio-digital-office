@@ -22,5 +22,5 @@ powershell -ExecutionPolicy Bypass -File scripts/verify.ps1
 
 ## Smoke (opcional, seguro)
 ```powershell
-.\.venv\Scripts\python.exe scripts\sync_documents.py --config config\document-sync.yaml --once --dry-run
+.\.venv\Scripts\python.exe scripts\sync_documents.py --config config\document-sync.yaml --dry-run
 ```
