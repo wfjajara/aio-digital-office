@@ -2,6 +2,12 @@
 
 Status: atualizado 2026-12-12 (revisao + triagem + correcoes + merges aprovados pelo CEO).
 
+## Resolvido (2026-12-13) — continuacao: correcao aplicada + limpeza de branches
+- [x] PR #34 mergeado (6a98d88... via c9f718b): hardening do repo publico. Regressao pos-merge: chave `permissions:` duplicada no document-sync.yml (startup failure runs 49149388981/49149578986) — corrigida pelo PR #35 (fb195d8) e PR #36 (6d05f6b, teste de regressao anti-chave-duplicada, 25+ testes OK).
+- [x] Limpeza de branches remotas com PR mergeado/encerrado (15 deletadas: 10 dependabot incl. vendor fechados #9/#15-#17/#20/#21/#24/#25, feat/n4 #33, feat/security #34, fix/document-sync #36, fix/security-workflow-permissions #35, security/sha256-publication-gate #37). Preservadas de proposito: `security/public-repo-baseline-2026-12-13`, `security/private-audit-docs-2026-12-13`, `docs/n4-execution-handoff-2026-12-13` (trabalho paralelo sem PR). Branches locais mergeadas tambem removidas.
+- [x] Sessao paralela da frota mergiou o publication gate SHA-256 (#37, config `publication.mode: sha256_allowlist`, aprovações vazias = nada publica sem aprovacao) — ver `docs/operations/publication-security-gate.md`.
+- [ ] **Nao resolvido por limite de autorizacao (nao e omissao)**: (1) secrets Box/Google — criar credencial/integracao nova e reservado (secao 11 da ordem N4); alem disso o Google Cloud exigia MFA na verificacao de 2026-12-13. (2) Branch protection ingenua em `main` bloquearia o push direto do bot de sync documental (`document-sync.yml` commita em main); protecao correta exige ruleset com bypass do bot — decisao/config especifica do CEO. (3) Fonte Base44 do portal — acesso/export nao disponivel. (4) Alertas Dependabot vendor `.aiox-core` (30) — congelado por politica; update exige ciclo proprio aprovado.
+
 ## Resolvido (2026-12-13) — seguranca do repo publico (branch feat/security-public-repo-2026-12-13)
 - [x] Visibilidade **publica confirmada como intencional pelo CEO** (maximizar Actions gratuitos); nao retornar a privado sem decisao contraria. README e SECURITY.md alinhados.
 - [x] Auditoria de segredos: `.env`/`*.pem`/`*.key` nunca commitados (log historico); nenhum padrao de alta confianca (ghp_/github_pat_/AKIA/chave privada/secret_ notion/JWT) na arvore atual, inclusive docs/sources.
