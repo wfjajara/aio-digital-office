@@ -1,3 +1,9 @@
+# Public repository safety gate: exact path + SHA-256 approval required.
+# Empty map means no source snapshots may be published.
+publication:
+  mode: "sha256_allowlist"
+  approved_sha256: {}
+
 sync:
   schedule_timezone: "UTC"
   output_root: "docs/sources"
