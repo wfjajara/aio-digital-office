@@ -1,0 +1,44 @@
+{
+  "padrao": "INV-PROV-1.0",
+  "tipo_de_inventario": "dropbox",
+  "gerado_por_agente": "Genspark Super Agent (Genspark AI)",
+  "plataforma": "Genspark AI — orquestração de múltiplos modelos de IA",
+  "identificador_do_agente": "Genspark Super Agent",
+  "gerado_em": "2026-11-07T13:59:12-0400",
+  "gerado_em_legivel": "2026-11-07 13:59:12 -04 (UTC-0400)",
+  "fuso_horario": "America/Campo_Grande (UTC-04:00)",
+  "fonte": "Dropbox via conector MCP mcp_20101e25",
+  "metodo_de_coleta": "list_folder recursivo paginado (max_results=20, cursor), 32 paginas, coleta ao vivo",
+  "coletado_em": "2026-11-07T13:50-04:00",
+  "metricas": [
+    [
+      "Entradas",
+      "632"
+    ],
+    [
+      "Arquivos",
+      "568"
+    ],
+    [
+      "Pastas",
+      "64"
+    ],
+    [
+      "Bytes reportados",
+      "445678600"
+    ],
+    [
+      "Bytes sem .paper",
+      "445635800"
+    ]
+  ],
+  "impressao_digital_fonte": {
+    "dbx_live.json": "c4dce4059bb8d8ecc22003c991becf6fb0dc7d748747b302b09d4019d33d0508"
+  },
+  "limites": [
+    "214 arquivos .paper reportam 200 bytes: sao ponteiros, nao binarios (payload real medido 94 KB-448 KB)",
+    "Nao inclui versoes anteriores nem conteudo dos arquivos"
+  ],
+  "arquivo_gerado": "Inventario_Dropbox_2026-11-07.xlsx",
+  "sha256_do_arquivo_gerado": "4f8af670d29df6f258e7156399d51be3819cec532b48f5728cb69e285ba89a1e"
+}

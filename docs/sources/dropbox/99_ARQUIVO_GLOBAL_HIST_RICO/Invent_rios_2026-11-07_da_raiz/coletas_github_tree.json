@@ -1,0 +1,1235 @@
+{
+ "collected_at": "2026-11-07T13:59:10-0400",
+ "repos": {
+  "wfjajara/aio-hub": {
+   "name": "aio-hub",
+   "private": true,
+   "language": "JavaScript",
+   "html_url": "https://github.com/wfjajara/aio-hub",
+   "pushed_at": "2026-11-05T00:14:25Z",
+   "updated_at": "2026-11-04T23:14:16Z",
+   "open_issues_count": 7,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": null
+  },
+  "wfjajara/aio-digital-office": {
+   "name": "aio-digital-office",
+   "private": true,
+   "language": null,
+   "html_url": "https://github.com/wfjajara/aio-digital-office",
+   "pushed_at": "2026-11-04T19:44:55Z",
+   "updated_at": "2026-11-04T04:15:00Z",
+   "open_issues_count": 0,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": null
+  },
+  "wfjajara/aio-prop-control-plane-dev": {
+   "name": "aio-prop-control-plane-dev",
+   "private": true,
+   "language": "JavaScript",
+   "html_url": "https://github.com/wfjajara/aio-prop-control-plane-dev",
+   "pushed_at": "2026-10-29T13:09:59Z",
+   "updated_at": "2026-09-07T20:43:25Z",
+   "open_issues_count": 7,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": null
+  },
+  "wfjajara/aiomoney": {
+   "name": "aiomoney",
+   "private": false,
+   "language": null,
+   "html_url": "https://github.com/wfjajara/aiomoney",
+   "pushed_at": "2026-08-26T02:18:21Z",
+   "updated_at": "2026-09-05T10:01:22Z",
+   "open_issues_count": 0,
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "default_branch": null
+  }
+ },
+ "tree": {
+  "wfjajara/aio-hub": {
+   "files": {
+    "test/cursor-reset-snapshot.test.js": {
+     "add": 34,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-11-04",
+     "last": "2026-11-04",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/audit/README.md": {
+     "add": 18,
+     "del": 1,
+     "touches": 3,
+     "first": "2026-10-30",
+     "last": "2026-11-01",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "docs/audit/SECURITY-INVENTORY-ADDENDUM-001.md": {
+     "add": 37,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-11-01",
+     "last": "2026-11-01",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/audit/SECURITY-INVENTORY-001.md": {
+     "add": 135,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-11-01",
+     "last": "2026-11-01",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/README.md": {
+     "add": 29,
+     "del": 4,
+     "touches": 4,
+     "first": "2026-10-30",
+     "last": "2026-10-31",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "docs/governance/AIO-DO-GOV-INTEGRATION-001-INTEGRACAO-MATRIZ-AUTORIDADE-v1.0.md": {
+     "add": 111,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-31",
+     "last": "2026-10-31",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/governance/GI-GOV-001-MODELO-GOVERNANCA-RESPONSABILIDADES-ALCADAS-v1.0.md": {
+     "add": 276,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-31",
+     "last": "2026-10-31",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/governance/GESTAO-INTELIGENTE-GOVERNANCE-PACK-v1.0.md": {
+     "add": 229,
+     "del": 0,
+     "touches": 2,
+     "first": "2026-10-31",
+     "last": "2026-10-31",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "README.md": {
+     "add": 41,
+     "del": 0,
+     "touches": 2,
+     "first": "2026-10-30",
+     "last": "2026-10-31",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "docs/audit/AUD9-01-completion-evidence-matrix.md": {
+     "add": 145,
+     "del": 0,
+     "touches": 7,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "docs/operations/DIGITAL-OPS-01-ownership-blockers-homologation.md": {
+     "add": 66,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/operations/DIGITAL-OPS-01-operational-runbooks.md": {
+     "add": 145,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/operations/DIGITAL-OPS-01-operational-failure-control-matrix.md": {
+     "add": 56,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/architecture/DIGITAL-ENGINEERING-01-transaction-and-test-design.md": {
+     "add": 125,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/audit/DIGITAL-CTO-01-acceptance-criteria.md": {
+     "add": 83,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/decisions/DIGITAL-CTO-01-single-region-infrastructure-evidence-pack.md": {
+     "add": 174,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/decisions/single-region-deployment-requirements-worksheet.md": {
+     "add": 83,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/decisions/ADR-001-coordination-reservation-fencing.md": {
+     "add": 170,
+     "del": 1,
+     "touches": 2,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "docs/decisions/ADR-001-candidate-technology-evaluation.md": {
+     "add": 113,
+     "del": 1,
+     "touches": 2,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "docs/inventory/technical-inventory-001.md": {
+     "add": 23,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/governance/technical-workstream-responsibilities.md": {
+     "add": 44,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/architecture/coordination-and-dispatch.md": {
+     "add": 94,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    ".gitignore": {
+     "add": 24,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "tests/README.md": {
+     "add": 5,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "schemas/README.md": {
+     "add": 5,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/operations/README.md": {
+     "add": 17,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    },
+    "docs/decisions/README.md": {
+     "add": 21,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-10-30",
+     "last": "2026-10-30",
+     "status": "added",
+     "renamed_from": null
+    }
+   },
+   "commits": [
+    {
+     "sha": "2b4da4e656ca",
+     "date": "2026-11-04",
+     "author": "wfjajara",
+     "message": "test(sync): fix multi-page cursor reset fixture",
+     "files": 1,
+     "add": 34,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "a55c6772f0ef",
+     "date": "2026-11-01",
+     "author": "wfjajara",
+     "message": "docs(security): register CI security addendum",
+     "files": 1,
+     "add": 2,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "9f0c8d59d76b",
+     "date": "2026-11-01",
+     "author": "wfjajara",
+     "message": "docs(security): add CI production-test findings",
+     "files": 1,
+     "add": 37,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "1a40bb1d85c4",
+     "date": "2026-11-01",
+     "author": "wfjajara",
+     "message": "docs(security): register initial security inventory",
+     "files": 1,
+     "add": 5,
+     "del": 1,
+     "truncated": false
+    },
+    {
+     "sha": "fea738b8a0ed",
+     "date": "2026-11-01",
+     "author": "wfjajara",
+     "message": "docs(security): add initial AIO universal security inventory",
+     "files": 1,
+     "add": 135,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "7e553b2f0f32",
+     "date": "2026-10-31",
+     "author": "wfjajara",
+     "message": "docs: index authority matrix integration addendum",
+     "files": 1,
+     "add": 1,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "628502fa3969",
+     "date": "2026-10-31",
+     "author": "wfjajara",
+     "message": "docs(governance): integrate authority matrix across AIO Digital Office",
+     "files": 1,
+     "add": 111,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "7ed4e8c1e488",
+     "date": "2026-10-31",
+     "author": "wfjajara",
+     "message": "docs: index GI-GOV-001 governance model",
+     "files": 1,
+     "add": 4,
+     "del": 3,
+     "truncated": false
+    },
+    {
+     "sha": "6450fd9d5fdf",
+     "date": "2026-10-31",
+     "author": "wfjajara",
+     "message": "docs(governance): formalize GI-GOV-001 v1.0",
+     "files": 1,
+     "add": 276,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "537148109e46",
+     "date": "2026-10-31",
+     "author": "wfjajara",
+     "message": "docs: add Dropbox and Notion cross-repository references",
+     "files": 1,
+     "add": 7,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "520ec37abe30",
+     "date": "2026-10-31",
+     "author": "wfjajara",
+     "message": "docs: update governance documentation map",
+     "files": 1,
+     "add": 7,
+     "del": 1,
+     "truncated": false
+    },
+    {
+     "sha": "e3a95c4daf41",
+     "date": "2026-10-31",
+     "author": "wfjajara",
+     "message": "docs: index approved Gestão Inteligente governance pack",
+     "files": 1,
+     "add": 1,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "42f5a8d2378c",
+     "date": "2026-10-31",
+     "author": "wfjajara",
+     "message": "docs(governance): add approved Gestão Inteligente governance pack v1.0",
+     "files": 1,
+     "add": 222,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "c969ca31d7a8",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(audit): record DIGITAL-OPS-01 operational review package",
+     "files": 1,
+     "add": 18,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "0df632c28682",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(ops): add DIGITAL-OPS-01 ownership and homologation criteria",
+     "files": 1,
+     "add": 66,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "d7d2de3a5b40",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(ops): add DIGITAL-OPS-01 recovery and incident runbooks",
+     "files": 1,
+     "add": 145,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "7024902445aa",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(ops): add DIGITAL-OPS-01 operational failure matrix",
+     "files": 1,
+     "add": 56,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "e68ca83a5adc",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(audit): record DIGITAL-ENGINEERING-01 design baseline",
+     "files": 1,
+     "add": 15,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "223f87ae3c7b",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(architecture): add engine-neutral transaction and test design",
+     "files": 1,
+     "add": 125,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "70308f0bdd6b",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(audit): record approved DIGITAL-CTO-01 closure gates",
+     "files": 1,
+     "add": 13,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "e84ce3877017",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(audit): add CEO-approved DIGITAL-CTO-01 acceptance criteria",
+     "files": 1,
+     "add": 83,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "64ca8e2206d1",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(aio-hub): record DIGITAL-CTO-01 evidence pack",
+     "files": 1,
+     "add": 14,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "dbaebbe3058c",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(aio-hub): add DIGITAL-CTO-01 infrastructure evidence pack",
+     "files": 1,
+     "add": 174,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "876011978a6c",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(aio-hub): track single-region requirements worksheet",
+     "files": 1,
+     "add": 14,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "757403654d4b",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(aio-hub): add single-region deployment requirements worksheet",
+     "files": 1,
+     "add": 83,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "ded9cb814dfe",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs: constrain initial AIO Hub topology to one region",
+     "files": 1,
+     "add": 1,
+     "del": 1,
+     "truncated": false
+    },
+    {
+     "sha": "133bd0260b4b",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs: record CEO single-region initial deployment direction",
+     "files": 1,
+     "add": 14,
+     "del": 1,
+     "truncated": false
+    },
+    {
+     "sha": "d60f2e1e1563",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(audit): record preliminary technology comparison milestone",
+     "files": 1,
+     "add": 1,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "e9ed544320d7",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(decisions): compare coordination database candidates",
+     "files": 1,
+     "add": 99,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "a3b9aa4d07f8",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(audit): record AUD9-01 completion evidence matrix",
+     "files": 1,
+     "add": 70,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "6259aa30174b",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(inventory): record verified AIO Hub greenfield baseline",
+     "files": 1,
+     "add": 23,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "7547fd2fab60",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(governance): record CEO-approved technical responsibilities",
+     "files": 1,
+     "add": 44,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "eae69c85bfb4",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(architecture): add preliminary coordination architecture",
+     "files": 1,
+     "add": 94,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "a7d8e52bb57e",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs(architecture): draft ADR for coordination and fencing",
+     "files": 1,
+     "add": 169,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "e4ec70b3a44b",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "chore: add baseline gitignore",
+     "files": 1,
+     "add": 24,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "be1c89a8323e",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "test: define evidence requirements",
+     "files": 1,
+     "add": 5,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "c1d6555a2b60",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs: define schema governance boundary",
+     "files": 1,
+     "add": 5,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "022520e90086",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs: add audit evidence register guidance",
+     "files": 1,
+     "add": 11,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "bb067cfceb27",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs: add operations and execution safety baseline",
+     "files": 1,
+     "add": 17,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "26582e6db58e",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs: add ADR index and decision controls",
+     "files": 1,
+     "add": 21,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "9d29d5ea5472",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "docs: add AIO Hub documentation map",
+     "files": 1,
+     "add": 17,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "91a3509a702b",
+     "date": "2026-10-30",
+     "author": "wfjajara",
+     "message": "chore: initialize AIO Hub repository",
+     "files": 1,
+     "add": 40,
+     "del": 0,
+     "truncated": false
+    }
+   ]
+  },
+  "wfjajara/aio-digital-office": {
+   "files": {
+    "README.md": {
+     "add": 27,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-11-04",
+     "last": "2026-11-04",
+     "status": "added",
+     "renamed_from": null
+    }
+   },
+   "commits": [
+    {
+     "sha": "1225e31be494",
+     "date": "2026-11-04",
+     "author": "wfjajara",
+     "message": "chore: initialize AIO Digital Office architecture repository",
+     "files": 1,
+     "add": 27,
+     "del": 0,
+     "truncated": false
+    }
+   ]
+  },
+  "wfjajara/aio-prop-control-plane-dev": {
+   "files": {
+    ".github/workflows/prc-wave1-browser-e2e.yml": {
+     "add": 199,
+     "del": 11,
+     "touches": 4,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/api/a2-session/[resource]/route.js": {
+     "add": 246,
+     "del": 0,
+     "touches": 2,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/api/ops/canary/route.js": {
+     "add": 167,
+     "del": 1,
+     "touches": 3,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/auth-bridge/page.js": {
+     "add": 312,
+     "del": 14,
+     "touches": 3,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "public/aio-prop-auth-bridge-client-v1.js": {
+     "add": 113,
+     "del": 7,
+     "touches": 3,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "scripts/prc-wave1-browser-e2e.mjs": {
+     "add": 93,
+     "del": 3,
+     "touches": 3,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/api/a2/status/route.js": {
+     "add": 82,
+     "del": 19,
+     "touches": 2,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "modified",
+     "renamed_from": null
+    },
+    ".github/workflows/wave2-auth-diagnose.yml": {
+     "add": 38,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    ".github/workflows/wave2-auth-e2e.yml": {
+     "add": 51,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    ".github/workflows/wave2-browser-e2e.yml": {
+     "add": 56,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/api/a2/[resource]/route.js": {
+     "add": 89,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/api/auth/[...path]/route.js": {
+     "add": 54,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/api/wave2-auth-closure/route.js": {
+     "add": 104,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/page.js": {
+     "add": 25,
+     "del": 1,
+     "touches": 2,
+     "first": "2026-09-06",
+     "last": "2026-09-07",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "package.json": {
+     "add": 19,
+     "del": 1,
+     "touches": 2,
+     "first": "2026-09-06",
+     "last": "2026-09-07",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "public/aio-prop-a2-client-v1.js": {
+     "add": 152,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "scripts/wave2-auth-diagnose.mjs": {
+     "add": 58,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "scripts/wave2-browser-e2e.mjs": {
+     "add": 152,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "wave2-auth-closure-trigger-2.txt": {
+     "add": 2,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "wave2-auth-closure-trigger.txt": {
+     "add": 2,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-07",
+     "last": "2026-09-07",
+     "status": "added",
+     "renamed_from": null
+    },
+    "README.md": {
+     "add": 31,
+     "del": 1,
+     "touches": 2,
+     "first": "2026-09-06",
+     "last": "2026-09-06",
+     "status": "modified",
+     "renamed_from": null
+    },
+    "app/api/sync-status/route.js": {
+     "add": 151,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-06",
+     "last": "2026-09-06",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/api/health/live/route.js": {
+     "add": 12,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-06",
+     "last": "2026-09-06",
+     "status": "added",
+     "renamed_from": null
+    },
+    "app/layout.js": {
+     "add": 12,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-06",
+     "last": "2026-09-06",
+     "status": "added",
+     "renamed_from": null
+    },
+    "next.config.mjs": {
+     "add": 6,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-09-06",
+     "last": "2026-09-06",
+     "status": "added",
+     "renamed_from": null
+    }
+   },
+   "commits": [
+    {
+     "sha": "cc53fd576bef",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "PRC Wave1: Production SLO + Canonical Auth UX",
+     "files": 6,
+     "add": 547,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "56e4b54c9fd3",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: avoid network-idle false timeout in auth bridge e2e",
+     "files": 1,
+     "add": 3,
+     "del": 3,
+     "truncated": false
+    },
+    {
+     "sha": "6b441e79eb27",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: persist e2e diagnostics as workflow artifact",
+     "files": 1,
+     "add": 23,
+     "del": 6,
+     "truncated": false
+    },
+    {
+     "sha": "2271a1233729",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: run browser gate locally on PR and against production on main",
+     "files": 1,
+     "add": 34,
+     "del": 5,
+     "truncated": false
+    },
+    {
+     "sha": "2573872440f0",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: expose tokenless sign-out in auth bridge client",
+     "files": 1,
+     "add": 14,
+     "del": 7,
+     "truncated": false
+    },
+    {
+     "sha": "11c880bc26c6",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: allow parent-driven sign-out through approved auth bridge",
+     "files": 1,
+     "add": 20,
+     "del": 14,
+     "truncated": false
+    },
+    {
+     "sha": "06eccc0d3c39",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: expose read-only canary cross-origin",
+     "files": 1,
+     "add": 12,
+     "del": 1,
+     "truncated": false
+    },
+    {
+     "sha": "860eb12dbdfb",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: add browser e2e workflow for auth ux and slo canary",
+     "files": 1,
+     "add": 48,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "4ec42e6e4bcd",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: add browser e2e for auth UX and ops canary",
+     "files": 1,
+     "add": 45,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "8d82a90aa29f",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: add tokenless popup auth bridge client",
+     "files": 1,
+     "add": 46,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "69e8f4b5ef0c",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: add production canary and initial SLO gate",
+     "files": 1,
+     "add": 72,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "cc3569778d84",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: add canonical auth bridge UX without exposing JWTs",
+     "files": 1,
+     "add": 143,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "b8f15d1adba6",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "prc wave1: add server-side auth session proxy for api_a2",
+     "files": 1,
+     "add": 123,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "2cd657a92993",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "wave2: make A2 status probe canonical Neon Auth JWKS",
+     "files": 1,
+     "add": 24,
+     "del": 19,
+     "truncated": false
+    },
+    {
+     "sha": "92d192bf388f",
+     "date": "2026-09-07",
+     "author": "wfjajara",
+     "message": "Wave 2: Frontend Persistence Cutover v1",
+     "files": 14,
+     "add": 836,
+     "del": 2,
+     "truncated": false
+    },
+    {
+     "sha": "8da76a7053b7",
+     "date": "2026-09-06",
+     "author": "wfjajara",
+     "message": "docs: document AIO Prop live sync contract",
+     "files": 1,
+     "add": 30,
+     "del": 1,
+     "truncated": false
+    },
+    {
+     "sha": "64c8f3e2508b",
+     "date": "2026-09-06",
+     "author": "wfjajara",
+     "message": "feat: add secure AIO Prop sync status endpoint",
+     "files": 1,
+     "add": 151,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "65520adce85f",
+     "date": "2026-09-06",
+     "author": "wfjajara",
+     "message": "feat: add control plane health endpoint",
+     "files": 1,
+     "add": 12,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "1b1049d5c084",
+     "date": "2026-09-06",
+     "author": "wfjajara",
+     "message": "feat: add control plane landing page",
+     "files": 1,
+     "add": 9,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "902fd7b9bdc1",
+     "date": "2026-09-06",
+     "author": "wfjajara",
+     "message": "feat: add control plane app layout",
+     "files": 1,
+     "add": 12,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "63a8b8bd9792",
+     "date": "2026-09-06",
+     "author": "wfjajara",
+     "message": "feat: add Next.js config for AIO Prop control plane",
+     "files": 1,
+     "add": 6,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "780acb3be6f7",
+     "date": "2026-09-06",
+     "author": "wfjajara",
+     "message": "feat: add AIO Prop control plane runtime",
+     "files": 1,
+     "add": 15,
+     "del": 0,
+     "truncated": false
+    },
+    {
+     "sha": "7af9a4ca47de",
+     "date": "2026-09-06",
+     "author": "wfjajara",
+     "message": "Initial commit",
+     "files": 1,
+     "add": 1,
+     "del": 0,
+     "truncated": false
+    }
+   ]
+  },
+  "wfjajara/aiomoney": {
+   "files": {
+    "README.md": {
+     "add": 1,
+     "del": 0,
+     "touches": 1,
+     "first": "2026-08-26",
+     "last": "2026-08-26",
+     "status": "added",
+     "renamed_from": null
+    }
+   },
+   "commits": [
+    {
+     "sha": "25c9389e7d83",
+     "date": "2026-08-26",
+     "author": "wfjajara",
+     "message": "Initial commit",
+     "files": 1,
+     "add": 1,
+     "del": 0,
+     "truncated": false
+    }
+   ]
+  }
+ }
+}

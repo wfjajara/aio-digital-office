@@ -1,0 +1,73 @@
+{
+  "padrao": "INV-PROV-1.0",
+  "tipo_de_inventario": "notion",
+  "gerado_por_agente": "Genspark Super Agent (Genspark AI)",
+  "plataforma": "Genspark AI — orquestração de múltiplos modelos de IA",
+  "identificador_do_agente": "Genspark Super Agent (Genspark AI)",
+  "gerado_em": "2026-11-07T14:13:11-0400",
+  "gerado_em_legivel": "2026-11-07 14:13:11 -04 (UTC-0400)",
+  "fuso_horario": "America/Campo_Grande (UTC-04:00)",
+  "fonte": "Notion — MCP remoto via OAuth (`gsk connector call`)",
+  "metodo_de_coleta": "travessia BFS por notion-fetch a partir de 4 páginas-raiz (private/shared/favorites) + 25 varreduras de notion-search; + 29 objetos retomados de uma coleta da mesma sessão (mesmo dia), que a travessia de hoje não reencontrou",
+  "coletado_em": "2026-11-07T14:12-04:00 (travessia) + 2026-11-07T13:31-04:00 (objetos retomados)",
+  "metricas": [
+    [
+      "Objetos totais",
+      277
+    ],
+    [
+      "Páginas",
+      277
+    ],
+    [
+      "Sem título",
+      37
+    ],
+    [
+      "Com título",
+      240
+    ],
+    [
+      "Títulos duplicados",
+      1
+    ],
+    [
+      "Ramos de topo distintos",
+      6
+    ],
+    [
+      "Profundidade máxima (níveis)",
+      9
+    ],
+    [
+      "Pai fora do conjunto (órfãos)",
+      0
+    ],
+    [
+      "Sem informação de pai",
+      0
+    ],
+    [
+      "Objetos cujo fetch veio truncado",
+      4
+    ],
+    [
+      "Palavras-chave de varredura",
+      25
+    ],
+    [
+      "Achados só pela busca",
+      27
+    ]
+  ],
+  "impressao_digital_fonte": {
+    "notion_tree.json": "62a112c33c391ac7ae89f40ffc7c9cf87b9dfa1a2c29dee8b8e9e6f2033badcd"
+  },
+  "limites": [
+    "Cobertura é PISO: notion-search devolve no máximo 10 resultados por chamada e o plano descarta sort/filtros, então não existe 'listar tudo'.",
+    "Bytes por página: a API do Notion não expõe tamanho — nenhuma coluna de bytes é preenchida.",
+    "Datas de criação/edição: não vêm no fetch; não são estimadas nem inventadas.",
+    "Conteúdo das páginas: lido apenas para extrair título e filhos; o corpo não é inventariado."
+  ],
+  "sha256_do_arquivo_gerado": "0212de8f47941082296f5117aa9ec16549c5c208501b4862eb5b27bdd40eec20"
+}

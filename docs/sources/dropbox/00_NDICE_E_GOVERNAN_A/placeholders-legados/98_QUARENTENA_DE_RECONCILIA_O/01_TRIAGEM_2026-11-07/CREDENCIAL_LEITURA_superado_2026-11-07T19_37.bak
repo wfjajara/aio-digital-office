@@ -1,0 +1,42 @@
+# NÍVEL 3 — credencial somente leitura (a única trava real)
+
+[NSD-ID] CREDENCIAL-LEITURA · [NSD-ESTADO] procedimento pendente de execução pelo dono
+
+Nenhum arquivo impede escrita. O que impede é a credencial. Passo a passo para fechar o nível 3:
+
+## 1. Criar um app só de leitura
+
+1. https://www.dropbox.com/developers/apps → **Create app**
+2. Escolha **Scoped access** → **Full Dropbox** (ou App folder, se preferir isolar)
+3. Nome: `governanca-readonly-wfja`
+4. Em **Permissions**, marque **somente**:
+   - `files.metadata.read`
+   - `files.content.read`
+   - deixe `files.content.write`, `files.metadata.write`, `sharing.write` **desmarcados**
+5. **Submit** e gere um **Access token** (ou use `refresh token` para não expirar)
+
+## 2. Usar a credencial de leitura com agentes
+
+- Agentes recebem **apenas** o token `governanca-readonly-wfja`.
+- A credencial com escrita fica no cofre do dono e não é entregue a nenhuma LLM.
+- Efeito: agente pode inventariar, auditar, verificar o selo — e recebe `insufficient_scope`
+  se tentar mover, renomear, criar ou apagar.
+
+## 3. Provar que a trava funciona
+
+```bash
+# deve FALHAR com insufficient_scope (é o comportamento desejado)
+gsk connector call <connector-readonly> -t create_folder -a '{"path":"/teste-proibido"}'
+# deve funcionar
+gsk connector call <connector-readonly> -t list_folder -a '{"path":"","recursive":false,"max_results":20}'
+```
+
+## Estado atual medido
+
+| Nível | Ativo? | Evidência |
+|---|---|---|
+| 0 informe | sim | `LEIA-ME` + NS-D §9 |
+| 1 rastro | sim | `NS-LOG-DRIVES.md` |
+| 2 detecção | sim | `SELO_GOVERNANCA.json` + `verificar_governanca.py` |
+| 3 impedimento | **não** | credencial em uso tem escrita (48 movimentos em 2026-11-07) |
+| 4 restauração | **sim** | âncora no AI Drive + `restaurar_governanca.py` |

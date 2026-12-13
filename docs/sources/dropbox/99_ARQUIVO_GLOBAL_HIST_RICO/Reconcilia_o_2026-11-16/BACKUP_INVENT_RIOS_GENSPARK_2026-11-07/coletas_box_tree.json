@@ -1,0 +1,1762 @@
+{
+ "collected_at": "2026-11-07T14:20:17-0400",
+ "root": "0",
+ "folders_scanned": 37,
+ "tree": {
+  "/01 — AIO Money — Projeto Oficial — PT-BR": {
+   "id": "435414939767",
+   "type": "folder",
+   "size": 6237730,
+   "modified": "2026-11-07T09:59:07-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas": {
+   "id": "435414716958",
+   "type": "folder",
+   "size": 375725,
+   "modified": "2026-11-07T09:59:11-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/02 — HUMANOVA — Projeto Oficial": {
+   "id": "435412767733",
+   "type": "folder",
+   "size": 86791,
+   "modified": "2026-11-07T09:08:59-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money": {
+   "id": "435413139975",
+   "type": "folder",
+   "size": 2223744,
+   "modified": "2026-11-07T09:57:27-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/01 — Mapas Mentais — AIO Money": {
+   "id": "435414093340",
+   "type": "folder",
+   "size": 29171,
+   "modified": "2026-11-07T09:57:51-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/02 — Pesquisa & Benchmarking": {
+   "id": "435414903963",
+   "type": "folder",
+   "size": 1839,
+   "modified": "2026-11-07T09:59:07-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/03 — Construção — Fase 1": {
+   "id": "435413207130",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:06:48-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/04 — Testes & Validação": {
+   "id": "435415078967",
+   "type": "folder",
+   "size": 7890,
+   "modified": "2026-11-07T09:58:17-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/05 — Entregáveis & Exportações": {
+   "id": "435413380648",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:06:52-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/06 — Gestão & Governança": {
+   "id": "435412782294",
+   "type": "folder",
+   "size": 59764,
+   "modified": "2026-11-07T09:58:09-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico": {
+   "id": "435414896897",
+   "type": "folder",
+   "size": 3915322,
+   "modified": "2026-11-07T09:53:45-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence": {
+   "id": "435414903864",
+   "type": "folder",
+   "size": 103694,
+   "modified": "2026-11-07T09:59:11-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/02 — Control Plane & Infraestrutura": {
+   "id": "435413402146",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:01-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/03 — Decision Intelligence & Benchmarks": {
+   "id": "435415112567",
+   "type": "folder",
+   "size": 28204,
+   "modified": "2026-11-07T09:08:24-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/04 — Jarvis & Agentes": {
+   "id": "435414045380",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:37-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/05 — Governança Operacional": {
+   "id": "435414726919",
+   "type": "folder",
+   "size": 5940,
+   "modified": "2026-11-07T09:08:10-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/06 — AIO Second Brain — Segundo Cérebro": {
+   "id": "435413267933",
+   "type": "folder",
+   "size": 26069,
+   "modified": "2026-11-07T09:08:34-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/90 — Staging & Temporários": {
+   "id": "435413135070",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:11-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional": {
+   "id": "435413610250",
+   "type": "folder",
+   "size": 211818,
+   "modified": "2026-11-07T09:58:45-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/02 — HUMANOVA — Projeto Oficial/03 — HUMANOVA — v3.6.0": {
+   "id": "435413422947",
+   "type": "folder",
+   "size": 86791,
+   "modified": "2026-11-07T09:08:59-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/01 — Mapas Mentais Individuais — Documentos 00-15": {
+   "id": "435414620669",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:18-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/14-visao-global-fiscal-patrimonial-rastreabilidade-v1.2.md": {
+   "id": "2577173094381",
+   "type": "file",
+   "size": 36916,
+   "modified": "2026-11-07T09:54:30-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "4a0fc2607258ccef3c32a73b14494cd4baa3314c"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/16 — Documento de Decisões — AIO Money — v1.3 — CANONICAL.md": {
+   "id": "2577171030336",
+   "type": "file",
+   "size": 68261,
+   "modified": "2026-11-07T09:55:02-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "5e5ac65f320a519c3a28d95a9b4113dc8cfdaeca"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/16-decisoes-aio-money-v1.1-corrigido.md": {
+   "id": "2577177935437",
+   "type": "file",
+   "size": 55583,
+   "modified": "2026-11-07T09:57:27-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "e9ad92715e1bb8a2c34b22a5bfa47fd5dd4175c5"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/ADM-ARQ-001 — Arquitetura Documental Mestre Oficial — AIO Money — v1.1.md": {
+   "id": "2577173754133",
+   "type": "file",
+   "size": 5724,
+   "modified": "2026-11-07T09:54:42-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "e50790f415df752b28fedd89f8faf4b81b379a9f"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/ADM-ARQ-001 — Official Master Document Architecture — AIO Money — v1.1 — Native English.md": {
+   "id": "2577176118525",
+   "type": "file",
+   "size": 5471,
+   "modified": "2026-11-07T09:56:02-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "17df89230a3bbeed29cb65d914135032ca36c845"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.0.md": {
+   "id": "2577175288473",
+   "type": "file",
+   "size": 33397,
+   "modified": "2026-11-07T09:54:52-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "4b403a09f70e18fa5ed6ff505dab2361ea79528d"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.1.md": {
+   "id": "2577165730821",
+   "type": "file",
+   "size": 34790,
+   "modified": "2026-11-07T09:55:44-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "961877114bd3d815a717ec1ff86c9210aa9a80cf"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.17.md": {
+   "id": "2577177450130",
+   "type": "file",
+   "size": 59537,
+   "modified": "2026-11-07T09:54:01-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "2dab10f0511747d49d0b9288c37de31b216ea72f"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.2.md": {
+   "id": "2577178698726",
+   "type": "file",
+   "size": 36087,
+   "modified": "2026-11-07T09:56:05-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "8c792f5fbc98381008e7b1b3e6bec30489a00893"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.23.md": {
+   "id": "2577171947275",
+   "type": "file",
+   "size": 81199,
+   "modified": "2026-11-07T09:57:14-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "85d255bcfa49609971768d6e4f013037c6c2c2bb"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/AIO — Documentation Core Post-Close Integrity Audit — 2026-09-07.md": {
+   "id": "2577174541725",
+   "type": "file",
+   "size": 2872,
+   "modified": "2026-11-07T09:54:27-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "abeab75fdf18d554ee3adc2652ef7d25b4fa8dbf"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/AIO — Documentation Integrity Baseline Freeze v1 — Candidate HOLD — 2026-09-07.json": {
+   "id": "2577173497303",
+   "type": "file",
+   "size": 11107,
+   "modified": "2026-11-07T09:54:04-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "29bb2864bba5b3d954b254e687b571f975cb3f6b"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/AIO — Documentation Integrity Baseline Freeze v1 — Candidate HOLD — 2026-09-07.md": {
+   "id": "2577176598554",
+   "type": "file",
+   "size": 8381,
+   "modified": "2026-11-07T09:57:04-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "e02db55fab3d53634c57c4fb957fdd969c25d96f"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/AIO — Documentation Integrity Baseline Freeze v1 — HOLD.svg": {
+   "id": "2577173948820",
+   "type": "file",
+   "size": 3170,
+   "modified": "2026-11-07T09:56:17-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "44af0287fcbe94a1a8602b51c25911378eddc8bc"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/DOC-00 — Índice Mestre da Documentação — AIO Money — v1.4.html": {
+   "id": "2577175945554",
+   "type": "file",
+   "size": 40354,
+   "modified": "2026-11-07T09:56:38-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "c41d3e07da9af333637438e4b5eac5279a0deb70"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/DOC-00 — Índice Mestre da Documentação — AIO Money — v1.4.md": {
+   "id": "2577176091893",
+   "type": "file",
+   "size": 29045,
+   "modified": "2026-11-07T09:55:47-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "1ac310a4104bfb5aeae2c3d68b927bd576e1be5d"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.14.md": {
+   "id": "2577176629554",
+   "type": "file",
+   "size": 52461,
+   "modified": "2026-11-07T09:57:17-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "76242b11bbf62efa2e9af39743cac88b1aab0ddb"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.15.md": {
+   "id": "2577174620503",
+   "type": "file",
+   "size": 58083,
+   "modified": "2026-11-07T09:55:08-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "9c52f18b19d6bc59702eea320845dcb3031b6e14"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — AIO — Painel de Execução — v0.15.md": {
+   "id": "2577171212577",
+   "type": "file",
+   "size": 59803,
+   "modified": "2026-11-07T09:55:13-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "dba10c41cbd892edfb7f4eae5cea9a6376698eed"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — Visão de Inventário Atualizada — AIO Money — PT-BR — v1.9 — pré-v1.10 — 2026-09-11.html": {
+   "id": "2577173471369",
+   "type": "file",
+   "size": 82389,
+   "modified": "2026-11-07T09:56:35-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "1fdb51d7f51deb4b8c487ab8c124749930c7ccea"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — Visão de Inventário Atualizada — AIO Money — PT-BR — v1.9 — pré-v1.10 — 2026-09-11.md": {
+   "id": "2577179951775",
+   "type": "file",
+   "size": 60032,
+   "modified": "2026-11-07T09:56:32-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "d46d9af2104d09796cb572d3027e52b8700960c2"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — Visão Detalhada Atualizada — AIO Money — v1.10 — pré-v1.11 — 2026-09-11.html": {
+   "id": "2577174392543",
+   "type": "file",
+   "size": 87548,
+   "modified": "2026-11-07T09:55:59-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "418ecd11434ec496c05b7d8057d51db366f5511b"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — Visão Detalhada Atualizada — AIO Money — v1.10 — pré-v1.11 — 2026-09-11.md": {
+   "id": "2577175058118",
+   "type": "file",
+   "size": 68534,
+   "modified": "2026-11-07T09:56:47-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "d14ddc6c556c2b77528c4c176879fc5c98550bf3"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — Visão Detalhada Atualizada — AIO Money — v1.11 — pré-v1.12 — 2026-09-11.md": {
+   "id": "2577173233581",
+   "type": "file",
+   "size": 83919,
+   "modified": "2026-11-07T09:54:39-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "0ee8d14ba21b1985f694ab1aa03a93b4f8790e15"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — Visão Detalhada Atualizada — AIO Money — v1.6.html": {
+   "id": "2577173728294",
+   "type": "file",
+   "size": 84009,
+   "modified": "2026-11-07T09:54:24-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "44c934fd5dbf912e1a01b0d900645c536de0d599"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/HISTÓRICO — Visão Detalhada Atualizada — AIO Money — v1.6.md": {
+   "id": "2577177055006",
+   "type": "file",
+   "size": 52405,
+   "modified": "2026-11-07T09:57:10-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "118c152ddaf5cf8cfbd5135c6eedfadc60de3ac6"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Lista Mestra dos Documentos Atualizados — AIO Money — 00–16 — v1.1.md": {
+   "id": "2577166251621",
+   "type": "file",
+   "size": 8386,
+   "modified": "2026-11-07T09:56:11-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "2e1bec3ca025b55614104255b5cd950607807e49"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Lista Mestra dos Documentos Atualizados — AIO Money — 00–16 — v1.2.md": {
+   "id": "2577176029522",
+   "type": "file",
+   "size": 8455,
+   "modified": "2026-11-07T09:55:53-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b27c26bcbd568ac48501464b0e156b3a6bc40847"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão de Inventário Atualizada — AIO Money — PT-BR — v1.10.md": {
+   "id": "2577175592925",
+   "type": "file",
+   "size": 74017,
+   "modified": "2026-11-07T09:55:31-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "1d40dd99346be10b19ac005037029a87b8f0d8ba"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Detalhada Atualizada — AIO Money — v1.12.md": {
+   "id": "2577178626606",
+   "type": "file",
+   "size": 87607,
+   "modified": "2026-11-07T09:56:23-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "6739a291d638211b7c7a5a790c906546d026272c"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Detalhada Atualizada — AIO Money — v1.8.html": {
+   "id": "2577175103661",
+   "type": "file",
+   "size": 77354,
+   "modified": "2026-11-07T09:56:14-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "7b7390cb2dc4dffafc71d940abbc065560228746"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Detalhada Atualizada — AIO Money — v1.8.md": {
+   "id": "2577177282992",
+   "type": "file",
+   "size": 60750,
+   "modified": "2026-11-07T09:54:55-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "375351d8811b64fd2db890c18e977dde3ed32af9"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.1.html": {
+   "id": "2577171628097",
+   "type": "file",
+   "size": 13407,
+   "modified": "2026-11-07T09:54:14-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "d891775e800ced9cfa1008594f27676b8e874d0e"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.1.md": {
+   "id": "2577172849327",
+   "type": "file",
+   "size": 8639,
+   "modified": "2026-11-07T09:53:55-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "d80696583dbdc184030aac5681063d048eb398d8"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.2.html": {
+   "id": "2577168404546",
+   "type": "file",
+   "size": 18593,
+   "modified": "2026-11-07T09:56:20-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "987cd24be23c379b9ddd27594439145717d99283"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.2.md": {
+   "id": "2577172446294",
+   "type": "file",
+   "size": 12555,
+   "modified": "2026-11-07T09:54:07-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "22f75af12385a5f558ace00b2cefa95d510a11ef"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.3.html": {
+   "id": "2577174035588",
+   "type": "file",
+   "size": 23701,
+   "modified": "2026-11-07T09:55:16-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "62c5b975bfbc649fccbefd7b9cc9edc9ba1f7618"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.3.md": {
+   "id": "2577176780923",
+   "type": "file",
+   "size": 15785,
+   "modified": "2026-11-07T09:56:29-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "59a1574cde0828279a35df6cb0766c95db5a86ef"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.4.html": {
+   "id": "2577172427696",
+   "type": "file",
+   "size": 25413,
+   "modified": "2026-11-07T09:55:28-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "ce78bb24a3e56b531a9b13fa3e1e48ec43147561"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.4.md": {
+   "id": "2577171634995",
+   "type": "file",
+   "size": 17270,
+   "modified": "2026-11-07T09:54:45-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "7330dbfb7299df98f22083f71fbaaf682e1223e3"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.5.html": {
+   "id": "2577172530194",
+   "type": "file",
+   "size": 27952,
+   "modified": "2026-11-07T09:56:50-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "0f662361034b3a07e581fd20f2ca103b1b054492"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.5.md": {
+   "id": "2577174819711",
+   "type": "file",
+   "size": 19530,
+   "modified": "2026-11-07T09:55:41-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "1f0cb1e6a342ca6ae4dd0193c91c5f101c9711fe"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.6.html": {
+   "id": "2577176234143",
+   "type": "file",
+   "size": 31147,
+   "modified": "2026-11-07T09:54:36-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "e02685f847f365b6fa63d4ccd027ad135a169c4d"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.6.md": {
+   "id": "2577174198042",
+   "type": "file",
+   "size": 22183,
+   "modified": "2026-11-07T09:55:56-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "e7a904bc8e5613e071aaab72700b96c3a5ab1bbe"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.7.html": {
+   "id": "2577179934939",
+   "type": "file",
+   "size": 34957,
+   "modified": "2026-11-07T09:57:24-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "c6b5e9c524d5ec652274af9267b55c49446dee84"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.7.md": {
+   "id": "2577174628465",
+   "type": "file",
+   "size": 25546,
+   "modified": "2026-11-07T09:54:20-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "10c604c6d517415637c60b2351fe9bc6b23b6d94"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.8.html": {
+   "id": "2577170603723",
+   "type": "file",
+   "size": 41478,
+   "modified": "2026-11-07T09:53:51-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "66f5918cb515b547611589cd15793dfb70ebb224"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.8.md": {
+   "id": "2577176767080",
+   "type": "file",
+   "size": 31010,
+   "modified": "2026-11-07T09:55:21-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "f74b850c8f9bbeb591caeedcc1fdc96e16efbc32"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.9.html": {
+   "id": "2577166459187",
+   "type": "file",
+   "size": 48517,
+   "modified": "2026-11-07T09:56:59-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "17ed41d22cc14823c9c512cb69ee1f451a69aa00"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v2.9.md": {
+   "id": "2577175194918",
+   "type": "file",
+   "size": 36832,
+   "modified": "2026-11-07T09:56:56-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "35ef38dd69cf37935f2630f4d80bc0ef13665981"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v3.0.html": {
+   "id": "2577173098927",
+   "type": "file",
+   "size": 56378,
+   "modified": "2026-11-07T09:54:10-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "bbd929b08655705658f620fc478b201c6d1bc3e1"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v3.0.md": {
+   "id": "2577177872707",
+   "type": "file",
+   "size": 43454,
+   "modified": "2026-11-07T09:55:38-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "04203bfebc5f690159386d15491ca99d52e64ba0"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v3.5.html": {
+   "id": "2577172360523",
+   "type": "file",
+   "size": 84541,
+   "modified": "2026-11-07T09:55:24-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "ae0c69a976cb4407a0f9d9ac5850324d9eb51ed8"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/00 — Documentação Mestre — AIO Money/Visão Macro Atualizada — AIO Money — v3.5.md": {
+   "id": "2577176229270",
+   "type": "file",
+   "size": 67210,
+   "modified": "2026-11-07T09:54:59-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "ebb7597abd1ab4e46cf25facae6dc8ce0dbb538d"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/01 — Mapas Mentais — AIO Money/AIO Money — Visão Macro Atualizada — v2.2 — 16x9.svg": {
+   "id": "2577175880694",
+   "type": "file",
+   "size": 7385,
+   "modified": "2026-11-07T09:57:33-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "cd629985c1c9827dea0ef2a8702f58ac8cc63202"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/01 — Mapas Mentais — AIO Money/AIO Money — Visão Macro Atualizada — v2.2 — Retrato 3x4.svg": {
+   "id": "2577175453620",
+   "type": "file",
+   "size": 7362,
+   "modified": "2026-11-07T09:57:41-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "23cca47f34e96e80f28f486dedb64140ea19633e"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/01 — Mapas Mentais — AIO Money/AIO — Final Documentation Closure Reconciliation — RMD v1.23.svg": {
+   "id": "2577177534330",
+   "type": "file",
+   "size": 3059,
+   "modified": "2026-11-07T09:57:30-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "d22a805d7b8e9270cfce0342548177302776c555"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/01 — Mapas Mentais — AIO Money/MAP-DOC-16 — Mapa Mental — Documento 16 — Decisões.md": {
+   "id": "2577179097270",
+   "type": "file",
+   "size": 4397,
+   "modified": "2026-11-07T09:57:38-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b65986a74ca27c7471ffde688fd3a9a670d1a005"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/01 — Mapas Mentais — AIO Money/MAP-DOC-16 — Mind Map — Document 16 — Decisions — Native English.md": {
+   "id": "2577174734327",
+   "type": "file",
+   "size": 4139,
+   "modified": "2026-11-07T09:57:50-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "346e73020cbc1529c5388577b2d204dd98327ba5"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/01 — Mapas Mentais — AIO Money/MAP-DOC-17 — Mapa Mental — Documento 17 — Catálogo Oficial de Componentes, Funções & Inteligência.md": {
+   "id": "2577176975494",
+   "type": "file",
+   "size": 1437,
+   "modified": "2026-11-07T09:57:44-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b277409d1d2264a191bbcf82e53acc73d52ae8dd"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/01 — Mapas Mentais — AIO Money/MAP-DOC-17 — Mind Map — Document 17 — Official Catalog of Components, Functions & Intelligence — Native English.md": {
+   "id": "2577174071207",
+   "type": "file",
+   "size": 1392,
+   "modified": "2026-11-07T09:57:47-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "20617cae2a53beb029f1448f95a19059609e25b7"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/02 — Pesquisa & Benchmarking/01 — Jarvis — Futuro Produto": {
+   "id": "435413516626",
+   "type": "folder",
+   "size": 1839,
+   "modified": "2026-11-07T09:59:07-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/04 — Testes & Validação/B-03 — Baseline de Segurança DEC-030 — v1.0.md": {
+   "id": "2577168707796",
+   "type": "file",
+   "size": 4546,
+   "modified": "2026-11-07T09:58:14-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "97d885a84fa5cf0e1c737adc426398092a058b2c"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/04 — Testes & Validação/Gate Mínimo v1 — Reabertura após B-01 — v1.1.md": {
+   "id": "2577180887739",
+   "type": "file",
+   "size": 3344,
+   "modified": "2026-11-07T09:58:17-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b9bb4453177d112eb6e442608e9ec133ebdd3e5e"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/06 — Gestão & Governança/ADM-HIS-001 — Histórico Mestre de Sugestões, Aprovações e Decisões — AIO Money — v1.1.md": {
+   "id": "2577179173857",
+   "type": "file",
+   "size": 35676,
+   "modified": "2026-11-07T09:57:56-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "2bea0f0c96c926c1d0a184795489e1dd016bf743"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/06 — Gestão & Governança/AIO Fast Answer Architecture v1 — Oficial — PT-BR.md": {
+   "id": "2577169426885",
+   "type": "file",
+   "size": 6307,
+   "modified": "2026-11-07T09:58:09-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b6cfd41b8eb1e0babf1c9b7c4bb4022f4cdd237b"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/06 — Gestão & Governança/Final Canonical State Reconciliation — Documentation Core — 2026-09-06.md": {
+   "id": "2577177134186",
+   "type": "file",
+   "size": 1288,
+   "modified": "2026-11-07T09:58:02-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "0e1581ab92d70e664f7be49fbc5fb6fd1e418f14"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/06 — Gestão & Governança/GOV-ATU-20260827-001 — Atualização Integral Oficial — AIO Money — v1.0.md": {
+   "id": "2577175635963",
+   "type": "file",
+   "size": 7994,
+   "modified": "2026-11-07T09:57:59-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "4e5f4f868adb16ba1517ec07640f30323808b005"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/06 — Gestão & Governança/GOV-ATU-20260827-001 — Atualização Integral Oficial — AIO Money — v1.1.md": {
+   "id": "2577177383505",
+   "type": "file",
+   "size": 8499,
+   "modified": "2026-11-07T09:58:06-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "86299c09f0cce9a0077fb934fb5cad0c3a312500"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/CONFLITO — RMD v1.22 — cópia concorrente sem linhagem canônica — 2026-09-07.md": {
+   "id": "2577171035093",
+   "type": "file",
+   "size": 69220,
+   "modified": "2026-11-07T09:50:54-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "e666158638efcdfccbaa5c369340d9c521355548"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/DERIVADO PRÉ-FECHAMENTO — Visão de Inventário PT-BR v1.8 — 2026-09-06.html": {
+   "id": "2577121506264",
+   "type": "file",
+   "size": 73415,
+   "modified": "2026-11-07T09:09:24-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "3a7a1f8a1b77072ea345de4f894987317ad33a54"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/DERIVADO PRÉ-FECHAMENTO — Visão de Inventário PT-BR v1.8 — 2026-09-06.md": {
+   "id": "2577173905817",
+   "type": "file",
+   "size": 53792,
+   "modified": "2026-11-07T09:51:45-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "d23c05eeba196d50881c8669d52d1ce7c4424744"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — ADM-ARQ-001 — Arquitetura Documental Mestre Oficial — AIO Money — v1.0.html": {
+   "id": "2577168673581",
+   "type": "file",
+   "size": 12191,
+   "modified": "2026-11-07T09:50:16-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b08672b8949a958a7efaeb1d6aec6bda9acf8296"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — ADM-ARQ-001 — Arquitetura Documental Mestre Oficial — AIO Money — v1.0.md": {
+   "id": "2577171556684",
+   "type": "file",
+   "size": 6162,
+   "modified": "2026-11-07T09:50:51-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "f85403dddf672246526f7795d150d1ab5514188d"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — ADM-HIS-001 — Histórico Mestre de Sugestões, Aprovações e Decisões — v1.0 — pré-Closure-Wave.html": {
+   "id": "2577172499241",
+   "type": "file",
+   "size": 11738,
+   "modified": "2026-11-07T09:53:27-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "eacf1686e6524a928e92d52105e56f45468052be"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — ADM-HIS-001 — Histórico Mestre de Sugestões, Aprovações e Decisões — v1.0 — pré-Closure-Wave.md": {
+   "id": "2577172974093",
+   "type": "file",
+   "size": 4902,
+   "modified": "2026-11-07T09:50:28-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "24f50a884ab9be2eb7a6a1bef4a56133b851d202"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.16.md": {
+   "id": "2577121959913",
+   "type": "file",
+   "size": 59191,
+   "modified": "2026-11-07T09:09:09-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "5fe88d29b4d372962163d08f3dc67136e0e40ec1"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.20.html": {
+   "id": "2577120481216",
+   "type": "file",
+   "size": 97754,
+   "modified": "2026-11-07T09:09:04-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "afc6028272c19809f55bd6051ce7c412d72d2f08"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.20.md": {
+   "id": "2577170070645",
+   "type": "file",
+   "size": 63363,
+   "modified": "2026-11-07T09:51:37-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "5965c415d5f4be51d5953b99c47ded6195d12ab9"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — ADM-REG-001 — Registro Mestre Documental Oficial — AIO Money — v1.21.md": {
+   "id": "2577168486075",
+   "type": "file",
+   "size": 65210,
+   "modified": "2026-11-07T09:53:20-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "1f5d4acd2af5f9bf03e85c347d30b08c6df0ef96"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — AIO — Painel de Execução — v0.16.md": {
+   "id": "2577172869380",
+   "type": "file",
+   "size": 6006,
+   "modified": "2026-11-07T09:50:41-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "1780bffdfc59d10acb006730ae541a30501d4565"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — AIO — Painel de Execução — v0.19.md": {
+   "id": "2577174008650",
+   "type": "file",
+   "size": 47911,
+   "modified": "2026-11-07T09:51:56-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "08844e427a4a572d1e9f1ed9908782e84e8c4855"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — RMD v1.24 PT-BR — pré-Governance-P0-Finalization — 2026-09-07.md": {
+   "id": "2577175952812",
+   "type": "file",
+   "size": 87602,
+   "modified": "2026-11-07T09:53:35-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "35e3e14f2bd21995251f0e97136b6039a68e9c95"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — RMD v1.24 — pré-registro DOCUMENT_VIEWS_SYNCED_J3 — 2026-09-07.md": {
+   "id": "2577171299588",
+   "type": "file",
+   "size": 86156,
+   "modified": "2026-11-07T09:52:42-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "d3492ef57788312b48cbffff04ae4d6d5237a1cf"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão de Inventário Atualizada — AIO Money — PT-BR — v1.7.html": {
+   "id": "2577172103665",
+   "type": "file",
+   "size": 79679,
+   "modified": "2026-11-07T09:51:40-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "eb50be50c26ec6f47868723692f82eefe9be1754"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão de Inventário Atualizada — AIO Money — PT-BR — v1.7.md": {
+   "id": "2577171092873",
+   "type": "file",
+   "size": 48920,
+   "modified": "2026-11-07T09:52:34-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "a07f5b44ac9a6bc2c550f733376ca8ff75265ab6"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão de Inventário v1.8 — pré-Context-Baseline-Remediation — 2026-09-06.html": {
+   "id": "2577169202342",
+   "type": "file",
+   "size": 87561,
+   "modified": "2026-11-07T09:50:13-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b4dcb0ddff7bc8d74f31e1221e493ae8fa4abbcc"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão de Inventário v1.8 — pré-Context-Baseline-Remediation — 2026-09-06.md": {
+   "id": "2577171654307",
+   "type": "file",
+   "size": 52008,
+   "modified": "2026-11-07T09:49:55-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "2bb694b26f12de78188481f53628a835489a7efa"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão de Inventário v1.9 — pré-Cross-View-Delta-Remediation-2026-09-07.html": {
+   "id": "2577173855452",
+   "type": "file",
+   "size": 79624,
+   "modified": "2026-11-07T09:52:28-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "c847b0192761266cfba071f452f5971564883e66"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão de Inventário v1.9 — pré-Cross-View-Delta-Remediation-2026-09-07.md": {
+   "id": "2577170317614",
+   "type": "file",
+   "size": 58120,
+   "modified": "2026-11-07T09:51:18-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "81360610611bdeb9b2151483a3ecf6c59db927d3"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão de Inventário v1.9 — pré-J3 Bootstrap Refresh — 2026-09-07.html": {
+   "id": "2577170768820",
+   "type": "file",
+   "size": 76411,
+   "modified": "2026-11-07T09:52:58-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b1a8676f3fdc886b3213cab427fc0799543cfcfa"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão de Inventário v1.9 — pré-J3 Bootstrap Refresh — 2026-09-07.md": {
+   "id": "2577168582197",
+   "type": "file",
+   "size": 55979,
+   "modified": "2026-11-07T09:52:04-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "81b5f860240819925a9cae8db8e1b017fc9ddd63"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Detalhada Atualizada — AIO Money — v1.7.md": {
+   "id": "2577171445851",
+   "type": "file",
+   "size": 60531,
+   "modified": "2026-11-07T09:51:15-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b7f05338ff8a2385de10be37f12bc6f070434f88"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Detalhada v1.10 — pré-Cross-View-Delta-Remediation-2026-09-07.html": {
+   "id": "2577172657997",
+   "type": "file",
+   "size": 87548,
+   "modified": "2026-11-07T09:51:12-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "f83f83f8220d6232769e237109bdeab64436e3ff"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Detalhada v1.10 — pré-Cross-View-Delta-Remediation-2026-09-07.md": {
+   "id": "2577171335214",
+   "type": "file",
+   "size": 68534,
+   "modified": "2026-11-07T09:52:22-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "88fea7f39c0f5e52b26ac39ea30b410eecd96390"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Detalhada v1.10 — pré-Current-State-Refresh-2026-09-07.html": {
+   "id": "2577160602267",
+   "type": "file",
+   "size": 83083,
+   "modified": "2026-11-07T09:49:58-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "e943996bc3b246895b9dc907fbe7987b939a0f02"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Detalhada v1.10 — pré-Current-State-Refresh-2026-09-07.md": {
+   "id": "2577173215144",
+   "type": "file",
+   "size": 65358,
+   "modified": "2026-11-07T09:52:10-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "a9badcb80a6236ac6ca5a3a5e83cda619dd76420"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Detalhada v1.10 — pré-J3 Cross-View Reference Hotfix — 2026-09-07.html": {
+   "id": "2577169334334",
+   "type": "file",
+   "size": 83083,
+   "modified": "2026-11-07T09:52:50-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "ac29a95f0743b8413a4bbd2c15068ae8de1e190b"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Detalhada v1.10 — pré-J3 Cross-View Reference Hotfix — 2026-09-07.md": {
+   "id": "2577171090681",
+   "type": "file",
+   "size": 65363,
+   "modified": "2026-11-07T09:52:54-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "8161cc63fb4fe8c68cff6f43c9c0ebb4edf9d7fb"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Detalhada v1.9 — pré-Context-Baseline-Remediation — 2026-09-06.html": {
+   "id": "2577168419207",
+   "type": "file",
+   "size": 77941,
+   "modified": "2026-11-07T09:52:37-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "91afe2f458bd3458c315c5d0b84f84f70b6c81fa"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Detalhada v1.9 — pré-Context-Baseline-Remediation — 2026-09-06.md": {
+   "id": "2577174585017",
+   "type": "file",
+   "size": 61217,
+   "modified": "2026-11-07T09:52:25-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "939d28905e8a23326196c050e1f14bbc0ee53431"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Macro Atualizada — AIO Money — v3.4 — pré-v3.5 — 2026-09-11.html": {
+   "id": "2577171932442",
+   "type": "file",
+   "size": 69654,
+   "modified": "2026-11-07T09:53:39-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "8387270294046a06f3f3c203fc38220a071a5f1e"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Macro Atualizada — AIO Money — v3.4 — pré-v3.5 — 2026-09-11.md": {
+   "id": "2577173744812",
+   "type": "file",
+   "size": 54373,
+   "modified": "2026-11-07T09:51:22-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "5be9eefb0ae60c1fcbf2b0bee0a997fd7829dca2"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Macro v3.3 — pré-Context-Baseline-Remediation — 2026-09-06.html": {
+   "id": "2577169398286",
+   "type": "file",
+   "size": 61639,
+   "modified": "2026-11-07T09:50:02-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "c4908dc652fa247b13c6760135b4ed3ebd8058ce"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Macro v3.4 — pré-Cross-View-Delta-Remediation-2026-09-07.html": {
+   "id": "2577171467205",
+   "type": "file",
+   "size": 68164,
+   "modified": "2026-11-07T09:51:27-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "a686800a0b6c760e9596cf474ecb02236841f34d"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Macro v3.4 — pré-Cross-View-Delta-Remediation-2026-09-07.md": {
+   "id": "2577172586344",
+   "type": "file",
+   "size": 53160,
+   "modified": "2026-11-07T09:51:33-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "da7ea15e1cb1796cc6ba3aab365ad6d547159f6d"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Macro v3.4 — pré-J3 Cross-View Reference Hotfix — 2026-09-07.html": {
+   "id": "2577170269291",
+   "type": "file",
+   "size": 66345,
+   "modified": "2026-11-07T09:53:11-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "daf12b98e69e97fcbd53b5f4f1b5008206f561bf"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTÓRICO — Visão Macro v3.4 — pré-J3 Cross-View Reference Hotfix — 2026-09-07.md": {
+   "id": "2577171832452",
+   "type": "file",
+   "size": 51706,
+   "modified": "2026-11-07T09:53:14-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "a8ba61002e2d2ea7e3138eb97e17b690dd2c1b76"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — ADM-REG-001 — Official Master Document Register — AIO Money — v1.22 — Native English.md": {
+   "id": "2577124288073",
+   "type": "file",
+   "size": 62163,
+   "modified": "2026-11-07T09:09:14-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "1b63162025b295799cda2f174024602611c6e28c"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — ADM-REG-001 — Official Master Document Register — v1.16 — Native English — historical parity 2026-09-07.md": {
+   "id": "2577167547777",
+   "type": "file",
+   "size": 56531,
+   "modified": "2026-11-07T09:51:50-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "0e8a66281aeba15b1f0221a9ba8dd851765d678e"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Detailed Product Vision v1.10 — pre-Cross-View-Delta-Remediation-2026-09-07.html": {
+   "id": "2577169664596",
+   "type": "file",
+   "size": 85555,
+   "modified": "2026-11-07T09:50:32-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "afddb445b175f920950235f4023db36763b7b2a0"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Detailed Product Vision v1.10 — pre-Cross-View-Delta-Remediation-2026-09-07.md": {
+   "id": "2577159430845",
+   "type": "file",
+   "size": 66707,
+   "modified": "2026-11-07T09:50:20-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "fb00da925f1762caa649b9eaec2267318b29281a"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Detailed Product Vision v1.10 — pre-Current-State-Refresh-2026-09-07.html": {
+   "id": "2577169874361",
+   "type": "file",
+   "size": 81180,
+   "modified": "2026-11-07T09:51:30-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "a5c3becb2f3b42a9d78aa6883e55a2ada3ae0bcc"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Detailed Product Vision v1.10 — pre-Current-State-Refresh-2026-09-07.md": {
+   "id": "2577162475139",
+   "type": "file",
+   "size": 63650,
+   "modified": "2026-11-07T09:52:01-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "22eda81bc1e84992ee87ee1eb4276da07b5e6909"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Detailed Product Vision v1.10 — pre-J3 Cross-View Reference Hotfix — 2026-09-07.html": {
+   "id": "2577170120596",
+   "type": "file",
+   "size": 81180,
+   "modified": "2026-11-07T09:51:00-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "155c6cbebb99d37c396db3a9a6dedf7f1efc631a"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Detailed Product Vision v1.10 — pre-J3 Cross-View Reference Hotfix — 2026-09-07.md": {
+   "id": "2577168344956",
+   "type": "file",
+   "size": 63651,
+   "modified": "2026-11-07T09:50:47-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b33ce724567d3bc4b15ae95c514a2d136b7dd7cf"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Detailed Product Vision — AIO Money — v1.7 — Native English.md": {
+   "id": "2577169346275",
+   "type": "file",
+   "size": 58979,
+   "modified": "2026-11-07T09:51:53-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "1d85f82014193007eb9fc2f55a251b2c5ca5f8f0"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Detailed Product Vision — AIO Money — v1.8 — Native English.md": {
+   "id": "2577172249342",
+   "type": "file",
+   "size": 59279,
+   "modified": "2026-11-07T09:50:10-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "d53a7baf222019cf41e0822021546ab94381580d"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Inventory View v1.9 Native English — pre-00-17-Parity-Hotfix — 2026-09-07.html": {
+   "id": "2577172597852",
+   "type": "file",
+   "size": 79179,
+   "modified": "2026-11-07T09:51:09-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "92673b211db7e632d144519551a26defabe141cf"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Inventory View v1.9 Native English — pre-00-17-Parity-Hotfix — 2026-09-07.md": {
+   "id": "2577173661375",
+   "type": "file",
+   "size": 57183,
+   "modified": "2026-11-07T09:50:25-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "62b6d71c991b3fa4cb4bc8dbbb0160bf01d22f96"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Inventory View v1.9 — pre-Cross-View-Delta-Remediation-2026-09-07.html": {
+   "id": "2577175991299",
+   "type": "file",
+   "size": 76465,
+   "modified": "2026-11-07T09:53:30-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "82f3da096eacd7898fc771ce71bf0f7827812b48"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Inventory View v1.9 — pre-Cross-View-Delta-Remediation-2026-09-07.md": {
+   "id": "2577176056349",
+   "type": "file",
+   "size": 55330,
+   "modified": "2026-11-07T09:53:24-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "8e5cc3ede01348afff99d45295d610a4ce465d31"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Macro Vision v3.4 — pre-Cross-View-Delta-Remediation-2026-09-07.html": {
+   "id": "2577171992814",
+   "type": "file",
+   "size": 64904,
+   "modified": "2026-11-07T09:53:03-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "562c0cc9a7919fd660dcd2cb73cb4a3cb5a6984f"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Macro Vision v3.4 — pre-Cross-View-Delta-Remediation-2026-09-07.md": {
+   "id": "2577171695327",
+   "type": "file",
+   "size": 49966,
+   "modified": "2026-11-07T09:52:19-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "dd4c6cae95d54dd200077e5e5ab672b7d78c029e"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — RMD v1.24 Native English — pre-DOC12-Canonical-Consolidation — 2026-09-07.md": {
+   "id": "2577114165186",
+   "type": "file",
+   "size": 90578,
+   "modified": "2026-11-07T09:09:19-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "be815bbb5c01e9600631f071a699fd791de26e9f"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — RMD v1.24 Native English — pre-DOCUMENT_VIEWS_SYNCED_J3 registration — 2026-09-07.md": {
+   "id": "2577173776022",
+   "type": "file",
+   "size": 81369,
+   "modified": "2026-11-07T09:53:44-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "aba0d167e2bd2e9dfff6c6804b666fdd19d89460"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — RMD v1.24 Native English — pre-Governance-P0-Finalization — 2026-09-07.md": {
+   "id": "2577173656252",
+   "type": "file",
+   "size": 82733,
+   "modified": "2026-11-07T09:52:15-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "71a1a08a65216df718275c2816fff32faec88774"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Updated Inventory View v1.9 — pre-J3 Bootstrap Refresh — 2026-09-07.html": {
+   "id": "2577169415786",
+   "type": "file",
+   "size": 73287,
+   "modified": "2026-11-07T09:50:36-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "251845b146c8f61361dbdb1ec114815106982f9f"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Updated Inventory View v1.9 — pre-J3 Bootstrap Refresh — 2026-09-07.md": {
+   "id": "2577168184370",
+   "type": "file",
+   "size": 53215,
+   "modified": "2026-11-07T09:52:47-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "218546a5110b10149c01f0b18b81c566e18d7a77"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Updated Macro Vision v3.4 — pre-J3 Cross-View Reference Hotfix — 2026-09-07.html": {
+   "id": "2577173108704",
+   "type": "file",
+   "size": 63085,
+   "modified": "2026-11-07T09:53:07-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "5197a5cf7b6b1acafd743dcf793f2d26434fe991"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/99 — Arquivo & Histórico/HISTORY — Updated Macro Vision v3.4 — pre-J3 Cross-View Reference Hotfix — 2026-09-07.md": {
+   "id": "2577169970161",
+   "type": "file",
+   "size": 48539,
+   "modified": "2026-11-07T09:50:44-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "b57de2e78d2fd5cd82bb3877c5858b58357b6286"
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/01 — Base Oficial & Evidências": {
+   "id": "435413596257",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:44-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/02 — Pesquisa & Benchmarking": {
+   "id": "435413636650",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:46-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/03 — Prop Web — Atual": {
+   "id": "435415283031",
+   "type": "folder",
+   "size": 1564,
+   "modified": "2026-11-07T09:58:50-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/04 — Painel de Execução — Atual": {
+   "id": "435413464648",
+   "type": "folder",
+   "size": 61661,
+   "modified": "2026-11-07T09:59:03-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/05 — Workspace Legado — Central & Protótipo": {
+   "id": "435415120307",
+   "type": "folder",
+   "size": 1897,
+   "modified": "2026-11-07T09:59:11-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/06 — Base de URLs": {
+   "id": "435413266826",
+   "type": "folder",
+   "size": 12968,
+   "modified": "2026-11-07T09:58:56-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/07 — Fast Read Cache": {
+   "id": "435413541152",
+   "type": "folder",
+   "size": 25604,
+   "modified": "2026-11-07T09:59:00-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/03 — Decision Intelligence & Benchmarks/AIO DIS — cbc8371a Fresh Run — 89 Golden Tests — 2026-09-07.txt": {
+   "id": "2577123215661",
+   "type": "file",
+   "size": 20698,
+   "modified": "2026-11-07T09:08:19-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "7c96e33899be8ddab43655e6866fa9f1941619ae"
+  },
+  "/01 — AIO — Operação & Sistemas/03 — Decision Intelligence & Benchmarks/AIO DIS — Harness Semantic Equivalence Gate v1 — 2026-09-07.txt": {
+   "id": "2577121751875",
+   "type": "file",
+   "size": 1357,
+   "modified": "2026-11-07T09:08:15-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "2468233f18344e191a858efc6c7020a52a1df8d2"
+  },
+  "/01 — AIO — Operação & Sistemas/03 — Decision Intelligence & Benchmarks/AIO DIS — Reconstructed Equivalent Harness v1 — 2026-09-07.txt": {
+   "id": "2577112849894",
+   "type": "file",
+   "size": 6149,
+   "modified": "2026-11-07T09:08:24-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "ad33281e45f5e3c8bfca30f935c49828c5021260"
+  },
+  "/01 — AIO — Operação & Sistemas/04 — Jarvis & Agentes/01 — Jarvis v2.0 — Staging S1 — 2026-09-06": {
+   "id": "435414779934",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:37-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/05 — Governança Operacional/canonical-documentation-closure-reopen-after-DOC16.md": {
+   "id": "2577113322330",
+   "type": "file",
+   "size": 1084,
+   "modified": "2026-11-07T09:08:05-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "1db74f75d390b0b2e4bc1c299c8a3af8e8bcffb6"
+  },
+  "/01 — AIO — Operação & Sistemas/05 — Governança Operacional/DOC16-recovery-lane-report.md": {
+   "id": "2577122365936",
+   "type": "file",
+   "size": 1740,
+   "modified": "2026-11-07T09:08:10-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "9ff36bbcf704dfb275f482b214ca9e1b364b7c07"
+  },
+  "/01 — AIO — Operação & Sistemas/05 — Governança Operacional/DOC16-v1.1-v1.2-semantic-diff.md": {
+   "id": "2577122749471",
+   "type": "file",
+   "size": 1453,
+   "modified": "2026-11-07T09:07:55-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "eca20596d0501eb24d3ab79ce7fa8dd0a30d946a"
+  },
+  "/01 — AIO — Operação & Sistemas/05 — Governança Operacional/DOC16-v1.2-PT-EN-parity-audit.md": {
+   "id": "2577113792493",
+   "type": "file",
+   "size": 1663,
+   "modified": "2026-11-07T09:08:00-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "7ba5e5d68cbe9e1f3d0bb9f67cef0b775ef2cc4b"
+  },
+  "/01 — AIO — Operação & Sistemas/06 — AIO Second Brain — Segundo Cérebro/AIO_Second_Brain_Source_Matrix_v0.1.html": {
+   "id": "2577112732434",
+   "type": "file",
+   "size": 17857,
+   "modified": "2026-11-07T09:08:34-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "dd85026090f3312cb05768349d9961c28f9cd299"
+  },
+  "/01 — AIO — Operação & Sistemas/06 — AIO Second Brain — Segundo Cérebro/AIO_Second_Brain_Source_Matrix_v0.1.md": {
+   "id": "2577112268926",
+   "type": "file",
+   "size": 8212,
+   "modified": "2026-11-07T09:08:29-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "a1222f1cafe14e3d6087612f81553176b421031a"
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/01 — Prop Web — Snapshots": {
+   "id": "435413622937",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:39-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/02 — Painel de Execução — Versões": {
+   "id": "435413401641",
+   "type": "folder",
+   "size": 211818,
+   "modified": "2026-11-07T09:58:45-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/02 — HUMANOVA — Projeto Oficial/03 — HUMANOVA — v3.6.0/CHECKLIST-DE-RELEASE-V3.6.0.md": {
+   "id": "2577111639904",
+   "type": "file",
+   "size": 815,
+   "modified": "2026-11-07T09:08:58-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "f72e8c4b882076def58f7f3e3e8f6aa07f7cb295"
+  },
+  "/02 — HUMANOVA — Projeto Oficial/03 — HUMANOVA — v3.6.0/HUMANOVA-AUDITORIA-TECNICA-GLOBAL-V3.6.0-2026-10-28.md": {
+   "id": "2577121940734",
+   "type": "file",
+   "size": 10170,
+   "modified": "2026-11-07T09:08:44-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "15ee47d7997a51288934d6cabefb5415e3cb1e28"
+  },
+  "/02 — HUMANOVA — Projeto Oficial/03 — HUMANOVA — v3.6.0/HUMANOVA-PROMPT-MASTER-V3.6.0-COMPLETO.md": {
+   "id": "2577121235297",
+   "type": "file",
+   "size": 72181,
+   "modified": "2026-11-07T09:08:50-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "bcb9390ecd23e96ce3fdc0e899e60378eb83e2c2"
+  },
+  "/02 — HUMANOVA — Projeto Oficial/03 — HUMANOVA — v3.6.0/HUMANOVA-V3.6.0-REGISTRO-DE-EXECUCAO-DAS-CORRECOES-2026-10-28.md": {
+   "id": "2577112933348",
+   "type": "file",
+   "size": 1593,
+   "modified": "2026-11-07T09:08:39-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "a7e052cd63d5e0de8aa18605976830a433d30750"
+  },
+  "/02 — HUMANOVA — Projeto Oficial/03 — HUMANOVA — v3.6.0/HUMANOVA-V3.6.0-REGISTRO-OFICIAL-DE-RELEASE-E-GOVERNANCA.md": {
+   "id": "2577123871148",
+   "type": "file",
+   "size": 2032,
+   "modified": "2026-11-07T09:08:54-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "0f0c13ae474c92bcdafbe3a112ae725e004a2edb"
+  },
+  "/01 — AIO Money — Projeto Oficial — PT-BR/02 — Pesquisa & Benchmarking/01 — Jarvis — Futuro Produto/jarvis-futuro-produto.md": {
+   "id": "2577174546770",
+   "type": "file",
+   "size": 1839,
+   "modified": "2026-11-07T09:59:07-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "cfcdeae34f236b8fc2b626121e51fcba652dea02"
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/01 — Base Oficial & Evidências/00 — Revisão de Proveniência": {
+   "id": "435413629797",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:44-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/02 — Pesquisa & Benchmarking/01 — Jurisdiction & Primary Authority Map": {
+   "id": "435412950936",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:46-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/03 — Prop Web — Atual/AIO Prop Web — Canonical Reconciliation Wave v1 — READBACK — HOLD — 2026-09-07.md": {
+   "id": "2577174253970",
+   "type": "file",
+   "size": 1564,
+   "modified": "2026-11-07T09:58:50-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "4dec0405c8e4c0877161c7ac8dd88636568ad737"
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/04 — Painel de Execução — Atual/AIO — Painel de Execução.html": {
+   "id": "2577179188125",
+   "type": "file",
+   "size": 61661,
+   "modified": "2026-11-07T09:59:02-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "94e4c5b382198b1c8b018b75d989b7b8d8b84089"
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/05 — Workspace Legado — Central & Protótipo/01 — Protótipo Web": {
+   "id": "435413382330",
+   "type": "folder",
+   "size": 1897,
+   "modified": "2026-11-07T09:59:11-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/06 — Base de URLs/aio-prop-intelligence-sites-225-2026-08-31.json": {
+   "id": "2577174292370",
+   "type": "file",
+   "size": 7048,
+   "modified": "2026-11-07T09:58:53-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "115533c5cec39d7af1a22aee402d09d5227bcd1a"
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/06 — Base de URLs/aio-prop-intelligence-sites-225-2026-08-31.md": {
+   "id": "2577179377986",
+   "type": "file",
+   "size": 5920,
+   "modified": "2026-11-07T09:58:56-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "ba55111a05f0ef7e71f6722d1e056065352482db"
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/07 — Fast Read Cache/aio-fast-read-cache-manifest-v1.json": {
+   "id": "2577168116445",
+   "type": "file",
+   "size": 25604,
+   "modified": "2026-11-07T09:58:59-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "621391411456410baf3795bffbdc77e7ac62e99c"
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/02 — Painel de Execução — Versões/HISTÓRICO — AIO Painel de Execução — v0.23.html": {
+   "id": "2577181149496",
+   "type": "file",
+   "size": 38569,
+   "modified": "2026-11-07T09:58:35-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "45566e6a9d82327d1a92731e3ba8d39c613a182d"
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/02 — Painel de Execução — Versões/HISTÓRICO — AIO Painel de Execução — v0.24.html": {
+   "id": "2577175232756",
+   "type": "file",
+   "size": 42255,
+   "modified": "2026-11-07T09:58:27-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "23ecdefd4fdf782167637431667b82f6fdcd2112"
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/02 — Painel de Execução — Versões/HISTÓRICO — AIO Painel de Execução — v0.25.html": {
+   "id": "2577175746052",
+   "type": "file",
+   "size": 51933,
+   "modified": "2026-11-07T09:58:38-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "e4064690b4350b0abb0e1d5dbfdce3fcfd16c83b"
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/02 — Painel de Execução — Versões/HISTÓRICO — AIO — Painel de Execução — v0.17 — Vision Agent Telemetry.html": {
+   "id": "2577169079939",
+   "type": "file",
+   "size": 5014,
+   "modified": "2026-11-07T09:58:20-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "530b18cb215df038462447c0bad234d852ff08b6"
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/02 — Painel de Execução — Versões/HISTÓRICO — AIO — Painel de Execução — v0.18 — Reestruturação Executiva.html": {
+   "id": "2577175282997",
+   "type": "file",
+   "size": 13381,
+   "modified": "2026-11-07T09:58:32-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "d0d88861846dacf41100becd244bd476cf1673a1"
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/02 — Painel de Execução — Versões/HISTÓRICO — AIO — Painel de Execução — v0.20 — Agent Observatory.html": {
+   "id": "2577175955723",
+   "type": "file",
+   "size": 13151,
+   "modified": "2026-11-07T09:58:45-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "2adc2efb5ba6ebd459b03bc19cf5c0d92d283e95"
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/02 — Painel de Execução — Versões/HISTÓRICO — AIO — Painel de Execução — v0.21.html": {
+   "id": "2577174541421",
+   "type": "file",
+   "size": 19744,
+   "modified": "2026-11-07T09:58:23-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "32512aa6a8535a640a8a45f2e1c70738e7c526e7"
+  },
+  "/01 — AIO — Operação & Sistemas/99 — Arquivo Histórico Operacional/02 — Painel de Execução — Versões/HISTÓRICO — AIO — Painel de Execução — v0.22.html": {
+   "id": "2577169755659",
+   "type": "file",
+   "size": 27771,
+   "modified": "2026-11-07T09:58:42-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "cbb39813cda42fe4b0d1b19236296e183f8ccece"
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/05 — Workspace Legado — Central & Protótipo/01 — Protótipo Web/99 — Histórico": {
+   "id": "435413589339",
+   "type": "folder",
+   "size": 0,
+   "modified": "2026-11-07T09:07:50-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": null
+  },
+  "/01 — AIO — Operação & Sistemas/01 — AIO Prop Intelligence/05 — Workspace Legado — Central & Protótipo/01 — Protótipo Web/README — AIO Prop Intelligence — Protótipo Web.md": {
+   "id": "2577180820252",
+   "type": "file",
+   "size": 1897,
+   "modified": "2026-11-07T09:59:10-08:00",
+   "created": null,
+   "etag": "0",
+   "sha1": "e395b23b7a553297cd3e11a6f5b615e54442826f"
+  }
+ }
+}

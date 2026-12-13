@@ -1,0 +1,548 @@
+# 03 — AIO DIGITAL OFFICE
+
+---
+
+### Contexto para LLM
+
+- **Objetivo:** concentrar arquitetura, entrega e skills do AIO Digital Office.
+- **Estado atual:** hub com o portfólio de skills/specs do office após a realocação de 2026-11-18.
+- **Decisões:** skills e specs vivem aqui; duplicatas de título foram renomeadas.
+- **Próximos passos:** revisar itens DRAFT e preencher Tags/Status.
+- **Links:** HUB — ARQUITETURA & ENTREGA, DPF, NS-1.4.
+[NS-ID]        CT-03
+[NS-VERSAO]    v1.0
+[NS-ESTADO]    vigente
+[NS-DONO]      responsável do workspace
+[NS-ORIGEM]    Genspark Super Agent | 2026-11-07T17:41:40-04:00 | 1e38d3cb
+[NS-SUBSTITUI] —
+[NS-ONDE]      raiz
+[NS-HASH]      2c803b56f65f43526b1048009b3672ac9665b4e1c0ec46e2736c32427f9471b9
+
+---
+
+**Regra de entrada:** antes de escrever nesta área, leia `00 > NS-COMO-USAR`, `00 > NS-TAXONOMIA` e `00 > NS-LOCK`. Nome no padrão `TIPO-NNN — Título — vX.Y`, bloco de identidade no topo e uma linha em `00 > NS-LOCK > NS-LOG-DE-INGESTAO`. Se não souber onde vai, use `11 — CAIXA DE ENTRADA`.
+
+## Registro de recuperação documental — 2026-11-11
+
+O conteúdo consolidado do AIO Digital Office recuperado nesta rodada está registrado em AIO-DOC-RECOVERY-001 — Registro Consolidado de Recuperação Documental — v0.1.
+
+O registro reúne fontes institucionais, arquitetura de sete níveis, 14 módulos, classificação de componentes/redes/recursos/serviços/processos, fontes técnicas, maturidade, problemas de navegação e lacunas identificadas. Não substitui fontes canônicas e não declara implementação ou auditoria integral concluída.
+
+## Sincronização documental com GitHub — 2026-12-06
+
+**Registro:** AIO-DOC-SYNC-RECON-001
+**Estado:** EM ANDAMENTO — primeira e segunda rodadas de exportação documental concluídas; reconciliação integral pendente.
+**Autorização:** CEO — autorização expressa recebida em 2026-12-06 para aplicar a sincronização documental em modo manual, aditivo e rastreável.
+
+### Destino de engenharia
+
+- Repositório: wfjajara/aio-digital-office
+- Branch de trabalho: docs/cross-repository-reconciliation-2026-12-06
+- Manifesto de fontes: manifest.reconciliation-2026-12-06.json
+- Addendum 02: lote ampliado de exportação
+### Cobertura registrada nesta rodada
+
+- Notion: 16 snapshots selecionados de governança, arquitetura, padrões, decisões, UAA, Visual Atlas, MMI, aprovações e registros de módulos.
+- Dropbox: 5 snapshots, incluindo auditoria de fonte, inventário histórico, arquitetura institucional e diretriz estratégica.
+- Box: 5 snapshots, incluindo reconciliação, Skills Visual Atlas/UAA/GitHub OpenBot e padrão editorial.
+- Box: inventário de 79 itens do diretório canônico; 5 conteúdos foram exportados e os demais permanecem apenas inventariados.
+- Dropbox: busca escopada retornou 67 itens; o resultado não equivale a listagem recursiva completa.
+### Regras preservadas
+
+1. Notion continua sendo a fonte de autoridade para decisões e governança.
+1. Dropbox continua sendo o repositório documental primário.
+1. Box continua sendo repositório complementar/arquivo.
+1. GitHub recebe snapshots versionados para consumo de engenharia; a cópia não altera a aprovação da fonte.
+1. APROVADO, IMPLEMENTADO, TESTADO, VERIFICADO e SINCRONIZADO são estados independentes.
+1. Não houve alteração de conteúdo nas fontes Notion, Dropbox ou Box.
+1. Não houve alteração em `main`, merge, deploy, execução de workflow agendado ou ativação de integração.
+1. A divergência entre `config/document-sync.yaml` e `docs/sources/manifest.json` continua pendente de reconciliação controlada.
+### Próxima etapa
+
+Completar o inventário de descendentes e databases do Notion, reconciliar recursivamente o Dropbox, revisar o conteúdo dos 79 itens do Box após deduplicação e comparar as fontes com os snapshots já existentes no GitHub. A sincronização integral ainda NÃO está concluída.
+
+## Atualização de sincronização documental — lote Box — 2026-12-06
+
+**Registro:** AIO-DOC-SYNC-RECON-001 — Addendum 04/05
+
+- O inventário do Box foi atualizado para 79 itens no diretório canônico.
+- 29 documentos selecionados do Box foram exportados para o GitHub; 24 foram adicionados nesta rodada e todos tiveram readback de destino confirmado.
+- 50 itens do Box permanecem somente inventariados, aguardando classificação, deduplicação e eventual leitura de conteúdo.
+- O manifesto atualizado registra 50 snapshots de origem: Notion 16, Dropbox 5 e Box 29.
+- O repositório GitHub permanece na branch de trabalho; `main` não foi alterada.
+- As fontes originais do Notion, Dropbox e Box permanecem sem alterações de conteúdo.
+- A sincronização integral continua NÃO CONCLUÍDA.
+Referências:
+
+- Manifesto v2 — 50 snapshots
+- Inventário Box v2 — 79 itens
+- Addendum 04 — expansão Box
+## Atualização — expansão Dropbox e manifesto v4 — 2026-12-06
+
+- Mais 10 documentos do Dropbox foram exportados e tiveram readback confirmado no GitHub.
+- O total consolidado passou a 60 snapshots de origem: Notion 16, Dropbox 15 e Box 29.
+- A busca escopada do Dropbox retornou 67 itens; 15 conteúdos foram exportados e 52 permanecem para classificação/leitura.
+- O manifesto consolidado atual é manifest.reconciliation-2026-12-06.v4.json.
+- A versão v3 do manifesto foi preservada como histórico; a v4 corrige a lista de artefatos, incluindo os 24 itens adicionais do Box.
+- A sincronização integral permanece NÃO CONCLUÍDA. Não houve alteração de arquivos-fonte no Dropbox/Box, nem alteração da branch main.
+## Atualização — expansão Notion — 2026-12-06
+
+- Mais 10 páginas canônicas do Notion foram exportadas para o GitHub e tiveram readback confirmado.
+- O conjunto selecionado agora contém 70 snapshots: Notion 26, Dropbox 15 e Box 29.
+- Foram incluídos registros de autoridade, Tool Freedom, posicionamento do Atlas, contratos técnicos, arquitetura do Hub, organização de agentes, arquitetura de dados, contratos de integração, índice de Digital Ops e matriz de ownership.
+- Manifesto consolidado atual: manifest.reconciliation-2026-12-06.v5.json.
+- A seleção ainda não representa exportação integral de todas as páginas descendentes e databases do Notion.
+## Entrada de contexto para Orca Dev — 2026-12-06
+
+Foi criado e conferido no GitHub o guia ORCA-DEV-CONTEXT-AND-APPROVAL-READING-GUIDE.
+
+O guia direciona o Orca ao manifesto v5 e aos documentos de governança, define como distinguir PROPOSTO, DRAFT, APROVADO, IMPLEMENTADO, TESTADO, VERIFICADO e SINCRONIZADO, e estabelece limites para não executar automações, integrações, merges ou deploys sem autorização específica.
+
+Estado do pacote documental: 70 snapshots selecionados, com readback de destino; sincronização integral ainda não concluída.
+
+## Continuidade da sincronização GitHub — auditoria de conexão — 2026-12-06
+
+**Registro GitHub:** AIO-DOC-SYNC-RECON-001 — Addendum 10
+
+- O inventário da conexão GitHub retornou 7 repositórios privados acessíveis no owner `wfjajara`: `aio-digital-office`, `aio-hub`, `aio-visual-atlas`, `gpt-openbot-bridge`, `aio.io`, `aiomoney` e `aio-prop-control-plane-dev`. A classificação de escopo e as exclusões estão detalhadas no Addendum 10; o resultado não abrange contas/organizações não acessíveis.
+- O inventário de branches foi apenas parcial: as buscas retornaram cursores e a continuação não trouxe resultados. Não declarar inventário completo de branches/tags/PRs.
+- O manifesto v5 foi validado estruturalmente: 70 entradas (Notion 26, Dropbox 15, Box 29), sem IDs de origem ou caminhos de destino duplicados. Isso não prova paridade integral dos conteúdos.
+- Addendum 10 foi criado na branch de reconciliação, commit `719c56bc3a90106151204d0f080c92601f161f72`, e o readback do arquivo foi confirmado.
+- Comparação mais recente observada: branch `docs/cross-repository-reconciliation-2026-12-06` com 188 commits à frente e 0 atrás de `main`; base `ae1f0ba72325af529627b6744a2cc0da3ee4f722`. O Addendum 10 preserva a leitura anterior de 154 à frente no momento daquela observação; esta diferença de contagem deve ser reconciliada no próximo checkpoint.
+- PR #1 é uma proposta separada de README, DRAFT/OPEN/UNMERGED e reportada como não mergeável; não representa a branch de reconciliação.
+- O workflow `.github/workflows/document-sync.yml` está ACTIVE no GitHub (ID 443178815), contém agendamento `0 6 * * *` UTC e permissão `contents: write`. O Agent Operating Guide estabelece modo manual/documental sem automação em segundo plano. O workflow não foi executado nem desativado. A divergência entre configuração e manifesto também permanece aberta. Alterar/desativar o workflow aguarda direção explícita do CEO.
+- Não foram retornados status checks nem execuções push para o head observado; nenhum teste foi executado nesta rodada. Merge e deploy não realizados.
+**Estado:** inventário da conta IMPLEMENTADO como registro documental; Addendum 10 READBACK VERIFICADO; manifesto v5 estruturalmente CHECKED; paridade integral NOT VERIFIED; branch inventory PARTIAL; workflow ativo em conflito com o modo operacional, BLOQUEIO ABERTO; testes NOT RUN; merge NOT PERFORMED.
+
+**Próximas ações:** completar inventário de branches/tags/PRs/workflows por repositório; reconciliar README e inventário institucional; concluir revisão de fontes Notion/Dropbox/Box; resolver o conflito do workflow antes de qualquer execução automatizada.
+
+## Continuidade GitHub — reconciliação complementar Dropbox — 2026-12-06
+
+**Evidência:** AIO-DOC-SYNC-RECON-001 — Addendum 11
+
+- Cinco documentos adicionais foram buscados diretamente no Dropbox e comparados com os destinos no GitHub. Os cinco readbacks confirmaram a presença integral do texto extraído.
+- Quatro arquivos já existiam na branch, mas não estavam registrados no manifesto v5; foram preservados e registrados. Um novo arquivo foi criado nesta rodada.
+- Manifesto v7: 75 registros, distribuídos em Notion 26, Dropbox 20 e Box 29; JSON lido novamente, parseado e sem IDs de origem ou caminhos duplicados.
+- Inventário Dropbox v3: 67 resultados da busca delimitada; 17 marcados como exportados/readback-verificados e 50 ainda inventariados sem revisão de conteúdo. Três dos 20 registros Dropbox do manifesto consolidado vêm de fontes fora desse conjunto específico de 67 resultados; por isso os totais não devem ser subtraídos diretamente.
+- Addendum 11 foi corrigido em commit posterior para remover uma frase editorial ambígua; readback confirmou a correção.
+- Estados originais dos documentos foram preservados. Pesquisa documental não foi promovida a validação de mercado; pacote QA preparado não foi tratado como executado; matriz arquitetural documental não foi tratada como implementação operacional.
+- Nenhum original do Dropbox foi modificado; nenhuma automação, teste de aplicação, merge ou deploy foi executado.
+**Estado:** 5 fontes CONTENT-READBACK-VERIFIED; manifesto v7 STRUCTURE-VERIFIED; inventário Dropbox v3 READBACK-VERIFIED; paridade integral NOT VERIFIED; 50 itens Dropbox e 50 itens Box ainda aguardam revisão/classificação de conteúdo; workflow agendado permanece ativo e em conflito com o modo manual/documental.
+
+## Checkpoint adicional — concorrência de escrita na branch — 2026-12-06
+
+- Durante a conferência de um candidato de duplicidade Dropbox/Box, foi identificada atividade concorrente na mesma branch de reconciliação. O head mudou entre leituras e o GitHub retornou conflito HTTP 409 ao tentar criar a próxima versão do manifesto.
+- A leitura mais recente da branch retornou head `70c3290ef65bce7bda085c473a070fe655f27920`, commit `docs: export Dropbox source snapshot`, que adicionou outro arquivo em `docs/sources/dropbox/full-export/`.
+- A branch não está protegida. As contagens de commits à frente de `main` variaram entre leituras sucessivas; não usar uma contagem anterior como estado atual.
+- O manifesto v8, inventário v4 e Addendum 12 **não foram gravados**: a tentativa falhou antes de qualquer confirmação de commit. O último manifesto confirmado por readback continua sendo v7 (75 registros).
+- O Dropbox ID `id:R0dSpLSZfuUAAAAAAAAPFg` tem snapshot existente no GitHub e readback de conteúdo confirmado. Foi localizado um possível correspondente Box ID `2595162208404`; a comparação textual direta não confirmou equivalência. Manter ambos preservados e classificar como POTENTIAL DUPLICATE até revisão normalizada.
+- Para evitar sobrescrever ou disputar alterações de outro processo, novas gravações na branch ficam pausadas até reconciliar o head mais recente. A leitura e verificação permanecem permitidas.
+**Estado:** branch com escrita concorrente; último head observado `70c3290ef65bce7bda085c473a070fe655f27920`; última versão de manifesto confirmada v7; próxima atualização de inventário/manifesto aguardando reconciliação do head.
+
+## Auditoria read-only do trabalho do Orca/Copilot — 2026-12-06
+
+**Origem:** confirmação do CEO nesta conversa e inspeção read-only do GitHub em 2026-12-06.
+**Estado da atividade:** EM ANDAMENTO — auditoria do estado do trabalho do Orca concluída nesta rodada; reconciliação integral continua aberta.
+
+### Contexto informado pelo CEO
+
+O CEO informou que o Orca, usando o GitHub Copilot e os recursos gratuitos disponíveis na conta, realizou trabalho útil de integração e documentação, incluindo atividades relacionadas ao Notion e Dropbox. O limite de créditos gratuitos foi atingido e interrompeu a continuidade. Algumas tarefas foram concluídas e outras ficaram parciais. Esse relato é contexto fornecido pelo CEO; o consumo de créditos e a lista completa de tarefas do Orca não foram auditados diretamente.
+
+### Evidências verificadas no GitHub
+
+- Branch de trabalho localizada: `docs/cross-repository-reconciliation-2026-12-06`, no repositório `wfjajara/aio-digital-office`.
+- Comparação atual consultada entre `main` e a branch: branch com **252 commits à frente e 0 atrás** de `main`. Essa contagem é a observada nesta consulta e pode mudar com novos commits.
+- Commit `70c3290ef65bce7bda085c473a070fe655f27920`, mensagem `docs: export Dropbox source snapshot`, foi recuperado. O GitHub atribui author e committer ao login `wfjajara`. O diff confirma a criação de `docs/sources/dropbox/full-export/R0dSpLSZfuUAAAAAAAAPGg.md`.
+- O arquivo foi lido de volta na branch e contém o snapshot Dropbox com source ID `id:R0dSpLSZfuUAAAAAAAAPGg`, nome original “AIO — Arquivo Histórico — AIO-DOC-RECOVERY-v0.1 — Parte 2 de 3 — 2026-11-23.paper”. O conteúdo registra 695 linhas adicionadas no commit. O original é referido como preservado no Box.
+- Manifesto consolidado `manifest.reconciliation-2026-12-06.v7.json` foi lido de volta: 75 registros (Notion 26, Dropbox 20, Box 29). O novo source ID `...APGg` não consta entre os registros de Dropbox desse manifesto; portanto o snapshot foi encontrado no GitHub, mas sua inclusão no manifesto permanece PENDENTE.
+- Addendum 10 e Addendum 11 foram lidos de volta na branch. Preservam as limitações anteriores: inventário de branches parcial, 50 itens do inventário escopado Dropbox sem exportação/conferência de conteúdo, 50 itens Box inventory-only, cobertura Notion seletiva e paridade integral não verificada.
+### Divergência de configuração identificada — não alterada
+
+Na branch `main`, a definição de `.github/workflows/document-sync.yml` contém agendamento diário `0 6 * * *` UTC, `workflow_dispatch`, permissão `contents: write`, execução de `scripts/sync_documents.py` e push de snapshots. A configuração `config/document-sync.yaml` habilita Notion e Dropbox e desabilita Box e Google Drive. Já o arquivo `docs/sources/manifest.json` lido na branch de reconciliação declara Dropbox, Box e Google Drive como disabled e apenas um documento Notion como synced. A divergência entre configuração e manifesto permanece aberta.
+
+O workflow conflita com o modo manual/documental estabelecido no Agent Operating Guide. Nesta auditoria, nenhum workflow foi executado, despachado, desativado ou editado. A alteração de configuração continua aguardando autorização específica.
+
+### Disposição e próximos passos
+
+1. Preservar os commits e arquivos criados pelo Orca; não tratá-los como interferência desconhecida.
+1. Registrar o snapshot `...APGg` no próximo manifesto/inventário somente após reconciliar o head atual e verificar se o Orca concluiu novas gravações.
+1. Comparar os artefatos do Orca com as fontes Notion/Dropbox/Box e classificar cada tarefa como concluída, parcial ou pendente, sempre com readback.
+1. Continuar a auditoria de paridade sem sobrescrever arquivos, disputar commits ou executar sincronização automática.
+1. Manter merge para `main`, testes e deploy separados; nenhum deles foi realizado nesta rodada.
+**Estados:** auditoria read-only IMPLEMENTED; commit e arquivo `...APGg` READBACK-VERIFIED; inclusão do novo snapshot no manifesto PENDENTE; paridade integral NOT VERIFIED; testes NOT RUN; workflow não executado nem alterado; merge NOT PERFORMED; deploy NOT PERFORMED.
+
+## Correção de trilha — Addendum 12 gravado em main por engano — 2026-12-06
+
+**Ocorrência:** durante a criação do Addendum 12, a chamada de criação do arquivo foi enviada sem o parâmetro de branch. A ferramenta usa a branch padrão quando esse parâmetro é omitido. A leitura posterior confirmou que o arquivo foi criado em `main`, e não na branch de reconciliação.
+
+- Commit: `6296f891f4725195623e5180ccb51c80a5b8838f`
+- Arquivo: `docs/governance/AIO-DOC-SYNC-RECON-001_ADDENDUM-12_historical-dropbox-archive-reconciliation_2026-12-06.md`
+- Readback em `main`: confirmado.
+- Readback na branch de reconciliação: arquivo não encontrado.
+- Comparação posterior: branch de reconciliação 254 commits à frente e 1 atrás de `main`; a diferença atrás corresponde ao commit acima observado nesta comparação.
+**Classificação:** alteração acidental em `main` durante a documentação. Não foi merge da branch de reconciliação e não alterou os arquivos de fonte nem o workflow. A existência do arquivo em `main` foi confirmada.
+
+**Contenção:** nenhuma tentativa de apagar, reverter, cherry-pick, merge ou sobrescrever foi realizada. A correção exige decisão explícita do CEO sobre preservar o registro em `main`, revertê-lo ou reconciliar a branch de trabalho com esse commit. Até essa decisão, suspender novas escritas GitHub que dependam da paridade entre branches; manter apenas inspeção read-only.
+
+**Estado:** Addendum 12 IMPLEMENTED em `main` e readback VERIFIED; publicação em `main` não foi intencionalmente autorizada para esta etapa; correção/regularização AGUARDANDO DECISÃO DO CEO. Os oito snapshots Dropbox, manifesto v8 e inventário v4 permanecem gravados na branch de reconciliação e readback-verificados.
+
+## Continuidade da reconciliação — auditoria Box e Dropbox — 2026-12-06
+
+**Estado:** EM ANDAMENTO — auditoria somente leitura; gravações GitHub continuam suspensas até decisão do CEO sobre o commit Addendum 12 em main.
+
+### Agent Operating Guide e método
+
+- Agent Operating Guide v0.0.6 consultado nesta retomada. Modo vigente: manual/documental; nenhuma automação, sincronização em segundo plano ou workflow foi executado.
+- Skill Notion Knowledge Capture aplicada para preservar este checkpoint em modo append-only.
+- Nenhum arquivo-fonte foi alterado no Dropbox ou Box. Nenhum arquivo, manifesto ou inventário foi gravado no GitHub nesta etapa.
+### Box — reconciliação de presença e conteúdo
+
+Fontes conferidas:
+
+- Inventário: box-canonical-folder-inventory_2026-12-06.v3.json
+- Manifesto: manifest.reconciliation-2026-12-06.v8.json
+- Diretório de snapshots: docs/sources/box/full-export
+Resultados:
+
+- Inventário Box v3 contém 79 arquivos.
+- 29 fontes Box estão registradas no Manifest v8 e permanecem preservadas em `docs/sources/box/`.
+- Foram encontrados 49 snapshots adicionais, identificados por Box File ID, em `docs/sources/box/full-export/`. Esses 49 IDs não se sobrepõem aos 29 IDs Box já registrados no Manifest v8.
+- Os 49 snapshots adicionais foram comparados individualmente com o conteúdo extraído dos respectivos arquivos originais no Box. Em todos os 49 casos, o texto integral extraído da origem está contido no arquivo de destino do GitHub, acompanhado de cabeçalho/metadados do snapshot. Resultado desta rodada: 49/49 conteúdo correspondente e destino existente.
+- Um único item do inventário não foi localizado entre os 29 registros do manifesto ou os 49 snapshots: Box File ID `2614939441386`, `AIO-DO-M03-Roadmap-Visual-Baseline-N3-2026-11-24.svg`. A extração textual do Box não está disponível para esse SVG; sua preservação binária/visual ainda precisa ser tratada.
+- Portanto, os contadores do inventário v3 (29 snapshotados / 50 não snapshotados) não refletem a presença atual dos 49 arquivos em `full-export/`. Não sobrescrever a versão v3; a próxima versão deverá reconciliar presença física, registro no manifesto e o SVG separadamente.
+- Estado de trabalho: 29 registros Box previamente manifestados; 49 snapshots adicionais agora CONTENT-READBACK-VERIFIED nesta rodada, mas ainda não registrados no Manifest v8; 1 SVG sem snapshot identificado. Isso não declara paridade global concluída.
+### Dropbox — triagem de itens inventariados
+
+Fonte: dropbox-active-project-search-inventory_2026-12-06.v4.json
+
+- A busca delimitada contém 67 resultados. O estado `INVENTORIED_ONLY` abrange 42 resultados: 41 arquivos e 1 pasta.
+- Nesta retomada, 26 tentativas de leitura direta foram feitas; 23 leituras tiveram sucesso e 3 foram recusadas por limite de taxa do Dropbox. Não houve nova tentativa após o limite.
+- Entre os arquivos lidos, 10 registros históricos identificam explicitamente Box File IDs como fonte original e são cópias de preservação derivadas do Box. Devem ser tratados como relações/cópias históricas, não como fontes independentes a exportar cegamente.
+- Também foram lidos registros históricos do Dropbox (Recovery Register, Chat Activity Log, Visual Atlas e outros) que exigem comparação de versões, proveniência e conteúdo antes de qualquer decisão de exportação ou deduplicação.
+- Permanecem 18 arquivos sem tentativa de leitura nesta rodada, além dos 3 que retornaram rate limit. A pasta inventariada não deve ser contada como arquivo.
+- Nenhum status de exportação foi alterado no inventário v4; a classificação acima é resultado de auditoria somente leitura.
+### GitHub — bloqueio de escrita e decisão pendente
+
+- Branch de trabalho: `docs/cross-repository-reconciliation-2026-12-06`.
+- O commit Addendum 12 `6296f891f4725195623e5180ccb51c80a5b8838f` continua em `main`, ausente na branch de trabalho, conforme o último readback documentado.
+- Nenhuma reversão, cherry-pick, merge ou correção foi executada.
+- Novas gravações GitHub dependentes da paridade entre branches continuam suspensas até decisão explícita do CEO sobre preservar o commit em main e alinhar a branch, ou reverter o commit.
+- Merge para main: NÃO REALIZADO. Testes de implementação: NÃO EXECUTADOS. Workflow automático: NÃO EXECUTADO nem alterado. Deploy: NÃO REALIZADO.
+### Próximas ações permitidas
+
+1. Retomar a leitura dos 18 arquivos Dropbox restantes quando o conector sair do limite de taxa; depois comparar os 3 itens cuja leitura falhou.
+1. Classificar as cópias históricas Dropbox derivadas do Box e as versões sucessivas dos documentos originais, sem apagar nem sobrescrever nenhuma fonte.
+1. Tratar o SVG Box ID `2614939441386` como pendência específica de preservação.
+1. Após decisão do CEO sobre Addendum 12, reconciliar o head da branch, registrar os 49 snapshots Box já existentes no próximo manifesto/inventário versionado e atualizar o inventário Box sem substituir versões anteriores.
+**Estados:** auditoria Box dos 49 snapshots IMPLEMENTADA e CONTENT-READBACK-VERIFIED; registro dos 49 no manifesto PENDENTE; SVG PENDENTE; auditoria Dropbox PARCIAL; paridade multirrepositório NOT VERIFIED; merge NOT PERFORMED; testes NOT RUN; deploy NOT PERFORMED.
+
+## Continuidade — readback Dropbox 41/41 e recuperação do SVG Box — 2026-12-06
+
+### Dropbox — 41 arquivos antes classificados como INVENTORIED_ONLY
+
+Fontes conferidas:
+
+- Inventário ativo v4: dropbox-active-project-search-inventory_2026-12-06.v4.json
+- Pasta de exportações: docs/sources/dropbox/full-export
+Resultado desta rodada:
+
+- Os 41 registros do tipo arquivo que o inventário v4 classificava como `INVENTORIED_ONLY` foram lidos diretamente no Dropbox.
+- Os 41/41 possuem arquivo de destino com o mesmo Dropbox ID em `docs/sources/dropbox/full-export/{id}.md` na branch de reconciliação.
+- Comparação individual de conteúdo: em 41/41 casos, o texto integral extraído do Dropbox está contido no arquivo de destino GitHub, que inclui cabeçalho/metadados adicionais. Não foram criados novos arquivos nesta rodada.
+- O registro restante no inventário é uma pasta, `01 — AIO DIGITAL OFFICE (Repositório Mestre)`, não um arquivo-fonte independente; deve ser tratado como contêiner/escopo de inventário, não como snapshot documental.
+- Portanto, o status `INVENTORIED_ONLY` dos 41 arquivos está desatualizado em relação à presença física dos snapshots e ao conteúdo já verificado. Não alterado o inventário v4 por causa do bloqueio de escrita GitHub.
+Relação com o Manifest v8:
+
+- O Manifest v8 contém 28 artefatos Dropbox.
+- Nenhum dos 41 IDs anteriormente `INVENTORIED_ONLY` está registrado entre esses 28 artefatos.
+- Três IDs Dropbox registrados no Manifest v8 não pertencem à busca delimitada de 67 itens do inventário ativo v4. A busca delimitada não deve ser confundida com o universo total de fontes Dropbox.
+- Estado correto para os 41: CONTENT-READBACK-VERIFIED em GitHub; MANIFEST-REGISTRATION PENDING; INVENTORY-STATUS-RECONCILIATION PENDING.
+- Não declarar paridade global concluída. O diretório `full-export` possui outros arquivos além do escopo da busca delimitada, exigindo reconciliação de universo e escopo antes de recalcular totais.
+### Box — SVG original recuperado e validado
+
+Arquivo: `AIO-DO-M03-Roadmap-Visual-Baseline-N3-2026-11-24.svg`
+
+- Box File ID: `2614939441386`
+- Tamanho informado pelo Box: 5.707 bytes.
+- SHA-1 informado pelo Box: `e080660eb592073de47ba817ab397f8b63d5943c`.
+- Download binário do Box realizado para a sessão local e hash calculado sobre os bytes baixados: `e080660eb592073de47ba817ab397f8b63d5943c` — correspondência exata.
+- XML validado: raiz SVG válida, viewBox `0 0 1600 900`, dimensões 1600 × 900.
+- O conteúdo textual confirma que o material é um roadmap visual com baseline N3 de 24/11/2026. O próprio artefato declara que maturidade documental não significa implementação, testes, verificação técnica ou operação e que fases D/E não estão autorizadas.
+- Estado: SOURCE-BINARY-RECOVERED e HASH-VERIFIED localmente; GitHub snapshot/manifest registration PENDING. O binário não foi gravado no repositório, nem alterado no Box.
+### Estado agregado atualizado
+
+- Box: 49 snapshots adicionais já existentes, 49/49 com conteúdo comparado; 1 SVG original binário recuperado e hash verificado localmente, ainda sem snapshot GitHub/manifesto.
+- Dropbox: 41/41 arquivos pendentes da busca ativa lidos e comparados com destinos GitHub; todos os destinos já existiam e continham o conteúdo-fonte.
+- Manifest v8: permanece inalterado; os 41 Dropbox e os 49 Box adicionais ainda precisam de registro.
+- Inventários v3/v4: preservados sem alteração; contadores precisam ser corrigidos em versões futuras, com histórico.
+- GitHub: nenhuma gravação nesta rodada. Addendum 12 em main ainda requer decisão explícita do CEO antes de novas gravações dependentes de paridade.
+- Merge para main: NÃO REALIZADO. Testes de implementação: NÃO EXECUTADOS. Workflow automático: NÃO EXECUTADO nem alterado. Deploy: NÃO REALIZADO.
+## Continuidade — reconciliação dos três artefatos Dropbox fora da busca ativa — 2026-12-06
+
+Foram lidos diretamente no Dropbox e comparados com seus destinos registrados no Manifest v8 os três IDs Dropbox que não pertencem à busca delimitada de 67 itens do inventário ativo v4:
+
+1. `id:R0dSpLSZfuUAAAAAAAADlQ` — `AIO DIGITAL OFFICE — DROPBOX INSTITUTIONAL SOURCE OF TRUTH AUDIT & RECONCILIATION v1.0.paper`: conteúdo integral extraído do Dropbox está contido no destino GitHub; readback correspondente.
+1. `id:R0dSpLSZfuUAAAAAAAADmA` — `AIO DIGITAL OFFICE — DROPBOX FULL RECURSIVE INVENTORY SNAPSHOT v1.0.paper`: conteúdo integral extraído do Dropbox está contido no destino GitHub; readback correspondente.
+1. `id:R0dSpLSZfuUAAAAAAAAD_Q` — `AIO Digital Office — Master Architecture & Repository Governance v1.0.paper`: o destino GitHub registrado é explicitamente um EXCERPT. O arquivo de destino contém as seções 1–10 e declara que o material posterior de revisão especializada UPRDF e human-sourcing foi deliberadamente excluído do snapshot de engenharia. O original Dropbox possui 22.419 caracteres extraídos; o destino GitHub possui 18.552 caracteres. A comparação integral falha por escopo declarado, não por falha de leitura. O conteúdo omitido permanece no original Dropbox e não foi exportado nesta rodada. Como há material de sourcing/revisores, não copiar automaticamente sem avaliar escopo, necessidade e tratamento adequado.
+Estado dos três: 2/3 com conteúdo integral correspondente no destino; 1/3 com snapshot parcial/excerpt declarado, original preservado no Dropbox e conteúdo adicional não reconciliado no GitHub.
+
+### Implicação para a cobertura Dropbox
+
+- Os 41 arquivos do inventário ativo v4 permanecem 41/41 com destinos existentes e conteúdo correspondente no GitHub, embora ainda não registrados no Manifest v8.
+- Dos três artefatos Dropbox adicionais já registrados no Manifest v8, dois têm conteúdo integral correspondente; um é excerpt intencional com escopo limitado.
+- O Manifest v8 e os inventários não foram alterados.
+- A cobertura Dropbox não deve ser declarada integral enquanto o excerpt de arquitetura não tiver disposição documental explícita para o material omitido (preservar apenas na fonte, registrar limitação, ou criar um snapshot separado com escopo apropriado). Nenhuma dessas opções foi escolhida nesta rodada.
+## Continuidade — confirmação do único desvio entre branches — 2026-12-06
+
+Read-only GitHub compare executado nas duas direções:
+
+- Base `docs/cross-repository-reconciliation-2026-12-06` → head `main`: 1 commit à frente em main, 254 commits no sentido oposto; o único arquivo exclusivo de main é `docs/governance/AIO-DOC-SYNC-RECON-001_ADDENDUM-12_historical-dropbox-archive-reconciliation_2026-12-06.md`.
+- Base `main` → head `docs/cross-repository-reconciliation-2026-12-06`: 254 commits à frente na branch de trabalho e 1 atrás; a única diferença é o mesmo Addendum 12 (49 linhas adicionadas).
+A comparação confirma que a divergência entre branches é isolada ao Addendum 12. Não houve alteração de conteúdo, cherry-pick, merge, revert ou push nesta etapa. A decisão de autoridade permanece aberta: preservar Addendum 12 em main e incorporá-lo à branch de trabalho por operação aditiva, ou reverter o commit de main. Não executar nenhuma das duas alternativas sem escolha expressa do CEO.
+
+O Agent Operating Guide v0.0.6 foi consultado novamente. Reforça que o assistente deve resolver trabalho dentro de capacidades e autorizações vigentes, mas que a diretriz não amplia permissões nem autoriza por si só mudanças de configuração, sincronização externa, publicação ou ações destrutivas/irreversíveis.
+
+## Continuidade — alinhamento de branches e atualização dos manifestos — 2026-12-07
+
+**Autorização:** o CEO aprovou preservar o Addendum 12 em `main` e alinhar a branch de reconciliação por operação aditiva.
+
+### GitHub — Addendum 12 e histórico
+
+- Repositório: `wfjajara/aio-digital-office`.
+- Branch de trabalho: `docs/cross-repository-reconciliation-2026-12-06`.
+- O Addendum 12 foi copiado integralmente para a branch de trabalho, preservando o mesmo blob SHA `07c3332a0ca0dbfd78b21951f55a4aa970f7e3c0`.
+- Commit de cópia aditiva: `cf1701a26c4e69586adc307496d79695f0734999`.
+- Commit de alinhamento de ancestralidade na branch de trabalho: `8c2616dff4c52be01e095b44867cdfa426d94a6b`, com o head de `main` como segundo parent. Nenhum commit foi criado em `main`.
+- Comparação final após o alinhamento: branch de trabalho 256 commits à frente e 0 atrás de `main`; a direção inversa confirma 0 commits exclusivos de `main`. O arquivo Addendum 12 foi lido de volta e o blob SHA coincide.
+- `main` permaneceu no commit `6296f891f4725195623e5180ccb51c80a5b8838f`. Nenhum revert, force push ou reescrita de histórico foi realizado.
+### Box — inventário v4 e SVG recuperado
+
+- Os 49 snapshots adicionais já existentes em `docs/sources/box/full-export/{id}.md` foram registrados no Manifest v9 após confirmação de presença e readback de conteúdo 49/49.
+- O SVG Box ID `2614939441386` foi recuperado como arquivo de 5.707 bytes. SHA-1 local confirmado: `e080660eb592073de47ba817ab397f8b63d5943c`. XML validado, viewBox `0 0 1600 900`.
+- Snapshot criado em `docs/sources/box/full-export/2614939441386.svg`; readback GitHub idêntico ao conteúdo UTF-8 enviado.
+- Inventário Box v4: 79 arquivos, 78 snapshots Markdown e 1 SVG, 79/79 com snapshot/readback; zero sem snapshot dentro do escopo do inventário de pasta. A versão v3 foi preservada.
+### Dropbox — inventário ativo v5
+
+- Os 41 arquivos antes classificados como `INVENTORIED_ONLY` foram confirmados com conteúdo correspondente nos destinos existentes, 41/41, e registrados no Manifest v9.
+- Inventário ativo v5 preserva os 67 resultados; 41 registros atualizados para CONTENT-READBACK-VERIFIED, um item permanece como pasta contêiner e não é fonte documental.
+- O universo recursivo Dropbox de 118 entradas continua separado do universo da busca ativa de 67 itens.
+### Manifesto v9 — readback
+
+- Novo arquivo: `docs/sources/manifest.reconciliation-2026-12-06.v9.json`.
+- Totais lidos de volta: Notion 26, Dropbox 69, Box 79; total 174 artefatos.
+- Versões anteriores v8, Box v3 e Dropbox v4 foram preservadas.
+- Inventários versionados criados: Box v4 e Dropbox ativo v5. Os três arquivos novos foram lidos de volta e os JSONs foram parseados com os totais esperados.
+### Limitações e pendências que permanecem
+
+- O artefato Dropbox `id:R0dSpLSZfuUAAAAAAAAD_Q` permanece como excerpt deliberado no GitHub; o original completo (22.419 caracteres extraídos) continua no Dropbox. As seções UPRDF e human-sourcing não foram exportadas; não foram copiadas para o repositório nesta etapa.
+- O inventário recursivo Dropbox v3 cobre 118 entradas (7 pastas e 111 arquivos), universo distinto da busca ativa. Cobertura integral desse universo ainda não foi reconciliada.
+- A cobertura Notion permanece seletiva.
+- A divergência entre workflow automático `.github/workflows/document-sync.yml`, `config/document-sync.yaml` e manifesto de sincronização continua sem alteração. Nenhum workflow foi executado, despachado, desativado ou editado.
+- O repositório GitHub é privado. Nenhuma publicação externa foi realizada.
+**Estados:** decisão do CEO APPROVED; Addendum 12 preservado e readback VERIFIED; branch alinhada por commit aditivo e comparação VERIFIED (0 atrás); SVG recuperado, SHA-1 VERIFIED, snapshot IMPLEMENTED e readback VERIFIED; Manifest v9 IMPLEMENTED e readback VERIFIED; Box v4 IMPLEMENTED e readback VERIFIED; Dropbox v5 IMPLEMENTED e readback VERIFIED; paridade integral entre todos os repositórios NOT VERIFIED; testes de implementação NOT RUN; merge da branch para `main` NOT PERFORMED; workflow automático NOT RUN/NOT MODIFIED; deploy NOT PERFORMED.
+
+## Auditoria de continuidade — sincronização GitHub — 2026-12-07
+
+**Projeto:** AIO Digital Office
+**Repositório:** wfjajara/aio-digital-office
+**Modo de trabalho:** manual/documental
+**Origem:** auditoria read-only do GitHub e reconciliação com os registros existentes no Notion
+**Autorização do CEO:** em 2026-12-06, o CEO autorizou concluir a reconciliação, os testes e o merge para `main`, dentro do escopo desta sincronização. Esta autorização não elimina os gates de segurança e a restrição vigente contra automação em segundo plano.
+
+### Estado GitHub observado
+
+- `main` é a branch padrão; HEAD observado: `6296f891f4725195623e5180ccb51c80a5b8838f` (2026-12-07T02:27:04Z).
+- A branch de reconciliação `docs/cross-repository-reconciliation-2026-12-06` está em `a3867cc4a0749201bdcafbbf6ffe9b8d0cc7861b`.
+- Comparação com `main`: 260 commits à frente, 0 atrás; 250 arquivos adicionados, 17.054 linhas adicionadas, nenhuma exclusão no diff consultado.
+- Árvore da branch: 567 caminhos, 545 blobs; 484 blobs em `docs/sources/`.
+- Manifesto v9: 174 artefatos (Notion 26, Dropbox 69, Box 79). Todos os 174 caminhos declarados no manifesto foram encontrados na árvore da branch.
+- Há 310 blobs adicionais em `docs/sources/` além dos 174 caminhos registrados no manifesto v9. Exigem classificação e reconciliação; presença na árvore não comprova origem, necessidade ou paridade.
+- A branch de reconciliação ainda não tem Pull Request próprio.
+### Cobertura das fontes — limites
+
+- Notion: 26 snapshots selecionados; páginas descendentes e databases não foram enumerados exaustivamente.
+- Dropbox: 69 snapshots registrados no manifesto v9. O inventário de busca com 67 resultados e o inventário recursivo de 118 entradas (7 pastas, 111 arquivos) são escopos diferentes e não devem ser somados nem tratados como equivalentes. O Addendum 12 registrou 25 exportados/readback-verificados e 42 inventariados somente no escopo de busca; no inventário recursivo, 99 arquivos ainda não estavam snapshotados naquele checkpoint.
+- Box: 79 itens inventariados; 29 conteúdos selecionados exportados; 50 itens permaneciam somente em inventário/metadados no Addendum 12.
+- Portanto, 174 snapshots selecionados e localizados no GitHub não equivalem a paridade integral das fontes.
+### Riscos e bloqueios técnicos identificados
+
+1. **Workflow agendado ativo em main:** `.github/workflows/document-sync.yml` está ACTIVE, contém cron diário `0 6 * * *`, permite `workflow_dispatch` e declara `contents: write`; o job sincroniza fontes e faz push direto para a branch padrão. Isso conflita com o modo manual/documental e com a diretriz do Agent Operating Guide de que nenhuma automação em segundo plano está autorizada. O workflow não foi executado nem alterado nesta auditoria. As consultas de runs por evento `push` e `schedule` para o HEAD atual não retornaram execuções.
+1. **Configuração/manifesto divergentes em main:** `config/document-sync.yaml` habilita Notion e Dropbox, desabilita Box e Google Drive; `docs/sources/manifest.json` registra Notion com 1 documento e Box/Dropbox/Google Drive como disabled.
+1. **Cobertura Notion incompleta no sincronizador:** `sync_notion` ignora blocos `child_database` e retorna `documents: 1`, mesmo quando grava páginas-filhas. Logo, não demonstra exportação de databases nem contagem real de páginas.
+1. **Testes não executados:** existe `tests/test_sync_documents.py` com cinco testes unitários, mas não foi localizada evidência de execução no GitHub Actions para o HEAD consultado. Nenhum teste foi executado nesta auditoria.
+1. **PR #1 permanece separada:** PR #1 está OPEN/DRAFT/UNMERGED, com `mergeable=false`; sua branch está 1 commit à frente e 17 atrás de `main`. Não é a branch de reconciliação documental e não foi mesclada.
+### Ações realizadas nesta atualização
+
+- Leitura do Agent Operating Guide v0.0.6.
+- Readback de metadados do repositório, branch padrão, branch de reconciliação e PRs.
+- Comparação de commits e inventário da árvore da branch.
+- Validação estrutural do manifesto v9 e conferência de existência dos 174 caminhos.
+- Leitura dos Addenda 11 e 12, do guia Orca, do sincronizador, da configuração, do workflow e dos testes.
+- Nenhuma alteração foi feita no GitHub, Dropbox ou Box; nenhum workflow foi executado; nenhum merge foi realizado.
+### Próximas ações e gates
+
+1. **URGENTE — resolver o conflito do workflow:** obter decisão específica sobre desativar ou tornar manual o workflow agendado ativo em `main`. Não executar nem fazer merge de alterações que mantenham ou ampliem a automação incompatível com o modo vigente.
+1. Classificar os 310 arquivos adicionais de `docs/sources/` e reconciliar os inventários completos de Notion, Dropbox e Box, preservando os escopos distintos.
+1. Corrigir/validar o sincronizador Notion para databases e contagem de páginas; executar os cinco testes em ambiente seguro e registrar evidências.
+1. Preparar revisão formal da branch de 260 commits, avaliar o volume de 250 arquivos adicionados e abrir PR específico somente após fechar os gates de segurança, escopo e QA.
+1. Reavaliar PR #1 separadamente; não mesclar sua branch desatualizada sem reconciliação.
+**Estado consolidado:** branch documental IMPLEMENTADA e presente; manifesto v9 estruturalmente conferido; 174 caminhos PRESENTES no GitHub; paridade integral NOT VERIFIED; testes NOT TESTED; merge da branch de reconciliação NOT PERFORMED; workflow agendado em main ACTIVE e incompatível com o modo manual/documental.
+
+## Addendum — decisão de preservar o workflow e diagnóstico de falhas — 2026-12-07
+
+**Decisão do CEO:** o workflow `.github/workflows/document-sync.yml` NÃO deve ser desativado. Preservar seu estado ativo, inclusive o agendamento diário e a opção manual. A estratégia de continuidade deve compatibilizar o workflow com a reconciliação documental, sem desligá-lo.
+
+**Estado da decisão:** APPROVED.
+**Implementação desta decisão:** nenhuma alteração no workflow nesta etapa.
+**Workflow:** ACTIVE; cron `0 6 * * *` (UTC) e `workflow_dispatch`.
+**Execuções observadas:** 8 execuções listadas, todas `workflow_dispatch`; não há execução `schedule` nessa lista consultada.
+**Execução mais recente consultada:** run #8, ID `47696379715`, em 2026-12-06, FAILURE.
+**Execução #7:** ID `47693707873`, FAILURE.
+**Execução #6:** ID `47683325734`, SUCCESS em 2026-12-06; o manifesto persistido nessa execução registrava Dropbox como disabled, portanto não comprova sucesso da sincronização Dropbox habilitada atualmente.
+
+### Evidência nova do diagnóstico Dropbox
+
+- Logs do run #7: `dropbox: failed: ApiError(... DownloadError('unsupported_file', None))`.
+- Logs do run #8: `dropbox: failed: ApiError(... DownloadError('path', LookupError('not_found', None)))`.
+- O código atual de `sync_dropbox` ignora `unsupported_file`, mas não trata `not_found`; portanto, a falha #8 permanece compatível com uma entrada removida/movida após a listagem, ou uma referência de caminho obsoleta. A causa exata do caminho não foi identificada porque o log não registra o nome/path da entrada.
+- Leitura read-only do diretório Dropbox `/01 — PROJETOS ATIVOS/AIO Digital Office`: 118 entradas, sendo 7 pastas e 111 arquivos; 64 arquivos `.md` e 47 arquivos `.paper`. A listagem foi concluída (`has_more=false`). Os 47 arquivos Paper explicam a classe de erro `unsupported_file` em termos de tipo de conteúdo; o tratamento atual já tenta ignorá-los.
+- Nenhuma alteração foi feita no Dropbox.
+### Próxima abordagem técnica — sem desativar o workflow
+
+1. Manter o workflow ACTIVE e preservar o cron.
+1. Melhorar observabilidade do sincronizador: registrar caminho/ID da entrada e classe do erro, sem expor tokens ou segredos.
+1. Para `not_found`, realizar nova listagem/validação controlada antes de decidir se a entrada foi movida/removida; não ignorar silenciosamente nem declarar paridade integral.
+1. Tornar a sincronização idempotente e protegida contra sobrescrita não autorizada de snapshots documentais existentes. Avaliar destinos isolados/versionados para saída automática, separados dos snapshots canônicos.
+1. Adicionar testes para `unsupported_file`, `not_found`, mudança concorrente de caminho, colisão de nomes, preservação de conteúdo existente, e paginação Dropbox.
+1. Executar testes isolados antes de qualquer novo dispatch. O workflow não foi disparado novamente nesta etapa.
+**Estados:** decisão de preservar workflow APPROVED; workflow ACTIVE; diagnóstico dos runs #7 e #8 VERIFIED por logs; inventário Dropbox de 118 entradas VERIFIED por listagem completa; correção do sincronizador PROPOSED/NOT IMPLEMENTED; testes adicionais NOT TESTED; novo dispatch NOT RUN; merge NOT PERFORMED.
+
+### Complemento de comparação entre os runs #7 e #8 — 2026-12-07
+
+- Comparação do código em cada commit: no SHA do run #7 (`45bcebbb613394232f1503e0b4d9d32d89d9650b`), `sync_dropbox` não tinha tratamento para `unsupported_file`; no SHA do run #8 (`ae1f0ba72325af529627b6744a2cc0da3ee4f722`), o tratamento foi adicionado.
+- A execução #8 deixou de falhar pela classe `unsupported_file` e avançou até encontrar `path/not_found`. Isso comprova que o tratamento da classe anterior foi implementado no código, mas não comprova que tenha sido testado isoladamente nem que a sincronização completa esteja funcionando.
+- A falha `not_found` ainda não tem contexto suficiente no log para identificar qual arquivo Dropbox foi afetado. O próximo ajuste deve incluir nome, path e file ID na mensagem de erro, além de validação de metadados antes de qualquer decisão de ignorar a entrada.
+**Estado:** tratamento de `unsupported_file` IMPLEMENTED no commit do run #8; teste unitário específico NOT TESTED; tratamento de `not_found` NOT IMPLEMENTED; sincronização Dropbox completa NOT VERIFIED.
+
+### Addendum — correção isolada Dropbox em revisão — 2026-12-07
+
+**Branch criada:** `fix/dropbox-sync-safety-2026-12-07`, baseada no HEAD de `main` `6296f891f4725195623e5180ccb51c80a5b8838f`.
+
+**Alterações implementadas somente na branch:**
+
+- Classificação explícita de erros `unsupported_file`, `not_found` e desconhecidos.
+- Contexto de nome, caminho e file ID nos avisos/erros.
+- `not_found` passa a gerar falha explícita com identificação da entrada.
+- Contagem dos itens não suportados e status `synced_with_skips` quando houver itens ignorados.
+- Quatro testes unitários novos para classificação e contexto.
+**Commits da branch:** 3 commits; HEAD `fff41994b15545cce2f78bad83c67677e381bb9d`.
+**Comparação com main:** ahead_by=3; behind_by=0; dois arquivos alterados (`scripts/sync_documents.py`, `tests/test_sync_documents.py`); 75 adições e 4 remoções.
+
+**Pull request:** #7 — [DRAFT] Harden Dropbox sync error reporting — https://github.com/wfjajara/aio-digital-office/pull/7. Estado OPEN/DRAFT/UNMERGED. Nenhum merge realizado.
+
+**Testes:** smoke tests isolados dos helpers executados localmente: 4/4 PASS. Suíte completa do repositório NOT RUN. Nenhum workflow ou dispatch executado.
+
+**Limitações remanescentes:** a política de sobrescrita de snapshots existentes ainda não foi resolvida. O sincronizador atual pode substituir um arquivo quando o caminho já existe e o conteúdo mudou. A correção nesta branch melhora diagnóstico e tratamento de `not_found`, mas não elimina esse risco de sobrescrita. É necessário desenhar política de atualização/versionamento sem bloquear atualizações legítimas e sem substituir conteúdo canônico silenciosamente.
+
+**Preservação:** `main` não foi alterada; workflow `.github/workflows/document-sync.yml` permanece ACTIVE e inalterado; Dropbox/Box/Notion não tiveram conteúdo-fonte alterado; nenhum novo dispatch foi executado.
+
+**Estados:** branch de correção IMPLEMENTED; PR #7 OPEN/DRAFT; smoke tests dos helpers TESTED (4/4); suíte completa NOT TESTED; política de sobrescrita NOT RESOLVED; merge NOT PERFORMED; workflow ACTIVE.
+
+## Continuidade GitHub — política de preservação de snapshots aprovada e implementada na branch — 2026-12-07
+
+**Autorização:** CEO aprovou a política de preservação de snapshots nesta conversa.
+
+**Política aplicada na branch** `fix/dropbox-sync-safety-2026-12-07`:
+
+- Snapshot novo: grava no caminho canônico quando ainda não existe.
+- Conteúdo idêntico: não regrava nem duplica.
+- Conteúdo diferente em caminho canônico existente: preserva o arquivo canônico e grava o conteúdo novo em `.candidates/`, espelhando o caminho de origem e acrescentando SHA-256 ao nome.
+- Repetição do mesmo candidato: idempotente, sem sobrescrita.
+- Colisão entre caminho/hash e conteúdo divergente: falha explícita.
+- Promoção do candidato ao caminho canônico permanece separada e exige revisão; não é feita automaticamente.
+**Implementação:**
+
+- Commit da política: `55b9017fc56abb2db1ece4f96995fce113be8140`.
+- Commit dos testes: `4db1baac0d9d91adf94127e86aca98b3dbbb7cc8`.
+- Arquivos alterados: `scripts/sync_documents.py` e `tests/test_sync_documents.py`.
+- Branch: 5 commits à frente e 0 atrás de `main`; HEAD `4db1baac0d9d91adf94127e86aca98b3dbbb7cc8`.
+- PR #7: Harden Dropbox sync error reporting, OPEN/DRAFT/UNMERGED; descrição atualizada.
+**Testes:**
+
+- Três verificações focadas e isoladas da função de escrita: preservação do canônico e candidato hash-addressed PASS; idempotência do candidato PASS; dry-run sem escrita PASS.
+- A suíte completa do repositório ainda NÃO foi executada.
+- Não há workflow run de pull_request associado ao HEAD consultado.
+- Os testes isolados não equivalem a TESTED integral do repositório.
+**Preservação e limites:**
+
+- `main` não foi alterada.
+- Workflow `.github/workflows/document-sync.yml` permanece ACTIVE e inalterado.
+- Nenhum dispatch ou sincronização externa foi executado.
+- Dropbox, Box e Notion não tiveram conteúdo-fonte alterado.
+- PR permanece em rascunho; merge NÃO REALIZADO.
+- Antes do merge: executar a suíte completa em ambiente adequado e revisar como consumidores do manifesto tratam o diretório `.candidates/`.
+**Estados:** política APROVADA; alteração IMPLEMENTADA na branch; verificações focadas TESTED (3/3 PASS); suíte completa NOT TESTED; readback do GitHub dos dois arquivos VERIFICADO; PR #7 OPEN/DRAFT; merge NOT PERFORMED; main PRESERVED.
+
+## Correção de checkpoint — sincronizador e política de snapshots — 2026-12-07
+
+Este checkpoint complementa e atualiza o registro anterior da política aprovada. Os commits anteriores permanecem no histórico; o estado corrente da branch é:
+
+- Branch: `fix/dropbox-sync-safety-2026-12-07`.
+- HEAD do PR #7 confirmado: `67732389f6db68c721a77b1de77a270f67fae323`.
+- Comparação GitHub: 9 commits à frente e 0 atrás de `main`.
+- PR #7: OPEN/DRAFT/UNMERGED; `mergeable=true`; nenhuma integração feita.
+- Arquivos alterados continuam limitados a `scripts/sync_documents.py` e `tests/test_sync_documents.py`.
+### Correção funcional adicional
+
+Os adaptadores de Notion, Dropbox, Box e Google Drive agora contabilizam conteúdos que foram preservados como candidatos e informam `candidate_documents`. Os status distinguem sincronização normal, sincronização com candidatos, itens Dropbox não suportados e a combinação de candidatos + itens ignorados. Isso evita classificar um lote com conteúdo pendente de promoção como sincronização simples concluída.
+
+O manifesto `manifest.json` também segue a política conservadora: se já existir e seu conteúdo mudar, a nova versão fica em `.candidates/`; o manifesto canônico pode ficar desatualizado até revisão e promoção manual. Esse comportamento está explicitado na descrição do PR e deve ser considerado antes de merge.
+
+### Verificações e limites
+
+- Verificações focadas isoladas: PASS para preservação do canônico/candidato SHA-256/idempotência; PASS para dry-run sem escrita; PASS para as quatro combinações de status.
+- Suíte completa: NOT RUN.
+- Consulta de runs para o HEAD do PR não retornou workflow de `pull_request`.
+- Nenhum workflow foi disparado manualmente; workflow documental permanece ACTIVE e inalterado.
+- `main` e as fontes Dropbox/Box/Notion permanecem sem alterações nesta rodada.
+**Estados corrigidos:** política APROVADA; implementação na branch IMPLEMENTED; verificações focadas TESTED (3 grupos PASS); readback dos arquivos GitHub VERIFICADO; suíte completa NOT TESTED; PR #7 OPEN/DRAFT; merge NOT PERFORMED; sincronização externa NOT RUN.
+
+## Continuidade GitHub — revisão adicional e bloqueio de execução da suíte — 2026-12-07
+
+**Escopo:** continuidade da revisão do PR #7, sem merge, sem dispatch do workflow documental e sem alteração de fontes externas.
+
+### Estado confirmado no GitHub
+
+- PR #7 permanece OPEN/DRAFT/UNMERGED; `mergeable=true`.
+- HEAD consultado: `67732389f6db68c721a77b1de77a270f67fae323`.
+- Branch: `fix/dropbox-sync-safety-2026-12-07`.
+- Arquivos alterados: `scripts/sync_documents.py` e `tests/test_sync_documents.py`.
+- A consulta de execuções para o HEAD com evento `pull_request` retornou lista vazia.
+- Revisões formais submetidas ao PR: nenhuma retornada pela API consultada.
+- Workflow `.github/workflows/document-sync.yml` em `main` foi relido: gatilhos apenas `schedule` e `workflow_dispatch`; permissão `contents: write`; execução termina com `git push`. Portanto, não foi disparado para testar, pois poderia sincronizar fontes e gravar em `main`.
+### Tentativa de teste integral
+
+- Tentativa de clone da branch via HTTPS falhou antes de obter o repositório: `Could not resolve host: github.com`.
+- Resultado: suíte completa continua NOT RUN; não houve teste executado nesta rodada.
+- O arquivo de testes consultado contém 13 métodos `test_*`; isso é contagem estática, não evidência de execução.
+- Dependências declaradas em `requirements-document-sync.txt`: PyYAML, requests, Dropbox SDK, Box SDK e Google API client/auth.
+### Achado de revisão estática — manifesto
+
+A rotina principal chama `write_file` para `manifest.json`, mas não registra nem expõe o retorno dessa chamada. Como o manifesto também pode ser salvo em `.candidates/`, uma atualização do manifesto pode ficar pendente sem que o resumo de execução reporte explicitamente esse candidato. A descrição do PR já documenta que o manifesto canônico pode permanecer desatualizado; o ponto adicional é a observabilidade desse resultado. Deve ser corrigido ou explicitamente aceito antes do merge, com teste correspondente.
+
+### Cobertura de testes ainda ausente ou não demonstrada
+
+- Nenhum teste de integração exercita o fluxo Dropbox com objetos reais do SDK e `ApiError`.
+- Não há evidência de teste end-to-end dos adaptadores de Notion, Dropbox, Box ou Google Drive.
+- Não há evidência de execução da suíte completa.
+- Os testes existentes cobrem helpers e escrita de snapshots, mas não provam a segurança do workflow que grava em `main`.
+### Estado e próxima ação
+
+- Política de preservação: APPROVED.
+- Código na branch: IMPLEMENTED, sujeito à revisão final.
+- Verificações isoladas anteriores: TESTED (3 grupos PASS), sem equivalência à suíte integral.
+- Readback GitHub do HEAD, arquivos, configuração e workflow: VERIFIED.
+- Suíte completa: NOT TESTED — bloqueada por indisponibilidade DNS do ambiente.
+- PR #7: OPEN/DRAFT/UNMERGED.
+- `main`, workflow ativo e fontes Notion/Dropbox/Box: preservados nesta rodada.
+- Próxima ação: executar os 13 testes e a suíte completa no Orca ou em ambiente local com checkout da branch; em seguida corrigir/testar a observabilidade do candidato de manifesto e revisar os consumidores de `.candidates/`. Não fazer merge nem dispatch do workflow documental antes desses gates.

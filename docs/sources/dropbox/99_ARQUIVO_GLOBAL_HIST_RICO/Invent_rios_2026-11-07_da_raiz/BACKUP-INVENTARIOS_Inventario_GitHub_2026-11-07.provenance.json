@@ -1,0 +1,73 @@
+{
+  "padrao": "INV-PROV-1.0",
+  "tipo_de_inventario": "github",
+  "gerado_por_agente": "Genspark Super Agent (Genspark AI)",
+  "plataforma": "Genspark AI — orquestração de múltiplos modelos de IA",
+  "identificador_do_agente": "Genspark Super Agent (Genspark AI)",
+  "gerado_em": "2026-11-07T13:59:10-0400",
+  "gerado_em_legivel": "2026-11-07 13:59:10 -04 (UTC-0400)",
+  "fuso_horario": "America/Campo_Grande (UTC-04:00)",
+  "fonte": "GitHub API via `gsk github` (conector OAuth)",
+  "metodo_de_coleta": "gsk github: list_repos paginado -> list_commits (--per_page 100) -> get_commit de cada um dos 67 commits; união dos arquivos alterados",
+  "coletado_em": "2026-11-07T13:59:10-0400",
+  "metricas": [
+    [
+      "Repositórios",
+      4
+    ],
+    [
+      "Repositórios privados",
+      3
+    ],
+    [
+      "Commits analisados",
+      67
+    ],
+    [
+      "Arquivos vivos",
+      54
+    ],
+    [
+      "Arquivos removidos",
+      0
+    ],
+    [
+      "Caminhos observados",
+      54
+    ],
+    [
+      "Linhas adicionadas",
+      4557
+    ],
+    [
+      "Linhas removidas",
+      65
+    ],
+    [
+      "Churn total (add+del)",
+      4622
+    ],
+    [
+      "Commit mais antigo",
+      "2026-08-26"
+    ],
+    [
+      "Commit mais recente",
+      "2026-11-04"
+    ],
+    [
+      "Commits com arquivos truncados",
+      0
+    ]
+  ],
+  "impressao_digital_fonte": {
+    "github_tree.json": "cbce84941f5b48fd44014ea0d453a9c6c91804047edc4f8f204d6ce640b90944"
+  },
+  "limites": [
+    "Bytes por arquivo: nenhuma ação do `gsk github` expõe tamanho — churn é o proxy de volume.",
+    "Cobertura = união dos arquivos alterados em todos os commits; arquivo nunca commitado não existe no Git.",
+    "Commit que altere >300 arquivos tem a lista truncada pela API (campo files_truncated).",
+    "Não inclui issues, PRs, releases, LFS nem conteúdo dos arquivos."
+  ],
+  "sha256_do_arquivo_gerado": "f1fa5666f924f205d6104eb5ee77b6e228829a3631f5e9feefdfe24e04317961"
+}

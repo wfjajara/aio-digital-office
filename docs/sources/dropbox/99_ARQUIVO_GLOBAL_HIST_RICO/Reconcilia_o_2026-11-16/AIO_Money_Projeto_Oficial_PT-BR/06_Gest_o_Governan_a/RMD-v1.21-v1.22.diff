@@ -1,0 +1,104 @@
+--- ADM-REG-001-v1.21.md
++++ ADM-REG-001-v1.22.md
+@@ -8,7 +8,7 @@
+ | Código permanente | `ADM-REG-001` |
+ | Família | Administração e Governança Documental |
+ | Tipo | Registro mestre / inventário canônico |
+-| Versão | 1.21 |
++| Versão | 1.22 |
+ | Data-base | 06/09/2026 |
+ | Status documental | **Aprovado e vigente** |
+ | Status de implementação | Aplicação documental imediata e ativa |
+@@ -125,17 +125,17 @@
+ 
+ | Código | Documento | Nível | Autoridade | Versão/status | Localização canônica | Dependências | Sincronização |
+ |---|---|---:|---|---|---|---|---|
+-| `ADM-ARQ-001` | Arquitetura Documental Mestre Oficial — AIO Money | 1 | Máxima documental | Aprovada conceitualmente; arquivo 1.0 pendente | 00 — Documentação Mestre | Decisões arquiteturais aprovadas em 26/08/2026 | Materialização pendente |
+-| `ADM-REG-001` | Registro Mestre Documental Oficial — AIO Money | 2 | Controle central do acervo | **1.21 — aprovado e vigente** | Arquivo Markdown oficial; 00 — Documentação Mestre | `ADM-ARQ-001` | Sincronizado no Drive; nova promoção exige readback do próprio artefato |
+-| `ADM-HIS-001` | Histórico Mestre de Sugestões, Aprovações e Decisões | 2 | Registro histórico oficial | Estrutura aprovada; arquivo pendente | 06 — Gestão & Governança | `ADM-ARQ-001`, atas e decisões | Materialização pendente |
+-| `DOC-00` | Índice Mestre da Documentação — AIO Money | 3 | Navegação e síntese do conhecimento | Versão atual no Drive; revisão necessária | 00 — Documentação Mestre | `ADM-ARQ-001`, `ADM-REG-001` | Atualização pendente após aprovação do Registro |
++| `ADM-ARQ-001` | Arquitetura Documental Mestre Oficial — AIO Money | 1 | Máxima documental | **1.0 — aprovado e vigente** | 00 — Documentação Mestre | Decisões arquiteturais aprovadas; `ADM-REG-001` | **MD+HTML materializados no Drive; readback SHA-256 MATCH; EN explicitamente pendente** |
++| `ADM-REG-001` | Registro Mestre Documental Oficial — AIO Money | 2 | Controle central do acervo | **1.22 — aprovado e vigente** | Arquivo Markdown oficial; 00 — Documentação Mestre | `ADM-ARQ-001` | **Final Canonical State Reconciliation; publicação exige readback integral desta emissão** |
++| `ADM-HIS-001` | Histórico Mestre de Sugestões, Aprovações e Decisões | 2 | Registro histórico oficial | **1.0 — aprovado e vigente** | 06 — Gestão & Governança | `ADM-ARQ-001`, atas e decisões | **MD+HTML materializados no Drive; readback SHA-256 MATCH; EN explicitamente pendente** |
++| `DOC-00` | Índice Mestre da Documentação — AIO Money | 3 | Navegação e síntese do conhecimento | **1.4 — aprovado e vigente** | 00 — Documentação Mestre | `ADM-ARQ-001`, `ADM-REG-001` | **MD+HTML reconciliados e materializados no Drive; readback SHA-256 MATCH; EN explicitamente pendente** |
+ | `OPS-ENT-001` | 00 — COMEÇE AQUI — AIO Money — Projeto Oficial | 3 | Porta de entrada operacional | Atualizado em 26/08/2026 | Raiz do projeto PT-BR | Guias das pastas, `DOC-00`, `ADM-REG-001` | Sincronizado estruturalmente |
+ 
+ ## 7. Registro dos documentos principais — 00 a 17
+ 
+ | Código | Título canônico | Família | Nível | Status documental | Implementação | Dependência principal | Jurisdição | Última modificação localizada | Sincronização |
+ |---|---|---|---:|---|---|---|---|---|---|
+-| `DOC-00` | Índice Mestre da Documentação — AIO Money | ADM | 3 | Aprovado e vigente | Não aplicável | `ADM-ARQ-001`, `ADM-REG-001` | Global | 24/08/2026 | Atualização pendente |
++| `DOC-00` | Índice Mestre da Documentação — AIO Money | ADM | 3 | **1.4 — aprovado e vigente** | Não aplicável | `ADM-ARQ-001`, `ADM-REG-001` | Global | 06/09/2026 | **PT-BR reconciliado e materializado; EN explicitamente pendente** |
+ | `DOC-01` | Hipótese do Produto — AIO Money | FND | 4 | Aprovado e vigente | Em validação progressiva | `DOC-00` | Global | 20/08/2026 | Conferência necessária |
+ | `DOC-02` | Roteiro de Validação — AIO Money | FND/VAL | 4 | Aprovado e vigente | Planejado/em execução conforme fase | `DOC-01` | Global | 20/08/2026 | Conferência necessária |
+ | `DOC-03` | Descrição do Produto — AIO Money | FND | 4 | Aprovado e vigente | Núcleo projetado para Fase 1 | `DOC-01`, `DOC-02` | Global | 20/08/2026 | Atualização pendente: definição estratégica global e princípios aprovados |
+@@ -405,9 +405,9 @@
+ | Documento 16 — Decisões | Verde | Versão 1.2 emitida em PT-BR e EN; DEC-026 a DEC-031 registradas; DEC-P01 resolvida |
+ | Estrutura de pastas | Verde | Pastas ativas e guias LEIA-ME presentes |
+ | Colisão de numeração dos guias | Verde | Resolvida visualmente por “LEIA-ME”; códigos internos `GP-xx` formalizados |
+-| Arquitetura Documental Mestre | Amarelo | Aprovada, mas arquivo autônomo ainda não localizado |
+-| Registro Mestre | Verde | Versão 1.0 aprovada e vigente; sincronização com a Documentação Mestre pendente |
+-| Histórico Mestre de Decisões | Vermelho | Arquivo autônomo ainda não localizado |
++| Arquitetura Documental Mestre | Verde | `ADM-ARQ-001` v1.0 materializado em MD+HTML no Drive e validado por readback SHA-256 |
++| Registro Mestre | Verde | v1.22 preparada a partir da v1.21 vigente; promoção condicionada ao readback desta emissão |
++| Histórico Mestre de Decisões | Verde | `ADM-HIS-001` v1.0 materializado em MD+HTML no Drive e validado por readback SHA-256 |
+ | Incorporação das decisões recentes | Vermelho | Documentos 03, 04, 07, 09, 10 e 12–15 exigem atualização; 13–15 são prioritários |
+ | Controle documental padronizado | Vermelho | Migração global ainda não concluída |
+ | Mapas e visões | Amarelo | Visões Macro v3.0, Inventário v1.7 e Detalhada v1.7 localizadas; Inventário requer reconciliação complementar; Detalhada possui referência superior v2.9 a corrigir para v3.0; mapas continuam derivados e pendentes |
+@@ -440,6 +440,48 @@
+ 4. materializar ou localizar a versão EN da Visão de Inventário e reconciliar o espelho EN do Registro Mestre sob o AIO Native English Standard;
+ 5. atualizar mapas individuais somente depois dos documentos canônicos;
+ 6. preservar versões antigas em `99 — Arquivo & Histórico` quando substituídas.
++
++## 17.2 Final Canonical State Reconciliation — 06/09/2026
++
++### Escopo estrito do Documentation Core
++
++Esta reconciliação usa a v1.20 histórica como baseline solicitado, respeita a v1.21 encontrada posteriormente no Drive como versão vigente imediatamente anterior e promove de forma monotônica apenas estados comprovados.
++
++| Unidade | Evidência comprovada | Estado canônico após reconciliação |
++|---|---|---|
++| `ADM-ARQ-001` v1.0 | MD+HTML publicados em `00 — Documentação Mestre`; hashes de readback idênticos às fontes da Library | **CANONICAL / MATERIALIZED / EN_PENDING_EXPLICIT** |
++| `ADM-HIS-001` v1.0 | MD+HTML publicados em `06 — Gestão & Governança`; hashes de readback idênticos às fontes da Library | **CANONICAL / MATERIALIZED / EN_PENDING_EXPLICIT** |
++| `DOC-00` v1.4 | MD+HTML publicados em `00 — Documentação Mestre`; autoridade corrigida para `ADM-ARQ-001`; hashes de readback idênticos | **CANONICAL / RECONCILED / EN_PENDING_EXPLICIT** |
++| `DOC-16` v1.2 | PT-BR recuperado por revision ID do Drive; EN v1.2 autônomo localizado; DEC-026–031 + resolução de DEC-P01 + paridade semântica validadas | **CANONICAL_SOURCE_RECOVERED / PT_EN_PARITY_PASS** |
++
++### Readback da promoção dos três blockers originais
++
++- `ADM-ARQ-001` v1.0 MD: SHA-256 `fc9e8536f350cf844869f76d5294cd27d172b762481c6e133c316c19b548283a` — MATCH.
++- `ADM-ARQ-001` v1.0 HTML: SHA-256 `b3139c91d035f3dbe11ddea0984c7f207642f2ca9a4961fcf0ddcbbc80267c50` — MATCH.
++- `ADM-HIS-001` v1.0 MD: SHA-256 `109d3b0c3dce169f3f0b8f21cb94daa81c0b9d87811d2d77efd8e834f1f9fea2` — MATCH.
++- `ADM-HIS-001` v1.0 HTML: SHA-256 `efe1c7e7027d23d701b16cb3cf62b55cfc9b47ab7604333fedd5cceb9a401f30` — MATCH.
++- `DOC-00` v1.4 MD: SHA-256 `d298defc7f2aa7ad57b8b3e17ff67500b8c9b4637b4b3350c6385b86d759ee76` — MATCH.
++- `DOC-00` v1.4 HTML: SHA-256 `58353df78aac1005494afbc96fd180fe4fbdc84adfd5e9f324057e6bb9c20048` — MATCH.
++
++**Promotion Readback:** `6/6 MATCH`.
++
++### Auditoria de paridade do núcleo
++
++- `DOC-16` v1.2: **PT-BR ↔ EN semantic parity PASS**.
++- `ADM-ARQ-001` v1.0: versão EN não materializada nesta emissão → **PARITY_EN_PENDING_EXPLICIT**.
++- `ADM-HIS-001` v1.0: versão EN não materializada nesta emissão → **PARITY_EN_PENDING_EXPLICIT**.
++- `DOC-00` v1.4: versão EN desta revisão não materializada/auditada → **PARITY_EN_PENDING_EXPLICIT**.
++- `ADM-REG-001`: existe espelho Native English da v1.20; esta nova v1.22 PT-BR deverá gerar atualização EN posterior → **PARITY_EN_PENDING_EXPLICIT**.
++
++Conforme o próprio Gate de Conclusão deste Registro, paridade auditada **ou explicitamente marcada como pendente** satisfaz o requisito de estado controlado do Registro. Isso **não** autoriza declarar o acervo inteiro bilíngue ou integralmente sincronizado enquanto a dívida EN permanecer.
++
++### Fechamento do Documentation Core
++
++Não permanece conflito real de **autoridade, materialização, versão, dependência, fonte do DOC-16 ou estado canônico** dentro do escopo do núcleo documental.
++
++**Estado:** `DOCUMENTATION_CORE_CLOSED`.
++
++Dívidas documentais fora deste escopo — especialmente sincronização de documentos 12–15, incorporações amplas e paridade EN global — permanecem registradas separadamente e não são convertidas em dívida técnica nem apagadas por este fechamento.
+ 
+ ## 18. Gates de conclusão
+ 
+@@ -481,6 +523,7 @@
+ | 1.19 | 06/09/2026 | Registro de `INC-074`; promoção da Macro v3.2 após hotfix exclusivo das referências vigentes para RMD v1.18 e Inventário/Detalhada v1.8; Inventário v1.8 e Detalhada v1.8 preservados | **Fechamento documental condicionado ao readback cruzado de zero referências canônicas vigentes obsoletas** |
+ | 1.20 | 06/09/2026 | Registro de `INC-075` e `INC-076`; Macro v3.3 e Detalhada v1.9 materializadas antes da promoção do Registro; dependências das Visões desacopladas da versão corrente do próprio RMD para eliminar version-cascade | **Fechamento PT-BR condicionado a readback cruzado final** |
+ | 1.21 | 06/09/2026 | Registro de `INC-077`; fechamento da paridade Native English do Inventário v1.8 e da Detalhada v1.9 após readback PT-BR ↔ EN; identificado blocker residual de paridade na Macro v3.3 | **PAIR_PARITY_PASS; `CROSS_VIEW_BILINGUAL_SYNCED` não emitido enquanto Macro v3.3 não possuir espelho EN equivalente** |
++| 1.22 | 06/09/2026 | Final Canonical State Reconciliation: promoção comprovada de `ADM-ARQ-001` v1.0, `ADM-HIS-001` v1.0 e `DOC-00` v1.4 ao Drive; incorporação do `DOC16_SOURCE_RECOVERY_PASS`; readback SHA-256; classificação explícita de paridade; fechamento estrito do Documentation Core | **Atualização executada por comando expresso do responsável oficial pelo AIO Money** |
+ 
+ ### 19.1 Resultado da reconciliação com as visões — 06/09/2026
+ 

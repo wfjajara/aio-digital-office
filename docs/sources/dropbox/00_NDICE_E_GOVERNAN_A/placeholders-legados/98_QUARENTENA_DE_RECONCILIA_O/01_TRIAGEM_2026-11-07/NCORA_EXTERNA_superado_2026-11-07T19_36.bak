@@ -1,0 +1,30 @@
+# ÂNCORA EXTERNA — prova de que o selo é de hoje
+
+[NSD-ID] ÂNCORA-EXTERNA · [NSD-ESTADO] vigente · gerado em 2026-11-07T19:35:37-0400
+
+## O problema que isto resolve
+
+Quem tem credencial de escrita no Dropbox pode reescrever o `SELO_GOVERNANCA.json` **junto**
+com o conteúdo adulterado — e a evidência desaparece com o crime. Uma âncora fora da conta
+quebra esse círculo: ela foi gravada em outro sistema, com outro carimbo de tempo, e o Dropbox
+não tem como reescrevê-la.
+
+## Âncora registrada
+
+| Item | Valor |
+|---|---|
+| Pacote | `Governanca_Dropbox_2026-11-07.zip` (16.956 B) |
+| SHA-256 | `f49c747ea9baaa19caeb7024372d3301a94b5a134b418e3dfebad898080f3fc0` |
+| Local | AI Drive (Genspark) — `/Governanca_Dropbox_2026-11-07.zip` |
+| ID no AI Drive | `9c434aa4-ce29-4748-9ce8-39800e019ff2` |
+| Conteúdo | NS-D 1.2, padrão v1.1, manifesto, selo, LEIA-ME, verificar_governanca.py, restaurar_governanca.py, NS-LOG-DRIVES.md |
+
+## Como usar
+
+1. **Provar adulteração:** baixe o ZIP do AI Drive, rode `sha256sum` e compare com `f49c747ea9baaa19…`.
+2. **Restaurar:** descompacte, rode `python3 restaurar_governanca.py --bundle ./bundle --apply`,
+   depois `python3 verificar_governanca.py`. Deve terminar `VERIFICADO`.
+3. **Reancorar** depois de qualquer mudança autorizada: gere ZIP novo, suba ao AI Drive,
+   atualize este arquivo com o novo SHA-256.
+
+> Âncora não impede escrita. Ela garante que **a prova da adulteração sobrevive a quem adulterou**.
