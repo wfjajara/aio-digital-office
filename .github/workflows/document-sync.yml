@@ -22,8 +22,6 @@ jobs:
     timeout-minutes: 120
     permissions:
       contents: read
-    outputs:
-      sync_outcome: ${{ steps.sync.outcome }}
 
     steps:
       - name: Checkout
@@ -117,7 +115,7 @@ jobs:
           git push
 
       - name: Report synchronization failure
-        if: needs.sync.outputs.sync_outcome == 'failure'
+        if: always() && needs.sync.result == 'failure'
         run: |
           echo "::error::Synchronization failed; partial results were committed when available."
           exit 1
