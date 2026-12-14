@@ -308,23 +308,25 @@ class SyncDocumentsTests(unittest.TestCase):
         # unreviewed branch selected through workflow_dispatch.
         self.assertEqual(sync["if"], "github.ref == 'refs/heads/main'")
 
-    def test_publish_job_runs_only_after_successful_sync(self):
+    def test_sync_publishes_without_public_artifacts_and_only_after_success(self):
         import yaml
 
         workflow_path = Path(__file__).parents[1] / ".github" / "workflows" / "document-sync.yml"
         workflow = yaml.load(workflow_path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
         jobs = workflow["jobs"]
-        publish = jobs["publish"]
-
-        # A failed sync job must skip publish, preventing partial artifacts
-        # from reaching the checkout/commit/push steps.
-        self.assertEqual(publish["needs"], "sync")
-        self.assertEqual(publish["if"], "needs.sync.result == 'success'")
-        self.assertIn("Upload synchronized documentation artifact", [step.get("name") for step in jobs["sync"]["steps"]])
-        publish_steps = [step.get("name") for step in publish["steps"]]
-        self.assertIn("Download synchronized documentation artifact", publish_steps)
-        self.assertIn("Commit synchronized documentation", publish_steps)
-        self.assertNotIn("Report synchronization failure", publish_steps)
+        self.assertEqual(list(jobs), ["sync"])
+        sync = jobs["sync"]
+        self.assertEqual(sync["if"], "github.ref == 'refs/heads/main'")
+        self.assertEqual(sync["permissions"]["contents"], "write")
+        steps = sync["steps"]
+        names = [step.get("name") for step in steps]
+        self.assertNotIn("Upload synchronized documentation artifact", names)
+        self.assertNotIn("Download synchronized documentation artifact", names)
+        commit = next(step for step in steps if step.get("name") == "Commit synchronized documentation")
+        self.assertEqual(commit["if"], "steps.sync.outcome == 'success'")
+        self.assertIn("GH_TOKEN", commit["env"])
+        failure = next(step for step in steps if step.get("name") == "Fail if synchronization failed")
+        self.assertEqual(failure["if"], "steps.sync.outcome == 'failure'")
 
     def test_google_drive_incremental_skips_unchanged_file(self):
         import sys
