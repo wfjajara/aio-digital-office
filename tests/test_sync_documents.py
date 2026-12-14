@@ -297,6 +297,17 @@ class SyncDocumentsTests(unittest.TestCase):
                 keys = [key.value for key, _value in node.value]
                 self.assertEqual(len(keys), len(set(keys)), f"duplicate top-level keys in {name}: {keys}")
 
+    def test_sync_job_runs_only_on_main(self):
+        import yaml
+
+        workflow_path = Path(__file__).parents[1] / ".github" / "workflows" / "document-sync.yml"
+        workflow = yaml.load(workflow_path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+        sync = workflow["jobs"]["sync"]
+
+        # The credential-bearing synchronization job must not run from an
+        # unreviewed branch selected through workflow_dispatch.
+        self.assertEqual(sync["if"], "github.ref == 'refs/heads/main'")
+
     def test_publish_job_runs_only_after_successful_sync(self):
         import yaml
 
