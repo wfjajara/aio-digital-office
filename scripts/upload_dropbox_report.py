@@ -14,7 +14,7 @@ from pathlib import Path, PurePosixPath
 
 
 DEST_PATTERN = re.compile(
-    r"registros-manutencao-\\d{4}-\\d{2}-\\d{2}/aio-digital-office-[a-z0-9][a-z0-9-]*\\.md"
+    r"registros-manutencao-\d{4}-\d{2}-\d{2}/aio-digital-office-[a-z0-9][a-z0-9-]*\.md"
 )
 
 
