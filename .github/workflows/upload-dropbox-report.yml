@@ -1,17 +1,16 @@
 name: Upload report to Dropbox
 
-# Registration channel: uploads one report file from this repo to Dropbox
-# using the existing DROPBOX_* GitHub Secrets. Dispatch-only, read-only
-# repo permission; credentials are used only inside the runner env.
+# Manual-only registration channel. Only the main branch may use Dropbox secrets.
+# The script enforces source and destination allowlists and add-only upload mode.
 on:
   workflow_dispatch:
     inputs:
       source_path:
-        description: "Report file in this repo to upload"
+        description: "Maintenance report under docs/operations/"
         required: true
         default: "docs/operations/maintenance-report-2026-12-13-continuation.md"
       dest_path:
-        description: "Destination path relative to the Dropbox root folder"
+        description: "Dated registration path under the Dropbox root"
         required: true
         default: "registros-manutencao-2026-12-13/aio-digital-office-continuacao.md"
 
@@ -24,6 +23,7 @@ concurrency:
 
 jobs:
   upload:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -46,6 +46,7 @@ jobs:
           DROPBOX_APP_SECRET: ${{ secrets.DROPBOX_APP_SECRET }}
           DROPBOX_REFRESH_TOKEN: ${{ secrets.DROPBOX_REFRESH_TOKEN }}
           DROPBOX_ROOT_FOLDER: ${{ secrets.DROPBOX_ROOT_FOLDER }}
+          GITHUB_WORKSPACE: ${{ github.workspace }}
           INPUT_SOURCE: ${{ inputs.source_path }}
           INPUT_DEST: ${{ inputs.dest_path }}
         run: python scripts/upload_dropbox_report.py --source "$INPUT_SOURCE" --dest "$INPUT_DEST"
