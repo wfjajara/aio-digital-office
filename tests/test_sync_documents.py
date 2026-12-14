@@ -297,6 +297,11 @@ class SyncDocumentsTests(unittest.TestCase):
                 keys = [key.value for key, _value in node.value]
                 self.assertEqual(len(keys), len(set(keys)), f"duplicate top-level keys in {name}: {keys}")
 
+    def test_publish_job_propagates_any_sync_job_failure(self):
+        workflow = (Path(__file__).parents[1] / ".github" / "workflows" / "document-sync.yml").read_text(encoding="utf-8")
+        self.assertIn("if: always() && needs.sync.result == 'failure'", workflow)
+        self.assertNotIn("needs.sync.outputs.sync_outcome == 'failure'", workflow)
+
     def test_google_drive_incremental_skips_unchanged_file(self):
         import sys
         import types
