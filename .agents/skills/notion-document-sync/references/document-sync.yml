@@ -78,7 +78,7 @@ jobs:
 
   publish:
     needs: sync
-    if: always() && needs.sync.result != 'cancelled'
+    if: needs.sync.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -114,8 +114,3 @@ jobs:
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push
 
-      - name: Report synchronization failure
-        if: always() && needs.sync.result == 'failure'
-        run: |
-          echo "::error::Synchronization failed; partial results were committed when available."
-          exit 1

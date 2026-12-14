@@ -297,10 +297,23 @@ class SyncDocumentsTests(unittest.TestCase):
                 keys = [key.value for key, _value in node.value]
                 self.assertEqual(len(keys), len(set(keys)), f"duplicate top-level keys in {name}: {keys}")
 
-    def test_publish_job_propagates_any_sync_job_failure(self):
-        workflow = (Path(__file__).parents[1] / ".github" / "workflows" / "document-sync.yml").read_text(encoding="utf-8")
-        self.assertIn("if: always() && needs.sync.result == 'failure'", workflow)
-        self.assertNotIn("needs.sync.outputs.sync_outcome == 'failure'", workflow)
+    def test_publish_job_runs_only_after_successful_sync(self):
+        import yaml
+
+        workflow_path = Path(__file__).parents[1] / ".github" / "workflows" / "document-sync.yml"
+        workflow = yaml.load(workflow_path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+        jobs = workflow["jobs"]
+        publish = jobs["publish"]
+
+        # A failed sync job must skip publish, preventing partial artifacts
+        # from reaching the checkout/commit/push steps.
+        self.assertEqual(publish["needs"], "sync")
+        self.assertEqual(publish["if"], "needs.sync.result == 'success'")
+        self.assertIn("Upload synchronized documentation artifact", [step.get("name") for step in jobs["sync"]["steps"]])
+        publish_steps = [step.get("name") for step in publish["steps"]]
+        self.assertIn("Download synchronized documentation artifact", publish_steps)
+        self.assertIn("Commit synchronized documentation", publish_steps)
+        self.assertNotIn("Report synchronization failure", publish_steps)
 
     def test_google_drive_incremental_skips_unchanged_file(self):
         import sys
