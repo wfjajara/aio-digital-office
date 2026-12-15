@@ -98,3 +98,45 @@ PRs abertos conferidos: #45 (draft, remediation SEC-06), #48 (draft, Dropbox har
 - N4-BASE-03, 06 e 07: permanecem resolvidos/revalidados conforme os registros anteriores.
 
 **Fontes de evidência:** Notion AIO-PORT-001 (Base44 exit/inventory), AIO-LAB-CHECKPOINT-001, AIO-PREVIEW-QA-MATRIX-001, AIO-PORTAL-SHELL-GATE-001/002; GitHub `aio-hub` branch e relatórios de validação de 2026-11-03. A atualização é documental; não alterou a aplicação Base44, a branch do protótipo, o portal público, autenticação, integração ou produção.
+
+
+## MMI 210-cell matrix vs. 98-domain scorecards — readback 2026-12-15
+
+The canonical MMI Global Operational Specification v1.1 defines two separate evidence/calculation layers:
+
+1. **210-cell evidence matrix:** 14 modules × 15 dimensions (D01–D15). Baseline: 70/210 cells D01–D05 approved for documentary N3; 140/210 D06–D15 NOT VERIFIED as future N4–N6 gates. The specification states active N3 documentary pendencies = ZERO.
+2. **98 domain scorecards:** 14 modules × 7 weighted domains, each with five criteria = 490 criteria. A read-only Notion saved-view readback on 2026-12-15 returned 98 records, all 14 module IDs, all seven domains, and no additional page cursor.
+
+### Scorecard readback
+
+| Domain | Records | MET | NOT MET | NOT VERIFIED |
+|---|---:|---:|---:|---:|
+| Strategy | 14 | 0 | 0 | 70 |
+| Architecture | 14 | 0 | 0 | 70 |
+| Requirements | 14 | 0 | 0 | 70 |
+| Implementation | 14 | 0 | 0 | 70 |
+| Testing QA | 14 | 0 | 0 | 70 |
+| Evidence Verification | 14 | 0 | 0 | 70 |
+| Operational Readiness | 14 | 0 | 0 | 70 |
+| **Total** | **98** | **0** | **0** | **490** |
+
+All 98 records showed Reviewer Type NOT_ASSIGNED, N/A=0, and no individualized primary evidence references in the baseline. Scores remain ineligible while criteria are NOT VERIFIED. These 490 criteria are not the same as the 140 NOT VERIFIED D06–D15 cells and do not reopen the N3 documentary baseline.
+
+### Official module registry readback
+
+All 14 official M01–M14 records read individually show Approval Decision State APPROVED, Architecture Membership INCLUDED, and Evidence State PARTIAL. Functional Owner is unassigned in 13 records; M04 lists the CEO only for provisional documentary-preparation accountability, not operational/runtime ownership. AIO-IF-SPEC-001 v0.1 remains DRAFT / NOT RATIFIED; candidate interface families are not ratified contracts.
+
+### Specialized Notion sources recovered (not GitHub implementation assignments)
+
+- M02: AIO Second Brain Master Blueprint v0.1; latest accessible UAA batches through 2026-11-27 report partial source inventory and no runtime/interface test, integration, ingestion or sync.
+- M04: AIO-DOPS-INDEX-001; latest crosswalk states DOCUMENTAL / NOT ACTIVATED, current queue ZERO, no exclusive recurring process, operational owner or operational SoR proven.
+- M08: functional specification v0.1.1 is CEO-approved as a documentary baseline; technical execution is not authorized/performed in its record. A historical Base44 readback on 2026-11-17 showed 89 connector types, 0 connected, 0 workflows and 0 backend functions.
+- M09: AIO-M09-SPEC-001 remains DRAFT FOR CEO REVIEW as a whole; specific documentary decisions are approved, while operational SoR, namespace/allocator, technical contracts, operational tests and live controls remain open/unverified.
+- M06: N3 / APPROVED / Evidence PARTIAL; independent review remains not appointed/not performed; SEC-REV-002 lacks an exact finding/artifact sufficient for implementation or verification.
+- M13: documentary baseline approved; HUMANOVA is a separate project, documentary handshake is not integration, and M13-attributable operational pipeline/metrics are not proven.
+
+### Consequence for N4 mapping
+
+N4-BASE-02 remains OPEN: no canonical GitHub implementation repository has been assigned to M01–M14 by sufficient evidence. Notion specifications, blueprints, skills, maps and decision records are documentary sources, not proof of GitHub implementation/runtime. Do not classify the 490 criteria as NOT MET, and do not modify the 98 scorecards or 210-cell matrix in this repository-mapping audit.
+
+**States:** DOCUMENTED — append-only audit note; VERIFIED — saved-view readback 98/98 and individual module-record reads; TESTED — no application tests; IMPLEMENTED — documentation only; SYNCED — not synced to main.
