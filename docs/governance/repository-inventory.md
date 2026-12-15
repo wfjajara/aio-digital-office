@@ -105,3 +105,50 @@ No implementation repository can be assigned to M01-M14 from the current evidenc
 - Historical source repositories must be preserved and reconciled.
 - Migrating or merging repository history requires separate approval.
 - Repository creation does not authorize production deployment or external integration.
+
+
+## Current GitHub inventory snapshot — 2026-12-15
+
+**Status:** Read-only GitHub inventory refresh. This dated addendum supersedes the 2026-12-07 snapshot only for the current accessible repository count and visibility. The historical snapshot above is preserved unchanged.
+
+**Method and scope:** GitHub repository listing for owner `wfjajara`, followed by recursive default-branch tree inspection and README review on 2026-12-15. All 14 listed repositories were non-archived and used `main` as default branch at the time of the query. This is not a complete branch/commit/issue inventory.
+
+| Repository | Visibility | Current documented role | M01–M14 disposition |
+|---|---|---|---|
+| `aio-digital-office` | Public | Institutional architecture, governance, contracts, standards and evidence | Global institutional repository; not a module implementation |
+| `aio-hub` | Public | AIO Hub platform with source, API, migrations and tests | Related to M01; one-to-one mapping not established |
+| `aio-framework` | Public | AIOX framework, CLI, packages and installer | Shared engineering framework; no module assignment |
+| `aiox-core` | Public | Fork of `SynkraAI/aiox-core` | Upstream framework fork; no module assignment |
+| `aio.io` | Public | Placeholder identity/governance repository; no product source on main | Not the executable portal; no module assignment |
+| `aio-visual-atlas` | Public | Visual navigation capability; main documentary, prototypes preserved on spike branches | Transversal candidate; no module assignment |
+| `aio-prop-control-plane-dev` | Public | AIO Prop product Control Plane (Next.js/API/auth bridge) | Separate product; no Office module assignment |
+| `aiomoney` | Public | AIO Money identity/governance placeholder | Separate project; no module assignment |
+| `autonomous-genesis-network` | Public | AGN project; product prototype resides on a dedicated branch, not main | Separate product/project; no module assignment |
+| `ai-business-studio` | Public | Local React/Vite + Fastify + SQLite workspace MVP | Separate product/project; no module assignment |
+| `gpt-openbot-bridge` | Public | Agent spec transport/webhook and OpenBot result-return contract | Integration candidate; M08 not assigned |
+| `ai-agent-bridge` | Public | Local-first task execution bridge with contracts, policy, runners and tests | Shared execution infrastructure candidate; no M03/M08 assignment |
+| `aio-setup-playbook` | Private | Reproducible software configuration and troubleshooting playbook | Transversal operational documentation |
+| `aio-private-vault` | Private | Internal documentation, audits and confidential evidence archive | Documentation/evidence repository; not a module implementation |
+
+**Current listing totals:** 14 repositories; 12 public; 2 private; 0 archived; all default branches `main`.
+
+### Tree inspection summary
+
+- `aio-digital-office/main`: architecture/governance/contracts and tests; no application `src/`, `app/`, `api/` or `public/` tree at the repository root.
+- `aio-hub/main`: `src/p0/`, `src/orchestrator/`, `api/`, `db/migrations/`, and `tests/`; this proves a platform codebase, not a one-to-one M01 implementation or the current Digital Office portal.
+- `aio-visual-atlas/main`: documentation and verification script; prototype code remains on preserved spike branches.
+- `aio-prop-control-plane-dev/main`: Next.js application routes, API routes, auth bridge and smoke tests; separate AIO Prop product.
+- `ai-business-studio/main`: React/Vite client, Fastify server, SQLite database and tests; separate local MVP.
+- `autonomous-genesis-network/main` and `aiomoney/main`: no product source tree on main according to README/tree evidence; their respective project notes describe separate product scopes.
+- `aio-framework` and `aiox-core`: similar AIOX framework structures but distinct repository histories and blob/tree hashes; do not treat as exact duplicates or select a canonical source without provenance reconciliation.
+- `gpt-openbot-bridge` and `ai-agent-bridge`: distinct bridge implementations with different transport/execution responsibilities; do not merge their scopes or assign them to M08/M03 by inference.
+- The Base44 app `AIO Digital Office — Premium Prototype` (ID `6aed1a8ffd540df7ba6d60b2`) is recorded separately in Notion; no connected GitHub source repository was identified in the historical Base44 metadata readback.
+
+### Mapping and limitations
+
+- M01–M14 canonical implementation repository assignments remain **NOT ESTABLISHED** by the evidence reviewed.
+- AIO Hub is related to M01 but is not proven to be its exclusive implementation repository.
+- The historical GitHub portal prototype in `aio-hub` is a separate static HTML prototype on a branch 319 commits behind current main; it is not proven to be the Base44 application's source.
+- This snapshot does not enumerate every branch, tag, release, PR, workflow, deployment or local clone. Those require separate inventory passes.
+- No repository was assigned to a module, moved, renamed, made private/public, merged or deployed by this inventory refresh.
+- The 2026-12-07 seven-repository snapshot above remains preserved as historical evidence; it is not deleted or rewritten.
