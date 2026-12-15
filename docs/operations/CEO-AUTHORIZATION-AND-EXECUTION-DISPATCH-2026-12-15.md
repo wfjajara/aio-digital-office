@@ -55,3 +55,33 @@ Não equiparar encaminhamento a execução, implementação a teste, teste a ver
 
 ## Próxima ação
 Orca Dev deve confirmar recebimento da Issue #50, acionar OpenCode e retornar matriz de execução com evidências. ChatGPT deve continuar a resolução documental a partir do backlog e dos documentos existentes, sem duplicar fontes.
+
+
+## Atualização de entrega e estado operacional — 2026-12-15
+
+### Entrega do evento
+- Spec técnica em [gpt-openbot-bridge](https://github.com/wfjajara/gpt-openbot-bridge/blob/main/agents/specs/aio-do-separacao-documental-tecnica-orca-2026-12-15.json), commit `7b0c413b2ef6b0007e0b8d885ab3fe9c0305b3b9`.
+- A spec declara `approved_by_ceo=true`, `execution_target=ORCA_LOCAL` e owner `Orca Dev / OpenCode`.
+- [GitHub Actions run #60](https://github.com/wfjajara/gpt-openbot-bridge/actions/runs/49659484553) concluiu SUCCESS; o log confirma que o endpoint OpenBot aceitou o evento por HTTP 202.
+- O aceite HTTP confirma recebimento pelo endpoint OpenBot, não processamento pelo dispatcher local nem início do OpenCode.
+
+### Processamento local
+- A spec ainda não consta em `results/STATUS.md`; não foi localizado claim correspondente em `results/claims/` nem par JSON/Markdown de retorno.
+- O código `scripts/dispatch-claim.mjs` separa `ORCA_LOCAL` de `OPENBOT_DIRECT` e exige idade mínima de 30 minutos para a spec antes do claim local.
+- Às 18:24:14 (UTC−04), cerca de 17 minutos após o commit, a ausência de claim ainda era compatível com a janela mínima.
+- O processo/agendamento local do dispatcher e o início do OpenCode não foram verificados nesta sessão.
+- O registro operacional existente mantém `gpt-spec-watch` pausada; não reativar essa rotina. O ACK `gpt-spec-hook` não deve ser confundido com execução.
+
+### CI da ponte
+- [GitHub Actions run #79 — Test OpenBot bridge](https://github.com/wfjajara/gpt-openbot-bridge/actions/runs/49659484556) concluiu FAILURE no verificador.
+- O log apontou três problemas em artefatos anteriores e distintos da nova spec: uma spec sem `execution_target` e dois resultados com `status: completed`, fora do enum do contrato v1. A nova spec declara `execution_target`; não há evidência de que tenha causado esses checks.
+- Correção do CI/contrato é trabalho técnico para Orca/OpenCode, não foi alterada nesta atualização documental.
+
+### Estado atualizado
+- Entrega à entrada OpenBot: **CONFIRMADA (HTTP 202)**.
+- Claim pelo dispatcher local: **NÃO CONFIRMADO**.
+- Execução pelo OpenCode: **NÃO CONFIRMADA**.
+- Issue #50: **OPEN**, sem comentários na última consulta.
+- Documentação: atualização registrada no backlog e no Notion; readback confirmado.
+- Próxima verificação: após a janela mínima de 30 minutos do dispatcher, consultar claim, `results/STATUS.md` e artefatos de retorno. Não reativar `gpt-spec-watch` nem presumir execução.
+
