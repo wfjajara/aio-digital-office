@@ -45,3 +45,18 @@
 3. Public contracts approved (G1–G2 gates in the implementation backlog).
 4. Implementation in an approved repository/branch with tests, readback, and separate TESTED/VERIFIED states.
 5. Independent registry verification (Notion status remains `unverified`, Evidence State PARTIAL).
+
+## Revalidacao N4 — 2026-12-15 (spec n4-baseline-e-primeira-entrega-funcional-aio-digital-office-2026-12-14, aprovada pelo CEO)
+
+Corte de leitura: 2026-12-15T04:55Z, via GitHub API/MCP (read-only neste repo exceto esta branch), HEAD `main` = `1199457c247c0ce009ec478b48092290490f420b`. Nenhuma atribuicao nova de repositorio canonico a M01-M14 foi criada por inferencia.
+
+- **Portal/Base44 (N4-BASE-01): ABERTO.** Inventario atual de `wfjajara` nao contem repo de portal; `aio.io` segue template de governanca sem `src/` na raiz. Nenhum export Base44 localizado. Nao reconstruir nem substituir o app publicado.
+- **Mapa M02-M14 (N4-BASE-02): ABERTO.** M01-M14 permanecem `NAO MAPEADO` / `NAO VERIFICADO` conforme tabela acima; `aio-hub` continua repo relacionado ao AIO Hub transversal, sem mapeamento um-para-um com M01.
+- **Placeholders README de arquitetura (N4-BASE-03): RESOLVIDO em 2026-12-13, revalidado.** `docs/architecture/README.md` lista os 14 modulos do catalogo oficial e o mandato CEO-ratificado de M01.
+- **490 criterios nao verificados (N4-BASE-04): ABERTO.** Sem nova evidencia executavel por modulo ate este corte; `PARTIAL` do registro segue sem verificacao independente.
+- **Sincronizacao documental (N4-BASE-05): BLOQUEADO, causa provada.** Run `document-sync` 49421097226 (2026-12-14T23:36:57Z, HEAD 1199457c) falhou no push do bot: GH006, `main` protegida exige PR e check `unit-tests`. Correcao exige bypass/ruleset para `github-actions[bot]` ou mudanca do fluxo para PR — decisao reservada ao CEO, nao executada aqui.
+- **Protecao de `main` (N4-BASE-06): RESOLVIDO e revalidado.** Branch protection ativa: required check `unit-tests`, 1 approval, force-push/delecao negados. Rulesets adicionais: nenhum retornado pela API.
+- **Visibilidade (N4-BASE-07): RESOLVIDO como intencional.** Repo publico (`visibility: public`), README raiz confirma decisao do CEO em 2026-12-13 para usar Actions gratuitos; segredos nunca no repo.
+- **Seguranca transversal (M06):** Secret Scanning, Push Protection e Dependabot Security Updates `enabled`; non-provider patterns e validity checks `disabled` (limite da conta, nao inferir). Alertas Dependabot individuais: HTTP 403 `Resource not accessible by integration` para a integracao — NAO VERIFICADO individualmente neste corte.
+
+PRs abertos conferidos: #45 (draft, remediation SEC-06), #48 (draft, Dropbox hardening), #49 (draft, document sanitization) — todos com check `unit-tests` verde, nenhum mergeado por esta execucao.
