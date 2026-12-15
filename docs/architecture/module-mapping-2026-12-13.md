@@ -60,3 +60,41 @@ Corte de leitura: 2026-12-15T04:55Z, via GitHub API/MCP (read-only neste repo ex
 - **Seguranca transversal (M06):** Secret Scanning, Push Protection e Dependabot Security Updates `enabled`; non-provider patterns e validity checks `disabled` (limite da conta, nao inferir). Alertas Dependabot individuais: HTTP 403 `Resource not accessible by integration` para a integracao — NAO VERIFICADO individualmente neste corte.
 
 PRs abertos conferidos: #45 (draft, remediation SEC-06), #48 (draft, Dropbox hardening), #49 (draft, document sanitization) — todos com check `unit-tests` verde, nenhum mergeado por esta execucao.
+
+
+## Reconciliacao complementar — Base44 Premium Prototype e protótipo GitHub — 2026-12-15
+
+**Correção da conclusão anterior:** a busca inicial de código do portal não havia considerado os registros históricos do Base44 no Notion. A aplicação AIO Digital Office — Premium Prototype existe no Base44 e sua fonte foi inspecionada historicamente por API read-only; o código não foi localizado em um repositório GitHub canônico.
+
+### Base44 Premium Prototype
+
+- App: `AIO Digital Office — Premium Prototype`.
+- App ID: `6aed1a8ffd540df7ba6d60b2`.
+- Registros históricos confirmam projeto React + Vite, dados dos 14 módulos em arquivos estáticos e rotas `/`, `/hub`, `/modulos/:slug`, `/anoa` e `/anoa/:area`.
+- O checkpoint Base44 mais recente documentado antes do bloqueio é `227eb0ede89ac6b0424a4f4f8c7311c5766d0633` (2026-12-10); typecheck, build e lint passaram naquele ciclo. Não equivale a validação funcional completa nem a deploy.
+- O metadata readback histórico registrou `git_remote_source=s3` e nenhum vínculo GitHub identificado.
+- Em 2026-12-13, o sandbox bridge/test-agent foi bloqueado pelo limite mensal de mensagens/créditos. Não houve compra de créditos, upgrade ou contorno.
+- O CEO relatou em 2026-12-13 que a URL pública abriu e que M01–M14 abriram sem login/erros visíveis. Isso é TESTADO pelo usuário conforme relato, não verificação técnica independente.
+- A matriz formal Base44 mantém AIO-ACC-001..025 NOT TESTED na última execução documentada; smoke tests funcionais atuais permanecem bloqueados.
+
+### Protótipo histórico de portal no GitHub
+
+- `wfjajara/aio-hub`, branch `feat/unified-portal-modular-workspace-v1`.
+- HEAD consultado: `84cd144f660ff3cbc6d17a3ba639c06742a84893`.
+- Fonte: `prototypes/unified-portal/index.html`, HTML/CSS/JavaScript inline, interface demonstrativa com 14 workspaces.
+- Validação estática histórica: 14 checks PASS; QA real de navegador, screenshots, acessibilidade e revisão independente permaneceram BLOQUEADOS/PENDENTES.
+- Comparação atual `main...feat/unified-portal-modular-workspace-v1`: diverged, 6 commits à frente e 319 atrás da main.
+- Não há evidência de que esse arquivo seja o código exportado, a mesma versão ou a origem do Base44 Premium Prototype. Não presumir equivalência.
+
+### Estado revisado de N4-BASE-01
+
+**PARCIALMENTE RESOLVIDO:** a aplicação Base44 e sua fonte histórica foram identificadas; permanecem abertas a exportação/readback atual, reconciliação de checkpoint, localização de um repositório GitHub canônico e validação técnica atual do portal. A branch GitHub de protótipo é fonte histórica separada e não está pronta para integração.
+
+### Estado dos demais itens
+
+- N4-BASE-02: ABERTO — nenhum repositório canônico M01–M14 atribuído.
+- N4-BASE-04: ABERTO — critérios históricos não revalidados.
+- N4-BASE-05: BLOQUEADO por GH006, conforme registro anterior.
+- N4-BASE-03, 06 e 07: permanecem resolvidos/revalidados conforme os registros anteriores.
+
+**Fontes de evidência:** Notion AIO-PORT-001 (Base44 exit/inventory), AIO-LAB-CHECKPOINT-001, AIO-PREVIEW-QA-MATRIX-001, AIO-PORTAL-SHELL-GATE-001/002; GitHub `aio-hub` branch e relatórios de validação de 2026-11-03. A atualização é documental; não alterou a aplicação Base44, a branch do protótipo, o portal público, autenticação, integração ou produção.
