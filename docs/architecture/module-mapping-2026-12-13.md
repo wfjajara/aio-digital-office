@@ -140,3 +140,22 @@ All 14 official M01–M14 records read individually show Approval Decision State
 N4-BASE-02 remains OPEN: no canonical GitHub implementation repository has been assigned to M01–M14 by sufficient evidence. Notion specifications, blueprints, skills, maps and decision records are documentary sources, not proof of GitHub implementation/runtime. Do not classify the 490 criteria as NOT MET, and do not modify the 98 scorecards or 210-cell matrix in this repository-mapping audit.
 
 **States:** DOCUMENTED — append-only audit note; VERIFIED — saved-view readback 98/98 and individual module-record reads; TESTED — no application tests; IMPLEMENTED — documentation only; SYNCED — not synced to main.
+
+
+## Base44 live account readback — 2026-12-15
+
+A direct read-only Base44 account lookup confirmed:
+
+- App: `AIO Digital Office — Premium Prototype`.
+- App ID: `6aed1a8ffd540df7ba6d60b2`.
+- `git_remote_source=s3`; no canonical GitHub link confirmed.
+- Active branches listed: `main` and `feature/uaa-private-ceo-auth` (branch ID `6b1aea019d6a08fddf36ea15`).
+- Current `get_app_status` response: `status=error`, version/checkpoint `227eb0ede89ac6b0424a4f4f8c7311c5766d0633`, `waitingForUserInput=false`, no waiting tool call and no questions. Platform message: “Something went wrong while building your app. Please try again or check the Base44 Editor for details.”
+
+A subsequent attempt to read the app tree/files/schemas was blocked by Base44: workspace has no integration credits and sandbox-bridge tools are paused until credits renew or are added. No retries were made after this explicit block. No credits were purchased, no upgrade performed, and no app/branch/file/schema/connector was changed.
+
+**N4-BASE-01 disposition:** app and branches identified; current build state returned ERROR; source files, schemas, connectors, build logs and root cause remain NOT VERIFIED because sandbox access is blocked. The earlier 2026-12-10 typecheck/build/lint PASS is historical and does not override this current error response.
+
+**Next permitted audit when read-only sandbox access is available without purchase/upgrade:** inspect AGENTS.md, source tree, package/config, build logs, schemas and connectors; compare main with `feature/uaa-private-ceo-auth`; reconcile checkpoint `227eb0e...`. No merge, deploy, edits, connector connection or spending.
+
+**States:** app/branches located and read; app status ERROR; source inspection BLOCKED; no technical implementation change; no GitHub synchronization confirmed.
