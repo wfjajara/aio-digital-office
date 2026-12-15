@@ -103,15 +103,25 @@ Status: atualizado 2026-12-13 (continuacao da manutencao — auditoria AIOX arqu
 
 ### Despacho técnico
 - [x] Criado GitHub Issue #50: https://github.com/wfjajara/aio-digital-office/issues/50
-- [ ] Recebimento pelo Orca: NÃO CONFIRMADO.
-- [ ] Acionamento/execução pelo OpenCode: NÃO CONFIRMADO.
+- [x] Entrega à entrada do OpenBot confirmada: workflow `openbot-spec.yml`, run #60 SUCCESS; log registra HTTP 202 para a spec técnica.
+- [ ] Recebimento pelo executor local Orca/OpenCode: AINDA NÃO VERIFICADO; o ACK HTTP 202 não comprova início de execução.
 - [ ] Matriz atualizada das 34 atividades com evidências: AGUARDANDO EXECUÇÃO.
 - [ ] Bloqueadores concretos do MVP identificados e priorizados: AGUARDANDO RECONCILIAÇÃO TÉCNICA.
 
 ### Registro documental
 - [x] Criado registro da autorização em `docs/operations/CEO-AUTHORIZATION-AND-EXECUTION-DISPATCH-2026-12-15.md`.
 - [x] Documento verificado por leitura posterior ao commit.
-- [ ] Sincronização Notion: NÃO REALIZADA; a conexão disponível não aceitou o parâmetro de versão exigido nas instruções do usuário. Nenhuma gravação no Notion foi tentada.
+- [x] Notion: inicialmente não sincronizado; atualização posterior na página de transição N4 foi gravada e confirmada por readback em 2026-12-15.
+
+### Atualização de entrega e processamento — 2026-12-15 (readback)
+
+- Spec técnica: [aio-do-separacao-documental-tecnica-orca-2026-12-15.json](https://github.com/wfjajara/gpt-openbot-bridge/blob/main/agents/specs/aio-do-separacao-documental-tecnica-orca-2026-12-15.json), commit `7b0c413b2ef6b0007e0b8d885ab3fe9c0305b3b9`; `execution_target=ORCA_LOCAL`; `approved_by_ceo=true`.
+- [Run #60 — Notify OpenBot](https://github.com/wfjajara/gpt-openbot-bridge/actions/runs/49659484553): SUCCESS; o log do passo de envio confirma aceite HTTP 202.
+- A spec ainda não consta em [results/STATUS.md](https://github.com/wfjajara/gpt-openbot-bridge/blob/main/results/STATUS.md); não foi encontrado claim `results/claims/*-7b0c413b.json` nem par de resultado. Portanto, não há prova de claim ou execução.
+- O ACK do webhook é somente aceite do evento. O registro operacional existente informa que `gpt-spec-hook` é validação/ACK e que `gpt-spec-watch` permanece pausada; não reativar a rotina.
+- O dispatcher local `scripts/dispatch-claim.mjs` separa `ORCA_LOCAL` de `OPENBOT_DIRECT` e aplica idade mínima de 30 minutos antes de reivindicar a spec. Às 18:24:14 (UTC−04) a spec tinha cerca de 17 minutos desde o commit; ausência de claim nesse instante ainda era compatível com a janela mínima. O processo local, seu agendamento e o início do OpenCode não foram verificados nesta sessão.
+- [Run #79 — Test OpenBot bridge](https://github.com/wfjajara/gpt-openbot-bridge/actions/runs/49659484556): FAILURE no verificador por três artefatos anteriores e distintos da nova spec: uma spec sem `execution_target` e dois resultados com `status: completed`, fora do enum do contrato v1. A nova spec declara `execution_target`; não há evidência de que tenha causado esses checks.
+- Issue #50 do AIO Digital Office continua OPEN, sem comentários; é registro complementar do despacho, não evidência de execução local.
 
 ### Regra de atualização
 Não marcar atividade como concluída apenas por ter sido encaminhada. Cada item exige evidência própria e estados separados: IMPLEMENTADO, TESTADO e VERIFICADO. A quantidade e os estados do backlog devem ser reconciliados com a árvore atual, PRs, workflows, testes e evidências do executor antes de declarar fechamento.
