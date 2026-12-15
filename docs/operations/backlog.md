@@ -90,3 +90,28 @@ Status: atualizado 2026-12-13 (continuacao da manutencao — auditoria AIOX arqu
 - [x] **Secret scanning + push protection + Dependabot security updates habilitados** no GitHub (security_and_analysis = enabled nos tres) e Dependabot alerts ativados - ver padrao em aio-setup-playbook/aiox/repo-structure-standard.md (secao seguranca de repositorio).
 - [x] **PRs draft obsoletos de 2026-11-27 fechados como superseded** quando aplicavel (conteudo ja incorporado em main); nenhum merge forcado.
 - [x] **Correcoes seguras desta onda** aplicadas e verificadas localmente (verify ALL OK onde existe).
+
+---
+
+## Atualização executiva — 2026-12-15 (autorização CEO e despacho Orca/OpenCode)
+
+### Decisão vigente
+- [x] CEO autorizou ChatGPT a resolver diretamente as pendências documentais.
+- [x] CEO determinou que todas as pendências técnicas sejam encaminhadas ao Orca Dev, que deverá acionar o agente OpenCode.
+- [x] Autorizada execução técnica autônoma de etapas reversíveis em branches isoladas, com testes e PRs rastreáveis.
+- [x] Limites preservados: sem merge, deploy/produção, sincronização externa, upload Dropbox, promoção/publicação de dados, exclusão/movimentação/reorganização de fontes, alteração de secrets/credenciais/permissões administrativas, integrações novas ou gastos sem autorização específica.
+
+### Despacho técnico
+- [x] Criado GitHub Issue #50: https://github.com/wfjajara/aio-digital-office/issues/50
+- [ ] Recebimento pelo Orca: NÃO CONFIRMADO.
+- [ ] Acionamento/execução pelo OpenCode: NÃO CONFIRMADO.
+- [ ] Matriz atualizada das 34 atividades com evidências: AGUARDANDO EXECUÇÃO.
+- [ ] Bloqueadores concretos do MVP identificados e priorizados: AGUARDANDO RECONCILIAÇÃO TÉCNICA.
+
+### Registro documental
+- [x] Criado registro da autorização em `docs/operations/CEO-AUTHORIZATION-AND-EXECUTION-DISPATCH-2026-12-15.md`.
+- [x] Documento verificado por leitura posterior ao commit.
+- [ ] Sincronização Notion: NÃO REALIZADA; a conexão disponível não aceitou o parâmetro de versão exigido nas instruções do usuário. Nenhuma gravação no Notion foi tentada.
+
+### Regra de atualização
+Não marcar atividade como concluída apenas por ter sido encaminhada. Cada item exige evidência própria e estados separados: IMPLEMENTADO, TESTADO e VERIFICADO. A quantidade e os estados do backlog devem ser reconciliados com a árvore atual, PRs, workflows, testes e evidências do executor antes de declarar fechamento.
