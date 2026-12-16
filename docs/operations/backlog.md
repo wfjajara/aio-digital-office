@@ -170,3 +170,13 @@ Não marcar atividade como concluída apenas por ter sido encaminhada. Cada item
 - Critério de conclusão: decisão explícita por gate; depois, execução específica, testes reais, readback e evidência. Não marcar o MVP como concluído com base apenas no diagnóstico.
 - Prazo: não informado.
 
+
+
+## Novo despacho técnico — DO-3 e boxsdk v10 — 2026-12-16
+
+- Spec criada em gpt-openbot-bridge: [aio-do-technical-backlog-do3-boxsdk-v10-2026-12-16.json](https://github.com/wfjajara/gpt-openbot-bridge/blob/main/agents/specs/aio-do-technical-backlog-do3-boxsdk-v10-2026-12-16.json).
+- Commit de criação: 8376f9a2c82527d71a305c17e1170039f7d6253e; readback do arquivo confirmado (blob SHA b406676c2bae3198b3a0a7c7a5e5dda29515caa3).
+- Destino: ORCA_LOCAL; responsável: Orca Dev / OpenCode; prioridade: IMPORTANTE; approved_by_ceo=true conforme autorização técnica prévia para alterações reversíveis em branches isoladas.
+- Escopo: DO-3 stream para disco; hashing incremental Dropbox/Notion; avaliação/migração boxsdk v10 com testes sintéticos. Sem sync real, secrets, credenciais, gastos, merge ou deploy.
+- Estado: SPEC COMMITADA E VERIFICADA; despacho/claim do executor ainda NÃO CONFIRMADO. A consulta imediata de Actions não retornou runs associados ao commit; não declarar recebimento nem início da execução.
+- Critério: branches/commits e testes reproduzíveis, ou bloqueios explícitos; retorno JSON+Markdown e atualização append-only em results/STATUS.md.
