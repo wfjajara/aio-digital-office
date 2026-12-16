@@ -724,5 +724,51 @@ class SyncDocumentsTests(unittest.TestCase):
                 self.assertEqual(dupes, [])
 
 
+class StreamingHelpersTests(unittest.TestCase):
+    def test_hash_file_sha256_matches_bytes_hash(self):
+        with tempfile.TemporaryDirectory() as temp:
+            p = Path(temp) / "a.bin"
+            data = b"hello world" * 1000
+            p.write_bytes(data)
+            self.assertEqual(module.hash_file_sha256(p, chunk_size=7), hashlib.sha256(data).hexdigest())
+
+    def test_stream_bytes_to_tempfile_writes_and_cleans_on_success(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            chunks = [b"abc", b"", b"def"]
+            tmp = module.stream_bytes_to_tempfile(chunks, root)
+            self.assertTrue(tmp.exists())
+            self.assertEqual(tmp.read_bytes(), b"abcdef")
+            tmp.unlink()
+
+    def test_write_file_from_path_respects_approval_gate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            src = root / "src.bin"
+            src.write_bytes(b"content")
+            module.PUBLICATION_POLICY = {"mode": "sha256_allowlist", "approved_sha256": {}}
+            try:
+                result = module.write_file_from_path(root, "dropbox/x.bin", src, False)
+                self.assertEqual(result, "blocked_unapproved")
+                self.assertFalse((root / "dropbox/x.bin").exists())
+            finally:
+                module.PUBLICATION_POLICY = None
+
+    def test_write_file_from_path_writes_approved_content(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            src = root / "src.bin"
+            content = b"approved"
+            src.write_bytes(content)
+            digest = hashlib.sha256(content).hexdigest()
+            module.PUBLICATION_POLICY = {"mode": "sha256_allowlist", "approved_sha256": {"dropbox/x.bin": digest}}
+            try:
+                result = module.write_file_from_path(root, "dropbox/x.bin", src, False)
+                self.assertEqual(result, "created")
+                self.assertEqual((root / "dropbox/x.bin").read_bytes(), content)
+            finally:
+                module.PUBLICATION_POLICY = None
+
+
 if __name__ == "__main__":
     unittest.main()
