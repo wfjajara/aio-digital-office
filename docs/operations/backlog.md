@@ -125,3 +125,48 @@ Status: atualizado 2026-12-13 (continuacao da manutencao — auditoria AIOX arqu
 
 ### Regra de atualização
 Não marcar atividade como concluída apenas por ter sido encaminhada. Cada item exige evidência própria e estados separados: IMPLEMENTADO, TESTADO e VERIFICADO. A quantidade e os estados do backlog devem ser reconciliados com a árvore atual, PRs, workflows, testes e evidências do executor antes de declarar fechamento.
+
+
+## Atualização executiva — retorno Orca/OpenCode e gates N4 — 2026-12-16
+
+**Origem:** artefatos oficiais results/ e results/STATUS.md do repositório gpt-openbot-bridge; retorno do executor orca-opencode. Esta seção atualiza o estado conhecido sem apagar fotografias anteriores.
+
+### Despachos e processamento
+- Spec aio-do-separacao-documental-tecnica-orca-2026-12-15 — SHA8 7b0c413b: DONE; retorno JSON+Markdown disponível. Executor: Orca/OpenCode. Finalizada em 2026-12-15 22:37:44Z.
+- Follow-up aio-do-followup-tecnico-n4-imic-contracts-ci-2026-12-15 — SHA8 bdfce946: DONE; claim e retorno JSON+Markdown disponíveis. Executor: Orca/OpenCode; finalizado em 2026-12-16 03:32:29Z.
+- Os resultados estão registrados no índice append-only [results/STATUS.md](https://github.com/wfjajara/gpt-openbot-bridge/blob/main/results/STATUS.md). O status DONE significa que a tarefa de diagnóstico foi processada e reportada; não significa que todas as pendências técnicas foram corrigidas.
+
+### Estado técnico consolidado no corte de 2026-12-16 03:32Z
+
+| Frente | Evidência / estado | Acompanhamento |
+|---|---|---|
+| T01 — Segurança / PRs #45, #48, #49 | Todos OPEN, DRAFT, MERGEABLE; checks remotos unit-tests PASS nos três heads. PR #7 já MERGED em 11/12. Secret scanning, push protection e Dependabot security updates habilitados. Nenhum PR foi aprovado, editado, fechado ou mergeado. | AGUARDANDO DECISÃO DO CEO, individual por PR. |
+| T02 — N4 / M01–M14 | Main observado em 7ccc4f34c072; branch N4 em c3ac54a96adb; divergência ahead 5 / behind 6. Os cinco commits exclusivos da N4 são documentais; diff final afeta dois arquivos. M01–M14 permanecem NÃO MAPEADO / NÃO VERIFICADO. | AGUARDANDO DECISÃO sobre reconciliação da branch; não fazer merge/rebase/reset/force-push. |
+| T02 — Portal/Base44 | Readback anterior: get_app_status=error, checkpoint 227eb0ede89a, sandbox pausado sem integration credits. Nenhuma tentativa, compra, upgrade ou contorno. | BLOQUEADO por acesso/créditos; sem gasto autorizado. |
+| T03 — MMI | 210 células de evidência e 98 scorecards/490 critérios mantidos separados. Nenhum score atribuído; matriz item a item continua não verificada. | EM ANDAMENTO; exige fontes primárias por critério. |
+| T04 — IMIC-001 | Documento normativo existe; busca de código IMIC-001/IMIC no default branch vazia. Nenhuma implementação executável de ingestão/indexação/proveniência/recuperação/acesso/retenção/observabilidade localizada. Nenhum teste executado. | ABERTO / NÃO VERIFICADO; localizar código-fonte ou aprovar escopo de implementação após definição de arquitetura. |
+| T05 — Contratos | 14 arquivos em docs/architecture/; baseline declara schemas e validação runtime pendentes; busca openapi vazia. Nenhum contrato alterado ou ratificado. | NÃO IMPLEMENTADO / NÃO VERIFICADO tecnicamente. |
+| T06 — document-sync / GH006 | Causa confirmada: workflow .github/workflows/document-sync.yml faz git push direto para main protegida, que exige unit-tests e uma aprovação. O problema não é ausência de contents:write nem ruleset. | BLOQUEADO / AGUARDANDO DECISÃO do CEO sobre branch+PR automático ou processo manual. |
+| T06 — testes | Checks remotos preexistentes foram lidos como SUCCESS; testes locais do AIO Digital Office não foram reexecutados nesta rodada. | TESTED limitado aos checks remotos citados; não declarar testes locais. |
+
+### Decisões reservadas ao CEO — não executar por inferência
+1. T02: escolher entre PR revisado da branch N4 ou cherry-pick dos cinco commits documentais em nova branch baseada na main atual. Ambas as opções preservam as refs existentes; nenhuma foi executada.
+2. T06: decidir se document-sync deve abrir branch isolada + PR automaticamente ou permanecer manual. Não contornar proteção de branch.
+3. PR #45: decidir individualmente após considerar a decisão T06, pois altera o comportamento de sincronização.
+4. PR #48: decidir sobre hardening do upload Dropbox (allowlists, containment e add-only); nenhum upload real foi executado.
+5. PR #49: decidir sobre os 25 candidatos removidos da árvore proposta e o extrato sanitizado; remoção de uma branch não equivale a expurgo de blobs, cópias, forks ou caches.
+
+### Estados separados
+- APPROVED: despacho de diagnóstico read-only autorizado pelo CEO.
+- IMPLEMENTED: somente artefatos de resultado/claim no bridge; nenhuma correção técnica foi aplicada no repositório AIO Digital Office nesses dois runs.
+- TESTED: checks remotos preexistentes identificados; nenhum teste local do AIO Digital Office reexecutado.
+- VERIFIED: estado de branches, PRs, workflows e fontes lido via GitHub CLI/API no corte declarado.
+- SYNCED: nenhum merge, deploy ou sincronização externa realizado.
+
+### Próxima ação
+- Ação imediata documental: manter este backlog e a decisão N4 no Notion alinhados ao retorno técnico; concluída nesta atualização.
+- Responsável técnico: Orca/OpenCode — diagnóstico T01–T06 entregue; correções específicas dependentes dos gates acima.
+- Responsável pelas decisões: CEO.
+- Critério de conclusão: decisão explícita por gate; depois, execução específica, testes reais, readback e evidência. Não marcar o MVP como concluído com base apenas no diagnóstico.
+- Prazo: não informado.
+
