@@ -297,6 +297,37 @@ class SyncDocumentsTests(unittest.TestCase):
                 keys = [key.value for key, _value in node.value]
                 self.assertEqual(len(keys), len(set(keys)), f"duplicate top-level keys in {name}: {keys}")
 
+    def test_sync_job_runs_only_on_main(self):
+        import yaml
+
+        workflow_path = Path(__file__).parents[1] / ".github" / "workflows" / "document-sync.yml"
+        workflow = yaml.load(workflow_path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+        sync = workflow["jobs"]["sync"]
+
+        # The credential-bearing synchronization job must not run from an
+        # unreviewed branch selected through workflow_dispatch.
+        self.assertEqual(sync["if"], "github.ref == 'refs/heads/main'")
+
+    def test_sync_publishes_without_public_artifacts_and_only_after_success(self):
+        import yaml
+
+        workflow_path = Path(__file__).parents[1] / ".github" / "workflows" / "document-sync.yml"
+        workflow = yaml.load(workflow_path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+        jobs = workflow["jobs"]
+        self.assertEqual(list(jobs), ["sync"])
+        sync = jobs["sync"]
+        self.assertEqual(sync["if"], "github.ref == 'refs/heads/main'")
+        self.assertEqual(sync["permissions"]["contents"], "write")
+        steps = sync["steps"]
+        names = [step.get("name") for step in steps]
+        self.assertNotIn("Upload synchronized documentation artifact", names)
+        self.assertNotIn("Download synchronized documentation artifact", names)
+        commit = next(step for step in steps if step.get("name") == "Commit synchronized documentation")
+        self.assertEqual(commit["if"], "steps.sync.outcome == 'success'")
+        self.assertIn("GH_TOKEN", commit["env"])
+        failure = next(step for step in steps if step.get("name") == "Fail if synchronization failed")
+        self.assertEqual(failure["if"], "steps.sync.outcome == 'failure'")
+
     def test_google_drive_incremental_skips_unchanged_file(self):
         import sys
         import types
