@@ -1,12 +1,26 @@
 # Dependabot: escopo do repo (sem diretorios vendor .aiox-core/).
 # A copia vendor e congelada (AIOX 5.4.1) e so atualiza via sync do framework.
 # Triagem Dependabot 2026-12-13 (autorizacao CEO).
+# 2026-12-17: pip usa `directories` + `groups: group-by dependency-name` para
+# que cada PR do Dependabot atualize requirements-document-sync.txt E a copia
+# espelhada da skill juntas — sem isso o check de paridade
+# (cmp no test-sync.yml) reprova todo PR do Dependabot (PRs #52-#55).
+# boxsdk>=10 ignorado: v10 e SDK gerado novo (box_sdk_gen) sem o pacote
+# legado `boxsdk` que sync_documents.py importa; migracao e backlog proprio.
 version: 2
 updates:
   - package-ecosystem: "pip"
-    directory: "/"
+    directories:
+      - "/"
+      - "/.agents/skills/notion-document-sync/references"
     schedule:
       interval: "weekly"
+    groups:
+      parity:
+        group-by: dependency-name
+    ignore:
+      - dependency-name: "boxsdk"
+        versions: [">=10.0.0"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:

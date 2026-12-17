@@ -19,6 +19,7 @@ on:
       - "SECURITY.md"
       - ".github/workflows/test-sync.yml"
       - ".github/workflows/document-sync.yml"
+      - ".github/dependabot.yml"
   pull_request:
     paths:
       - "scripts/**"
@@ -34,6 +35,7 @@ on:
       - "SECURITY.md"
       - ".github/workflows/test-sync.yml"
       - ".github/workflows/document-sync.yml"
+      - ".github/dependabot.yml"
 
 permissions:
   contents: read
