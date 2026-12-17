@@ -180,3 +180,30 @@ Não marcar atividade como concluída apenas por ter sido encaminhada. Cada item
 - Escopo: DO-3 stream para disco; hashing incremental Dropbox/Notion; avaliação/migração boxsdk v10 com testes sintéticos. Sem sync real, secrets, credenciais, gastos, merge ou deploy.
 - Estado: SPEC COMMITADA E VERIFICADA; despacho/claim do executor ainda NÃO CONFIRMADO. A consulta imediata de Actions não retornou runs associados ao commit; não declarar recebimento nem início da execução.
 - Critério: branches/commits e testes reproduzíveis, ou bloqueios explícitos; retorno JSON+Markdown e atualização append-only em results/STATUS.md.
+
+## Atualização executiva — consolidação da comunicação e CI dos bridges — 2026-12-17
+
+**Origem:** sessão Devin/Orca com autorização expressa do CEO ("autorizado, aprovado a resolver, realizar tarefa completo").
+
+### Decisão de arquitetura registrada
+- [x] ADR 0006 criado: `docs/adr/0006-agent-communication-hub.md` — consolidação da comunicação inter-ferramentas em hub único de documentação (`aio-comms-hub`) + repos donos por canal. Substitui o plano de um repo por par de ferramentas.
+- [x] Estado real verificado: `aio-comms-hub` já indexa 3 canais (0 local CLI, 1 GPT→OpenBot, 2 GPT→Orca); Canais 3 (Claude) e 4 (Cloud) previstos, não implementados.
+
+### Estado dos canais (readback 2026-12-17)
+- Canal 1 (`gpt-openbot-bridge`): CI falhando por spec `gpt-openbot-ping-chatgpt-2026-12-16-01` sem `execution_target` (criada após o cutoff de 2026-12-15, já adjudicada — result `f8197e6b`).
+- Canal 2 (`ai-agent-bridge`): CI verde; spec DO-3/boxsdk `8376f9a2` consta DONE em `results/STATUS.md` do bridge; branch local `fix/do3-streaming-hash-2026-12-16` com 3 commits de execução (stream para disco + hashing incremental) em andamento no workspace.
+- Claims: nenhum claim órfão pendente; specs recentes todas com par resultado+claim ou adjudicação registrada.
+
+### Correção aplicada (aguardando merge)
+- [x] Branch `fix/spec-guard-ping-execution-target` em `gpt-openbot-bridge`: allowlist do gap `execution_target` para a spec de ping adjudicada, seguindo a convenção `legacySpecGaps` (editar a spec mudaria seu sha e re-enfileiraria execução).
+- [x] Verificação local: `npm test` 72/72, `npm run verify` ALL OK.
+- [x] PR aberto: https://github.com/wfjajara/gpt-openbot-bridge/pull/35 — check `unit-tests` PASS; reviewers automáticos pendentes. SEM merge (gate do CEO).
+
+### Bloqueio externo (ação do CEO na conta GitHub)
+- `aio-comms-hub` CI (run 49963206950) falhou por billing: "recent account payments have failed or spending limit needs to be increased". Não é defeito de código — jobs nem iniciaram. Regularizar em GitHub → Billing & plans.
+
+### Estados separados
+- IMPLEMENTED: ADR 0006, correção spec-guard (branch+PR), atualização deste backlog.
+- TESTED: verify.mjs ALL OK + 72 testes locais; CI do PR #35 unit-tests PASS.
+- VERIFIED: readback de STATUS.md/claims dos dois bridges e run logs via gh.
+- SYNCED: nenhum merge, deploy ou sync externa realizado.
