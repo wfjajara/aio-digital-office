@@ -724,5 +724,108 @@ class SyncDocumentsTests(unittest.TestCase):
                 self.assertEqual(dupes, [])
 
 
+class StreamingHelpersTests(unittest.TestCase):
+    def test_hash_file_sha256_matches_bytes_hash(self):
+        with tempfile.TemporaryDirectory() as temp:
+            p = Path(temp) / "a.bin"
+            data = b"hello world" * 1000
+            p.write_bytes(data)
+            self.assertEqual(module.hash_file_sha256(p, chunk_size=7), hashlib.sha256(data).hexdigest())
+
+    def test_stream_bytes_to_tempfile_writes_outside_output_root(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp) / "sources"
+            root.mkdir()
+            chunks = [b"abc", b"", b"def"]
+            tmp = module.stream_bytes_to_tempfile(chunks)
+            try:
+                self.assertTrue(tmp.exists())
+                self.assertEqual(tmp.read_bytes(), b"abcdef")
+                self.assertNotIn(root.resolve(), tmp.resolve().parents)
+            finally:
+                tmp.unlink(missing_ok=True)
+
+    def test_download_temp_path_is_exclusive_and_outside_tree(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp) / "sources"
+            root.mkdir()
+            a = module._download_temp_path(".dl-test-")
+            b = module._download_temp_path(".dl-test-")
+            try:
+                self.assertNotEqual(a, b)
+                self.assertTrue(a.exists() and b.exists())
+                self.assertNotIn(root.resolve(), a.resolve().parents)
+                self.assertNotIn(root.resolve(), b.resolve().parents)
+            finally:
+                a.unlink(missing_ok=True)
+                b.unlink(missing_ok=True)
+
+    def test_write_file_from_path_respects_approval_gate(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            src = root / "src.bin"
+            src.write_bytes(b"content")
+            module.PUBLICATION_POLICY = {"mode": "sha256_allowlist", "approved_sha256": {}}
+            try:
+                result = module.write_file_from_path(root, "dropbox/x.bin", src, False)
+                self.assertEqual(result, "blocked_unapproved")
+                self.assertFalse((root / "dropbox/x.bin").exists())
+            finally:
+                module.PUBLICATION_POLICY = None
+
+    def test_write_file_from_path_writes_approved_content(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            src = root / "src.bin"
+            content = b"approved"
+            src.write_bytes(content)
+            digest = hashlib.sha256(content).hexdigest()
+            module.PUBLICATION_POLICY = {"mode": "sha256_allowlist", "approved_sha256": {"dropbox/x.bin": digest}}
+            try:
+                result = module.write_file_from_path(root, "dropbox/x.bin", src, False)
+                self.assertEqual(result, "created")
+                self.assertEqual((root / "dropbox/x.bin").read_bytes(), content)
+            finally:
+                module.PUBLICATION_POLICY = None
+
+    def test_write_file_from_path_does_not_clobber_sibling_temp_name(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            src = root / "src.bin"
+            content = b"approved-v2"
+            src.write_bytes(content)
+            digest = hashlib.sha256(content).hexdigest()
+            sibling = root / "dropbox" / "x.bin.tmp-sync"
+            sibling.parent.mkdir(parents=True, exist_ok=True)
+            sibling.write_bytes(b"unrelated-snapshot")
+            module.PUBLICATION_POLICY = {"mode": "sha256_allowlist", "approved_sha256": {"dropbox/x.bin": digest}}
+            try:
+                result = module.write_file_from_path(root, "dropbox/x.bin", src, False)
+                self.assertEqual(result, "created")
+                self.assertEqual(sibling.read_bytes(), b"unrelated-snapshot")
+                self.assertEqual((root / "dropbox/x.bin").read_bytes(), content)
+                leftovers = [p for p in (root / "dropbox").iterdir() if p.name.startswith(".pub-")]
+                self.assertEqual(leftovers, [])
+            finally:
+                module.PUBLICATION_POLICY = None
+
+    def test_write_file_from_path_long_destination_name(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            src = root / "src.bin"
+            content = b"approved-long"
+            src.write_bytes(content)
+            digest = hashlib.sha256(content).hexdigest()
+            long_name = "d" * 240 + ".bin"
+            rel = f"dropbox/{long_name}"
+            module.PUBLICATION_POLICY = {"mode": "sha256_allowlist", "approved_sha256": {rel: digest}}
+            try:
+                result = module.write_file_from_path(root, rel, src, False)
+                self.assertEqual(result, "created")
+                self.assertEqual((root / "dropbox" / long_name).read_bytes(), content)
+            finally:
+                module.PUBLICATION_POLICY = None
+
+
 if __name__ == "__main__":
     unittest.main()

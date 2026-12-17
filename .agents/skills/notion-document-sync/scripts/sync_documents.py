@@ -5,7 +5,9 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sys
+import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -22,6 +24,44 @@ MAX_SYNC_FILE_BYTES = 90 * 1024 * 1024
 
 def is_oversized(size: object) -> bool:
     return isinstance(size, (int, float)) and size > MAX_SYNC_FILE_BYTES
+
+
+def sha256_bytes(content: bytes) -> str:
+    return hashlib.sha256(content).hexdigest()
+
+
+def hash_file_sha256(path: Path, chunk_size: int = 1024 * 1024) -> str:
+    """Incremental (chunked) file hashing to avoid loading whole files in memory."""
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(chunk_size), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def stream_bytes_to_tempfile(chunks: Iterable[bytes]) -> Path:
+    """Stream iterable bytes to an exclusive temp file outside the publication tree."""
+    fd, tmp_name = tempfile.mkstemp(prefix="aio-sync-")
+    tmp_path = Path(tmp_name)
+    try:
+        with os.fdopen(fd, "wb") as handle:
+            for chunk in chunks:
+                if chunk:
+                    handle.write(chunk)
+    except Exception:
+        try:
+            tmp_path.unlink(missing_ok=True)
+        except Exception:
+            pass
+        raise
+    return tmp_path
+
+
+def _download_temp_path(prefix: str) -> Path:
+    """Exclusive temp path for provider downloads, outside the published tree."""
+    fd, tmp_name = tempfile.mkstemp(prefix=prefix)
+    os.close(fd)
+    return Path(tmp_name)
 
 
 class SyncError(RuntimeError):
@@ -86,6 +126,90 @@ def safe_name(name: str) -> str:
     name = re.sub(r"_+", "_", name)
     name = name.strip("_")
     return name or "untitled"
+
+
+def _resolve_publication(relative: Path, digest: str, size: int) -> str | None:
+    """Return 'blocked_unapproved' when content must not be written, else None."""
+    if PUBLICATION_POLICY is not None:
+        approved = PUBLICATION_POLICY.get("approved_sha256", {})
+        expected = approved.get(relative.as_posix())
+        if expected != digest:
+            record = {"path": relative.as_posix(), "sha256": digest, "size": size}
+            if record not in BLOCKED_PUBLICATIONS:
+                BLOCKED_PUBLICATIONS.append(record)
+            return "blocked_unapproved"
+        return None
+    if not ALLOW_UNGATED_WRITES:
+        record = {"path": relative.as_posix(), "sha256": digest, "size": size}
+        if record not in BLOCKED_PUBLICATIONS:
+            BLOCKED_PUBLICATIONS.append(record)
+        return "blocked_unapproved"
+    return None
+
+
+def write_file_from_path(output_root: Path, relative_path: str, source_path: Path, dry_run: bool) -> str:
+    """
+    Write only when the exact path AND content SHA-256 are approved.
+    Uses chunked hashing and file copy/move to avoid loading large files fully in memory.
+    """
+    relative = Path(relative_path)
+    if relative.is_absolute() or ".." in relative.parts:
+        raise SyncError(f"Unsafe publication path: {relative_path!r}")
+    destination = output_root / relative
+    digest = hash_file_sha256(source_path)
+    size = source_path.stat().st_size
+
+    blocked = _resolve_publication(relative, digest, size)
+    if blocked:
+        return blocked
+
+    if PUBLICATION_POLICY is not None:
+        if dry_run:
+            return "dry_run"
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        if destination.exists() and hash_file_sha256(destination) == digest:
+            return "unchanged"
+        existed = destination.exists()
+        fd, tmp_name = tempfile.mkstemp(prefix=".pub-", dir=str(destination.parent))
+        os.close(fd)
+        tmp_dest = Path(tmp_name)
+        try:
+            shutil.copy2(source_path, tmp_dest)
+            os.replace(tmp_dest, destination)
+        finally:
+            tmp_dest.unlink(missing_ok=True)
+        return "updated_approved" if existed else "created"
+
+    if dry_run:
+        return "dry_run"
+
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    if not destination.exists():
+        shutil.copy2(source_path, destination)
+        return "created"
+
+    if hash_file_sha256(destination) == digest:
+        return "unchanged"
+
+    candidate_name = f"{destination.name}.sha256-{digest}.candidate"
+    candidate = output_root / ".candidates" / Path(relative_path).parent / candidate_name
+    candidate.parent.mkdir(parents=True, exist_ok=True)
+
+    if candidate.exists():
+        if hash_file_sha256(candidate) != digest:
+            raise SyncError(
+                f"Candidate hash-path collision for {relative_path}: {candidate}"
+            )
+        return "candidate_exists"
+
+    shutil.copy2(source_path, candidate)
+    print(
+        "Snapshot changed; canonical file preserved and candidate saved: "
+        f"path={relative_path!r}, candidate={candidate.relative_to(output_root)!s}, "
+        f"sha256={digest}",
+        file=sys.stderr,
+    )
+    return "candidate_created"
 
 
 def write_file(output_root: Path, relative_path: str, content: bytes, dry_run: bool) -> str:
@@ -198,7 +322,7 @@ def cache_hit(output_root: Path, dest_rel: str, cached: dict | None, size: objec
     dest = output_root / dest_rel
     if not dest.exists():
         return False
-    return hashlib.sha256(dest.read_bytes()).hexdigest() == cached.get("sha256")
+    return hash_file_sha256(dest) == cached.get("sha256")
 
 
 def detect_stale_files(previous_sources: dict, current_sources: dict) -> dict:
@@ -423,7 +547,7 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool, cache: dict | 
                 pages_cache[page_id] = {
                     "path": relative_path,
                     "last_edited_time": last_edited,
-                    "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
+                    "sha256": hash_file_sha256(dest),
                 }
                 return
         if page_id in cached_pages:
@@ -450,7 +574,7 @@ def sync_notion(output_root: Path, provider: dict, dry_run: bool, cache: dict | 
                     and cached.get("path") == child_rel
                 ):
                     dest = output_root / child_rel
-                    if dest.exists() and hashlib.sha256(dest.read_bytes()).hexdigest() == cached.get("sha256"):
+                    if dest.exists() and hash_file_sha256(dest) == cached.get("sha256"):
                         skipped += 1
                         pages_cache[block["id"]] = cached
                         continue
@@ -550,7 +674,7 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
                     cached = cached_files.get(dest_rel)
                     if cached and cached.get("size") == getattr(entry, "size", None) and cached.get("server_modified") == server_modified:
                         dest = output_root / dest_rel
-                        if dest.exists() and hashlib.sha256(dest.read_bytes()).hexdigest() == cached.get("sha256"):
+                        if dest.exists() and hash_file_sha256(dest) == cached.get("sha256"):
                             skipped_incremental += 1
                             files_cache[dest_rel] = cached
                             count += 1
@@ -564,9 +688,20 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
                             file=sys.stderr,
                         )
                         continue
+                    tmp_download = None
                     try:
-                        _, response = client.files_download(entry.path_lower)
+                        tmp_download = _download_temp_path(".dl-dropbox-")
+                        if hasattr(client, "files_download_to_file"):
+                            client.files_download_to_file(str(tmp_download), entry.path_lower)
+                        else:
+                            _, response = client.files_download(entry.path_lower)
+                            tmp_download.write_bytes(response.content)
                     except dropbox.exceptions.ApiError as exc:
+                        if tmp_download is not None:
+                            try:
+                                tmp_download.unlink(missing_ok=True)
+                            except Exception:
+                                pass
                         classification = classify_dropbox_download_error(entry, exc)
                         context = dropbox_entry_context(entry)
                         if (
@@ -592,9 +727,23 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
                         raise SyncError(
                             f"Dropbox download failed ({context}): {exc}"
                         ) from exc
-                    write_result = write_file(
-                        output_root, dest_rel, response.content, dry_run
-                    )
+                    except Exception:
+                        if tmp_download is not None:
+                            try:
+                                tmp_download.unlink(missing_ok=True)
+                            except Exception:
+                                pass
+                        raise
+                    try:
+                        write_result = write_file_from_path(
+                            output_root, dest_rel, tmp_download, dry_run
+                        )
+                    finally:
+                        try:
+                            if tmp_download is not None:
+                                tmp_download.unlink(missing_ok=True)
+                        except Exception:
+                            pass
                     if write_result in {"candidate_created", "candidate_exists"}:
                         candidate_count += 1
                     if write_result in {"created", "unchanged"}:
@@ -603,7 +752,7 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
                             files_cache[dest_rel] = {
                                 "size": getattr(entry, "size", None),
                                 "server_modified": server_modified,
-                                "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
+                                "sha256": hash_file_sha256(dest),
                             }
                     elif dest_rel in cached_files:
                         files_cache[dest_rel] = cached_files[dest_rel]
@@ -685,15 +834,43 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool, cache: dict | Non
                         )
                         continue
                     download_url = client.file(file_id=item.id).get_download_url()
-                    response = http.get(
-                        download_url,
-                        headers={"Authorization": f"Bearer {jwt_auth.access_token}"},
-                        timeout=60,
-                    )
-                    response.raise_for_status()
-                    write_result = write_file(
-                        output_root, dest_rel, response.content, dry_run
-                    )
+                    tmp_download = _download_temp_path(".dl-box-")
+                    try:
+                        try:
+                            response = http.get(
+                                download_url,
+                                headers={"Authorization": f"Bearer {jwt_auth.access_token}"},
+                                timeout=60,
+                                stream=True,
+                            )
+                        except TypeError:
+                            response = http.get(
+                                download_url,
+                                headers={"Authorization": f"Bearer {jwt_auth.access_token}"},
+                                timeout=60,
+                            )
+                        try:
+                            response.raise_for_status()
+                            iter_content = getattr(response, "iter_content", None)
+                            if iter_content is not None:
+                                with tmp_download.open("wb") as handle:
+                                    for chunk in iter_content(chunk_size=1024 * 1024):
+                                        if chunk:
+                                            handle.write(chunk)
+                            else:
+                                tmp_download.write_bytes(response.content)
+                        finally:
+                            close = getattr(response, "close", None)
+                            if callable(close):
+                                close()
+                        write_result = write_file_from_path(
+                            output_root, dest_rel, tmp_download, dry_run
+                        )
+                    finally:
+                        try:
+                            tmp_download.unlink(missing_ok=True)
+                        except Exception:
+                            pass
                     if write_result in {"candidate_created", "candidate_exists"}:
                         candidate_count += 1
                     if write_result in {"created", "unchanged"}:
@@ -702,7 +879,7 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool, cache: dict | Non
                             files_cache[dest_rel] = {
                                 "size": item_size,
                                 "modified": modified,
-                                "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
+                                "sha256": hash_file_sha256(dest),
                             }
                     elif dest_rel in cached_files:
                         files_cache[dest_rel] = cached_files[dest_rel]
@@ -803,37 +980,46 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool, cache: d
                     files_cache[dest_rel] = cached
                     count += 1
                     continue
-                if file["mimeType"] == "application/vnd.google-apps.document":
-                    content = drive.files().export_media(
-                        fileId=file["id"], mimeType="text/markdown"
-                    ).execute()
-                elif file["mimeType"] == "application/vnd.google-apps.spreadsheet":
-                    content = drive.files().export_media(
-                        fileId=file["id"], mimeType="text/csv"
-                    ).execute()
-                elif file["mimeType"] == "application/vnd.google-apps.presentation":
-                    content = drive.files().export_media(
-                        fileId=file["id"], mimeType="text/plain"
-                    ).execute()
-                else:
-                    if is_oversized(file_size):
-                        skipped_oversized += 1
-                        oversized_files.append({"path": dest_rel, "size": file_size})
-                        print(
-                            f"Google Drive skipped oversized entry (>{MAX_SYNC_FILE_BYTES} bytes; GitHub limit) name={file['name']!r}",
-                            file=sys.stderr,
-                        )
-                        continue
-                    request = drive.files().get_media(fileId=file["id"])
-                    buffer = io.BytesIO()
-                    downloader = MediaIoBaseDownload(buffer, request)
-                    done = False
-                    while not done:
-                        _, done = downloader.next_chunk()
-                    content = buffer.getvalue()
-                write_result = write_file(
-                    output_root, dest_rel, content, dry_run
-                )
+                tmp_download = None
+                try:
+                    if file["mimeType"] == "application/vnd.google-apps.document":
+                        content = drive.files().export_media(
+                            fileId=file["id"], mimeType="text/markdown"
+                        ).execute()
+                        write_result = write_file(output_root, dest_rel, content, dry_run)
+                    elif file["mimeType"] == "application/vnd.google-apps.spreadsheet":
+                        content = drive.files().export_media(
+                            fileId=file["id"], mimeType="text/csv"
+                        ).execute()
+                        write_result = write_file(output_root, dest_rel, content, dry_run)
+                    elif file["mimeType"] == "application/vnd.google-apps.presentation":
+                        content = drive.files().export_media(
+                            fileId=file["id"], mimeType="text/plain"
+                        ).execute()
+                        write_result = write_file(output_root, dest_rel, content, dry_run)
+                    else:
+                        if is_oversized(file_size):
+                            skipped_oversized += 1
+                            oversized_files.append({"path": dest_rel, "size": file_size})
+                            print(
+                                f"Google Drive skipped oversized entry (>{MAX_SYNC_FILE_BYTES} bytes; GitHub limit) name={file['name']!r}",
+                                file=sys.stderr,
+                            )
+                            continue
+                        request = drive.files().get_media(fileId=file["id"])
+                        tmp_download = _download_temp_path(".dl-gdrive-")
+                        with tmp_download.open("wb") as handle:
+                            downloader = MediaIoBaseDownload(handle, request, chunksize=1024 * 1024)
+                            done = False
+                            while not done:
+                                _, done = downloader.next_chunk()
+                        write_result = write_file_from_path(output_root, dest_rel, tmp_download, dry_run)
+                finally:
+                    if tmp_download is not None:
+                        try:
+                            tmp_download.unlink(missing_ok=True)
+                        except Exception:
+                            pass
                 if write_result in {"candidate_created", "candidate_exists"}:
                     candidate_count += 1
                 if write_result in {"created", "unchanged"}:
@@ -842,7 +1028,7 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool, cache: d
                         files_cache[dest_rel] = {
                             "size": file_size,
                             "modified": modified,
-                            "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
+                            "sha256": hash_file_sha256(dest),
                         }
                 elif dest_rel in cached_files:
                     files_cache[dest_rel] = cached_files[dest_rel]
