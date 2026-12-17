@@ -39,10 +39,9 @@ def hash_file_sha256(path: Path, chunk_size: int = 1024 * 1024) -> str:
     return digest.hexdigest()
 
 
-def stream_bytes_to_tempfile(chunks: Iterable[bytes], output_root: Path) -> Path:
-    """Stream iterable bytes to a temp file under output_root and return its path."""
-    output_root.mkdir(parents=True, exist_ok=True)
-    fd, tmp_name = tempfile.mkstemp(prefix=".sync-tmp-", dir=str(output_root))
+def stream_bytes_to_tempfile(chunks: Iterable[bytes]) -> Path:
+    """Stream iterable bytes to an exclusive temp file outside the publication tree."""
+    fd, tmp_name = tempfile.mkstemp(prefix="aio-sync-")
     tmp_path = Path(tmp_name)
     try:
         with os.fdopen(fd, "wb") as handle:
@@ -56,6 +55,13 @@ def stream_bytes_to_tempfile(chunks: Iterable[bytes], output_root: Path) -> Path
             pass
         raise
     return tmp_path
+
+
+def _download_temp_path(prefix: str) -> Path:
+    """Exclusive temp path for provider downloads, outside the published tree."""
+    fd, tmp_name = tempfile.mkstemp(prefix=prefix)
+    os.close(fd)
+    return Path(tmp_name)
 
 
 class SyncError(RuntimeError):
@@ -164,9 +170,14 @@ def write_file_from_path(output_root: Path, relative_path: str, source_path: Pat
         if destination.exists() and hash_file_sha256(destination) == digest:
             return "unchanged"
         existed = destination.exists()
-        tmp_dest = destination.with_suffix(destination.suffix + ".tmp-sync")
-        shutil.copy2(source_path, tmp_dest)
-        os.replace(tmp_dest, destination)
+        fd, tmp_name = tempfile.mkstemp(prefix=".pub-", dir=str(destination.parent))
+        os.close(fd)
+        tmp_dest = Path(tmp_name)
+        try:
+            shutil.copy2(source_path, tmp_dest)
+            os.replace(tmp_dest, destination)
+        finally:
+            tmp_dest.unlink(missing_ok=True)
         return "updated_approved" if existed else "created"
 
     if dry_run:
@@ -679,10 +690,7 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
                         continue
                     tmp_download = None
                     try:
-                        output_root.mkdir(parents=True, exist_ok=True)
-                        fd, tmp_name = tempfile.mkstemp(prefix=".dl-dropbox-", dir=str(output_root))
-                        os.close(fd)
-                        tmp_download = Path(tmp_name)
+                        tmp_download = _download_temp_path(".dl-dropbox-")
                         if hasattr(client, "files_download_to_file"):
                             client.files_download_to_file(str(tmp_download), entry.path_lower)
                         else:
@@ -826,10 +834,7 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool, cache: dict | Non
                         )
                         continue
                     download_url = client.file(file_id=item.id).get_download_url()
-                    output_root.mkdir(parents=True, exist_ok=True)
-                    fd, tmp_name = tempfile.mkstemp(prefix=".dl-box-", dir=str(output_root))
-                    os.close(fd)
-                    tmp_download = Path(tmp_name)
+                    tmp_download = _download_temp_path(".dl-box-")
                     try:
                         try:
                             response = http.get(
@@ -1002,10 +1007,7 @@ def sync_google_drive(output_root: Path, provider: dict, dry_run: bool, cache: d
                             )
                             continue
                         request = drive.files().get_media(fileId=file["id"])
-                        output_root.mkdir(parents=True, exist_ok=True)
-                        fd, tmp_name = tempfile.mkstemp(prefix=".dl-gdrive-", dir=str(output_root))
-                        os.close(fd)
-                        tmp_download = Path(tmp_name)
+                        tmp_download = _download_temp_path(".dl-gdrive-")
                         with tmp_download.open("wb") as handle:
                             downloader = MediaIoBaseDownload(handle, request, chunksize=1024 * 1024)
                             done = False
