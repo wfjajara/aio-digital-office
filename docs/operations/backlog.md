@@ -228,4 +228,4 @@ Não marcar atividade como concluída apenas por ter sido encaminhada. Cada item
 
 ### Verificação local
 - [x] `unittest discover -s tests`: 44 testes OK (2026-12-17, branch dependabot-parity; hook de pre-commit).
-- [ ] `verify.ps1` completo: pendente de execução nesta sessão.
+- [x] `verify.ps1` completo: ALL OK (2026-12-17).
