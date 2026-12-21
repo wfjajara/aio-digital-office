@@ -15,13 +15,14 @@
     "execa": "^5.1.1",
     "fast-glob": "^3.3.3",
     "fs-extra": "^11.3.0",
-    "glob": "^10.4.4",
+    "glob": "^14.0.6",
     "highlight.js": "^11.9.0",
     "inquirer": "^8.2.6",
     "js-yaml": "^4.1.0",
+    "minimatch": "11.0.8",
     "proper-lockfile": "^4.1.2",
     "semver": "^7.7.2",
-    "tar": "^7.5.7",
+    "tar": "^8.0.2",
     "validator": "^13.15.15"
   },
   "keywords": [
