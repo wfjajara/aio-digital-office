@@ -12,7 +12,7 @@ sync:
   # Schedule is the cron in .github/workflows/document-sync.yml (UTC);
   # commits happen in that workflow whenever docs/sources changes.
   output_root: "docs/sources"
-  prune_stale_files: false
+  prune_stale_files: true
 
 sources:
   notion:
