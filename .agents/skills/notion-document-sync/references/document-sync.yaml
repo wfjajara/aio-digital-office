@@ -2,7 +2,11 @@
 # Empty map means no source snapshots may be published.
 publication:
   mode: "sha256_allowlist"
-  approved_sha256: {}
+  approved_sha256:
+    "box/report.md": "ff25bf0042f81303b4bc30f63a0991c20bec7024b510921fda91af11815c8174"
+    "dropbox/report.md": "89bb1576882f6e679756d2bdc6374944799e17a13f281453c05315e73ea1864a"
+    "google-drive/report.md": "23806767e1146a356da0f2ab9ec0f9a51c910f2bb2f58b8374fd2b07d8e32d9e"
+    "notion/page.md": "7e84372285d98e14ba6672487f0f15132dd166deca8ac7bab5f3b00eb39ee785"
 
 sync:
   # Schedule is the cron in .github/workflows/document-sync.yml (UTC);
