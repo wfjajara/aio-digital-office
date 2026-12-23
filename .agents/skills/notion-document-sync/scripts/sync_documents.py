@@ -351,6 +351,41 @@ def detect_stale_files(previous_sources: dict, current_sources: dict) -> dict:
     return stale
 
 
+def prune_stale_files(output_root: Path, stale_paths: dict[str, list[str]], dry_run: bool = True) -> dict:
+    """DO-5 step 2: remove files that are confirmed complete but missing from current run.
+
+    Args:
+      output_root: root of docs/sources where candidate snapshots live.
+      stale_paths: mapping source_name -> list of relative paths that existed in previous
+                    manifest but are absent or changed now (produced by detect_stale_files).
+      dry_run: if True, only report what would be removed without touching disk.
+
+    Returns:
+      A dict with keys 'removed' (list of str), 'skipped' (list of str), 'blocked' (list of str).
+    """
+    removed: list[str] = []
+    skipped: list[str] = []
+    for source, paths in stale_paths.items():
+        for rel_path in sorted(paths):
+            # rel_path shape: "notion/Gone.md" or "dropbox/a.md" etc.
+            parts = rel_path.split("/")
+            prefix = parts[0]  # e.g. "notion", "dropbox", "box", "google-drive"
+            file_name = parts[-1]  # e.g. "Gone.md", "a.md"
+            dest = output_root / prefix / file_name
+            if not dest.is_file():
+                skipped.append(f"{source}:{rel_path}")
+                continue
+            if dry_run:
+                removed.append(f"{rel_path} (dry_run)")
+                continue
+            try:
+                dest.unlink()
+                removed.append(f"{rel_path}")
+            except Exception as exc:
+                skipped.append(f"{source}:{rel_path} (error: {exc})")
+    return {"removed": removed, "skipped": skipped, "blocked": []}
+
+
 def inventory_candidates(output_root: Path) -> list[dict]:
     """Report-only inventory of pending .candidates snapshots with age (DO-5)."""
     candidates_root = output_root / ".candidates"
@@ -1078,6 +1113,11 @@ def main() -> int:
         action="store_true",
         help="Promote hash-verified .candidates snapshots to their canonical paths instead of syncing",
     )
+    parser.add_argument(
+        "--prune-stale",
+        action="store_true",
+        help="Prune stale snapshot files listed by detect_stale_files (DO-5 step 2); without --dry-run it deletes them",
+    )
     args = parser.parse_args()
 
     config = load_config(Path(args.config))
@@ -1135,10 +1175,21 @@ def main() -> int:
 
     # Report-only lifecycle visibility (DO-5 step 1): stale paths and pending
     # candidates are recorded in the manifest, never deleted automatically.
-    # `prune_stale_files` stays unwired on purpose until pruning is approved.
     manifest["stale_files"] = detect_stale_files(existing_sources, manifest["sources"])
     manifest["candidate_files"] = inventory_candidates(output_root)
     manifest["blocked_publications"] = BLOCKED_PUBLICATIONS
+
+    # DO-5 step 2: prune stale snapshot files (approved removal, gated by flag).
+    if args.prune_stale:
+        prune_result = prune_stale_files(output_root, manifest["stale_files"], dry_run=args.dry_run)
+        if prune_result["removed"]:
+            print(f"Pruned {len(prune_result['removed'])} stale files:", file=sys.stderr)
+            for r in prune_result["removed"]:
+                print(f"  - {r}", file=sys.stderr)
+        if prune_result["skipped"]:
+            print(f"Skipped {len(prune_result['skipped'])} files:", file=sys.stderr)
+            for s in prune_result["skipped"]:
+                print(f"  - {s}", file=sys.stderr)
 
     if not args.dry_run:
         manifest_bytes = json.dumps(manifest, indent=2, sort_keys=True).encode("utf-8")

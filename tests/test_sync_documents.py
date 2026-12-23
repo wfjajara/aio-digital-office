@@ -255,6 +255,38 @@ class SyncDocumentsTests(unittest.TestCase):
         self.assertEqual(stale["dropbox"], ["dropbox/b.md"])
         self.assertNotIn("box", stale)
 
+    def test_prune_stale_files_dry_run_preserves_files(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "notion").mkdir()
+            (root / "notion" / "Gone.md").write_bytes(b"x")
+            stale = {"notion": ["notion/Gone.md"]}
+            result = module.prune_stale_files(root, stale, dry_run=True)
+            self.assertTrue((root / "notion" / "Gone.md").exists())
+            self.assertEqual(result["removed"], ["notion/Gone.md (dry_run)"])
+            self.assertEqual(result["skipped"], [])
+
+    def test_prune_stale_files_removes_only_stale_files(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "notion").mkdir()
+            (root / "notion" / "Gone.md").write_bytes(b"x")
+            (root / "notion" / "Kept.md").write_bytes(b"y")
+            stale = {"notion": ["notion/Gone.md"]}
+            result = module.prune_stale_files(root, stale, dry_run=False)
+            self.assertFalse((root / "notion" / "Gone.md").exists())
+            self.assertTrue((root / "notion" / "Kept.md").exists())
+            self.assertEqual(result["removed"], ["notion/Gone.md"])
+            self.assertEqual(result["skipped"], [])
+
+    def test_prune_stale_files_skips_missing_files(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            stale = {"dropbox": ["dropbox/missing.md"]}
+            result = module.prune_stale_files(root, stale, dry_run=False)
+            self.assertEqual(result["removed"], [])
+            self.assertEqual(result["skipped"], ["dropbox:dropbox/missing.md"])
+
     def test_inventory_candidates_reports_pending_candidates_with_age(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
