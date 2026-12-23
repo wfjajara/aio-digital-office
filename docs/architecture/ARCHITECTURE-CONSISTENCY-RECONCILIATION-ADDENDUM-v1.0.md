@@ -1,7 +1,7 @@
 # AIO Digital Office — Architecture Consistency Reconciliation Addendum v1.0
 
 **Record ID:** AIO-DO-ARCH-RECON-001  
-**Parent record:** `docs/audit/ARCHITECTURE-CONSISTENCY-FINDINGS-AND-REMEDIATION-RECORD-v1.0.md`  
+**Parent record:** `docs/reports/audit/ARCHITECTURE-CONSISTENCY-FINDINGS-AND-REMEDIATION-RECORD-v1.0.md`  
 **Status:** Additive documentary reconciliation — pending independent review and CEO ratification  
 **Repository:** `wfjajara/aio-digital-office`  
 **Branch:** `feat/global-architecture-and-module-boundaries-v1`  
@@ -59,9 +59,9 @@ Module 06 may publish risk dispositions such as finding, recommendation, require
 | `docs/architecture/API-EVENT-INTERFACE-SPECIFICATION-v1.0.md` | Command, event, policy result | Distinguish risk finding, policy decision, enforcement result, command request, and completed execution event. | Original preserved; addendum supplies interpretation |
 | `docs/governance/PERMISSION-BOUNDARY-MATRIX-v1.0.md` | Hub/orchestrator and Security & Risk | Hub/orchestrator may dispatch only authorized commands; Module 06 approval is only by documented delegation; central policy service enforces technical decisions. | Original preserved; addendum supplies interpretation |
 | `docs/governance/DATA-OWNERSHIP-AND-SYSTEM-OF-RECORD-MATRIX-v1.0.md` | Identity/policy and execution evidence | Keep policy/enforcement records attributable to central platform; risk/assurance records attributable to Module 06; operational outcomes attributable to executing module. | Original preserved; addendum supplies interpretation |
-| `docs/audit/CONTRACTS-AND-DATA-OWNERSHIP-VALIDATION-REPORT-v1.0.md` | Stale readback sentence | Original sentence preserved; subsequent successful readback is recorded in remediation evidence, not back-written into original. | Original preserved; correction additive |
-| `docs/audit/MODULE-DEPENDENCY-CIRCULARITY-AND-INTERFACE-AUDIT-v1.0.md` | Hub/Ops coupling; Security/Tool coupling | Apply asynchronous status/event handoffs, separate risk and authorization, and test cycles at source/runtime when source becomes available. | Original preserved; review limitation remains |
-| `docs/audit/ARCHITECTURE-CONSISTENCY-FINDINGS-AND-REMEDIATION-RECORD-v1.0.md` | F-01/F-02/F-03 findings | This addendum supplies the detailed cross-document interpretation; parent record remains the finding/acceptance baseline. | Original preserved; linked addendum |
+| `docs/reports/audit/CONTRACTS-AND-DATA-OWNERSHIP-VALIDATION-REPORT-v1.0.md` | Stale readback sentence | Original sentence preserved; subsequent successful readback is recorded in remediation evidence, not back-written into original. | Original preserved; correction additive |
+| `docs/reports/audit/MODULE-DEPENDENCY-CIRCULARITY-AND-INTERFACE-AUDIT-v1.0.md` | Hub/Ops coupling; Security/Tool coupling | Apply asynchronous status/event handoffs, separate risk and authorization, and test cycles at source/runtime when source becomes available. | Original preserved; review limitation remains |
+| `docs/reports/audit/ARCHITECTURE-CONSISTENCY-FINDINGS-AND-REMEDIATION-RECORD-v1.0.md` | F-01/F-02/F-03 findings | This addendum supplies the detailed cross-document interpretation; parent record remains the finding/acceptance baseline. | Original preserved; linked addendum |
 
 ## 5. Interface-level acceptance rules
 

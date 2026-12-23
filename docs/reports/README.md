@@ -1,12 +1,12 @@
 # Reports — exceção declarada (aio-digital-office)
 
-A evidência histórica datada deste repo vive hoje em `docs/audit/` (pacotes
-v1.0 pontuais) e `docs/audits/` (auditorias estruturadas em pastas datadas,
-ex.: `audits/aiox-core-2026-12-07/`). Não mover histórico.
+A evidência histórica datada deste repo vive em `docs/reports/audit/` (pacotes
+v1.0 pontuais) e `docs/reports/audits/` (auditorias estruturadas em pastas datadas,
+ex.: `reports/audits/aiox-core-2026-12-07/`). Migração de `audit/` + `audits/`
+para cá concluída em 2026-12-23 (DO-6), com varredura de links e aprovação do CEO.
 
 A partir de 2026-12-13, novos reports pontuais vão para `docs/reports/`
 com nome `YYYY-MM-DD-<slug>.md`, imutáveis após publicados (só acrescentar
-arquivo novo). A unificação `audit/` + `audits/` na taxonomia única é a
-pendência DO-6 do backlog e exige varredura de links aprovada.
+arquivo novo).
 
 Ver também: `docs/operations/publication-security-gate.md` e `../SECURITY.md`.

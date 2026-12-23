@@ -30,12 +30,12 @@
 ## Segurança e evidência histórica
 - [SECURITY (reporte de vulnerabilidade)](../SECURITY.md)
 - [Publication security gate](operations/publication-security-gate.md)
-- Evidência datada: `audit/` e `audits/` — ver exceção declarada em [reports/README.md](reports/README.md). O backlog vivo é `operations/backlog.md`; `governance/implementation-backlog.md` é registro histórico, não o backlog vivo.
+- Evidência datada: `reports/audit/` e `reports/audits/` (migradas em 2026-12-23, DO-6 concluído) — ver [reports/README.md](reports/README.md). O backlog vivo é `operations/backlog.md`; `governance/implementation-backlog.md` é registro histórico, não o backlog vivo.
 
 ## Contratos / ADR / QA / Auditorias / Stories / Sources
 - [Contracts](contracts/README.md)
 - [ADRs](adr/README.md)
-- `audit/` = pacotes de revisão/auditoria v1.0 pontuais; `audits/` = auditoria estruturada em pastas datadas (ex.: `audits/aiox-core-2026-12-07/`). Os dois nomes coexistem por histórico — ver nota no fim. Migração para uma taxonomia única (`reports/`) é a pendência DO-6 do backlog e exige varredura de links aprovada.
+- `reports/audit/` = pacotes de revisão/auditoria v1.0 pontuais; `reports/audits/` = auditoria estruturada em pastas datadas (ex.: `reports/audits/aiox-core-2026-12-07/`). Migração para `reports/` concluída em 2026-12-23 (DO-6), com varredura de links e aprovação do CEO.
 - `qa/`, `stories/`, `sources/` (snapshots sincronizados; ver rotina de manutenção).
 
 > Convenção: `operations/` = docs vivas de operação; `sources/` = snapshots externos sincronizados (não editar manualmente como fonte de verdade).

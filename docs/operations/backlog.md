@@ -56,7 +56,7 @@ Status: atualizado 2026-12-13 (continuacao da manutencao — auditoria AIOX arqu
 - [x] `AGENTS.md` alinhado ao contexto real do repo.
 - [x] `scripts/verify.ps1` criado e ajustado (exit code explicito; ALL OK).
 - [x] Higiene de repo: `.editorconfig`, `CHANGELOG.md`, `LICENSE` (proprietario).
-- [x] Revisao/inventario multi-lente registrada: `docs/audits/review-2026-12-12.md` | Notion: https://app.notion.com/p/434fd84ad77781c5b247d4e707350d5d?pvs=204
+- [x] Revisao/inventario multi-lente registrada: `docs/reports/audits/review-2026-12-12.md` | Notion: https://app.notion.com/p/434fd84ad77781c5b247d4e707350d5d?pvs=204
 - [x] Branch `origin/dependabot/pip/requests-2.33.0` (SHA 0f2b0c8) triado como CONTAMINADO/obsoleto (bump requests ja estava em main; branch trazia mudancas .agent/.agents). Branch remoto deletado (aprovacao CEO). Bump requests mantido em main.
 - [x] Branch `origin/docs/cross-repository-reconciliation-2026-12-06` (SHA 64dfa58) MERGEADO em main (clean, doc-only) e branch remoto deletado.
 - [x] Branch `origin/feat/global-architecture-and-module-boundaries-v1` (SHA ba5fd1f) MERGEADO em main (conflito docs/README.md resolvido mantendo indice canonico) e branch remoto deletado.
