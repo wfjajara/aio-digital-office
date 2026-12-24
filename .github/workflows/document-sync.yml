@@ -22,6 +22,8 @@ concurrency:
   cancel-in-progress: false
 
 # Least privilege by default; only the sync job can write synchronized snapshots.
+# Commit lands on a dedicated docs/sync-* branch and a PR is opened against
+# main; no auto-merge. Merge is a human decision behind branch protection.
 
 jobs:
   sync:
@@ -29,17 +31,13 @@ jobs:
     timeout-minutes: 120
     permissions:
       contents: write
+      pull-requests: write
 
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          # T06 (2026-12-17): GITHUB_TOKEN cannot satisfy main's branch
-          # protection (PR + unit-tests required). GitHub does not allow
-          # github-actions[bot] as a ruleset bypass actor on user-owned
-          # repos, so the sync pushes with DOCUMENT_SYNC_TOKEN (fine-grained
-          # PAT or GitHub App token, repo admin) when the secret exists;
-          # falls back to GITHUB_TOKEN otherwise (status quo: push rejected).
+          fetch-depth: 0
           token: ${{ secrets.DOCUMENT_SYNC_TOKEN || github.token }}
 
       - name: Setup Python
@@ -77,20 +75,25 @@ jobs:
       - name: Commit synchronized documentation
         if: always()
         run: |
+          BRANCH="docs/sync-$(date +%Y%m%d-%H%M%S)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -z "$(git status --porcelain -- docs/sources)" ]; then
             echo "No documentation changes to commit"
             exit 0
           fi
+          git checkout -b "$BRANCH" origin/main
           git add docs/sources
           if git diff --cached --quiet; then
             echo "No staged documentation changes"
             exit 0
           fi
           git commit -m "docs: synchronize external documentation"
-          git pull --rebase origin "$GITHUB_REF_NAME"
-          git push
+          git push -u origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "docs: synchronize external documentation ($(date +%Y-%m-%dT%H:%M:%SZ))" \
+            --body "Sincronizacao de fontes externas (Notion, Dropbox, Box, Google Drive) via workflow document-sync.\n\nRevisar antes de mergear em main." \
+            --reviewer github-actions[bot] 2>/dev/null || true
 
       - name: Fail if synchronization failed
         if: always() && steps.sync.outcome == 'failure'

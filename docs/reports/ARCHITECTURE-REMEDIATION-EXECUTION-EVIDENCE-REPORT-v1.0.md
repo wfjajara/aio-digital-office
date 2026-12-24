@@ -33,7 +33,7 @@ OpenBot First/P0.2 BLOCKED, no AIO agent enablement and manual/supervised dispat
 | Artifact | Commit SHA | Readback blob SHA | Readback |
 |---|---|---|---|
 | `docs/architecture/ARCHITECTURE-CONSISTENCY-RECONCILIATION-ADDENDUM-v1.0.md` | `3901243fc104d52ea9b74de2a3a59ffe0e423f70` | `5b2c5f5d33c4d49f94f05fcf053783f517e218f9` | Exact content comparison passed |
-| `docs/reports/audit/INDEPENDENT-ARCHITECTURE-REVIEW-PACKAGE-v1.0.md` | `038b9b6500b988339f151a3c413ac730f04642f7` | `6076363499cb6530cd3e8fee6b7e6849848000c9` | Exact content comparison passed |
+| `docs/reports/INDEPENDENT-ARCHITECTURE-REVIEW-PACKAGE-v1.0.md` | `038b9b6500b988339f151a3c413ac730f04642f7` | `6076363499cb6530cd3e8fee6b7e6849848000c9` | Exact content comparison passed |
 
 The reconciliation addendum contains F-01 and F-02 normative responsibility models, a cross-document reference matrix, interface acceptance rules, and explicit test limitations. The review package defines reviewer independence requirements, review questions, required evidence, and finding disposition. It is a prepared package, not a completed review.
 
@@ -48,13 +48,13 @@ The following files were fetched from the working branch during final reconcilia
 | `docs/architecture/SHARED-PLATFORM-OWNERSHIP-AND-CONTRACTS-v1.0.md` | `609a973f24c348fa4b2a97e149380acb6e96b3ab` |
 | `docs/architecture/CROSS-MODULE-CONTRACTS-AND-HANDOFF-MATRIX-v1.0.md` | `6bab90d988216101bf9c42982afa72c6327b7193` |
 | `docs/governance/DATA-OWNERSHIP-AND-SYSTEM-OF-RECORD-MATRIX-v1.0.md` | `6f02cbc30feb50f9c04a714e76b96f06249331eb` |
-| `docs/reports/audit/CONTRACTS-AND-DATA-OWNERSHIP-VALIDATION-REPORT-v1.0.md` | `7a6fdab20dc2e8ea94d416b493268986530d12b2` |
+| `docs/reports/CONTRACTS-AND-DATA-OWNERSHIP-VALIDATION-REPORT-v1.0.md` | `7a6fdab20dc2e8ea94d416b493268986530d12b2` |
 | `docs/architecture/MODULE-DEPENDENCY-MATRIX-v1.0.md` | `c3f6c891b7915c53621060706a28cbd13dba7817` |
 | `docs/architecture/SHARED-SERVICE-DEPENDENCY-MAP-v1.0.md` | `c84f7d10853cf610738009181a15ffc136c8d1d2` |
 | `docs/architecture/API-EVENT-INTERFACE-SPECIFICATION-v1.0.md` | `cadf55fac7451715610a6e23962ba4fcd412c5d6` |
 | `docs/governance/PERMISSION-BOUNDARY-MATRIX-v1.0.md` | `e86f622b75c08720ef21cb0c2ffae6d760a5b573` |
-| `docs/reports/audit/MODULE-DEPENDENCY-CIRCULARITY-AND-INTERFACE-AUDIT-v1.0.md` | `09255ebee1aa3eabc9f757d32f4c113c7dd60953` |
-| `docs/reports/audit/ARCHITECTURE-CONSISTENCY-FINDINGS-AND-REMEDIATION-RECORD-v1.0.md` | `1daebe039d70d33a795ce9c93a9d7d1c4989e395` |
+| `docs/reports/MODULE-DEPENDENCY-CIRCULARITY-AND-INTERFACE-AUDIT-v1.0.md` | `09255ebee1aa3eabc9f757d32f4c113c7dd60953` |
+| `docs/reports/ARCHITECTURE-CONSISTENCY-FINDINGS-AND-REMEDIATION-RECORD-v1.0.md` | `1daebe039d70d33a795ce9c93a9d7d1c4989e395` |
 
 The original validation report's stale sentence remains present in the original v1.0 file. It was not overwritten. The subsequent readback is qualified by the additive remediation and this evidence report.
 
@@ -138,12 +138,12 @@ The following ten files were fetched from branch `feat/global-architecture-and-m
 |---|---|
 | `docs/architecture/AIO-DIGITAL-OFFICE-GLOBAL-ARCHITECTURE-v1.0.md` | `ba83bbfb919f140beb5c1a1cb4f86c728461e39e` |
 | `docs/architecture/SHARED-SERVICE-DEPENDENCY-MAP-v1.0.md` | `56380a828ec306631e50781f48cd074294c76dc4` |
-| `docs/reports/audit/INDEPENDENT-ARCHITECTURE-REVIEW-PACKAGE-v1.0.md` | `2c7f2f2da47ffd7c0e8945cdee623be1cda20cc5` |
+| `docs/reports/INDEPENDENT-ARCHITECTURE-REVIEW-PACKAGE-v1.0.md` | `2c7f2f2da47ffd7c0e8945cdee623be1cda20cc5` |
 | `docs/governance/MASTER-EXECUTION-CHECKLIST-AND-IMPLEMENTATION-TRACKER-v1.0.md` | `7f5e8d093147a909f7480ee5fae5d97146a9957a` |
-| `docs/reports/audit/SOURCE-RECONCILIATION-AND-DECISION-REGISTER-v1.0.md` | `9f28a46501c3f251aebb8ee68369d22fa723d052` |
+| `docs/reports/SOURCE-RECONCILIATION-AND-DECISION-REGISTER-v1.0.md` | `9f28a46501c3f251aebb8ee68369d22fa723d052` |
 | `docs/architecture/API-EVENT-INTERFACE-SPECIFICATION-v1.0.md` | `f476f9e54f14671e6f1348e8cb78a6b1c1d7d0a4` |
 | `docs/architecture/SHARED-PLATFORM-OWNERSHIP-AND-CONTRACTS-v1.0.md` | `c38fcb7d69b484454546bf61277d3ad1d2e444fa` |
-| `docs/reports/audit/ARCHITECTURE-REMEDIATION-EXECUTION-EVIDENCE-REPORT-v1.0.md` | `b8319e3a35f17bd4d814ba764d1544c11bdd1b26` |
+| `docs/reports/ARCHITECTURE-REMEDIATION-EXECUTION-EVIDENCE-REPORT-v1.0.md` | `b8319e3a35f17bd4d814ba764d1544c11bdd1b26` |
 | `docs/governance/PERMISSION-BOUNDARY-MATRIX-v1.0.md` | `695835fbc16a4098d35e96ed81c1aa5ded47cc78` |
 | `docs/governance/DATA-OWNERSHIP-AND-SYSTEM-OF-RECORD-MATRIX-v1.0.md` | `d05654f34d87d7951e85a78cef6b547bf2497fc9` |
 

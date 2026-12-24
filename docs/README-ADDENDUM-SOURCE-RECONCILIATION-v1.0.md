@@ -4,8 +4,8 @@ This additive index preserves the original documentation index and points to the
 
 ## Audit
 - Source Reconciliation & Decision Register — internal record moved to the private AIO vault on 2026-12-13 (not published in this public repository; see [governance notice](governance/README.md))
-- [14-Module Boundary & Overlap Audit](reports/audit/MODULE-BOUNDARY-AND-OVERLAP-AUDIT-v1.0.md)
-- [Shared Platform Ownership Validation](reports/audit/SHARED-PLATFORM-OWNERSHIP-VALIDATION-v1.0.md)
+- [14-Module Boundary & Overlap Audit](reports/MODULE-BOUNDARY-AND-OVERLAP-AUDIT-v1.0.md)
+- [Shared Platform Ownership Validation](reports/SHARED-PLATFORM-OWNERSHIP-VALIDATION-v1.0.md)
 
 ## Architecture
 - [Global Architecture](architecture/AIO-DIGITAL-OFFICE-GLOBAL-ARCHITECTURE-v1.0.md)

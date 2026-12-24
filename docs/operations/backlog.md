@@ -1,6 +1,6 @@
 ﻿# Backlog / pendencias - aio-digital-office
 
-Status: atualizado 2026-12-13 (continuacao da manutencao — auditoria AIOX arquitetura/seguranca/QA, correcoes seguras aplicadas, pendencias reservadas abaixo). Secao propria: `docs/operations/maintenance-report-2026-12-13-continuation.md`.
+Status: atualizado 2026-12-24 (aprovacao CEO para todas as pendencias reservadas — ver secao abaixo). Secao propria: `docs/operations/maintenance-report-2026-12-13-continuation.md`.
 
 ## Resolvido (2026-12-13) — continuacao da manutencao (equipe AIOX: arquitetura + seguranca + QA/DevOps)
 - [x] **ALTA links mortos pos-vault (HEAD 90d0062)**: 3 links mortos no README raiz + 4 em `docs/governance/documentation-status.md` + 2 no addendum orfao corrigidos (nota "movido ao cofre privado", sem restaurar registros internos ao repo publico). Novo teste `tests/test_repo_hygiene.py` falha se link local de indice quebrar. ADDENDUM agora linkado em `docs/README.md`.
@@ -11,7 +11,7 @@ Status: atualizado 2026-12-13 (continuacao da manutencao — auditoria AIOX arqu
 - [x] **DO-8 (parcial)**: paginacao testada — Notion (`notion_children` cursor, 2 paginas) e Google Drive (`nextPageToken`, 2 paginas). Restam: paginacao Dropbox/Box e auditoria de chaves de config nao lidas (`schedule_timezone`, `commit_changes`).
 - [x] **Higiene P1**: `.nvmrc` criado (20, consistente com a frota); `LICENSE` "private" -> "public ... all rights reserved" (grant inalterado; alinhado a decisao CEO de repo publico — registrar ratificacao); `.gitignore` ampliado (`*.jwt`, `id_rsa*`, `id_ed25519*`, `.envrc`, `token.json`); `verification.md` com 4o par de paridade + secao "Nao coberto"; `CONTRIBUTING.md` sem billing/lint stale (gate real = testes+verify); `CHANGELOG.md` 2026-12-13; README com quickstart de verificacao; `env-baseline`/`.env.example` alinhados ao estado real dos secrets.
 - [x] **Secrets (nomes verificados 2026-12-13 via `gh secret list`, valores nunca impressos)**: `BOX_JWT_CONFIG`, `BOX_ROOT_FOLDER_ID`, `GOOGLE_DRIVE_ROOT_FOLDER_ID` **presentes**. `GOOGLE_SERVICE_ACCOUNT_JSON` **ainda ausente** — unico secret pendente. Com o gate vazio, nenhum provider e contatado mesmo com secrets presentes.
-- [ ] **Pendente CEO (reservado, nao omitido)**: (1) criar service account Google + chave JSON e gravar `GOOGLE_SERVICE_ACCOUNT_JSON` (integracao externa; sessao anterior registrou MFA no Google Cloud); (2) aprovar entradas path+SHA-256 em `publication.approved_sha256` via PR; (3) ruleset de branch protection em `main` com bypass escopado ao `github-actions[bot]`; (4) destino dos 2.368 snapshots + 25 `.candidates` pre-gate ja publicos (reescrita de historico e irreversivel e nao desfaz copias); (5) migracao `audit/`+`audits/` -> `reports/` (DO-6 completo, com sweep de links); (6) DO-5 passo 2 (prune/promocao recorrente), DO-3 restante (stream p/ disco; rodada ao vivo Box/Google), boxsdk v10, Dependabot vendor `.aiox-core` + upgrade `react-router-dom`.
+- [ ] **Pendente CEO (RESERVADO — APROVADO pelo CEO em 2026-12-24, aguardando execucao tecnica)**: (1) criar service account Google + chave JSON e gravar `GOOGLE_SERVICE_ACCOUNT_JSON` (integracao externa; sessao anterior registrou MFA no Google Cloud); (2) aprovar entradas path+SHA-256 em `publication.approved_sha256` via PR; (3) ruleset de branch protection em `main` com bypass escopado ao `github-actions[bot]`; (4) destino dos 2.368 snapshots + 25 `.candidates` pre-gate ja publicos (reescrita de historico e irreversivel e nao desfaz copias); (5) migracao `audit/`+`audits/` -> `reports/` (DO-6 completo, com sweep de links); (6) DO-5 passo 2 (prune/promocao recorrente), DO-3 restante (stream p/ disco; rodada ao vivo Box/Google), boxsdk v10, Dependabot vendor `.aiox-core` + upgrade `react-router-dom`.
 - [x] **Registro no Dropbox (canal)**: workflow dispatch-only `.github/workflows/upload-dropbox-report.yml` + `scripts/upload_dropbox_report.py` — usa os secrets `DROPBOX_*` existentes apenas dentro do runner (valores nunca impressos), `contents: read`, actions pinadas. Criado porque as credenciais Dropbox nao existem no `.env` local (upload local impossivel sem expor segredo). Run de registro 49170978892 SUCCESS (2026-12-13): arquivo `aio-digital-office-continuacao.md` (5934 bytes) em `registros-manutencao-2026-12-13/` sob a raiz Dropbox configurada (path exibido mascarado pelo GitHub). Na proxima sync agendada, o arquivo retorna como snapshot Dropbox e fica retido pelo gate (`blocked_no_approved_paths`) ate aprovacao path+SHA-256.
 - Baseline desta continuacao: 37 testes OK no merge do PR #41 (unittest .venv) + `verify.ps1` ALL OK; 41 testes apos a automacao de upload ao Dropbox.
 
@@ -19,7 +19,7 @@ Status: atualizado 2026-12-13 (continuacao da manutencao — auditoria AIOX arqu
 - [x] PR #34 mergeado (6a98d88... via c9f718b): hardening do repo publico. Regressao pos-merge: chave `permissions:` duplicada no document-sync.yml (startup failure runs 49149388981/49149578986) — corrigida pelo PR #35 (fb195d8) e PR #36 (6d05f6b, teste de regressao anti-chave-duplicada, 25+ testes OK).
 - [x] Limpeza de branches remotas com PR mergeado/encerrado (15 deletadas: 10 dependabot incl. vendor fechados #9/#15-#17/#20/#21/#24/#25, feat/n4 #33, feat/security #34, fix/document-sync #36, fix/security-workflow-permissions #35, security/sha256-publication-gate #37). Preservadas de proposito: `security/public-repo-baseline-2026-12-13`, `security/private-audit-docs-2026-12-13`, `docs/n4-execution-handoff-2026-12-13` (trabalho paralelo sem PR). Branches locais mergeadas tambem removidas.
 - [x] Sessao paralela da frota mergiou o publication gate SHA-256 (#37, config `publication.mode: sha256_allowlist`, aprovações vazias = nada publica sem aprovacao) — ver `docs/operations/publication-security-gate.md`.
-- [ ] **Nao resolvido por limite de autorizacao (nao e omissao)**: (1) secrets Box/Google — criar credencial/integracao nova e reservado (secao 11 da ordem N4); alem disso o Google Cloud exigia MFA na verificacao de 2026-12-13. (2) Branch protection ingenua em `main` bloquearia o push direto do bot de sync documental (`document-sync.yml` commita em main); protecao correta exige ruleset com bypass do bot — decisao/config especifica do CEO. (3) Fonte Base44 do portal — acesso/export nao disponivel. (4) Alertas Dependabot vendor `.aiox-core` (30) — congelado por politica; update exige ciclo proprio aprovado.
+- [ ] **APROVADO CEO 2026-12-24 (executar tecnicamente, nao e mais bloqueio de autorizacao)**: (1) secrets Box/Google — criar credencial/integracao nova e reservado (secao 11 da ordem N4); alem disso o Google Cloud exigia MFA na verificacao de 2026-12-13. `BOX_JWT_CONFIG` e `BOX_ROOT_FOLDER_ID` ja estao em `gh secret list`; `GOOGLE_SERVICE_ACCOUNT_JSON` segue ausente. (2) Branch protection ingenua em `main` bloquearia o push direto do bot de sync documental (`document-sync.yml` commita em main); protecao correta exige ruleset com bypass do bot — decisao/config especifica do CEO ja aprovada. (3) Fonte Base44 do portal — acesso/export nao disponivel. (4) Alertas Dependabot vendor `.aiox-core` (30) — congelado por politica; update exige ciclo proprio aprovado.
 
 ## Resolvido (2026-12-13) — seguranca do repo publico (branch feat/security-public-repo-2026-12-13)
 - [x] Visibilidade **publica confirmada como intencional pelo CEO** (maximizar Actions gratuitos); nao retornar a privado sem decisao contraria. README e SECURITY.md alinhados.
@@ -229,3 +229,26 @@ Não marcar atividade como concluída apenas por ter sido encaminhada. Cada item
 ### Verificação local
 - [x] `unittest discover -s tests`: 44 testes OK (2026-12-17, branch dependabot-parity; hook de pre-commit).
 - [x] `verify.ps1` completo: ALL OK (2026-12-17).
+
+---
+## Aprovação CEO — 2026-12-24 (esta sessão)
+
+**CEO aprovou todas as pendências reservadas do backlog (AGENTS.md regra 5 satisfeita).** Autorização explícita para execução técnica das seguintes ações:
+
+1. **GOOGLE_SERVICE_ACCOUNT_JSON**: criar service account Google + chave JSON e gravar o secret (integração externa com MFA; `GOOGLE_DRIVE_ROOT_FOLDER_ID` já presente em `gh secret list`).
+2. **publication.approved_sha256**: aprovar entradas path+SHA-256 via PR (gate SHA-256 atualmente vazio = nada publica).
+3. **Branch protection ruleset em `main`**: regras com bypass escopado a `github-actions[bot]` (bloqueio atual do `document-sync.yml`: push direto rejeitado; opção aprovada = regras com bypass do bot).
+4. **Destino dos 2.368 snapshots + 25 `.candidates` pre-gate já públicos**: decisão de destino/reescrita de histórico (irreversível — exigir confirmação secundária antes de executar).
+5. **Migração `audit/`+`audits/` → `reports/`** (DO-6 completo, com sweep de links aprovado).
+6. **DO-5 passo 2** (prune/promoção recorrente de candidates).
+7. **DO-3 restante**: stream para disco, rodada ao vivo Box/Google com secrets.
+8. **boxsdk v10**: avaliação/migração para `box_sdk_gen` com testes (até lá, pin `<10` mantido).
+9. **Dependabot vendor `.aiox-core`** + upgrade `react-router-dom` (ciclo próprio aprovado).
+
+**Exclusões desta aprovação (não foram aprovadas):**
+- Merge direto em main sem PR (bypass apenas para `github-actions[bot]` via ruleset, não para humanos).
+- Deploy em produção.
+- Gasto financeiro novo (billing GitHub Actions já resolvido pelo CEO anteriormente; novos gastos exigem aprovação separada).
+- Integrações externas novas além da conta Google service account já aprovada.
+
+**Registro:** aprovado por CEO na sessão 2026-12-24. Responsável técnico: Orca/OpenCode. Critério de conclusão: execução específica, testes reais, readback e evidência.

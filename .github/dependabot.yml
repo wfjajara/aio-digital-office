@@ -1,4 +1,4 @@
-# Dependabot: escopo do repo (sem diretorios vendor .aiox-core/).
+# Dependabot: escopo do repo + vendor .aiox-core/.
 # A copia vendor e congelada (AIOX 5.4.1) e so atualiza via sync do framework.
 # Triagem Dependabot 2026-12-13 (autorizacao CEO).
 # 2026-12-17: pip usa `directories` + `groups: group-by dependency-name` para
@@ -21,6 +21,13 @@ updates:
     ignore:
       - dependency-name: "boxsdk"
         versions: [">=10.0.0"]
+  - package-ecosystem: "npm"
+    directory: "/.aiox-core/scripts/diagnostics/health-dashboard"
+    schedule:
+      interval: "weekly"
+    groups:
+      react-router-dom:
+        group-by: dependency-name
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:

@@ -84,7 +84,7 @@ The documents place identity, authentication, authorization policy, and enforcem
 ## 4. F-03 — Stale readback status in the original audit report
 
 ### Finding
-`docs/reports/audit/CONTRACTS-AND-DATA-OWNERSHIP-VALIDATION-REPORT-v1.0.md` contains the statement: `Readback: PENDING until files are fetched after commit.` Subsequent retrieval confirmed that the relevant documents were fetched after commit. The original statement is therefore stale as a description of the current evidence state.
+`docs/reports/CONTRACTS-AND-DATA-OWNERSHIP-VALIDATION-REPORT-v1.0.md` contains the statement: `Readback: PENDING until files are fetched after commit.` Subsequent retrieval confirmed that the relevant documents were fetched after commit. The original statement is therefore stale as a description of the current evidence state.
 
 ### Required treatment
 - Preserve the original v1.0 file unchanged.
@@ -119,12 +119,12 @@ The following files were retrieved from the working branch as the documentary ba
 - `docs/architecture/SHARED-PLATFORM-OWNERSHIP-AND-CONTRACTS-v1.0.md`
 - `docs/architecture/CROSS-MODULE-CONTRACTS-AND-HANDOFF-MATRIX-v1.0.md`
 - `docs/governance/DATA-OWNERSHIP-AND-SYSTEM-OF-RECORD-MATRIX-v1.0.md`
-- `docs/reports/audit/CONTRACTS-AND-DATA-OWNERSHIP-VALIDATION-REPORT-v1.0.md`
+- `docs/reports/CONTRACTS-AND-DATA-OWNERSHIP-VALIDATION-REPORT-v1.0.md`
 - `docs/architecture/MODULE-DEPENDENCY-MATRIX-v1.0.md`
 - `docs/architecture/SHARED-SERVICE-DEPENDENCY-MAP-v1.0.md`
 - `docs/architecture/API-EVENT-INTERFACE-SPECIFICATION-v1.0.md`
 - `docs/governance/PERMISSION-BOUNDARY-MATRIX-v1.0.md`
-- `docs/reports/audit/MODULE-DEPENDENCY-CIRCULARITY-AND-INTERFACE-AUDIT-v1.0.md`
+- `docs/reports/MODULE-DEPENDENCY-CIRCULARITY-AND-INTERFACE-AUDIT-v1.0.md`
 
 The review was a documentary consistency review performed in this workflow. It was not an independent review and did not inspect or test deployed runtime services.
 

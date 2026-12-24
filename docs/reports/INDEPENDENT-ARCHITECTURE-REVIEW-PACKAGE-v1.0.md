@@ -41,9 +41,9 @@ Review the following source documents and additive records from the working bran
 - `docs/architecture/SHARED-SERVICE-DEPENDENCY-MAP-v1.0.md`
 - `docs/architecture/API-EVENT-INTERFACE-SPECIFICATION-v1.0.md`
 - `docs/governance/PERMISSION-BOUNDARY-MATRIX-v1.0.md`
-- `docs/reports/audit/MODULE-DEPENDENCY-CIRCULARITY-AND-INTERFACE-AUDIT-v1.0.md`
-- `docs/reports/audit/ARCHITECTURE-CONSISTENCY-FINDINGS-AND-REMEDIATION-RECORD-v1.0.md`
-- `docs/reports/audit/ARCHITECTURE-CONSISTENCY-RECONCILIATION-ADDENDUM-v1.0.md`
+- `docs/reports/MODULE-DEPENDENCY-CIRCULARITY-AND-INTERFACE-AUDIT-v1.0.md`
+- `docs/reports/ARCHITECTURE-CONSISTENCY-FINDINGS-AND-REMEDIATION-RECORD-v1.0.md`
+- `docs/architecture/ARCHITECTURE-CONSISTENCY-RECONCILIATION-ADDENDUM-v1.0.md`
 
 ## 4. Mandatory review questions
 
