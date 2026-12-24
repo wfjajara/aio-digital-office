@@ -1,0 +1,26 @@
+name: Migrate Snapshots
+
+on:
+  workflow_dispatch:
+    inputs:
+      option:
+        description: 'Migration option (A=keep, B=archive, C=delete)'
+        required: true
+        default: 'B'
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '16'
+      - name: Install Dependencies
+        run: npm install
+      - name: Run Migration Script
+        run: node scripts/migrate-snapshots.js ${{ github.event.inputs.option }}
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
