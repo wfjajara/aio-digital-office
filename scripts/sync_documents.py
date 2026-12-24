@@ -819,15 +819,20 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
 
 
 def sync_box(output_root: Path, provider: dict, dry_run: bool, cache: dict | None = None) -> dict:
-    import json as json_module
-    import requests as http
-    from boxsdk import JWTAuth, Client
+    from box_sdk_gen import BoxClient, BoxCCGAuth, CCGConfig
 
-    jwt_json = env_value({}, provider, "jwt_config_env")
+    client_id = env_value({}, provider, "client_id_env")
+    client_secret = env_value({}, provider, "client_secret_env")
+    enterprise_id = env_value({}, provider, "enterprise_id_env")
     root_id = env_value({}, provider, "root_folder_id_env")
-    jwt_auth = JWTAuth.from_settings_dictionary(json_module.loads(jwt_json))
-    client = Client(jwt_auth)
-    folder = client.folder(folder_id=root_id)
+
+    ccg_config = CCGConfig(
+        client_id=client_id,
+        client_secret=client_secret,
+        enterprise_id=enterprise_id,
+    )
+    auth = BoxCCGAuth(config=ccg_config)
+    client = BoxClient(auth=auth)
 
     count = 0
     candidate_count = 0
@@ -837,22 +842,24 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool, cache: dict | Non
     cached_files = cache.get("files") if isinstance(cache, dict) and isinstance(cache.get("files"), dict) else {}
     files_cache: dict = {}
 
-    def walk(current_folder, relative_prefix: str) -> None:
+    def walk(folder_id: str, relative_prefix: str) -> None:
         nonlocal count, candidate_count, skipped_oversized, skipped_incremental
         offset = 0
         while True:
-            items = current_folder.get_items(limit=100, offset=offset)
-            if not items:
+            items_page = client.folders.get_folder_items(folder_id=folder_id, limit=100, offset=offset)
+            entries = items_page.entries or []
+            if not entries:
                 break
-            for item in items:
-                if item.type == "file":
+            for entry in entries:
+                item_type = entry.type.value if hasattr(entry.type, "value") else str(entry.type)
+                if item_type == "file":
                     relative = "/".join(
                         safe_name(part)
-                        for part in f"{relative_prefix}/{item.name}".strip("/").split("/")
+                        for part in f"{relative_prefix}/{entry.name}".strip("/").split("/")
                     )
                     dest_rel = f"box/{relative}"
-                    item_size = getattr(item, "size", None)
-                    modified_value = getattr(item, "modified_at", None)
+                    item_size = getattr(entry, "size", None)
+                    modified_value = getattr(entry, "modified_at", None)
                     modified = modified_value.isoformat() if hasattr(modified_value, "isoformat") else (str(modified_value) if modified_value else None)
                     cached = cached_files.get(dest_rel)
                     if cache_hit(output_root, dest_rel, cached, item_size, modified):
@@ -864,40 +871,17 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool, cache: dict | Non
                         skipped_oversized += 1
                         oversized_files.append({"path": dest_rel, "size": item_size})
                         print(
-                            f"Box skipped oversized entry (>{MAX_SYNC_FILE_BYTES} bytes; GitHub limit) name={item.name!r}",
+                            f"Box skipped oversized entry (>{MAX_SYNC_FILE_BYTES} bytes; GitHub limit) name={entry.name!r}",
                             file=sys.stderr,
                         )
                         continue
-                    download_url = client.file(file_id=item.id).get_download_url()
                     tmp_download = _download_temp_path(".dl-box-")
                     try:
-                        try:
-                            response = http.get(
-                                download_url,
-                                headers={"Authorization": f"Bearer {jwt_auth.access_token}"},
-                                timeout=60,
-                                stream=True,
+                        with tmp_download.open("wb") as handle:
+                            client.downloads.download_file_to_stream(
+                                file_id=entry.id,
+                                stream=handle,
                             )
-                        except TypeError:
-                            response = http.get(
-                                download_url,
-                                headers={"Authorization": f"Bearer {jwt_auth.access_token}"},
-                                timeout=60,
-                            )
-                        try:
-                            response.raise_for_status()
-                            iter_content = getattr(response, "iter_content", None)
-                            if iter_content is not None:
-                                with tmp_download.open("wb") as handle:
-                                    for chunk in iter_content(chunk_size=1024 * 1024):
-                                        if chunk:
-                                            handle.write(chunk)
-                            else:
-                                tmp_download.write_bytes(response.content)
-                        finally:
-                            close = getattr(response, "close", None)
-                            if callable(close):
-                                close()
                         write_result = write_file_from_path(
                             output_root, dest_rel, tmp_download, dry_run
                         )
@@ -919,15 +903,15 @@ def sync_box(output_root: Path, provider: dict, dry_run: bool, cache: dict | Non
                     elif dest_rel in cached_files:
                         files_cache[dest_rel] = cached_files[dest_rel]
                     count += 1
-                elif item.type == "folder":
-                    nested = client.folder(folder_id=item.id)
+                elif item_type == "folder":
+                    nested_id = entry.id
                     walk(
-                        nested,
-                        f"{relative_prefix}/{safe_name(item.name)}".strip("/"),
+                        nested_id,
+                        f"{relative_prefix}/{safe_name(entry.name)}".strip("/"),
                     )
-            offset += len(items)
+            offset += len(entries)
 
-    walk(folder, "")
+    walk(root_id, "")
 
     status = sync_status(candidate_count, skipped_oversized)
     return {

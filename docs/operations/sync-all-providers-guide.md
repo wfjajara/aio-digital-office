@@ -53,18 +53,21 @@ DROPBOX_ROOT_FOLDER=...
 1. Acesse [https://app.box.com/developers/console](https://app.box.com/developers/console).
 2. Clique **Create new JWT application**.
 3. Configure:
-   - Client ID / Enterprise ID
-   - Client Secret
+   - Client ID / Enterprise ID / Client Secret
    - Scopes (needed for folder read/write)
-4. Gera token JWT.
+4. Gera credenciais Client Credentials Grant (CCG).
 5. Obtém:
    - `BOX_ROOT_FOLDER_ID`
-   - `BOX_JWT_CONFIG` (JSON config)
+   - `BOX_CLIENT_ID`
+   - `BOX_CLIENT_SECRET`
+   - `BOX_ENTERPRISE_ID`
 6. Cole nos arquivos:
 
 ```env
 BOX_ROOT_FOLDER_ID=...
-BOX_JWT_CONFIG=...
+BOX_CLIENT_ID=...
+BOX_CLIENT_SECRET=...
+BOX_ENTERPRISE_ID=...
 ```
 
 ### 2.3 Google Drive (Service Account)
@@ -95,7 +98,9 @@ Se os segredos do GitHub não existirem, crie-os:
 | `DROPBOX_REFRESH_TOKEN` | Dropbox refresh token |
 | `DROPBOX_ROOT_FOLDER` | Dropbox root folder |
 | `BOX_ROOT_FOLDER_ID` | Box root folder ID |
-| `BOX_JWT_CONFIG` | Box JWT config |
+| `BOX_CLIENT_ID` | Box CCG client ID |
+| `BOX_CLIENT_SECRET` | Box CCG client secret |
+| `BOX_ENTERPRISE_ID` | Box enterprise ID |
 | `GOOGLE_DRIVE_ROOT_FOLDER_ID` | Google Drive root folder ID |
 | `GOOGLE_SERVICE_ACCOUNT_JSON` | Google service account JSON |
 
@@ -140,7 +145,7 @@ O workflow `.github/workflows/document-sync.yml` já existe. Ele:
    - `NOTION_TOKEN` → `[REDACTED]`
    - `NOTION_ROOT_PAGE_ID` → `411fd84a-d777-8105-9be2-d99dd7e6c1b7`
    - `DROPBOX_APP_KEY`, `DROPBOX_APP_SECRET`, `DROPBOX_REFRESH_TOKEN`, `DROPBOX_ROOT_FOLDER`
-   - `BOX_ROOT_FOLDER_ID`, `BOX_JWT_CONFIG`
+   - `BOX_ROOT_FOLDER_ID`, `BOX_CLIENT_ID`, `BOX_CLIENT_SECRET`, `BOX_ENTERPRISE_ID`
    - `GOOGLE_DRIVE_ROOT_FOLDER_ID`, `GOOGLE_SERVICE_ACCOUNT_JSON`
 
 2. Push as changes (commit o workflow existente ou adicione novo).
@@ -171,7 +176,7 @@ O workflow `.github/workflows/document-sync.yml` já existe. Ele:
 | Notion | `NOTION_TOKEN` | `.env` local ou GitHub secret |
 | Notion | `NOTION_ROOT_PAGE_ID` | config `document-sync.yaml` (já fixo) |
 | Dropbox | `DROPBOX_APP_KEY`, `DROPBOX_APP_SECRET`, `DROPBOX_REFRESH_TOKEN`, `DROPBOX_ROOT_FOLDER` | GitHub secret ou .env |
-| Box | `BOX_ROOT_FOLDER_ID`, `BOX_JWT_CONFIG` | GitHub secret ou .env |
+| Box | `BOX_ROOT_FOLDER_ID`, `BOX_CLIENT_ID`, `BOX_CLIENT_SECRET`, `BOX_ENTERPRISE_ID` | GitHub secret ou .env |
 | Google Drive | `GOOGLE_DRIVE_ROOT_FOLDER_ID`, `GOOGLE_SERVICE_ACCOUNT_JSON` | GitHub secret ou .env |
 
 ---

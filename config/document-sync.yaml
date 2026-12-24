@@ -31,7 +31,9 @@ sources:
   box:
     enabled: true
     root_folder_id_env: "BOX_ROOT_FOLDER_ID"
-    jwt_config_env: "BOX_JWT_CONFIG"
+    client_id_env: "BOX_CLIENT_ID"
+    client_secret_env: "BOX_CLIENT_SECRET"
+    enterprise_id_env: "BOX_ENTERPRISE_ID"
 
   google_drive:
     enabled: true

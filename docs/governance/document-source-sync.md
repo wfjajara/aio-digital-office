@@ -27,7 +27,7 @@ Edit `config/document-sync.yaml` to enable or disable providers and configure en
 | `DROPBOX_APP_SECRET` | Dropbox app secret |
 | `DROPBOX_REFRESH_TOKEN` | Dropbox refresh token |
 | `DROPBOX_ROOT_FOLDER` | Dropbox source folder |
-| `BOX_JWT_CONFIG` | Box JWT application JSON |
+| `BOX_CLIENT_ID`, `BOX_CLIENT_SECRET`, `BOX_ENTERPRISE_ID` | Box CCG (Client Credentials Grant) credentials (boxsdk>=10) |
 | `BOX_ROOT_FOLDER_ID` | Box source folder ID |
 | `GOOGLE_SERVICE_ACCOUNT_JSON` | Google service account JSON |
 | `GOOGLE_DRIVE_ROOT_FOLDER_ID` | Google Drive source folder ID |

@@ -668,64 +668,81 @@ class SyncDocumentsTests(unittest.TestCase):
 
         seen_offsets = []
 
-        class FakeAuth:
-            access_token = "fake-token"
+        class FakeEntry:
+            def __init__(self, item):
+                self.id = item["id"]
+                self.name = item["name"]
+                self.size = item.get("size")
+                self.modified_at = item.get("modified_at")
+                self.type = types.SimpleNamespace(value=item["type"])
 
-            @staticmethod
-            def from_settings_dictionary(data):
-                return FakeAuth()
+        class FakeEntriesPage:
+            def __init__(self, entries):
+                self.entries = [FakeEntry(e) for e in entries]
 
-        class FakeFileHandle:
-            def __init__(self, file_id):
-                self._id = file_id
+        class FakeDownloads:
+            def __init__(self, payload_by_id):
+                self._payload_by_id = payload_by_id
 
-            def get_download_url(self):
-                return f"https://box.test/dl/{self._id}"
+            def download_file_to_stream(self, file_id, stream):
+                stream.write(self._payload_by_id[file_id])
 
-        class FakeFolder:
-            def __init__(self, items):
-                self._items = items
+        class FakeFolders:
+            def __init__(self, items_by_folder):
+                self._items_by_folder = items_by_folder
 
-            def get_items(self, limit=None, offset=0):
+            def get_folder_items(self, folder_id=None, limit=None, offset=0):
                 seen_offsets.append(offset)
-                # This fake server returns at most 1 item per page.
-                return self._items[offset:offset + 1]
-
-        items = [
-            types.SimpleNamespace(type="file", name="a.txt", id="1", size=3, modified_at="2026-12-01T00:00:00Z"),
-            types.SimpleNamespace(type="file", name="b.txt", id="2", size=3, modified_at="2026-12-01T00:00:00Z"),
-        ]
-        root_folder = FakeFolder(items)
+                items = self._items_by_folder.get(folder_id, [])
+                page = items[offset:offset + 1]
+                return FakeEntriesPage(page)
 
         class FakeClient:
             def __init__(self, auth):
-                self._auth = auth
+                self.folders = FakeFolders(items_by_folder)
+                self.downloads = FakeDownloads(payload_by_id)
 
-            def folder(self, folder_id=None):
-                return root_folder
+        class FakeCCGAuth:
+            def __init__(self, config=None):
+                self.config = config
 
-            def file(self, file_id=None):
-                return FakeFileHandle(file_id)
+        class FakeCCGConfig:
+            def __init__(self, **kwargs):
+                self.kwargs = kwargs
 
-        fake_box = types.ModuleType("boxsdk")
-        fake_box.JWTAuth = FakeAuth
-        fake_box.Client = FakeClient
+        items_by_folder = {
+            "root1": [
+                {"id": "1", "name": "a.txt", "type": "file", "size": 3, "modified_at": "2026-12-01T00:00:00Z"},
+                {"id": "2", "name": "b.txt", "type": "file", "size": 3, "modified_at": "2026-12-01T00:00:00Z"},
+            ],
+        }
+        payload_by_id = {
+            "1": b"data:1",
+            "2": b"data:2",
+        }
 
-        def fake_get(url, headers=None, timeout=None):
-            assert headers["Authorization"] == "Bearer fake-token"
-            return types.SimpleNamespace(
-                content=f"data:{url.rsplit('/', 1)[-1]}".encode(),
-                raise_for_status=lambda: None,
-            )
+        fake_box_sdk_gen = types.ModuleType("box_sdk_gen")
+        fake_box_sdk_gen.BoxCCGAuth = FakeCCGAuth
+        fake_box_sdk_gen.CCGConfig = FakeCCGConfig
+        fake_box_sdk_gen.BoxClient = FakeClient
 
-        provider = {"jwt_config_env": "BOX_JWT_CONFIG", "root_folder_id_env": "BOX_ROOT_FOLDER_ID"}
-        env = {"BOX_JWT_CONFIG": "{}", "BOX_ROOT_FOLDER_ID": "root1"}
+        provider = {
+            "client_id_env": "BOX_CLIENT_ID",
+            "client_secret_env": "BOX_CLIENT_SECRET",
+            "enterprise_id_env": "BOX_ENTERPRISE_ID",
+            "root_folder_id_env": "BOX_ROOT_FOLDER_ID",
+        }
+        env = {
+            "BOX_CLIENT_ID": "cid",
+            "BOX_CLIENT_SECRET": "csecret",
+            "BOX_ENTERPRISE_ID": "eid",
+            "BOX_ROOT_FOLDER_ID": "root1",
+        }
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             with mock.patch.dict(os.environ, env):
-                with mock.patch.dict(sys.modules, {"boxsdk": fake_box}):
-                    with mock.patch.object(module.requests, "get", fake_get):
-                        result = module.sync_box(root, provider, False, cache=None)
+                with mock.patch.dict(sys.modules, {"box_sdk_gen": fake_box_sdk_gen}):
+                    result = module.sync_box(root, provider, False, cache=None)
             self.assertEqual(result["documents"], 2)
             self.assertEqual(seen_offsets, [0, 1, 2])
             self.assertEqual((root / "box" / "a.txt").read_bytes(), b"data:1")
