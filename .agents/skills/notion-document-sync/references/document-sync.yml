@@ -9,6 +9,10 @@ on:
         description: "Promote hash-verified .candidates snapshots to canonical paths after sync"
         type: boolean
         default: false
+      prune_stale:
+        description: "Prune stale snapshot files after sync (DO-5 step 2)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -65,6 +69,10 @@ jobs:
       - name: Promote candidates (manual dispatch)
         if: github.event_name == 'workflow_dispatch' && inputs.promote_candidates == true
         run: python scripts/sync_documents.py --config config/document-sync.yaml --promote-candidates
+
+      - name: Prune stale files (manual dispatch)
+        if: github.event_name == 'workflow_dispatch' && inputs.prune_stale == true
+        run: python scripts/sync_documents.py --config config/document-sync.yaml --prune-stale
 
       - name: Commit synchronized documentation
         if: always()
