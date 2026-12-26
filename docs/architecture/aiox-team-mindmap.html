@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>AIOX · Mapa Mental + Design System</title>
+<style>
+  /* ================================================================
+     AIOX MIND MAP — DESIGN SYSTEM v1.0
+     Paleta própria (tokens --ds-*), separada dos tokens do Orca.
+     ================================================================ */
+  .ds {
+    --ds-bg:        #F6F7FB;
+    --ds-surface:   #FFFFFF;
+    --ds-ink:       #0F172A;
+    --ds-ink-2:     #475569;
+    --ds-ink-3:     #64748B;
+    --ds-line:      #E2E8F0;
+    --ds-line-soft: #EDF1F7;
+
+    /* Branch 1 — Descoberta & Produto (Azul/Índigo) */
+    --ds-b1:        #3B5BDB;
+    --ds-b1-soft:   #EDF2FF;
+    --ds-b1-line:   #C3D2FF;
+    /* Branch 2 — Arquitetura & Dados (Esmeralda) */
+    --ds-b2:        #0E9F6E;
+    --ds-b2-soft:   #E6F9F1;
+    --ds-b2-line:   #A7E8CE;
+    /* Branch 3 — Entrega & Qualidade (Âmbar) */
+    --ds-b3:        #D97706;
+    --ds-b3-soft:   #FFF5E5;
+    --ds-b3-line:   #FBD8A1;
+    /* Branch 4 — Orquestração & Framework (Violeta) */
+    --ds-b4:        #7C3AED;
+    --ds-b4-soft:   #F3EBFF;
+    --ds-b4-line:   #D8C2FF;
+
+    /* Tipografia */
+    --ds-font:      var(--font-sans, "Inter", "Segoe UI", system-ui, sans-serif);
+    --ds-mono:      var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+    --ds-fs-xs:     10px;
+    --ds-fs-sm:     11px;
+    --ds-fs-md:     12.5px;
+    --ds-fs-lg:     15px;
+    --ds-fs-xl:     26px;
+
+    /* Espaçamento (escala 4px) */
+    --ds-s1: 4px;
+    --ds-s2: 8px;
+    --ds-s3: 12px;
+    --ds-s4: 16px;
+    --ds-s5: 24px;
+    --ds-s6: 32px;
+
+    /* Raio & Elevação */
+    --ds-r-sm: 8px;
+    --ds-r-md: 12px;
+    --ds-r-lg: 18px;
+    --ds-r-pill: 999px;
+    --ds-e1: 0 1px 3px rgba(15,23,42,.06), 0 1px 2px rgba(15,23,42,.04);
+    --ds-e2: 0 4px 14px rgba(15,23,42,.08), 0 1px 3px rgba(15,23,42,.05);
+    --ds-e3: 0 12px 32px rgba(15,23,42,.14), 0 2px 6px rgba(15,23,42,.06);
+
+    background: var(--ds-bg);
+    color: var(--ds-ink);
+    font-family: var(--ds-font);
+    padding: 18px 20px 16px;
+  }
+  .ds * { box-sizing: border-box; }
+  .ds h1, .ds p { margin: 0; }
+  .ds code { font-family: var(--ds-mono); font-size: var(--ds-fs-xs); }
+
+  /* Header */
+  .ds-head { margin-bottom: var(--ds-s5); }
+  .ds-kicker {
+    font-size: var(--ds-fs-xs); font-weight: 800; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--ds-b4); margin-bottom: var(--ds-s1);
+  }
+  .ds-title { font-size: var(--ds-fs-lg); font-weight: 800; letter-spacing: -.01em; }
+  .ds-sub { font-size: var(--ds-fs-sm); color: var(--ds-ink-2); margin-top: var(--ds-s1); }
+
+  /* Paleta / Design System strip */
+  .ds-bar {
+    display: flex; flex-wrap: wrap; gap: var(--ds-s2); margin-bottom: var(--ds-s5);
+  }
+  .ds-chip {
+    display: flex; align-items: center; gap: var(--ds-s2);
+    background: var(--ds-surface); border: 1px solid var(--ds-line);
+    border-radius: var(--ds-r-pill); padding: 5px 11px 5px 5px;
+    box-shadow: var(--ds-e1); font-size: var(--ds-fs-xs);
+  }
+  .ds-swatch {
+    width: 20px; height: 20px; border-radius: 50%; flex: none;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,.08);
+  }
+  .ds-chip b { color: var(--ds-ink); font-weight: 700; }
+  .ds-chip span { color: var(--ds-ink-3); font-family: var(--ds-mono); }
+
+  /* Mapa */
+  .ds-map {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 158px minmax(0, 1fr);
+    gap: 28px;
+    align-items: center;
+    padding: var(--ds-s3) 0 var(--ds-s4);
+    min-width: 700px;
+  }
+  .ds-wires {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 0;
+  }
+  .ds-center, .ds-branch, .ds-leaf { position: relative; z-index: 1; }
+
+  .ds-center {
+    background: linear-gradient(160deg, #1E293B 0%, #0F172A 100%);
+    color: #F8FAFC;
+    border: 1px solid #334155;
+    border-radius: var(--ds-r-lg);
+    padding: 20px 12px;
+    text-align: center;
+    box-shadow: var(--ds-e3);
+  }
+  .ds-center .kicker {
+    font-size: var(--ds-fs-xs); font-weight: 800; letter-spacing: .16em;
+    text-transform: uppercase; color: #A5B4FC;
+  }
+  .ds-center .wordmark {
+    font-size: var(--ds-fs-xl); font-weight: 900; letter-spacing: -.03em; line-height: 1;
+    margin-top: var(--ds-s1);
+  }
+  .ds-center .ver {
+    font-size: var(--ds-fs-xs); font-family: var(--ds-mono); color: #94A3B8;
+    margin-top: var(--ds-s2);
+  }
+  .ds-center .pill {
+    display: inline-block; margin-top: var(--ds-s3);
+    background: rgba(148,163,184,.18); border: 1px solid rgba(148,163,184,.3);
+    border-radius: var(--ds-r-pill); padding: 3px 10px;
+    font-size: var(--ds-fs-xs); font-weight: 700; color: #E2E8F0;
+  }
+
+  .ds-side { display: flex; flex-direction: column; gap: 44px; }
+  .ds-branch { display: flex; flex-direction: column; gap: var(--ds-s3); }
+  .ds-branch.left  { align-items: flex-end; }
+  .ds-branch.right { align-items: flex-start; }
+
+  .ds-group {
+    display: inline-flex; align-items: center; gap: var(--ds-s2);
+    padding: 7px 13px; border-radius: var(--ds-r-pill);
+    font-size: var(--ds-fs-md); font-weight: 800; letter-spacing: -.01em;
+    background: var(--ds-accent-soft); color: var(--ds-accent);
+    border: 1px solid var(--ds-accent-line);
+    box-shadow: var(--ds-e1);
+  }
+  .ds-group .num {
+    font-family: var(--ds-mono); font-size: var(--ds-fs-xs); font-weight: 800;
+    background: var(--ds-accent); color: #fff;
+    width: 18px; height: 18px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .b1 { --ds-accent: var(--ds-b1); --ds-accent-soft: var(--ds-b1-soft); --ds-accent-line: var(--ds-b1-line); }
+  .b2 { --ds-accent: var(--ds-b2); --ds-accent-soft: var(--ds-b2-soft); --ds-accent-line: var(--ds-b2-line); }
+  .b3 { --ds-accent: var(--ds-b3); --ds-accent-soft: var(--ds-b3-soft); --ds-accent-line: var(--ds-b3-line); }
+  .b4 { --ds-accent: var(--ds-b4); --ds-accent-soft: var(--ds-b4-soft); --ds-accent-line: var(--ds-b4-line); }
+
+  .ds-leaves {
+    width: 100%; display: flex; flex-direction: column; gap: var(--ds-s2);
+    position: relative; padding: 2px 0;
+  }
+  .ds-branch.left  .ds-leaves { padding-right: 18px; border-right: 2px solid var(--ds-accent-line); }
+  .ds-branch.right .ds-leaves { padding-left: 18px; border-left: 2px solid var(--ds-accent-line); }
+  .ds-leaf {
+    background: var(--ds-surface);
+    border: 1px solid var(--ds-line);
+    border-radius: var(--ds-r-md);
+    padding: 8px 11px;
+    box-shadow: var(--ds-e1);
+    transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+  }
+  .ds-leaf:hover {
+    transform: translateY(-1px);
+    border-color: var(--ds-accent-line);
+    box-shadow: var(--ds-e2);
+  }
+  .ds-branch.left  .ds-leaf::before {
+    content: ""; position: absolute; top: 50%; right: -2px;
+    width: 3px; height: 22px; border-radius: 3px;
+    background: var(--ds-accent); transform: translateY(-50%);
+  }
+  .ds-branch.right .ds-leaf::before {
+    content: ""; position: absolute; top: 50%; left: -2px;
+    width: 3px; height: 22px; border-radius: 3px;
+    background: var(--ds-accent); transform: translateY(-50%);
+  }
+  .ds-branch.left  .ds-leaf::after,
+  .ds-branch.right .ds-leaf::after {
+    content: ""; position: absolute; top: 50%; width: 18px; height: 2px;
+    background: var(--ds-accent-line);
+  }
+  .ds-branch.left  .ds-leaf::after { right: -18px; }
+  .ds-branch.right .ds-leaf::after { left: -18px; }
+
+  .ds-leaf .row {
+    display: flex; align-items: center; justify-content: space-between; gap: var(--ds-s2);
+  }
+  .ds-leaf .skill {
+    font-family: var(--ds-mono); font-size: var(--ds-fs-sm); font-weight: 700;
+    color: var(--ds-ink);
+  }
+  .ds-leaf .persona {
+    font-size: var(--ds-fs-xs); font-weight: 800; letter-spacing: .02em;
+    background: var(--ds-accent-soft); color: var(--ds-accent);
+    border: 1px solid var(--ds-accent-line);
+    border-radius: var(--ds-r-pill); padding: 1px 7px;
+  }
+  .ds-leaf .role {
+    font-size: var(--ds-fs-sm); color: var(--ds-ink-2);
+    margin-top: var(--ds-s1); line-height: 1.35;
+  }
+
+  /* Rodapé de tokens */
+  .ds-specs {
+    margin-top: var(--ds-s5); padding: var(--ds-s4);
+    background: var(--ds-surface); border: 1px solid var(--ds-line);
+    border-radius: var(--ds-r-md); box-shadow: var(--ds-e1);
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--ds-s4);
+  }
+  .ds-specs h2 {
+    font-size: var(--ds-fs-xs); font-weight: 800; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--ds-ink-3); margin: 0 0 var(--ds-s2);
+  }
+  .ds-specs p { font-size: var(--ds-fs-sm); color: var(--ds-ink-2); line-height: 1.5; }
+  .ds-specs code { color: var(--ds-ink); background: var(--ds-line-soft); padding: 1px 4px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div class="ds">
+  <div class="ds-head">
+    <div class="ds-kicker">Design System · v1.0</div>
+    <h1 class="ds-title">Equipe padrão da Skill AIOX</h1>
+    <p class="ds-sub">12 agentes core · mapa mental com paleta semântica por fase de trabalho</p>
+  </div>
+
+  <div class="ds-bar">
+    <div class="ds-chip"><span class="ds-swatch" style="background:#3B5BDB"></span><b>Descoberta &amp; Produto</b><span>#3B5BDB</span></div>
+    <div class="ds-chip"><span class="ds-swatch" style="background:#0E9F6E"></span><b>Arquitetura &amp; Dados</b><span>#0E9F6E</span></div>
+    <div class="ds-chip"><span class="ds-swatch" style="background:#D97706"></span><b>Entrega &amp; Qualidade</b><span>#D97706</span></div>
+    <div class="ds-chip"><span class="ds-swatch" style="background:#7C3AED"></span><b>Orquestração</b><span>#7C3AED</span></div>
+    <div class="ds-chip"><span class="ds-swatch" style="background:#0F172A"></span><b>Ink / Centro</b><span>#0F172A</span></div>
+  </div>
+
+  <div class="ds-map">
+    <svg class="ds-wires" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M 396,40 C 416,40 410,290 425,290" fill="none" stroke="#3B5BDB" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 398,420 C 416,420 410,290 425,290" fill="none" stroke="#0E9F6E" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 604,93 C 584,93 590,290 575,290" fill="none" stroke="#D97706" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M 604,357 C 584,357 590,290 575,290" fill="none" stroke="#7C3AED" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+
+    <div class="ds-side">
+      <div class="ds-branch left b1">
+        <div class="ds-group"><span class="num">01</span>Descoberta &amp; Produto</div>
+        <div class="ds-leaves">
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-analyst</span><span class="persona">Atlas</span></div><div class="role">Pesquisa, mercado, viabilidade e requisitos</div></div>
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-pm</span><span class="persona">Morgan</span></div><div class="role">PRD, estratégia, roadmap e priorização</div></div>
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-po</span><span class="persona">Pax</span></div><div class="role">Backlog, critérios de aceite e refinement</div></div>
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-sm</span><span class="persona">River</span></div><div class="role">User stories, sprints e cerimônias ágeis</div></div>
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-ux-design-expert</span><span class="persona">Uma</span></div><div class="role">UX/UI, wireframes e design system</div></div>
+        </div>
+      </div>
+
+      <div class="ds-branch left b2">
+        <div class="ds-group"><span class="num">02</span>Arquitetura &amp; Dados</div>
+        <div class="ds-leaves">
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-architect</span><span class="persona">Aria</span></div><div class="role">Arquitetura, stack, APIs e segurança</div></div>
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-data-engineer</span><span class="persona">Dara</span></div><div class="role">Schema, migrations, RLS e operação de DB</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ds-center">
+      <div class="kicker">Skill</div>
+      <div class="wordmark">AIOX</div>
+      <div class="ver">core 5.4.1</div>
+      <div class="pill">12 agentes</div>
+    </div>
+
+    <div class="ds-side">
+      <div class="ds-branch right b3">
+        <div class="ds-group"><span class="num">03</span>Entrega &amp; Qualidade</div>
+        <div class="ds-leaves">
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-dev</span><span class="persona">Dex</span></div><div class="role">Implementação, debugging e refatoração</div></div>
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-qa</span><span class="persona">Quinn</span></div><div class="role">Testes, quality gate e revisão de risco</div></div>
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-devops</span><span class="persona">Gage</span></div><div class="role">Repo, CI/CD, releases e push remoto</div></div>
+        </div>
+      </div>
+
+      <div class="ds-branch right b4">
+        <div class="ds-group"><span class="num">04</span>Orquestração &amp; Framework</div>
+        <div class="ds-leaves">
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-master</span><span class="persona">Orion</span></div><div class="role">Mestre orchestrator e dev do framework</div></div>
+          <div class="ds-leaf"><div class="row"><span class="skill">aiox-squad-creator</span><span class="persona">Craft</span></div><div class="role">Criar, validar e publicar squads</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ds-specs">
+    <div><h2>Cores</h2><p>4 acentos semânticos + escala neutra <code>#F6F7FB</code> → <code>#0F172A</code>. Cada branch tem <code>accent</code>, <code>soft</code> e <code>line</code>.</p></div>
+    <div><h2>Tipografia</h2><p>Títulos <code>15px/800</code>, nó central <code>26px/900</code>, cards <code>11.5px mono</code> + <code>11px</code> descrição.</p></div>
+    <div><h2>Espaço &amp; Forma</h2><p>Escala de 4px (<code>4·8·12·16·24·32</code>), raios <code>8/12/18px</code>, pílulas <code>999px</code>.</p></div>
+    <div><h2>Elevação</h2><p>3 níveis de sombra (<code>e1</code> cards, <code>e2</code> hover, <code>e3</code> nó central). Fonte: <code>.agents/skills/AIOX/agents/</code>.</p></div>
+  </div>
+</div>
+</body>
+</html>

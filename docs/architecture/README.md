@@ -87,3 +87,11 @@ The following information is not yet established and must not be inferred:
 - Source and migration reconciliation
 
 Before architecture can advance from draft to approved status, a traceable source for each item must be added and reviewed.
+
+## AIOX agent team — visual reference
+
+Default 12-agent core squad of the AIOX skill (source: `.agents/skills/AIOX/agents/`, `.aiox-core/core-config.yaml`), grouped by work phase with explicit color tokens:
+
+![Equipe padrão da Skill AIOX](aiox-team-mindmap.png)
+
+Interactive HTML version with the documented design system: [aiox-team-mindmap.html](aiox-team-mindmap.html).
