@@ -3,4 +3,4 @@ requests==2.34.2
 dropbox==12.2.5
 boxsdk>=10.0.0
 google-api-python-client==2.204.1
-google-auth==2.63.5
+google-auth==2.63.7
