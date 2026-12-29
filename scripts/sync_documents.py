@@ -821,18 +821,76 @@ def sync_dropbox(output_root: Path, provider: dict, dry_run: bool, cache: dict |
 def sync_box(output_root: Path, provider: dict, dry_run: bool, cache: dict | None = None) -> dict:
     from box_sdk_gen import BoxClient, BoxCCGAuth, CCGConfig
 
-    client_id = env_value({}, provider, "client_id_env")
-    client_secret = env_value({}, provider, "client_secret_env")
-    enterprise_id = env_value({}, provider, "enterprise_id_env")
     root_id = env_value({}, provider, "root_folder_id_env")
 
-    ccg_config = CCGConfig(
-        client_id=client_id,
-        client_secret=client_secret,
-        enterprise_id=enterprise_id,
-    )
-    auth = BoxCCGAuth(config=ccg_config)
-    client = BoxClient(auth=auth)
+    # Suporte a dois modos de autenticação Box:
+    #   Opção A: JWT Server Authentication via BOX_JWT_CONFIG (JSON com private_key, etc.)
+    #   Opção B: Client Credentials Grant via BOX_CLIENT_ID / BOX_CLIENT_SECRET / BOX_ENTERPRISE_ID
+    jwt_config_env = provider.get("jwt_config_env")
+    if jwt_config_env:
+        jwt_config_value = os.getenv(jwt_config_env)
+        if jwt_config_value:
+            import base64
+
+            raw = jwt_config_value
+            try:
+                account = json.loads(raw)
+            except json.JSONDecodeError:
+                try:
+                    account = json.loads(base64.b64decode(raw).decode("utf-8"))
+                except Exception:
+                    raise SyncError(f"Invalid BOX_JWT_CONFIG: not valid JSON or base64 JSON")
+
+            private_key = account.get("privateKey")
+            private_key_password = account.get("privateKeyPassword", "")
+            box_client_id = account.get("clientID")
+            box_client_secret = account.get("clientSecret")
+            box_enterprise_id = account.get("enterpriseID")
+
+            if not all([private_key, box_client_id, box_client_secret]):
+                raise SyncError(
+                    "BOX_JWT_CONFIG missing required fields: privateKey, clientID, clientSecret"
+                )
+
+            ccg_config = CCGConfig(
+                client_id=box_client_id,
+                client_secret=box_client_secret,
+                enterprise_id=box_enterprise_id,
+                box_settings={
+                    "appAuth": {
+                        "privateKey": private_key,
+                        "privateKeyPassword": private_key_password,
+                        "publicKeyID": account.get("publicKeyID", ""),
+                    }
+                },
+            )
+            auth = BoxCCGAuth(config=ccg_config)
+            client = BoxClient(auth=auth)
+        else:
+            # JWT env var name existe mas valor ausente → fallback para CCG
+            client_id = env_value({}, provider, "client_id_env")
+            client_secret = env_value({}, provider, "client_secret_env")
+            enterprise_id = env_value({}, provider, "enterprise_id_env")
+
+            ccg_config = CCGConfig(
+                client_id=client_id,
+                client_secret=client_secret,
+                enterprise_id=enterprise_id,
+            )
+            auth = BoxCCGAuth(config=ccg_config)
+            client = BoxClient(auth=auth)
+    else:
+        client_id = env_value({}, provider, "client_id_env")
+        client_secret = env_value({}, provider, "client_secret_env")
+        enterprise_id = env_value({}, provider, "enterprise_id_env")
+
+        ccg_config = CCGConfig(
+            client_id=client_id,
+            client_secret=client_secret,
+            enterprise_id=enterprise_id,
+        )
+        auth = BoxCCGAuth(config=ccg_config)
+        client = BoxClient(auth=auth)
 
     count = 0
     candidate_count = 0
